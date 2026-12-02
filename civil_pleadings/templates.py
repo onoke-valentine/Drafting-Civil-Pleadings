@@ -7,6 +7,7 @@ import re
 from .catalog import TEMPLATES
 from .chattel_templates import SUMMONS, AFFIDAVIT, section_records
 from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
+from .disability_source import SECTIONS as DISABILITY_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -149,6 +150,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'disability-compensation-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised disability compensation plaint', 'scope': 'Private OCR source. Individual medical details withheld; verify against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(DISABILITY_SECTIONS), 'safety': 'Illustrative only. Verify current law, facts, notice, limitation and remedies.'}
     if slug in {'family-investment-plaint', 'family-investment-evidence'}:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised family investment dispute', 'scope': 'Private OCR source; verify text and labels against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(FAMILY_PLAINT if slug == 'family-investment-plaint' else FAMILY_EVIDENCE), 'safety': 'Illustrative only; verify current law and facts. Do not invent signatures or attachments.'}
     if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:

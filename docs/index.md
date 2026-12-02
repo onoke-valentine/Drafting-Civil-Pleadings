@@ -31,6 +31,10 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 
 Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
 
+## Compensation claims
+
+- [Disability compensation plaint](guides/disability-compensation-plaint.md)
+
 ## Property investment disputes
 
 - [Family investment plaint](guides/family-investment-plaint.md)
