@@ -49,6 +49,7 @@ GROUPS = [
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint']),
+    ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
