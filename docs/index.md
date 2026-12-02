@@ -43,6 +43,10 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
+## Business premises disputes
+
+- [Taxi-park eviction plaint](guides/taxi-park-eviction-plaint.md)
+
 ## Land sale disputes
 
 - [Land sale and specific performance plaint](guides/land-sale-specific-performance.md)
