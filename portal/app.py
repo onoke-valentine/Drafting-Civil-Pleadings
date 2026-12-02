@@ -35,7 +35,7 @@ def create_app(data_dir=None, workers=None, extractor=None):
     def status():
         result = engine.stats()
         guide_slugs = ('land-witness-statement', 'land-neighbour-witness', 'land-community-witness')
-        guide_slugs += ('chattel-originating-summons', 'chattel-supporting-affidavit', 'family-investment-plaint', 'family-investment-evidence', 'disability-compensation-plaint', 'vehicle-dispute-defence', 'vehicle-dispute-reply', 'loan-dispute-plaint', 'vehicle-dispute-evidence')
+        guide_slugs += ('chattel-originating-summons', 'chattel-supporting-affidavit', 'family-investment-plaint', 'family-investment-evidence', 'disability-compensation-plaint', 'vehicle-dispute-defence', 'vehicle-dispute-reply', 'loan-dispute-plaint', 'vehicle-dispute-evidence', 'wrongful-arrest-plaint')
         result['source_guides_prepared'] = sum((ROOT / 'docs' / 'guides' / (slug + '.md')).exists() for slug in guide_slugs)
         scanner = app.extensions.get('drive_scanner')
         result['drive'] = scanner.status() if scanner else {'state': 'not_configured'}
