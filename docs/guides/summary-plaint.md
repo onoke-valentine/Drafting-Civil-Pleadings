@@ -1,6 +1,5 @@
 # Plaint under summary procedure
 
-The source example seeks a liquidated loan debt using summary procedure.
 
 [All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 

@@ -1,6 +1,5 @@
 # Plaint: alleged wrongful arrest and detention
 
-A condensed illustration adapted from a private OCR-extracted plaint. Names, addresses, case references, dates, amounts, account and location details are withheld. Supporting records are not published. Details may still identify the matter. The OCR contained disordered passages and uncertain annexure references; check the original.
 
 ## When to use and limits
 

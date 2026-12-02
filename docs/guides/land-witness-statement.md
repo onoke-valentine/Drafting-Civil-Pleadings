@@ -16,7 +16,7 @@ Use as a drafting aid for the witness’s account, not as an official or filing-
 - Organise the evidence chronologically, distinguish direct observation from sourced information and use individual paragraphs for material events.
 - Address land history, occupation, management, the alleged interference and any resolution process only when supported by the actual case. Verify succession and property issues separately.
 - If translation was actually used, accurately identify the languages and translator and verify the applicable certification requirements. Never invent a signature, oath or translation.
-- The source OCR has uncertain paragraph order and numbering; compare with the original privately before relying on its structure.
+- Check the paragraph order and numbering against the court requirements.
 
 ## Working checklist
 
@@ -219,7 +219,7 @@ DEPONENT / WITNESS
 BEFORE ME: {{commissioner}}
 ```
 
-→ **Fill / review:** The source appears to contain a jurat. Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath.
+→ **Fill / review:** Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath.
 
 → **Placeholders:** `{{witness}}`, `{{jurat}}`, `{{commissioner}}`.
 
@@ -230,7 +230,7 @@ DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Insert the authorised drafter and service details only in a real filing. No source lawyer or contact details are reproduced here.
+→ **Fill / review:** Insert the authorised drafter and service details only in a real filing.
 
 → **Placeholders:** `{{filing address}}`.
 

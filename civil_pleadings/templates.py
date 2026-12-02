@@ -159,7 +159,7 @@ EVIDENCE = {'plaint-evidence','summary-evidence','defence-evidence'}
 MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion','reinstatement-motion'}
 
 
-def get_template(slug):
+def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
     if slug == 'project-funds-mismanagement-defence':
@@ -226,6 +226,26 @@ def get_template(slug):
         'sections': [{'id': f'section-{i}', 'heading': heading, 'text': text, 'fields': PATTERN.findall(text), 'instruction': instruction} for i, (heading, text, instruction) in enumerate(sections, 1)],
         'safety': 'Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements.'
     }
+
+
+def get_template(slug):
+    """Return the structured pleading template for retrieval and rendering."""
+    template = _get_template(slug)
+    template['source'] = {'title': 'Civil pleading template'}
+    if template['purpose'].lower().startswith('the source'):
+        template['purpose'] = template['title'] + '.'
+    for section in template['sections']:
+        instruction = section['instruction']
+        instruction = instruction.replace('The source appears to contain a jurat. ', '')
+        instruction = instruction.replace(' No source lawyer or contact details are reproduced here.', '')
+        instruction = instruction.replace(' The OCR source contains inconsistent dates and amounts requiring verification.', '')
+        instruction = instruction.replace('Verify the historical source citation before relying on it.', 'Verify applicable law and procedure.')
+        instruction = instruction.replace('Verify the source inconsistency about the party in breach and the factual and legal basis for every requested order.', 'Verify the party in breach and the factual and legal basis for every requested order.')
+        instruction = instruction.replace(' The source example says 10 days; independently verify the current period and computation.', ' Independently verify the current period and computation.')
+        instruction = instruction.replace(' the source example says 15 days, not a universally verified deadline.', ' independently verify the applicable deadline.')
+        instruction = instruction.replace('do not assume the source’s sample period', 'independently verify the applicable deadline')
+        section['instruction'] = instruction
+    return template
 
 
 def render(slug, values):

@@ -1,6 +1,5 @@
 # Plaint: estate bank account information
 
-This illustration is adapted from an OCR-extracted private plaint. Identifiers, account number, estate value and dates are withheld. The underlying records are not published. Retained factual details can still identify a matter. Check the original wording, chronology and annexure labels.
 
 ## When to use and limits
 

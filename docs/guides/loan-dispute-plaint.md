@@ -1,6 +1,5 @@
 # Plaint: disputed loan balance
 
-This illustration adapts a private OCR-extracted plaint about a disputed loan. Names, addresses, case and property identifiers are withheld. Financial details remain and may identify the matter. Attachments are not published. OCR wording, calculations and annexure labels must be checked against the original.
 
 ## When to use and limits
 
@@ -176,4 +175,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Check the source, accounts, agreements, notices, annexures, standing, interested persons and all court requirements. Allegations are not findings.
+Check accounts, agreements, notices, annexures, standing, interested persons and all court requirements. Allegations are not findings.

@@ -11,7 +11,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 ## Drafting directions
 
 - Match the caption and recipient to the plaint and ensure the required plaint and attachments accompany the summons.
-- State the response obligation and consequences as directed by the court; the source example says 15 days, not a universally verified deadline.
+- State the response obligation and consequences as directed by the court; independently verify the applicable deadline.
 - This is court process: obtain issuance, signature and seal from the authorised officer, and verify service and current rules.
 
 ## Working checklist
@@ -72,7 +72,7 @@ YOU ARE HEREBY REQUIRED to file a defence as directed by the court: {{response d
 SHOULD YOU FAIL to respond as required, {{consequence}}.
 ```
 
-→ **Fill / review:** Insert the court-approved obligation and independently verified deadline and consequences; do not assume the source’s sample period.
+→ **Fill / review:** Insert the court-approved obligation and independently verified deadline and consequences; independently verify the applicable deadline.
 
 → **Placeholders:** `{{response deadline}}`, `{{consequence}}`.
 

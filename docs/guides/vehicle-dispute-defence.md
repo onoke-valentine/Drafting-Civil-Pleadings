@@ -1,6 +1,5 @@
 # Defence: vehicle purchase dispute
 
-A defendant’s response concerning a vehicle purchase, alleged default and possession. This illustration adapts an OCR-extracted private source. Names, addresses, case and vehicle identifiers are withheld. The separate pleadings contain competing allegations, not findings. OCR ordering and paragraph references require checking against the originals. Attachments are not published.
 
 ## When to use and limits
 
@@ -143,4 +142,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Review legal basis, pleadings, evidence, annexure labels, service and execution. Verify all OCR text against the original.
+Review legal basis, pleadings, evidence, annexure labels, service and execution.

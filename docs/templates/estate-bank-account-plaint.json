@@ -4,8 +4,7 @@
   "title": "Plaint: estate bank account information",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Anonymised estate bank account plaint",
-    "scope": "Private OCR source; verify grant, chronology and annexure labels."
+    "title": "Civil pleading template"
   },
   "purpose": "Administrators seek information about and access to a deceased person’s bank account.",
   "fields": [

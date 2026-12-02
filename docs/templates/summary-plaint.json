@@ -4,11 +4,9 @@
   "title": "Plaint under summary procedure",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
-  "purpose": "The source example seeks a liquidated loan debt using summary procedure.",
+  "purpose": "Plaint under summary procedure.",
   "fields": [
     "court",
     "case number",

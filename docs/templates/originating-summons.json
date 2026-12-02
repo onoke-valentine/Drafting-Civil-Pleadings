@@ -4,11 +4,9 @@
   "title": "Originating summons for mortgage questions",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
-  "purpose": "The source illustrates questions concerning an equitable mortgage and foreclosure or sale.",
+  "purpose": "Originating summons for mortgage questions.",
   "fields": [
     "court",
     "case number",

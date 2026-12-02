@@ -1,6 +1,5 @@
 # Plaint: taxi-park eviction dispute
 
-An illustration adapted from an OCR-extracted private plaint. Names, addresses, dates, case and property identifiers are withheld. Financial and factual details remain and may identify the matter. Underlying records are not published. OCR ordering and annexure references require checking against the original.
 
 ## When to use and limits
 
@@ -166,4 +165,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Check the source and current law, the claimed operating rights, correspondence, proposed site, alleged harm, damages calculations, parties and court requirements.
+Check current law, the claimed operating rights, correspondence, proposed site, alleged harm, damages calculations, parties and court requirements.

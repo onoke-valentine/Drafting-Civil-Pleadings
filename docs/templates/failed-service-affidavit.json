@@ -4,11 +4,9 @@
   "title": "Affidavit supporting substituted service",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
-  "purpose": "The source labels this an affidavit of service but describes unsuccessful personal service.",
+  "purpose": "Affidavit supporting substituted service.",
   "fields": [
     "court",
     "case number",

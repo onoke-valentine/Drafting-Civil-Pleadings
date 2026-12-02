@@ -4,8 +4,7 @@
   "title": "Plaintiff witness statement: community leader",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Anonymised witness statement structure",
-    "scope": "Adapted from one private scanned document. Identifiers and case facts omitted; OCR order and numbering require verification."
+    "title": "Civil pleading template"
   },
   "purpose": "A community witness describes a land dispute, mediation and knowledge of the property.",
   "fields": [
@@ -173,7 +172,7 @@
         "jurat",
         "commissioner"
       ],
-      "instruction": "The source appears to contain a jurat. Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath."
+      "instruction": "Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath."
     },
     {
       "id": "section-14",
@@ -182,7 +181,7 @@
       "fields": [
         "filing address"
       ],
-      "instruction": "Insert the authorised drafter and service details only in a real filing. No source lawyer or contact details are reproduced here."
+      "instruction": "Insert the authorised drafter and service details only in a real filing."
     },
     {
       "id": "section-15",

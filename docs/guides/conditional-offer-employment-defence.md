@@ -1,6 +1,5 @@
 # Defence: withdrawal of conditional employment offer
 
-This illustration is adapted from a private OCR-extracted written statement of defence. Names and direct identifiers are masked, but retained facts may allow identification. Personal medical details and the underlying reference are not reproduced. Annexures are not included in this illustration despite references in the pleading. The account presents the defendant’s allegations, not findings; the plaint was not reviewed.
 
 ## When to use and limits
 
@@ -11,7 +10,7 @@ A qualified Ugandan lawyer should review the actual plaint, offer, acceptance, c
 - Answer each paragraph of the actual plaint specifically, distinguishing admissions, denials and matters not admitted.
 - Describe the offer, conditions, acceptance, reference and withdrawal chronologically and identify the available evidence without inventing facts.
 - Examine whether a contract or another basis of liability arose; assess causation and loss separately. Check any preliminary objection and its procedure.
-- Verify OCR and annexure references against the source and protect confidential employment, reference and medical records.
+- Verify annexure references and protect confidential employment, reference and medical records.
 
 <!-- illustration:start -->
 ## Annotated document illustration
