@@ -13,3 +13,18 @@ class PleadingFidelityTests(unittest.TestCase):
             self.assertIn(phrase, construction)
         for phrase in ('WRITTEN STATEMENT OF DEFENCE', '11.', '12.', '13.', 'LODGED IN THE REGISTRY', 'Annexure B'):
             self.assertIn(phrase, defence)
+
+    def test_multiple_parties_and_source_details(self):
+        transfer = '\n'.join(text for _, text in DATA['mistaken-transfer-plaint']['example'])
+        title = '\n'.join(text for _, text in DATA['title-processing-plaint']['example'])
+        hire = '\n'.join(text for _, text in DATA['truck-hire-guarantee-plaint']['example'])
+        from civil_pleadings.vehicle_dispute import REPLY_EXAMPLE
+        reply = '\n'.join(text for _, text in REPLY_EXAMPLE)
+        for phrase in ('3. NNNN', 'UGX 30,187,940', '25%', 'Annexure A'):
+            self.assertIn(phrase, transfer)
+        for phrase in ('UGX 9,340,000', 'UGX 9,740,000', 'Annexure D', 'UGX 20,000,000'):
+            self.assertIn(phrase, title)
+        for phrase in ('PARTICULARS OF SPECIAL DAMAGES', 'UGX 1,300,000', 'Annexure C', '24%'):
+            self.assertIn(phrase, hire)
+        for phrase in ('7.', '14.', 'Juba, South Sudan', 'paragraph 6(i)'):
+            self.assertIn(phrase, reply)
