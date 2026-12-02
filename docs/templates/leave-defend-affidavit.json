@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "leave-defend-affidavit",
   "title": "Affidavit supporting leave to defend",
   "jurisdiction": "Uganda",
@@ -16,7 +16,7 @@
     "capacity",
     "service facts",
     "defence facts",
-    "exhibits",
+    "annexures",
     "jurat",
     "commissioner",
     "information sources",
@@ -66,10 +66,10 @@
     },
     {
       "id": "section-5",
-      "heading": "Exhibits",
-      "text": "3. The relevant documents are {{exhibits}}.",
+      "heading": "Annexures",
+      "text": "3. The relevant documents are attached and marked as follows: {{annexures}}.",
       "fields": [
-        "exhibits"
+        "annexures"
       ],
       "instruction": "Identify and label actual records and any draft defence consistently."
     },

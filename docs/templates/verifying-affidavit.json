@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "verifying-affidavit",
   "title": "Affidavit verifying summary plaint",
   "jurisdiction": "Uganda",
@@ -18,7 +18,7 @@
     "verification",
     "jurat",
     "commissioner",
-    "claim exhibits",
+    "claim annexures",
     "information sources",
     "filing address"
   ],
@@ -46,10 +46,10 @@
     {
       "id": "section-3",
       "heading": "Claim",
-      "text": "1. I am familiar with the facts of the claim in my stated capacity.\n\n2. The facts and amount of the claim within my knowledge are {{claim}}.\n\n3. The documents supporting those facts are {{claim exhibits}}.",
+      "text": "1. I am familiar with the facts of the claim in my stated capacity.\n\n2. The facts and amount of the claim within my knowledge are {{claim}}.\n\n3. The documents supporting those facts are attached and marked as follows: {{claim annexures}}.",
       "fields": [
         "claim",
-        "claim exhibits"
+        "claim annexures"
       ],
       "instruction": "State the amount and how the deponent knows it, with relevant records."
     },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "set-aside-affidavit",
   "title": "Affidavit supporting setting aside default judgment",
   "jurisdiction": "Uganda",
@@ -17,7 +17,7 @@
     "judgment details",
     "service facts",
     "defence facts",
-    "exhibits",
+    "annexures",
     "jurat",
     "commissioner",
     "discovery details",
@@ -76,10 +76,10 @@
     },
     {
       "id": "section-6",
-      "heading": "Exhibits",
-      "text": "4. I refer to {{exhibits}}.",
+      "heading": "Annexures",
+      "text": "4. The relevant documents are attached and marked as follows: {{annexures}}.",
       "fields": [
-        "exhibits"
+        "annexures"
       ],
       "instruction": "Attach and label actual records and draft defence as appropriate."
     },

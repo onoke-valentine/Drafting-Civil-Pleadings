@@ -28,6 +28,8 @@ def create_app(data_dir=None, workers=50, extractor=None):
     @app.get('/api/status')
     def status():
         result = engine.stats()
+        guide_slugs = ('land-witness-statement', 'land-neighbour-witness', 'land-community-witness')
+        result['source_guides_prepared'] = sum((ROOT / 'docs' / 'guides' / (slug + '.md')).exists() for slug in guide_slugs)
         result['writes_enabled'] = bool(token)
         return jsonify(result)
 

@@ -22,7 +22,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Capacity.
 - [ ] Service facts.
 - [ ] Defence facts.
-- [ ] Exhibits.
+- [ ] Annexures.
 - [ ] Jurat.
 - [ ] Commissioner.
 - [ ] Information sources.
@@ -84,15 +84,15 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 → **Placeholders:** `{{defence facts}}`, `{{defence evidence}}`.
 
-### 5. Exhibits
+### 5. Annexures
 
 ```text
-3. The relevant documents are {{exhibits}}.
+3. The relevant documents are attached and marked as follows: {{annexures}}.
 ```
 
 → **Fill / review:** Identify and label actual records and any draft defence consistently.
 
-→ **Placeholders:** `{{exhibits}}`.
+→ **Placeholders:** `{{annexures}}`.
 
 ### 6. Jurat
 

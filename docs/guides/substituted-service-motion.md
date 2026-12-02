@@ -93,7 +93,7 @@ TAKE FURTHER NOTICE that the grounds of this application are briefly:
 The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.
 ```
 
-→ **Fill / review:** Identify the deponent and the supporting affidavit and exhibits.
+→ **Fill / review:** Identify the deponent and the supporting affidavit and annexures.
 
 → **Placeholders:** `{{supporting affidavit}}`.
 

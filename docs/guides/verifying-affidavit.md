@@ -11,7 +11,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 ## Drafting directions
 
 - Identify the deponent and their capacity and personal knowledge of the transaction.
-- Verify the relevant plaint facts and amount, distinguishing personal knowledge from information and its source; identify any exhibits.
+- Verify the relevant plaint facts and amount, distinguishing personal knowledge from information and its source; identify any annexures.
 - Use the applicable oath or affirmation, jurat, date and place; sign before an authorised commissioner. Never pre-sign or invent facts.
 
 ## Working checklist
@@ -24,7 +24,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Verification.
 - [ ] Jurat.
 - [ ] Commissioner.
-- [ ] Claim exhibits.
+- [ ] Claim annexures.
 - [ ] Information sources.
 - [ ] Filing address.
 
@@ -66,12 +66,12 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 2. The facts and amount of the claim within my knowledge are {{claim}}.
 
-3. The documents supporting those facts are {{claim exhibits}}.
+3. The documents supporting those facts are attached and marked as follows: {{claim annexures}}.
 ```
 
 → **Fill / review:** State the amount and how the deponent knows it, with relevant records.
 
-→ **Placeholders:** `{{claim}}`, `{{claim exhibits}}`.
+→ **Placeholders:** `{{claim}}`, `{{claim annexures}}`.
 
 ### 4. Verification
 

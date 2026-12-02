@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.1",
+  "id": "land-community-witness",
+  "title": "Plaintiff witness statement: community leader",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised witness statement structure",
+    "scope": "Adapted from one private scanned document. Identifiers and case facts omitted; OCR order and numbering require verification."
+  },
+  "purpose": "A community witness describes a land dispute, mediation and knowledge of the property.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "witness",
+    "witness address",
+    "witness capacity",
+    "witness background",
+    "parties relationship",
+    "family background",
+    "earlier history",
+    "land origins",
+    "occupation and use",
+    "customary practices",
+    "boundaries",
+    "subsequent occupation",
+    "family movements",
+    "management and succession",
+    "later events",
+    "alleged interference",
+    "report and mediation",
+    "settlement account",
+    "later dispute",
+    "present use",
+    "witness position",
+    "truth statement",
+    "jurat",
+    "commissioner",
+    "filing address",
+    "translator",
+    "translation certificate"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINTIFF WITNESS STATEMENT: COMMUNITY LEADER",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Witness introduction",
+      "text": "I, {{witness}} of {{witness address}}, do state as follows:",
+      "fields": [
+        "witness",
+        "witness address"
+      ],
+      "instruction": "Identify the witness and an appropriate address for service. Never publish an actual person’s identity in this template."
+    },
+    {
+      "id": "section-3",
+      "heading": "Identity and capacity",
+      "text": "1. That I am {{witness capacity}} and make this statement in that capacity.\n\n2. That my relevant personal background is {{witness background}}.",
+      "fields": [
+        "witness capacity",
+        "witness background"
+      ],
+      "instruction": "Give the witness’s capacity and only relevant identifying background. Confirm the current requirements for a witness statement."
+    },
+    {
+      "id": "section-4",
+      "heading": "Relationships and family background",
+      "text": "3. That the relationship between the parties is {{parties relationship}}.\n\n4. That the relevant family background is {{family background}}.",
+      "fields": [
+        "parties relationship",
+        "family background"
+      ],
+      "instruction": "Explain relationships only to the extent relevant. Use consistent aliases for each individual."
+    },
+    {
+      "id": "section-5",
+      "heading": "Earlier history and land origins",
+      "text": "5. That the relevant earlier history is {{earlier history}}.\n\n6. That the account of the origin or acquisition of the land is {{land origins}}.",
+      "fields": [
+        "earlier history",
+        "land origins"
+      ],
+      "instruction": "Set out a chronological account and clearly distinguish what the witness saw from information received from others."
+    },
+    {
+      "id": "section-6",
+      "heading": "Occupation and customary context",
+      "text": "7. That the relevant occupation, habitation and use of the land are {{occupation and use}}.\n\n8. That the relevant customary practices, if any, are {{customary practices}}.",
+      "fields": [
+        "occupation and use",
+        "customary practices"
+      ],
+      "instruction": "Describe the events in chronological order. Explain the source of knowledge; do not assume a customary practice applies."
+    },
+    {
+      "id": "section-7",
+      "heading": "Boundaries and subsequent occupation",
+      "text": "9. That the relevant boundaries or landmarks are {{boundaries}}.\n\n10. That the subsequent occupation and use are {{subsequent occupation}}.",
+      "fields": [
+        "boundaries",
+        "subsequent occupation"
+      ],
+      "instruction": "Identify land and boundaries accurately in a real case. The public illustration intentionally omits actual landmarks and property identifiers."
+    },
+    {
+      "id": "section-8",
+      "heading": "Family movements and management",
+      "text": "11. That the relevant movements or use by family members are {{family movements}}.\n\n12. That the account of management, inheritance or succession is {{management and succession}}.",
+      "fields": [
+        "family movements",
+        "management and succession"
+      ],
+      "instruction": "Give separate paragraphs for relevant events and participants. Verify any legal status or succession claim independently."
+    },
+    {
+      "id": "section-9",
+      "heading": "Later events and alleged interference",
+      "text": "13. That the material later events are {{later events}}.\n\n14. That the alleged interference is {{alleged interference}}.",
+      "fields": [
+        "later events",
+        "alleged interference"
+      ],
+      "instruction": "Describe what happened, when, how the witness knows it and any supporting evidence. Do not present allegations as established findings."
+    },
+    {
+      "id": "section-10",
+      "heading": "Report and mediation",
+      "text": "15. That the relevant report and mediation history is {{report and mediation}}.\n\n16. That the account of any settlement or arrangement is {{settlement account}}.",
+      "fields": [
+        "report and mediation",
+        "settlement account"
+      ],
+      "instruction": "Distinguish a report, a proposal and a concluded agreement. Identify available records without disclosing real case numbers or names."
+    },
+    {
+      "id": "section-11",
+      "heading": "Later dispute and present use",
+      "text": "17. That the subsequent dispute is {{later dispute}}.\n\n18. That the current use of the land is {{present use}}.",
+      "fields": [
+        "later dispute",
+        "present use"
+      ],
+      "instruction": "Set out later events and use separately. Replace actual dates, locations, measurements and distinctive facts in any public copy."
+    },
+    {
+      "id": "section-12",
+      "heading": "Position and verification",
+      "text": "19. That my position on the matters in dispute is {{witness position}}.\n\n20. That {{truth statement}}.",
+      "fields": [
+        "witness position",
+        "truth statement"
+      ],
+      "instruction": "State only evidence the witness can properly give; review whether requests for relief belong in the pleading rather than the statement."
+    },
+    {
+      "id": "section-13",
+      "heading": "Jurat or signature block",
+      "text": "SWORN / SIGNED by {{witness}} at {{jurat}}\n\n________________________\nDEPONENT / WITNESS\n\nBEFORE ME: {{commissioner}}",
+      "fields": [
+        "witness",
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "The source appears to contain a jurat. Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath."
+    },
+    {
+      "id": "section-14",
+      "heading": "Filing details",
+      "text": "DRAWN AND FILED BY:\n{{filing address}}",
+      "fields": [
+        "filing address"
+      ],
+      "instruction": "Insert the authorised drafter and service details only in a real filing. No source lawyer or contact details are reproduced here."
+    },
+    {
+      "id": "section-15",
+      "heading": "Translation certificate",
+      "text": "CERTIFICATE OF TRANSLATION\n\nI, {{translator}}, certify as follows: {{translation certificate}}.\n\n________________________\nTRANSLATOR",
+      "fields": [
+        "translator",
+        "translation certificate"
+      ],
+      "instruction": "Use only if translation actually occurred and the form is appropriate. Record the languages, interpreter’s competence, reading back and acknowledgement where applicable. Never fabricate a certificate."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

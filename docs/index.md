@@ -35,6 +35,9 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Plaintiff witness statement: land dispute](guides/land-witness-statement.md) | An anonymised structural adaptation with a translation certificate.
 
+- [Neighbouring landholder witness statement](guides/land-neighbour-witness.md) | A neighbouring witness account.
+- [Community leader witness statement](guides/land-community-witness.md) | A community witness account.
+
 ## Using the Python checker
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing prompts. It does not produce pleadings, validate assertions, or transmit data.

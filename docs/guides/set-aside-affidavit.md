@@ -11,7 +11,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 ## Drafting directions
 
 - Give a truthful chronology of service, discovery of judgment and execution, and explain any delay.
-- Set out the proposed defence with factual detail and exhibit supporting records and a draft defence where appropriate.
+- Set out the proposed defence with factual detail and attach supporting records as annexures and a draft defence where appropriate.
 - Identify the source of any information and swear or affirm before an authorised commissioner; ensure the account matches the motion.
 
 ## Working checklist
@@ -23,7 +23,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Judgment details.
 - [ ] Service facts.
 - [ ] Defence facts.
-- [ ] Exhibits.
+- [ ] Annexures.
 - [ ] Jurat.
 - [ ] Commissioner.
 - [ ] Discovery details.
@@ -95,15 +95,15 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 → **Placeholders:** `{{defence facts}}`.
 
-### 6. Exhibits
+### 6. Annexures
 
 ```text
-4. I refer to {{exhibits}}.
+4. The relevant documents are attached and marked as follows: {{annexures}}.
 ```
 
 → **Fill / review:** Attach and label actual records and draft defence as appropriate.
 
-→ **Placeholders:** `{{exhibits}}`.
+→ **Placeholders:** `{{annexures}}`.
 
 ### 7. Jurat
 
