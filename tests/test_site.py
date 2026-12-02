@@ -17,6 +17,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn('guides/plaint.html', home)
         self.assertIn('<svg', home)
         self.assertIn('id="search"', home)
+        self.assertIn('assets/site.css?v=', home)
+        self.assertTrue(Path('_site/assets/fonts/Questrial-Regular.ttf').exists())
+        self.assertIn('Questrial', Path('_site/assets/site.css').read_text())
         from civil_pleadings.catalog import TEMPLATES
         for slug in TEMPLATES:
             page = Path('_site/guides', slug + '.html').read_text()
