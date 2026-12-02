@@ -45,6 +45,13 @@ class SiteTests(unittest.TestCase):
         self.assertIn('20 acres', pilot)
         self.assertIn('CERTIFICATE OF TRANSLATION', pilot)
         self.assertIn('conflicting numbering', pilot)
+        employment = Path('_site/guides/employment-reference-defamation-plaint.html').read_text()
+        self.assertIn('UGX 2,452,680,000', employment)
+        self.assertIn('Annexure K', employment)
+        utility = Path('_site/guides/utility-billing-detention-plaint.html').read_text()
+        self.assertIn('UGX 18,000,000', utility)
+        self.assertIn('UGX 2,700,000', utility)
+        self.assertIn('Allegations are not findings', utility)
 
 if __name__ == '__main__':
     unittest.main()

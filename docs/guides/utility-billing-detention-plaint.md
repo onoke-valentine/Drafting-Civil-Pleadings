@@ -1,6 +1,6 @@
 # Plaint: utility billing and alleged detention
 
-This structure is informed by a private OCR-extracted multiparty plaint involving utility demands and alleged detention and related wrongs. It does not reproduce the private allegations, identities or supporting material. The schematic illustration is not a court record.
+This structure is informed by a private OCR-extracted multiparty plaint involving utility demands and alleged detention and related wrongs. The public worked illustration summarises allegations with direct identifiers masked; retained facts may still identify the case. Supporting material is not reproduced.
 
 ## When to use and limits
 

@@ -1,6 +1,6 @@
 # Plaint: employment reference defamation
 
-This drafting structure is informed by a private OCR-extracted plaint concerning an alleged employment reference and subsequent loss of employment. It does not reproduce the private allegations, identities, communications or annexures. The schematic illustration is not a court record.
+This drafting structure is informed by a private OCR-extracted plaint concerning an alleged employment reference and subsequent loss of employment. The public worked illustration summarises allegations with direct identifiers masked; retained facts may still identify the case. Communications and annexures are not reproduced.
 
 ## When to use and limits
 
