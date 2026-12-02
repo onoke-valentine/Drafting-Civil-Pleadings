@@ -6,28 +6,28 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 
 ## Guides
 
-- [Notice of intention to sue](guides/notice-intention-to-sue.md) — A pre-action letter setting out the grievance and a proposed opportunity to resolve it.
-- [Ordinary plaint](guides/plaint.md) — The initiating pleading in the ordinary civil suit example.
-- [Plaintiff evidence and lists](guides/plaint-evidence.md) — The ordinary plaint example accompanies a summary of evidence and lists of documents, witnesses and authorities.
-- [Summons to file defence](guides/summons-defence.md) — The court-issued ordinary summons accompanying the plaint.
-- [Plaint under summary procedure](guides/summary-plaint.md) — The source example seeks a liquidated loan debt using summary procedure.
-- [Affidavit verifying summary plaint](guides/verifying-affidavit.md) — The source provides an affidavit verifying the summary-suit loan claim.
-- [Summary suit evidence and lists](guides/summary-evidence.md) — The summary-suit example includes a concise evidence summary and lists.
-- [Summons in summary suit](guides/summary-summons.md) — Special court-issued summons requiring a response to a summary claim.
-- [Affidavit of service](guides/affidavit-service.md) — The source records service of a hearing notice and application by a process server.
-- [Written statement of defence](guides/defence.md) — The defendant’s response to the ordinary plaint.
-- [Defendant evidence and lists](guides/defence-evidence.md) — The defence example includes an evidence summary and lists.
-- [Hearing notice](guides/hearing-notice.md) — Notice of a fixed hearing in the court process example.
-- [Chamber summons for substituted service](guides/substituted-service-motion.md) — The source uses an ex parte chamber summons to seek substituted service.
-- [Affidavit supporting substituted service](guides/failed-service-affidavit.md) — The source labels this an affidavit of service but describes unsuccessful personal service.
-- [Originating summons for mortgage questions](guides/originating-summons.md) — The source illustrates questions concerning an equitable mortgage and foreclosure or sale.
-- [Motion for leave to appear and defend](guides/leave-defend-motion.md) — The summary-suit defendant seeks leave to defend.
-- [Affidavit supporting leave to defend](guides/leave-defend-affidavit.md) — The source supports the application with the defendant’s account and draft defence.
-- [Application for judgment in summary suit](guides/default-judgment.md) — The plaintiff’s example requests judgment after failure to seek leave to defend.
-- [Motion to set aside default judgment](guides/set-aside-motion.md) — The source seeks to set aside summary judgment, permit a defence and address execution.
-- [Affidavit supporting setting aside default judgment](guides/set-aside-affidavit.md) — The source describes alleged non-service, discovery of execution and a proposed defence.
-- [Motion to reinstate a dismissed suit](guides/reinstatement-motion.md) — The example seeks to set aside dismissal for non-appearance and restore the suit.
-- [Affidavit supporting reinstatement](guides/reinstatement-affidavit.md) — The source illustrates counsel explaining a missed hearing and the resulting dismissal.
+- [Notice of intention to sue](guides/notice-intention-to-sue.md) | A pre-action letter setting out the grievance and a proposed opportunity to resolve it.
+- [Ordinary plaint](guides/plaint.md) | The initiating pleading in the ordinary civil suit example.
+- [Plaintiff evidence and lists](guides/plaint-evidence.md) | The ordinary plaint example accompanies a summary of evidence and lists of documents, witnesses and authorities.
+- [Summons to file defence](guides/summons-defence.md) | The court-issued ordinary summons accompanying the plaint.
+- [Plaint under summary procedure](guides/summary-plaint.md) | The source example seeks a liquidated loan debt using summary procedure.
+- [Affidavit verifying summary plaint](guides/verifying-affidavit.md) | The source provides an affidavit verifying the summary-suit loan claim.
+- [Summary suit evidence and lists](guides/summary-evidence.md) | The summary-suit example includes a concise evidence summary and lists.
+- [Summons in summary suit](guides/summary-summons.md) | Special court-issued summons requiring a response to a summary claim.
+- [Affidavit of service](guides/affidavit-service.md) | The source records service of a hearing notice and application by a process server.
+- [Written statement of defence](guides/defence.md) | The defendant’s response to the ordinary plaint.
+- [Defendant evidence and lists](guides/defence-evidence.md) | The defence example includes an evidence summary and lists.
+- [Hearing notice](guides/hearing-notice.md) | Notice of a fixed hearing in the court process example.
+- [Chamber summons for substituted service](guides/substituted-service-motion.md) | The source uses an ex parte chamber summons to seek substituted service.
+- [Affidavit supporting substituted service](guides/failed-service-affidavit.md) | The source labels this an affidavit of service but describes unsuccessful personal service.
+- [Originating summons for mortgage questions](guides/originating-summons.md) | The source illustrates questions concerning an equitable mortgage and foreclosure or sale.
+- [Motion for leave to appear and defend](guides/leave-defend-motion.md) | The summary-suit defendant seeks leave to defend.
+- [Affidavit supporting leave to defend](guides/leave-defend-affidavit.md) | The source supports the application with the defendant’s account and draft defence.
+- [Application for judgment in summary suit](guides/default-judgment.md) | The plaintiff’s example requests judgment after failure to seek leave to defend.
+- [Motion to set aside default judgment](guides/set-aside-motion.md) | The source seeks to set aside summary judgment, permit a defence and address execution.
+- [Affidavit supporting setting aside default judgment](guides/set-aside-affidavit.md) | The source describes alleged non-service, discovery of execution and a proposed defence.
+- [Motion to reinstate a dismissed suit](guides/reinstatement-motion.md) | The example seeks to set aside dismissal for non-appearance and restore the suit.
+- [Affidavit supporting reinstatement](guides/reinstatement-affidavit.md) | The source illustrates counsel explaining a missed hearing and the resulting dismissal.
 
 Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
 

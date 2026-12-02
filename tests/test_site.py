@@ -1,0 +1,30 @@
+import importlib.util
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+
+@unittest.skipUnless(importlib.util.find_spec('markdown'), 'site build requires Markdown')
+class SiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        subprocess.run([sys.executable, 'scripts/build_site.py'], check=True)
+
+    def test_home_and_preview(self):
+        home = Path('_site/index.html').read_text()
+        self.assertIn('Find a document guide', home)
+        self.assertIn('guides/plaint.html', home)
+        self.assertIn('<svg', home)
+        self.assertIn('id="search"', home)
+        from civil_pleadings.catalog import TEMPLATES
+        for slug in TEMPLATES:
+            page = Path('_site/guides', slug + '.html').read_text()
+            self.assertIn('class="paper"', page)
+            self.assertIn('Drafting notes', page)
+            self.assertIn('../templates/' + slug + '.json', page)
+            self.assertNotIn('—', page)
+        self.assertNotIn('—', home)
+
+if __name__ == '__main__':
+    unittest.main()
