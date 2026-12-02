@@ -19,13 +19,15 @@
     "defence facts",
     "exhibits",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "discovery details",
+    "steps and delay"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT",
       "fields": [
         "court",
         "case number"
@@ -45,18 +47,20 @@
     {
       "id": "section-3",
       "heading": "Judgment",
-      "text": "1. The judgment and execution details known to me are {{judgment details}}.",
+      "text": "1. The judgment and execution details known to me are {{judgment details}}.\n\n2. I learned of these matters on {{discovery details}}.",
       "fields": [
-        "judgment details"
+        "judgment details",
+        "discovery details"
       ],
       "instruction": "Identify the order, when it was discovered and any execution, with sources."
     },
     {
       "id": "section-4",
       "heading": "Service",
-      "text": "2. The relevant service facts are {{service facts}}.",
+      "text": "3. The relevant service facts are {{service facts}}.\n\n4. The steps I took after learning of the judgment, and any explanation for delay, are {{steps and delay}}.",
       "fields": [
-        "service facts"
+        "service facts",
+        "steps and delay"
       ],
       "instruction": "State the chronology and evidence of any service problem and explain delay."
     },
@@ -81,7 +85,7 @@
     {
       "id": "section-7",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"

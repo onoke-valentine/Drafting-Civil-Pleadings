@@ -27,6 +27,9 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Method.
 - [ ] Jurat.
 - [ ] Commissioner.
+- [ ] Date process received.
+- [ ] Service response and witnesses.
+- [ ] Service exhibits.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -41,6 +44,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 AFFIDAVIT OF SERVICE
 ```
 
@@ -61,22 +65,28 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 3. Process
 
 ```text
-1. I received {{documents served}} for service on {{recipient}}.
+1. I am the process server identified above and received {{documents served}} for service upon {{recipient}} on {{date process received}}.
 ```
 
 → **Fill / review:** Identify each document and person to be served.
 
-→ **Placeholders:** `{{documents served}}`, `{{recipient}}`.
+→ **Placeholders:** `{{documents served}}`, `{{recipient}}`, `{{date process received}}`.
 
 ### 4. Service
 
 ```text
-2. On {{service date}}, at {{service place}}, I served the documents by {{method}}.
+2. On {{service date}}, I went to {{service place}} for the purpose of service.
+
+3. I identified the recipient and effected service as follows: {{method}}.
+
+4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.
+
+5. I refer to the following proof or exhibits: {{service exhibits}}.
 ```
 
 → **Fill / review:** Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits.
 
-→ **Placeholders:** `{{service date}}`, `{{service place}}`, `{{method}}`.
+→ **Placeholders:** `{{service date}}`, `{{service place}}`, `{{method}}`, `{{service response and witnesses}}`, `{{service exhibits}}`.
 
 ### 5. Truth
 
@@ -89,8 +99,15 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 6. Jurat
 
 ```text
-SWORN / AFFIRMED: {{jurat}}
-BEFORE: {{commissioner}}
+SWORN / AFFIRMED by the deponent
+At the place and on the date stated: {{jurat}}
+
+____________________________
+DEPONENT
+
+BEFORE ME:
+{{commissioner}}
+COMMISSIONER FOR OATHS
 ```
 
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.

@@ -19,13 +19,15 @@
     "relief",
     "date",
     "signature",
-    "filing address"
+    "filing address",
+    "defence particulars",
+    "defence documents"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nWRITTEN STATEMENT OF DEFENCE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nWRITTEN STATEMENT OF DEFENCE",
       "fields": [
         "court",
         "case number",
@@ -37,7 +39,7 @@
     {
       "id": "section-2",
       "heading": "Responses",
-      "text": "1. In response to the plaint: {{response to allegations}}.",
+      "text": "1. In response to the plaint, the defendant states as follows:\n\n{{response to allegations}}.\n\n[Address each paragraph separately, stating what is admitted, denied or explained.]",
       "fields": [
         "response to allegations"
       ],
@@ -46,16 +48,18 @@
     {
       "id": "section-3",
       "heading": "Defence facts",
-      "text": "2. The defendant relies on the following material facts and defences: {{defence facts}}.",
+      "text": "2. The material facts on which the defendant relies are {{defence facts}}.\n\n3. The specific grounds of defence and supporting particulars are {{defence particulars}}.\n\n4. The relevant documents and annexures are {{defence documents}}.",
       "fields": [
-        "defence facts"
+        "defence facts",
+        "defence particulars",
+        "defence documents"
       ],
       "instruction": "Provide the factual basis for each defence, relevant dates and referenced documents."
     },
     {
       "id": "section-4",
       "heading": "Prayer",
-      "text": "WHEREFORE the defendant seeks {{relief}}.",
+      "text": "WHEREFORE the defendant prays for {{relief}}.",
       "fields": [
         "relief"
       ],
@@ -64,7 +68,7 @@
     {
       "id": "section-5",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\nDRAWN AND FILED BY: {{filing address}}",
       "fields": [
         "date",
         "signature",

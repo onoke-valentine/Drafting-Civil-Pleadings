@@ -42,6 +42,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 ORIGINATING SUMMONS FOR MORTGAGE QUESTIONS
 ```
 
@@ -52,7 +53,9 @@ ORIGINATING SUMMONS FOR MORTGAGE QUESTIONS
 ### 2. Matter
 
 ```text
-IN THE MATTER OF {{property}} AND {{interest}}.
+IN THE MATTER OF {{property}}
+
+AND IN THE MATTER OF {{interest}}
 ```
 
 → **Fill / review:** Identify the property, title and claimed mortgage or other interest accurately.
@@ -62,7 +65,11 @@ IN THE MATTER OF {{property}} AND {{interest}}.
 ### 3. Questions
 
 ```text
-The questions for determination are: {{questions}}.
+The applicant seeks determination of the following questions:
+
+{{questions}}.
+
+[Set out each question separately, including the particular debt and property if relevant.]
 ```
 
 → **Fill / review:** State each question separately, tied to the underlying facts and lawful procedure.
@@ -73,6 +80,8 @@ The questions for determination are: {{questions}}.
 
 ```text
 The relief sought is {{relief}}.
+
+[Identify each order and costs sought. Verify that this procedure and remedy are available.]
 ```
 
 → **Fill / review:** Specify the relief requested, subject to current mortgage law and required notices.

@@ -18,13 +18,15 @@
     "defence facts",
     "exhibits",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "information sources",
+    "defence evidence"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING LEAVE TO DEFEND",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING LEAVE TO DEFEND",
       "fields": [
         "court",
         "case number"
@@ -44,18 +46,20 @@
     {
       "id": "section-3",
       "heading": "Service",
-      "text": "1. The facts about service and how I learned of the suit are {{service facts}}.",
+      "text": "1. The facts about service and how I learned of the suit are {{service facts}}.\n\n2. The relevant dates and sources of my information are {{information sources}}.",
       "fields": [
-        "service facts"
+        "service facts",
+        "information sources"
       ],
       "instruction": "State dates, personal knowledge and the source of any information."
     },
     {
       "id": "section-4",
       "heading": "Defence",
-      "text": "2. My proposed defence is based on {{defence facts}}.",
+      "text": "3. My proposed defence is based on {{defence facts}}.\n\n4. The evidence supporting that defence is {{defence evidence}}.",
       "fields": [
-        "defence facts"
+        "defence facts",
+        "defence evidence"
       ],
       "instruction": "Explain the factual defence, not merely a conclusion that it is good."
     },
@@ -71,7 +75,7 @@
     {
       "id": "section-6",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"

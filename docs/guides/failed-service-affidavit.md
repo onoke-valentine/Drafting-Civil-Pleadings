@@ -26,6 +26,8 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Proposed method.
 - [ ] Jurat.
 - [ ] Commissioner.
+- [ ] Service enquiries.
+- [ ] Attempt records.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,6 +42,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 AFFIDAVIT SUPPORTING SUBSTITUTED SERVICE
 ```
 
@@ -70,28 +73,41 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 4. Attempts
 
 ```text
-2. My attempts to serve the recipient were: {{attempts}}.
+2. My attempts to locate and personally serve the respondent were as follows:
+
+{{attempts}}.
+
+3. The enquiries made and persons who provided information were: {{service enquiries}}.
 ```
 
 → **Fill / review:** Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not.
 
-→ **Placeholders:** `{{attempts}}`.
+→ **Placeholders:** `{{attempts}}`, `{{service enquiries}}`.
 
 ### 5. Alternative
 
 ```text
-3. The factual basis for the proposed method is: {{proposed method}}.
+4. I believe the following proposed method may bring the process to the respondent’s attention because {{proposed method}}.
+
+5. I refer to the following records of my attempts: {{attempt records}}.
 ```
 
 → **Fill / review:** Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence.
 
-→ **Placeholders:** `{{proposed method}}`.
+→ **Placeholders:** `{{proposed method}}`, `{{attempt records}}`.
 
 ### 6. Jurat
 
 ```text
-SWORN / AFFIRMED: {{jurat}}
-BEFORE: {{commissioner}}
+SWORN / AFFIRMED by the deponent
+At the place and on the date stated: {{jurat}}
+
+____________________________
+DEPONENT
+
+BEFORE ME:
+{{commissioner}}
+COMMISSIONER FOR OATHS
 ```
 
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.

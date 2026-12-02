@@ -19,13 +19,15 @@
     "reason for absence",
     "timeline",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "supporting sources",
+    "steps and delay"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING REINSTATEMENT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING REINSTATEMENT",
       "fields": [
         "court",
         "case number"
@@ -55,25 +57,27 @@
     {
       "id": "section-4",
       "heading": "Absence",
-      "text": "2. The reason for non-appearance was {{reason for absence}}.",
+      "text": "2. The reason for non-appearance was {{reason for absence}}.\n\n3. The persons and records supporting this account are {{supporting sources}}.",
       "fields": [
-        "reason for absence"
+        "reason for absence",
+        "supporting sources"
       ],
       "instruction": "Give a candid factual account and identify sources of information."
     },
     {
       "id": "section-5",
       "heading": "Subsequent steps",
-      "text": "3. The subsequent chronology is {{timeline}}.",
+      "text": "4. The subsequent chronology is {{timeline}}.\n\n5. The steps taken to prosecute the suit and the explanation of any delay are {{steps and delay}}.",
       "fields": [
-        "timeline"
+        "timeline",
+        "steps and delay"
       ],
       "instruction": "State when the dismissal was discovered and what was done thereafter; explain delay."
     },
     {
       "id": "section-6",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"

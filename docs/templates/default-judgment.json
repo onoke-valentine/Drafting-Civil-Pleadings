@@ -19,13 +19,16 @@
     "default",
     "relief",
     "date",
-    "signature"
+    "signature",
+    "served process",
+    "deadline calculation",
+    "legal basis"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nAPPLICATION FOR JUDGMENT IN SUMMARY SUIT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nAPPLICATION FOR JUDGMENT IN SUMMARY SUIT",
       "fields": [
         "court",
         "case number",
@@ -37,8 +40,9 @@
     {
       "id": "section-2",
       "heading": "Service",
-      "text": "The defendant was served on {{service date}}; proof is {{proof of service}}.",
+      "text": "The defendant was served with {{served process}} on {{service date}}. Proof of service on the court record is {{proof of service}}.",
       "fields": [
+        "served process",
         "service date",
         "proof of service"
       ],
@@ -47,8 +51,9 @@
     {
       "id": "section-3",
       "heading": "Default",
-      "text": "The alleged default is {{default}}.",
+      "text": "The applicable response period and how it was calculated are {{deadline calculation}}. The alleged default, after checking the court record for an application or extension, is {{default}}.",
       "fields": [
+        "deadline calculation",
         "default"
       ],
       "instruction": "Verify the current response period, computation, record and any extension before asserting default."
@@ -56,16 +61,17 @@
     {
       "id": "section-4",
       "heading": "Application",
-      "text": "The plaintiff applies for {{relief}}.",
+      "text": "The plaintiff therefore applies for judgment for {{relief}}, on the verified procedural basis {{legal basis}}.\n\n[The entry of judgment is reserved for the authorised court officer.]",
       "fields": [
-        "relief"
+        "relief",
+        "legal basis"
       ],
       "instruction": "Identify the exact judgment, amount, interest and costs sought, with verified legal basis."
     },
     {
       "id": "section-5",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
       "fields": [
         "date",
         "signature"

@@ -25,6 +25,8 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Exhibits.
 - [ ] Jurat.
 - [ ] Commissioner.
+- [ ] Information sources.
+- [ ] Defence evidence.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -39,6 +41,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 AFFIDAVIT SUPPORTING LEAVE TO DEFEND
 ```
 
@@ -60,21 +63,25 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 ```text
 1. The facts about service and how I learned of the suit are {{service facts}}.
+
+2. The relevant dates and sources of my information are {{information sources}}.
 ```
 
 → **Fill / review:** State dates, personal knowledge and the source of any information.
 
-→ **Placeholders:** `{{service facts}}`.
+→ **Placeholders:** `{{service facts}}`, `{{information sources}}`.
 
 ### 4. Defence
 
 ```text
-2. My proposed defence is based on {{defence facts}}.
+3. My proposed defence is based on {{defence facts}}.
+
+4. The evidence supporting that defence is {{defence evidence}}.
 ```
 
 → **Fill / review:** Explain the factual defence, not merely a conclusion that it is good.
 
-→ **Placeholders:** `{{defence facts}}`.
+→ **Placeholders:** `{{defence facts}}`, `{{defence evidence}}`.
 
 ### 5. Exhibits
 
@@ -89,8 +96,15 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 6. Jurat
 
 ```text
-SWORN / AFFIRMED: {{jurat}}
-BEFORE: {{commissioner}}
+SWORN / AFFIRMED by the deponent
+At the place and on the date stated: {{jurat}}
+
+____________________________
+DEPONENT
+
+BEFORE ME:
+{{commissioner}}
+COMMISSIONER FOR OATHS
 ```
 
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.

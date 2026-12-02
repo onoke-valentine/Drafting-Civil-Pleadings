@@ -41,6 +41,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 SUMMONS IN SUMMARY SUIT
 ```
 
@@ -52,7 +53,8 @@ SUMMONS IN SUMMARY SUIT
 
 ```text
 TO: {{recipient}}
-The summary claim is {{claim}}.
+
+WHEREAS the plaintiff has instituted a summary suit upon the claim {{claim}}, particulars of which are set out in the attached plaint and annexures.
 ```
 
 → **Fill / review:** Identify the defendant and the attached summary plaint and annexures.
@@ -62,7 +64,9 @@ The summary claim is {{claim}}.
 ### 3. Leave to defend
 
 ```text
-Apply for leave to defend by {{response deadline}}. If no application is made, {{consequence}}.
+YOU ARE HEREBY REQUIRED to apply for leave to appear and defend in the manner and by the date required: {{response deadline}}.
+
+SHOULD YOU FAIL to do so, {{consequence}}.
 ```
 
 → **Fill / review:** Verify the applicable time, method and consequence with current law and the court.

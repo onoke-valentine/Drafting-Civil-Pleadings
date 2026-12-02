@@ -28,6 +28,12 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 - [ ] Filing address.
+- [ ] Summary procedure basis.
+- [ ] Agreement details.
+- [ ] Advance or performance.
+- [ ] Repayment terms and due date.
+- [ ] Default and demands.
+- [ ] Payments and balance calculation.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -44,6 +50,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 PLAINT UNDER SUMMARY PROCEDURE
 ```
 
@@ -54,7 +61,7 @@ PLAINT UNDER SUMMARY PROCEDURE
 ### 2. Parties
 
 ```text
-1. The parties and their addresses are: {{parties}}.
+1. The parties, their capacities and addresses for service are: {{parties}}.
 ```
 
 → **Fill / review:** State names, capacity and service particulars.
@@ -64,27 +71,35 @@ PLAINT UNDER SUMMARY PROCEDURE
 ### 3. Summary claim
 
 ```text
-2. The plaintiff claims {{claim}} under summary procedure.
+2. The plaintiff claims {{claim}} under summary procedure. The basis for using this procedure is {{summary procedure basis}}.
 ```
 
 → **Fill / review:** Identify the liquidated claim and check that the summary route is available.
 
-→ **Placeholders:** `{{claim}}`.
+→ **Placeholders:** `{{claim}}`, `{{summary procedure basis}}`.
 
 ### 4. Facts
 
 ```text
-3. The relevant agreement, advance, due date and alleged default are: {{facts}}.
+3. The facts giving rise to the claim are:
+
+(a) {{agreement details}}.
+(b) {{advance or performance}}.
+(c) {{repayment terms and due date}}.
+(d) {{default and demands}}.
+(e) {{payments and balance calculation}}.
+
+Further particulars and annexures: {{facts}}.
 ```
 
 → **Fill / review:** Give transaction chronology, calculations, payments and referenced documents.
 
-→ **Placeholders:** `{{facts}}`.
+→ **Placeholders:** `{{agreement details}}`, `{{advance or performance}}`, `{{repayment terms and due date}}`, `{{default and demands}}`, `{{payments and balance calculation}}`, `{{facts}}`.
 
 ### 5. Jurisdiction
 
 ```text
-4. The jurisdictional facts are: {{jurisdiction}}.
+4. The jurisdictional facts are {{jurisdiction}}.
 ```
 
 → **Fill / review:** Identify the territorial and monetary basis.
@@ -94,7 +109,11 @@ PLAINT UNDER SUMMARY PROCEDURE
 ### 6. Prayer
 
 ```text
-WHEREFORE the plaintiff seeks {{relief}}.
+WHEREFORE the plaintiff prays for judgment for:
+
+{{relief}}.
+
+[Set out the liquidated sum, interest basis and costs as applicable.]
 ```
 
 → **Fill / review:** Specify the amount, basis for interest and costs as appropriate.
@@ -105,7 +124,9 @@ WHEREFORE the plaintiff seeks {{relief}}.
 
 ```text
 DATED: {{date}}
-SIGNED: {{signature}}
+
+____________________________
+{{signature}}
 DRAWN AND FILED BY: {{filing address}}
 ```
 

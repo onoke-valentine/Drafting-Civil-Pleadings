@@ -24,7 +24,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nSUMMONS TO FILE DEFENCE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nSUMMONS TO FILE DEFENCE",
       "fields": [
         "court",
         "case number",
@@ -36,7 +36,7 @@
     {
       "id": "section-2",
       "heading": "Addressee and claim",
-      "text": "TO: {{recipient}}\nThe plaintiff’s claim is {{claim}}.",
+      "text": "TO: {{recipient}}\n\nWHEREAS the plaintiff has instituted this suit upon the claim {{claim}}, particulars of which appear in the attached plaint.",
       "fields": [
         "recipient",
         "claim"
@@ -46,7 +46,7 @@
     {
       "id": "section-3",
       "heading": "Response",
-      "text": "You are required to respond by {{response deadline}}. If you do not, {{consequence}}.",
+      "text": "YOU ARE HEREBY REQUIRED to file a defence as directed by the court: {{response deadline}}.\n\nSHOULD YOU FAIL to respond as required, {{consequence}}.",
       "fields": [
         "response deadline",
         "consequence"

@@ -41,6 +41,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 SUMMONS TO FILE DEFENCE
 ```
 
@@ -52,7 +53,8 @@ SUMMONS TO FILE DEFENCE
 
 ```text
 TO: {{recipient}}
-The plaintiff’s claim is {{claim}}.
+
+WHEREAS the plaintiff has instituted this suit upon the claim {{claim}}, particulars of which appear in the attached plaint.
 ```
 
 → **Fill / review:** Identify the recipient and attached claim; check the court’s prescribed form.
@@ -62,7 +64,9 @@ The plaintiff’s claim is {{claim}}.
 ### 3. Response
 
 ```text
-You are required to respond by {{response deadline}}. If you do not, {{consequence}}.
+YOU ARE HEREBY REQUIRED to file a defence as directed by the court: {{response deadline}}.
+
+SHOULD YOU FAIL to respond as required, {{consequence}}.
 ```
 
 → **Fill / review:** Insert the court-approved obligation and independently verified deadline and consequences; do not assume the source’s sample period.

@@ -21,13 +21,19 @@
     "relief",
     "date",
     "signature",
-    "filing address"
+    "filing address",
+    "summary procedure basis",
+    "agreement details",
+    "advance or performance",
+    "repayment terms and due date",
+    "default and demands",
+    "payments and balance calculation"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nPLAINT UNDER SUMMARY PROCEDURE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nPLAINT UNDER SUMMARY PROCEDURE",
       "fields": [
         "court",
         "case number",
@@ -39,7 +45,7 @@
     {
       "id": "section-2",
       "heading": "Parties",
-      "text": "1. The parties and their addresses are: {{parties}}.",
+      "text": "1. The parties, their capacities and addresses for service are: {{parties}}.",
       "fields": [
         "parties"
       ],
@@ -48,17 +54,23 @@
     {
       "id": "section-3",
       "heading": "Summary claim",
-      "text": "2. The plaintiff claims {{claim}} under summary procedure.",
+      "text": "2. The plaintiff claims {{claim}} under summary procedure. The basis for using this procedure is {{summary procedure basis}}.",
       "fields": [
-        "claim"
+        "claim",
+        "summary procedure basis"
       ],
       "instruction": "Identify the liquidated claim and check that the summary route is available."
     },
     {
       "id": "section-4",
       "heading": "Facts",
-      "text": "3. The relevant agreement, advance, due date and alleged default are: {{facts}}.",
+      "text": "3. The facts giving rise to the claim are:\n\n(a) {{agreement details}}.\n(b) {{advance or performance}}.\n(c) {{repayment terms and due date}}.\n(d) {{default and demands}}.\n(e) {{payments and balance calculation}}.\n\nFurther particulars and annexures: {{facts}}.",
       "fields": [
+        "agreement details",
+        "advance or performance",
+        "repayment terms and due date",
+        "default and demands",
+        "payments and balance calculation",
         "facts"
       ],
       "instruction": "Give transaction chronology, calculations, payments and referenced documents."
@@ -66,7 +78,7 @@
     {
       "id": "section-5",
       "heading": "Jurisdiction",
-      "text": "4. The jurisdictional facts are: {{jurisdiction}}.",
+      "text": "4. The jurisdictional facts are {{jurisdiction}}.",
       "fields": [
         "jurisdiction"
       ],
@@ -75,7 +87,7 @@
     {
       "id": "section-6",
       "heading": "Prayer",
-      "text": "WHEREFORE the plaintiff seeks {{relief}}.",
+      "text": "WHEREFORE the plaintiff prays for judgment for:\n\n{{relief}}.\n\n[Set out the liquidated sum, interest basis and costs as applicable.]",
       "fields": [
         "relief"
       ],
@@ -84,7 +96,7 @@
     {
       "id": "section-7",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\nDRAWN AND FILED BY: {{filing address}}",
       "fields": [
         "date",
         "signature",

@@ -17,23 +17,25 @@
     "demand",
     "response details",
     "date",
-    "signature"
+    "signature",
+    "reference"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Address and reference",
-      "text": "TO: {{recipient}}\nDATE: {{date}}",
+      "text": "OUR REFERENCE: {{reference}}\nDATE: {{date}}\n\nTO: {{recipient}}\n\nDear Sir / Madam,\n\nRE: NOTICE OF INTENTION TO SUE",
       "fields": [
-        "recipient",
-        "date"
+        "reference",
+        "date",
+        "recipient"
       ],
       "instruction": "Insert the recipient’s correct name and address and the date of the notice."
     },
     {
       "id": "section-2",
       "heading": "Client and history",
-      "text": "We act for {{client}}. The relevant facts are: {{facts}}.",
+      "text": "We act for and on behalf of {{client}}, who instructs us as follows:\n\n{{facts}}",
       "fields": [
         "client",
         "facts"
@@ -43,7 +45,7 @@
     {
       "id": "section-3",
       "heading": "Complaint and request",
-      "text": "Our client complains that {{complaint}}. The action requested is {{demand}}. Please respond to {{response details}}.",
+      "text": "Our client is aggrieved by {{complaint}}.\n\nTAKE NOTICE that our client requests {{demand}}. Please respond using {{response details}}.\n\nIf the matter is not resolved, our client may consider appropriate proceedings, subject to legal advice and applicable notice requirements.",
       "fields": [
         "complaint",
         "demand",

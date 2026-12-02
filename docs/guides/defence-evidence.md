@@ -42,6 +42,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 DEFENDANT EVIDENCE AND LISTS
 ```
 
@@ -53,7 +54,10 @@ DEFENDANT EVIDENCE AND LISTS
 
 ```text
 SUMMARY OF EVIDENCE
-{{summary of evidence}}
+
+The party will adduce evidence to establish:
+
+{{summary of evidence}}.
 ```
 
 → **Fill / review:** Summarise evidence supporting each disputed issue and defence.
@@ -64,7 +68,10 @@ SUMMARY OF EVIDENCE
 
 ```text
 LIST OF DOCUMENTS
+
 {{documents}}
+
+[Number each document and identify its date and description.]
 ```
 
 → **Fill / review:** Identify relevant defence records, dates and descriptions.
@@ -75,7 +82,10 @@ LIST OF DOCUMENTS
 
 ```text
 LIST OF WITNESSES
+
 {{witnesses}}
+
+[Number each witness and identify the evidence they can give.]
 ```
 
 → **Fill / review:** List the witnesses and their expected evidence.
@@ -86,7 +96,10 @@ LIST OF WITNESSES
 
 ```text
 LIST OF AUTHORITIES
+
 {{authorities}}
+
+[List verified current authorities and their precise citations.]
 ```
 
 → **Fill / review:** List precise, verified current authorities.
@@ -97,7 +110,9 @@ LIST OF AUTHORITIES
 
 ```text
 DATED: {{date}}
-SIGNED: {{signature}}
+
+____________________________
+{{signature}}
 ```
 
 → **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.

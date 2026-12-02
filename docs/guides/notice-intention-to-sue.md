@@ -24,6 +24,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Response details.
 - [ ] Date.
 - [ ] Signature.
+- [ ] Reference.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -35,18 +36,26 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ### 1. Address and reference
 
 ```text
-TO: {{recipient}}
+OUR REFERENCE: {{reference}}
 DATE: {{date}}
+
+TO: {{recipient}}
+
+Dear Sir / Madam,
+
+RE: NOTICE OF INTENTION TO SUE
 ```
 
 → **Fill / review:** Insert the recipient’s correct name and address and the date of the notice.
 
-→ **Placeholders:** `{{recipient}}`, `{{date}}`.
+→ **Placeholders:** `{{reference}}`, `{{date}}`, `{{recipient}}`.
 
 ### 2. Client and history
 
 ```text
-We act for {{client}}. The relevant facts are: {{facts}}.
+We act for and on behalf of {{client}}, who instructs us as follows:
+
+{{facts}}
 ```
 
 → **Fill / review:** Give the client’s name and the material events in chronological order.
@@ -56,7 +65,11 @@ We act for {{client}}. The relevant facts are: {{facts}}.
 ### 3. Complaint and request
 
 ```text
-Our client complains that {{complaint}}. The action requested is {{demand}}. Please respond to {{response details}}.
+Our client is aggrieved by {{complaint}}.
+
+TAKE NOTICE that our client requests {{demand}}. Please respond using {{response details}}.
+
+If the matter is not resolved, our client may consider appropriate proceedings, subject to legal advice and applicable notice requirements.
 ```
 
 → **Fill / review:** Describe the alleged wrong and the requested action, response channel and verified period.

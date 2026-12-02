@@ -38,6 +38,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 HEARING NOTICE
 ```
 
@@ -49,7 +50,8 @@ HEARING NOTICE
 
 ```text
 TO: {{recipient}}
-TAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, at {{hearing place}}.
+
+TAKE NOTICE that this matter has been fixed for hearing on {{hearing date}}, at {{hearing time}}, at {{hearing place}}, or as otherwise directed by the court.
 ```
 
 → **Fill / review:** Use the actual court-fixed date, time, venue and correctly identified recipient.
@@ -59,7 +61,7 @@ TAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, 
 ### 3. Attendance
 
 ```text
-If no appearance is made: {{consequence}}.
+If no appearance is made by you or a person authorised to act on your behalf: {{consequence}}.
 ```
 
 → **Fill / review:** State the applicable consequence in the approved court form.

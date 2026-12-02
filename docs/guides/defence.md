@@ -26,6 +26,8 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 - [ ] Filing address.
+- [ ] Defence particulars.
+- [ ] Defence documents.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -42,6 +44,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 WRITTEN STATEMENT OF DEFENCE
 ```
 
@@ -52,7 +55,11 @@ WRITTEN STATEMENT OF DEFENCE
 ### 2. Responses
 
 ```text
-1. In response to the plaint: {{response to allegations}}.
+1. In response to the plaint, the defendant states as follows:
+
+{{response to allegations}}.
+
+[Address each paragraph separately, stating what is admitted, denied or explained.]
 ```
 
 → **Fill / review:** Address each numbered allegation specifically; distinguish admissions, denials and matters not admitted.
@@ -62,17 +69,21 @@ WRITTEN STATEMENT OF DEFENCE
 ### 3. Defence facts
 
 ```text
-2. The defendant relies on the following material facts and defences: {{defence facts}}.
+2. The material facts on which the defendant relies are {{defence facts}}.
+
+3. The specific grounds of defence and supporting particulars are {{defence particulars}}.
+
+4. The relevant documents and annexures are {{defence documents}}.
 ```
 
 → **Fill / review:** Provide the factual basis for each defence, relevant dates and referenced documents.
 
-→ **Placeholders:** `{{defence facts}}`.
+→ **Placeholders:** `{{defence facts}}`, `{{defence particulars}}`, `{{defence documents}}`.
 
 ### 4. Prayer
 
 ```text
-WHEREFORE the defendant seeks {{relief}}.
+WHEREFORE the defendant prays for {{relief}}.
 ```
 
 → **Fill / review:** Specify dismissal, costs or other relief supported by the case.
@@ -83,7 +94,9 @@ WHEREFORE the defendant seeks {{relief}}.
 
 ```text
 DATED: {{date}}
-SIGNED: {{signature}}
+
+____________________________
+{{signature}}
 DRAWN AND FILED BY: {{filing address}}
 ```
 

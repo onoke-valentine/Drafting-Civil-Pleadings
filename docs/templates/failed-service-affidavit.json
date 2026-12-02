@@ -19,13 +19,15 @@
     "attempts",
     "proposed method",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "service enquiries",
+    "attempt records"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING SUBSTITUTED SERVICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING SUBSTITUTED SERVICE",
       "fields": [
         "court",
         "case number"
@@ -55,25 +57,27 @@
     {
       "id": "section-4",
       "heading": "Attempts",
-      "text": "2. My attempts to serve the recipient were: {{attempts}}.",
+      "text": "2. My attempts to locate and personally serve the respondent were as follows:\n\n{{attempts}}.\n\n3. The enquiries made and persons who provided information were: {{service enquiries}}.",
       "fields": [
-        "attempts"
+        "attempts",
+        "service enquiries"
       ],
       "instruction": "Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not."
     },
     {
       "id": "section-5",
       "heading": "Alternative",
-      "text": "3. The factual basis for the proposed method is: {{proposed method}}.",
+      "text": "4. I believe the following proposed method may bring the process to the respondent’s attention because {{proposed method}}.\n\n5. I refer to the following records of my attempts: {{attempt records}}.",
       "fields": [
-        "proposed method"
+        "proposed method",
+        "attempt records"
       ],
       "instruction": "Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence."
     },
     {
       "id": "section-6",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"
