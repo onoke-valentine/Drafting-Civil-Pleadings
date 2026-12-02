@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "construction-guarantee-plaint",
+  "title": "Plaint: construction contract and performance guarantee",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised private plaint",
+    "scope": "Private OCR source. Verify source, annexures and current law."
+  },
+  "purpose": "A contractor disputes a guarantee demand and seeks completion and contract relief.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff description",
+    "service address",
+    "defendant description",
+    "defendant service details",
+    "claim",
+    "construction contract",
+    "contract annexure",
+    "performance guarantee",
+    "renewals",
+    "guarantee annexures",
+    "performance and delays",
+    "delay annexures",
+    "extensions and completion",
+    "progress annexures",
+    "guarantee demand",
+    "demand annexure",
+    "breach and fraud particulars",
+    "arbitration clause and challenge",
+    "notice details",
+    "jurisdiction",
+    "declarations and orders",
+    "damages and interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Verify the court, parties, capacity and service particulars."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff description}} and the address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}} and service details are {{defendant service details}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "service address",
+        "defendant description",
+        "defendant service details",
+        "claim"
+      ],
+      "instruction": "State each party’s capacity, service details and the causes and remedies actually supported."
+    },
+    {
+      "id": "section-3",
+      "heading": "Contract and guarantee",
+      "text": "4. The parties entered {{construction contract}}. {{contract annexure}}.\n\n5. A bank issued {{performance guarantee}} and {{renewals}}. {{guarantee annexures}}.",
+      "fields": [
+        "construction contract",
+        "contract annexure",
+        "performance guarantee",
+        "renewals",
+        "guarantee annexures"
+      ],
+      "instruction": "Identify the contract, guarantee parties, terms, expiry, demand requirements and renewals; assess whether additional parties are necessary."
+    },
+    {
+      "id": "section-4",
+      "heading": "Performance and delay",
+      "text": "6. The Plaintiff alleges {{performance and delays}}. {{delay annexures}}.\n\n7. The Plaintiff alleges {{extensions and completion}}. {{progress annexures}}.",
+      "fields": [
+        "performance and delays",
+        "delay annexures",
+        "extensions and completion",
+        "progress annexures"
+      ],
+      "instruction": "Distinguish alleged completion from certification. Identify delay events, extensions, contract notices and the status of the works."
+    },
+    {
+      "id": "section-5",
+      "heading": "Demand and disputes",
+      "text": "8. The Plaintiff alleges {{guarantee demand}}. {{demand annexure}}.\n\n9. The Plaintiff alleges {{breach and fraud particulars}}. The disputed arbitration provision is {{arbitration clause and challenge}}.",
+      "fields": [
+        "guarantee demand",
+        "demand annexure",
+        "breach and fraud particulars",
+        "arbitration clause and challenge"
+      ],
+      "instruction": "Plead specific factual particulars of breach and any fraud. A foreign arbitration venue or a demand under a guarantee is not automatically unlawful; verify applicable law, clause, procedure and urgent relief."
+    },
+    {
+      "id": "section-6",
+      "heading": "Notice, jurisdiction and prayer",
+      "text": "10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declarations and orders}}.\n(b) {{damages and interest}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "notice details",
+        "jurisdiction",
+        "declarations and orders",
+        "damages and interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
+    }
+  ],
+  "safety": "The source includes a contradictory declaration about breach. A foreign arbitration venue does not by itself establish invalidity. Verify the agreement and current law."
+}

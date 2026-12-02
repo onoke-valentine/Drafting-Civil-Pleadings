@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.1",
+  "id": "bank-title-negligence-plaint",
+  "title": "Plaint: bank title release and alleged negligence",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised private plaint",
+    "scope": "Private OCR source. Verify source, annexures and current law."
+  },
+  "purpose": "Borrowers allege failure to release a mortgage title and seek damages for resulting harm.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff description",
+    "service address",
+    "defendant description",
+    "defendant service details",
+    "claim",
+    "loan and security",
+    "settlement agreement and payment",
+    "payment annexures",
+    "title return request",
+    "bank response and chronology",
+    "unreleased title and mortgage",
+    "duty breach and causation",
+    "negligence particulars",
+    "special damages and calculation",
+    "supporting annexures",
+    "notice details",
+    "jurisdiction",
+    "declarations and orders",
+    "damages and interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFFS\nVERSUS\n{{defendant}} ........................ DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Verify the court, parties, capacity and service particulars."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiff description}} and the address for service is {{service address}}.\n\n2. The Defendants are {{defendant description}} and service details are {{defendant service details}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "service address",
+        "defendant description",
+        "defendant service details",
+        "claim"
+      ],
+      "instruction": "State each party’s capacity, service details and the causes and remedies actually supported."
+    },
+    {
+      "id": "section-3",
+      "heading": "Loan and settlement",
+      "text": "4. The Plaintiffs allege {{loan and security}}.\n\n5. The Plaintiffs allege {{settlement agreement and payment}}. {{payment annexures}}.",
+      "fields": [
+        "loan and security",
+        "settlement agreement and payment",
+        "payment annexures"
+      ],
+      "instruction": "Identify the borrower, lender, loan, security and any settlement terms. Verify payments and the mortgage discharge independently."
+    },
+    {
+      "id": "section-4",
+      "heading": "Title request and response",
+      "text": "6. The Plaintiffs requested {{title return request}}.\n\n7. The Defendants allegedly responded {{bank response and chronology}}.\n\n8. The Plaintiffs allege {{unreleased title and mortgage}}.",
+      "fields": [
+        "title return request",
+        "bank response and chronology",
+        "unreleased title and mortgage"
+      ],
+      "instruction": "Describe the chronology and each defendant’s role, separating actual events from allegations. Confirm the status of the title and the contractual obligations."
+    },
+    {
+      "id": "section-5",
+      "heading": "Negligence and loss",
+      "text": "9. The Plaintiffs allege {{duty breach and causation}}.\n\nPARTICULARS OF NEGLIGENCE\n{{negligence particulars}}.\n\nPARTICULARS OF SPECIAL DAMAGES\n{{special damages and calculation}}. {{supporting annexures}}.",
+      "fields": [
+        "duty breach and causation",
+        "negligence particulars",
+        "special damages and calculation",
+        "supporting annexures"
+      ],
+      "instruction": "Plead the factual basis for duty, breach and causation, the employer’s alleged responsibility and each supported loss. Medical causation requires appropriate evidence, not assumption."
+    },
+    {
+      "id": "section-6",
+      "heading": "Notice, jurisdiction and prayer",
+      "text": "10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.\n\nWHEREFORE the Plaintiffs pray for:\n\n(a) {{declarations and orders}}.\n(b) {{damages and interest}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "notice details",
+        "jurisdiction",
+        "declarations and orders",
+        "damages and interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
+    }
+  ],
+  "safety": "Medical information and identifiers are withheld. The causal connection, special-damage arithmetic, appropriate parties and relief require independent verification."
+}

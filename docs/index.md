@@ -43,6 +43,12 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
+## Commercial and banking disputes
+
+- [Plaint: vehicle sale and alleged fraud](guides/vehicle-sale-fraud-plaint.md)
+- [Plaint: construction contract and performance guarantee](guides/construction-guarantee-plaint.md)
+- [Plaint: bank title release and alleged negligence](guides/bank-title-negligence-plaint.md)
+
 ## Local authority rates disputes
 
 - [Property rates recovery plaint](guides/property-rates-recovery-plaint.md)

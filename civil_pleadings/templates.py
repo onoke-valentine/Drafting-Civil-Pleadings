@@ -15,6 +15,7 @@ from .land_sale import SECTIONS as LAND_SALE_SECTIONS
 from .park_eviction import SECTIONS as PARK_SECTIONS
 from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
 from .property_rates import SECTIONS as RATES_SECTIONS
+from .batch_plaints import DATA as BATCH_PLAINTS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -157,6 +158,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug in BATCH_PLAINTS:
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised private plaint', 'scope': 'Private OCR source. Verify source, annexures and current law.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(BATCH_PLAINTS[slug]['sections']), 'safety': BATCH_PLAINTS[slug]['warning']}
     if slug == 'property-rates-recovery-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised property-rates plaint', 'scope': 'Private OCR source; verify inconsistent figures, valuation and annexure labels.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(RATES_SECTIONS), 'safety': 'Illustrative only. Verify facts, calculations, current law and procedure.'}
     if slug == 'estate-bank-account-plaint':
