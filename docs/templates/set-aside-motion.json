@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "set-aside-motion",
+  "title": "Motion to set aside default judgment",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source seeks to set aside summary judgment, permit a defence and address execution.",
+  "fields": [
+    "court",
+    "case number",
+    "applicant",
+    "respondent",
+    "judgment details",
+    "orders sought",
+    "grounds",
+    "supporting affidavit",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAPPLICANT: {{applicant}}\nRESPONDENT: {{respondent}}\nMOTION TO SET ASIDE DEFAULT JUDGMENT",
+      "fields": [
+        "court",
+        "case number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Judgment",
+      "text": "The judgment and decree concerned are {{judgment details}}.",
+      "fields": [
+        "judgment details"
+      ],
+      "instruction": "Identify the order, date, court and any execution."
+    },
+    {
+      "id": "section-3",
+      "heading": "Orders",
+      "text": "TAKE NOTICE that the applicant seeks {{orders sought}}.",
+      "fields": [
+        "orders sought"
+      ],
+      "instruction": "Specify setting aside, leave and any appropriate stay or other execution relief."
+    },
+    {
+      "id": "section-4",
+      "heading": "Grounds",
+      "text": "The grounds are {{grounds}}.",
+      "fields": [
+        "grounds"
+      ],
+      "instruction": "Identify factual and procedural grounds; explain timing and urgency."
+    },
+    {
+      "id": "section-5",
+      "heading": "Support",
+      "text": "The application is supported by {{supporting affidavit}}.",
+      "fields": [
+        "supporting affidavit"
+      ],
+      "instruction": "Identify the affidavit and relevant exhibits."
+    },
+    {
+      "id": "section-6",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "fields": [
+        "date",
+        "signature"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

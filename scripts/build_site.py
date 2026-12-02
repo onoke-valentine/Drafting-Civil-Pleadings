@@ -25,3 +25,6 @@ for path in source.rglob('*.md'):
 <title>{escape(title)} | Civil pleadings</title>
 <style>html{{color-scheme:light;background:#fff}}body{{font:16px/1.65 system-ui,sans-serif;max-width:70ch;margin:2rem auto;padding:0 1.25rem;color:#202b36;background:#fff}}a{{color:#075da5}}pre{{overflow:auto;background:#f7f7f7;padding:1rem}}h1,h2{{line-height:1.2}}li{{margin:.35em 0}}</style>
 </head><body><main>{body}</main></body></html>''', encoding='utf-8')
+
+# Publish the same structured records linked from each guide.
+shutil.copytree(source / 'templates', target / 'templates')

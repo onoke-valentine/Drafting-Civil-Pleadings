@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "summary-summons",
+  "title": "Summons in summary suit",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "Special court-issued summons requiring a response to a summary claim.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "recipient",
+    "claim",
+    "response deadline",
+    "consequence",
+    "court seal"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nSUMMONS IN SUMMARY SUIT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Addressee and claim",
+      "text": "TO: {{recipient}}\nThe summary claim is {{claim}}.",
+      "fields": [
+        "recipient",
+        "claim"
+      ],
+      "instruction": "Identify the defendant and the attached summary plaint and annexures."
+    },
+    {
+      "id": "section-3",
+      "heading": "Leave to defend",
+      "text": "Apply for leave to defend by {{response deadline}}. If no application is made, {{consequence}}.",
+      "fields": [
+        "response deadline",
+        "consequence"
+      ],
+      "instruction": "Verify the applicable time, method and consequence with current law and the court."
+    },
+    {
+      "id": "section-4",
+      "heading": "Court issue",
+      "text": "GIVEN under the hand and seal of the court: {{court seal}}",
+      "fields": [
+        "court seal"
+      ],
+      "instruction": "Reserved for an authorised court officer; no generated signature or seal."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

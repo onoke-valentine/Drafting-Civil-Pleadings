@@ -29,6 +29,8 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 - [Motion to reinstate a dismissed suit](guides/reinstatement-motion.md) — The example seeks to set aside dismissal for non-appearance and restore the suit.
 - [Affidavit supporting reinstatement](guides/reinstatement-affidavit.md) — The source illustrates counsel explaining a missed hearing and the resulting dismissal.
 
+Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
+
 ## Using the Python checker
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing prompts. It does not produce pleadings, validate assertions, or transmit data.

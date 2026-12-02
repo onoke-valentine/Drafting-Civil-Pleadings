@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "reinstatement-affidavit",
+  "title": "Affidavit supporting reinstatement",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source illustrates counsel explaining a missed hearing and the resulting dismissal.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "dismissal details",
+    "hearing date",
+    "reason for absence",
+    "timeline",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING REINSTATEMENT",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify deponent and how the deponent knows the facts."
+    },
+    {
+      "id": "section-3",
+      "heading": "Dismissal",
+      "text": "1. The suit was fixed for {{hearing date}} and the dismissal details are {{dismissal details}}.",
+      "fields": [
+        "hearing date",
+        "dismissal details"
+      ],
+      "instruction": "State the hearing and order accurately and identify supporting records."
+    },
+    {
+      "id": "section-4",
+      "heading": "Absence",
+      "text": "2. The reason for non-appearance was {{reason for absence}}.",
+      "fields": [
+        "reason for absence"
+      ],
+      "instruction": "Give a candid factual account and identify sources of information."
+    },
+    {
+      "id": "section-5",
+      "heading": "Subsequent steps",
+      "text": "3. The subsequent chronology is {{timeline}}.",
+      "fields": [
+        "timeline"
+      ],
+      "instruction": "State when the dismissal was discovered and what was done thereafter; explain delay."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

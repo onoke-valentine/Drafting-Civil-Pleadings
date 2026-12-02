@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "id": "affidavit-service",
+  "title": "Affidavit of service",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source records service of a hearing notice and application by a process server.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "documents served",
+    "recipient",
+    "service date",
+    "service place",
+    "method",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT OF SERVICE",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify the process server and relevant authority."
+    },
+    {
+      "id": "section-3",
+      "heading": "Process",
+      "text": "1. I received {{documents served}} for service on {{recipient}}.",
+      "fields": [
+        "documents served",
+        "recipient"
+      ],
+      "instruction": "Identify each document and person to be served."
+    },
+    {
+      "id": "section-4",
+      "heading": "Service",
+      "text": "2. On {{service date}}, at {{service place}}, I served the documents by {{method}}.",
+      "fields": [
+        "service date",
+        "service place",
+        "method"
+      ],
+      "instruction": "Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits."
+    },
+    {
+      "id": "section-5",
+      "heading": "Truth",
+      "text": "3. The foregoing is true to my knowledge except where a source is identified.",
+      "fields": [],
+      "instruction": "Disclose the source for facts not personally known."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

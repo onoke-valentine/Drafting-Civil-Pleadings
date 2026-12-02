@@ -1,0 +1,80 @@
+"""Structured document skeletons for retrieval-assisted drafting.
+
+These are illustrative drafting aids, not authoritative forms or legal advice.
+Each section is deliberately a separate retrieval and review unit.
+"""
+import re
+from .catalog import TEMPLATES
+
+SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
+PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
+
+# Section text is document text; instructions explain what evidence goes in it.
+SPECS = {
+'notice-intention-to-sue': [('Address and reference','TO: {{recipient}}\nDATE: {{date}}','Insert the recipient’s correct name and address and the date of the notice.'),('Client and history','We act for {{client}}. The relevant facts are: {{facts}}.','Give the client’s name and the material events in chronological order.'),('Complaint and request','Our client complains that {{complaint}}. The action requested is {{demand}}. Please respond to {{response details}}.','Describe the alleged wrong and the requested action, response channel and verified period.'),('Close','Yours faithfully,\n{{signature}}','Insert the sender’s name and capacity; do not fabricate a signature.')],
+'plaint': [('Parties','1. The plaintiff and defendant are described as follows: {{parties}}.','State identity, capacity, addresses and any representation relevant to each party.'),('Claim','2. The plaintiff claims {{claim}}.','Identify the cause and claim, including amounts and their basis where applicable.'),('Material facts','3. The material facts are: {{facts}}.','Plead numbered chronological facts, breach, loss and annexures; add subparagraphs as needed.'),('Jurisdiction','4. This court has jurisdiction because {{jurisdiction}}.','State the facts supporting territorial and monetary jurisdiction.'),('Prayer','WHEREFORE the plaintiff seeks: {{relief}}.','Set out each remedy, particularised special damages, interest basis and costs as applicable.')],
+'summary-plaint': [('Parties','1. The parties and their addresses are: {{parties}}.','State names, capacity and service particulars.'),('Summary claim','2. The plaintiff claims {{claim}} under summary procedure.','Identify the liquidated claim and check that the summary route is available.'),('Facts','3. The relevant agreement, advance, due date and alleged default are: {{facts}}.','Give transaction chronology, calculations, payments and referenced documents.'),('Jurisdiction','4. The jurisdictional facts are: {{jurisdiction}}.','Identify the territorial and monetary basis.'),('Prayer','WHEREFORE the plaintiff seeks {{relief}}.','Specify the amount, basis for interest and costs as appropriate.')],
+'plaint-evidence': [('Evidence','SUMMARY OF EVIDENCE\n{{summary of evidence}}','Explain what evidence establishes each material issue.'),('Documents','LIST OF DOCUMENTS\n{{documents}}','Identify each document by title, date and relevance.'),('Witnesses','LIST OF WITNESSES\n{{witnesses}}','Identify witnesses and the matters each can address.'),('Authorities','LIST OF AUTHORITIES\n{{authorities}}','Provide accurate, verified current citations, not invented cases.')],
+'summary-evidence': [('Evidence','SUMMARY OF EVIDENCE\n{{summary of evidence}}','Explain the evidence supporting the liquidated debt and calculation.'),('Documents','LIST OF DOCUMENTS\n{{documents}}','List the agreement and other relevant records with dates.'),('Witnesses','LIST OF WITNESSES\n{{witnesses}}','Identify witnesses and the evidence they can give.'),('Authorities','LIST OF AUTHORITIES\n{{authorities}}','List verified current authorities relevant to this claim.')],
+'defence-evidence': [('Evidence','SUMMARY OF EVIDENCE\n{{summary of evidence}}','Summarise evidence supporting each disputed issue and defence.'),('Documents','LIST OF DOCUMENTS\n{{documents}}','Identify relevant defence records, dates and descriptions.'),('Witnesses','LIST OF WITNESSES\n{{witnesses}}','List the witnesses and their expected evidence.'),('Authorities','LIST OF AUTHORITIES\n{{authorities}}','List precise, verified current authorities.')],
+'defence': [('Responses','1. In response to the plaint: {{response to allegations}}.','Address each numbered allegation specifically; distinguish admissions, denials and matters not admitted.'),('Defence facts','2. The defendant relies on the following material facts and defences: {{defence facts}}.','Provide the factual basis for each defence, relevant dates and referenced documents.'),('Prayer','WHEREFORE the defendant seeks {{relief}}.','Specify dismissal, costs or other relief supported by the case.')],
+'summons-defence': [('Addressee and claim','TO: {{recipient}}\nThe plaintiff’s claim is {{claim}}.','Identify the recipient and attached claim; check the court’s prescribed form.'),('Response','You are required to respond by {{response deadline}}. If you do not, {{consequence}}.','Insert the court-approved obligation and independently verified deadline and consequences; do not assume the source’s sample period.'),('Court issue','GIVEN under the hand and seal of the court: {{court seal}}','Reserved for authorised court issuance, signature and seal; never generate a seal.')],
+'summary-summons': [('Addressee and claim','TO: {{recipient}}\nThe summary claim is {{claim}}.','Identify the defendant and the attached summary plaint and annexures.'),('Leave to defend','Apply for leave to defend by {{response deadline}}. If no application is made, {{consequence}}.','Verify the applicable time, method and consequence with current law and the court.'),('Court issue','GIVEN under the hand and seal of the court: {{court seal}}','Reserved for an authorised court officer; no generated signature or seal.')],
+'hearing-notice': [('Notice','TO: {{recipient}}\nTAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, at {{hearing place}}.','Use the actual court-fixed date, time, venue and correctly identified recipient.'),('Attendance','If no appearance is made: {{consequence}}.','State the applicable consequence in the approved court form.'),('Court issue','GIVEN under the hand and seal of the court: {{court seal}}','Complete only through the authorised court process.')],
+'verifying-affidavit': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify the deponent, address and relationship to the claim.'),('Claim','1. The facts and amount of the claim within my knowledge are {{claim}}.','State the amount and how the deponent knows it, with relevant records.'),('Verification','2. I verify the relevant contents of the plaint as follows: {{verification}}.','Distinguish personal knowledge from information and identify its source.')],
+'affidavit-service': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify the process server and relevant authority.'),('Process','1. I received {{documents served}} for service on {{recipient}}.','Identify each document and person to be served.'),('Service','2. On {{service date}}, at {{service place}}, I served the documents by {{method}}.','Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits.'),('Truth','3. The foregoing is true to my knowledge except where a source is identified.','Disclose the source for facts not personally known.')],
+'failed-service-affidavit': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify the process server and authority.'),('Process','1. I was instructed to serve {{documents served}} on {{recipient}}.','Identify the documents and intended recipient.'),('Attempts','2. My attempts to serve the recipient were: {{attempts}}.','Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not.'),('Alternative','3. The factual basis for the proposed method is: {{proposed method}}.','Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence.')],
+'leave-defend-affidavit': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify deponent and relationship to the application.'),('Service','1. The facts about service and how I learned of the suit are {{service facts}}.','State dates, personal knowledge and the source of any information.'),('Defence','2. My proposed defence is based on {{defence facts}}.','Explain the factual defence, not merely a conclusion that it is good.'),('Exhibits','3. The relevant documents are {{exhibits}}.','Identify and label actual records and any draft defence consistently.')],
+'set-aside-affidavit': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify the deponent and role.'),('Judgment','1. The judgment and execution details known to me are {{judgment details}}.','Identify the order, when it was discovered and any execution, with sources.'),('Service','2. The relevant service facts are {{service facts}}.','State the chronology and evidence of any service problem and explain delay.'),('Defence','3. The facts supporting my proposed defence are {{defence facts}}.','Explain a concrete proposed defence and identify supporting evidence.'),('Exhibits','4. I refer to {{exhibits}}.','Attach and label actual records and draft defence as appropriate.')],
+'reinstatement-affidavit': [('Identity','I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.','Identify deponent and how the deponent knows the facts.'),('Dismissal','1. The suit was fixed for {{hearing date}} and the dismissal details are {{dismissal details}}.','State the hearing and order accurately and identify supporting records.'),('Absence','2. The reason for non-appearance was {{reason for absence}}.','Give a candid factual account and identify sources of information.'),('Subsequent steps','3. The subsequent chronology is {{timeline}}.','State when the dismissal was discovered and what was done thereafter; explain delay.')],
+'substituted-service-motion': [('Orders','LET the court hear the application for {{orders sought}}.','Specify the documents, respondent and proposed alternative method; verify ex parte procedure.'),('Grounds','The grounds are {{grounds}}.','Summarise diligent attempts and why the proposed method is likely to give notice.'),('Support','This application is supported by {{supporting affidavit}}.','Identify the deponent and the supporting affidavit and exhibits.')],
+'leave-defend-motion': [('Orders','TAKE NOTICE that the applicant seeks {{orders sought}}.','Specify leave to defend and any costs order sought.'),('Grounds','The grounds are {{grounds}}.','Summarise the genuine proposed defence and any substantiated service issue.'),('Support','The application is supported by {{supporting affidavit}}.','Identify the affidavit and proposed defence where appropriate.')],
+'set-aside-motion': [('Judgment','The judgment and decree concerned are {{judgment details}}.','Identify the order, date, court and any execution.'),('Orders','TAKE NOTICE that the applicant seeks {{orders sought}}.','Specify setting aside, leave and any appropriate stay or other execution relief.'),('Grounds','The grounds are {{grounds}}.','Identify factual and procedural grounds; explain timing and urgency.'),('Support','The application is supported by {{supporting affidavit}}.','Identify the affidavit and relevant exhibits.')],
+'reinstatement-motion': [('Dismissal','The order dismissing the suit is {{dismissal details}}.','Identify the suit, date, court and order.'),('Orders','TAKE NOTICE that the applicant seeks {{orders sought}}.','Specify setting aside dismissal, reinstatement and any costs relief.'),('Grounds','The grounds are {{grounds}}.','Summarise the reason for absence, subsequent action and any delay.'),('Support','The application is supported by {{supporting affidavit}}.','Identify the factual affidavit and documentary support.')],
+'default-judgment': [('Service','The defendant was served on {{service date}}; proof is {{proof of service}}.','Identify the actual service and the affidavit or other proof on record.'),('Default','The alleged default is {{default}}.','Verify the current response period, computation, record and any extension before asserting default.'),('Application','The plaintiff applies for {{relief}}.','Identify the exact judgment, amount, interest and costs sought, with verified legal basis.')],
+'originating-summons': [('Matter','IN THE MATTER OF {{property}} AND {{interest}}.','Identify the property, title and claimed mortgage or other interest accurately.'),('Questions','The questions for determination are: {{questions}}.','State each question separately, tied to the underlying facts and lawful procedure.'),('Relief','The relief sought is {{relief}}.','Specify the relief requested, subject to current mortgage law and required notices.'),('Support and issue','Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.','Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.')],
+}
+
+AFFIDAVITS = {'verifying-affidavit','affidavit-service','failed-service-affidavit','leave-defend-affidavit','set-aside-affidavit','reinstatement-affidavit'}
+COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons'}
+EVIDENCE = {'plaint-evidence','summary-evidence','defence-evidence'}
+MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion','reinstatement-motion'}
+
+
+def get_template(slug):
+    """Return a JSON-serializable ordered template and provenance."""
+    entry = TEMPLATES[slug]
+    fields = entry['fields']
+    sections = []
+    if 'court' in fields:
+        header = 'THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}'
+        for field in ('plaintiff', 'defendant', 'applicant', 'respondent'):
+            if field in fields:
+                header += '\n' + field.upper() + ': {{' + field + '}}'
+        header += '\n' + entry['title'].upper()
+        sections.append(('Caption', header, 'Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.'))
+    sections.extend(SPECS[slug])
+    if slug in AFFIDAVITS:
+        sections.append(('Jurat','SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}','Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.'))
+    elif slug not in COURT_ISSUED and slug != 'notice-intention-to-sue':
+        closing = 'DATED: {{date}}\nSIGNED: {{signature}}'
+        if 'filing address' in fields:
+            closing += '\nDRAWN AND FILED BY: {{filing address}}'
+        sections.append(('Execution and filing', closing, 'Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.'))
+    return {
+        'schema_version': '1.0', 'id': slug, 'title': entry['title'],
+        'jurisdiction': 'Uganda', 'source': {'title': 'Civil Proceedings, Uganda Judiciary', 'url': SOURCE, 'scope': 'Illustrative examples; verify current law and court requirements.'},
+        'purpose': entry['description'], 'fields': fields,
+        'sections': [{'id': f'section-{i}', 'heading': heading, 'text': text, 'fields': PATTERN.findall(text), 'instruction': instruction} for i, (heading, text, instruction) in enumerate(sections, 1)],
+        'safety': 'Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements.'
+    }
+
+
+def render(slug, values):
+    """Substitute supplied string values once; preserve unknown placeholders."""
+    if not isinstance(values, dict):
+        raise ValueError('Input must be a JSON object')
+    def replace(match):
+        value = values.get(match.group(1))
+        return value if isinstance(value, str) and value.strip() else match.group(0)
+    return '\n\n'.join(PATTERN.sub(replace, section['text']) for section in get_template(slug)['sections'])

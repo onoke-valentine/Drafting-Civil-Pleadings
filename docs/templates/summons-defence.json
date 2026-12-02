@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "summons-defence",
+  "title": "Summons to file defence",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The court-issued ordinary summons accompanying the plaint.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "recipient",
+    "claim",
+    "response deadline",
+    "consequence",
+    "court seal"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nSUMMONS TO FILE DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Addressee and claim",
+      "text": "TO: {{recipient}}\nThe plaintiff’s claim is {{claim}}.",
+      "fields": [
+        "recipient",
+        "claim"
+      ],
+      "instruction": "Identify the recipient and attached claim; check the court’s prescribed form."
+    },
+    {
+      "id": "section-3",
+      "heading": "Response",
+      "text": "You are required to respond by {{response deadline}}. If you do not, {{consequence}}.",
+      "fields": [
+        "response deadline",
+        "consequence"
+      ],
+      "instruction": "Insert the court-approved obligation and independently verified deadline and consequences; do not assume the source’s sample period."
+    },
+    {
+      "id": "section-4",
+      "heading": "Court issue",
+      "text": "GIVEN under the hand and seal of the court: {{court seal}}",
+      "fields": [
+        "court seal"
+      ],
+      "instruction": "Reserved for authorised court issuance, signature and seal; never generate a seal."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

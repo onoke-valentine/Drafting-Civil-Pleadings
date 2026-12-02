@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "plaint-evidence",
+  "title": "Plaintiff evidence and lists",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The ordinary plaint example accompanies a summary of evidence and lists of documents, witnesses and authorities.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "summary of evidence",
+    "documents",
+    "witnesses",
+    "authorities",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nPLAINTIFF EVIDENCE AND LISTS",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Evidence",
+      "text": "SUMMARY OF EVIDENCE\n{{summary of evidence}}",
+      "fields": [
+        "summary of evidence"
+      ],
+      "instruction": "Explain what evidence establishes each material issue."
+    },
+    {
+      "id": "section-3",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n{{documents}}",
+      "fields": [
+        "documents"
+      ],
+      "instruction": "Identify each document by title, date and relevance."
+    },
+    {
+      "id": "section-4",
+      "heading": "Witnesses",
+      "text": "LIST OF WITNESSES\n{{witnesses}}",
+      "fields": [
+        "witnesses"
+      ],
+      "instruction": "Identify witnesses and the matters each can address."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authorities",
+      "text": "LIST OF AUTHORITIES\n{{authorities}}",
+      "fields": [
+        "authorities"
+      ],
+      "instruction": "Provide accurate, verified current citations, not invented cases."
+    },
+    {
+      "id": "section-6",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "fields": [
+        "date",
+        "signature"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

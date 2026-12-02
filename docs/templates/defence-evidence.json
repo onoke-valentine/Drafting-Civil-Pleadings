@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "defence-evidence",
+  "title": "Defendant evidence and lists",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The defence example includes an evidence summary and lists.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "summary of evidence",
+    "documents",
+    "witnesses",
+    "authorities",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nDEFENDANT EVIDENCE AND LISTS",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Evidence",
+      "text": "SUMMARY OF EVIDENCE\n{{summary of evidence}}",
+      "fields": [
+        "summary of evidence"
+      ],
+      "instruction": "Summarise evidence supporting each disputed issue and defence."
+    },
+    {
+      "id": "section-3",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n{{documents}}",
+      "fields": [
+        "documents"
+      ],
+      "instruction": "Identify relevant defence records, dates and descriptions."
+    },
+    {
+      "id": "section-4",
+      "heading": "Witnesses",
+      "text": "LIST OF WITNESSES\n{{witnesses}}",
+      "fields": [
+        "witnesses"
+      ],
+      "instruction": "List the witnesses and their expected evidence."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authorities",
+      "text": "LIST OF AUTHORITIES\n{{authorities}}",
+      "fields": [
+        "authorities"
+      ],
+      "instruction": "List precise, verified current authorities."
+    },
+    {
+      "id": "section-6",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "fields": [
+        "date",
+        "signature"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

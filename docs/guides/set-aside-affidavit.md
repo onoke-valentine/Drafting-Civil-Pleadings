@@ -27,6 +27,89 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Jurat.
 - [ ] Commissioner.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/set-aside-affidavit.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+AFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`.
+
+### 2. Identity
+
+```text
+I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+```
+
+→ **Fill / review:** Identify the deponent and role.
+
+→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+
+### 3. Judgment
+
+```text
+1. The judgment and execution details known to me are {{judgment details}}.
+```
+
+→ **Fill / review:** Identify the order, when it was discovered and any execution, with sources.
+
+→ **Placeholders:** `{{judgment details}}`.
+
+### 4. Service
+
+```text
+2. The relevant service facts are {{service facts}}.
+```
+
+→ **Fill / review:** State the chronology and evidence of any service problem and explain delay.
+
+→ **Placeholders:** `{{service facts}}`.
+
+### 5. Defence
+
+```text
+3. The facts supporting my proposed defence are {{defence facts}}.
+```
+
+→ **Fill / review:** Explain a concrete proposed defence and identify supporting evidence.
+
+→ **Placeholders:** `{{defence facts}}`.
+
+### 6. Exhibits
+
+```text
+4. I refer to {{exhibits}}.
+```
+
+→ **Fill / review:** Attach and label actual records and draft defence as appropriate.
+
+→ **Placeholders:** `{{exhibits}}`.
+
+### 7. Jurat
+
+```text
+SWORN / AFFIRMED: {{jurat}}
+BEFORE: {{commissioner}}
+```
+
+→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
+
+→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

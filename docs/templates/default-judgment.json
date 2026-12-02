@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "id": "default-judgment",
+  "title": "Application for judgment in summary suit",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The plaintiff’s example requests judgment after failure to seek leave to defend.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "service date",
+    "proof of service",
+    "default",
+    "relief",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nAPPLICATION FOR JUDGMENT IN SUMMARY SUIT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Service",
+      "text": "The defendant was served on {{service date}}; proof is {{proof of service}}.",
+      "fields": [
+        "service date",
+        "proof of service"
+      ],
+      "instruction": "Identify the actual service and the affidavit or other proof on record."
+    },
+    {
+      "id": "section-3",
+      "heading": "Default",
+      "text": "The alleged default is {{default}}.",
+      "fields": [
+        "default"
+      ],
+      "instruction": "Verify the current response period, computation, record and any extension before asserting default."
+    },
+    {
+      "id": "section-4",
+      "heading": "Application",
+      "text": "The plaintiff applies for {{relief}}.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Identify the exact judgment, amount, interest and costs sought, with verified legal basis."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "fields": [
+        "date",
+        "signature"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

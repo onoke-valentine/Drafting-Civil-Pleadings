@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "id": "defence",
+  "title": "Written statement of defence",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The defendant’s response to the ordinary plaint.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "response to allegations",
+    "defence facts",
+    "relief",
+    "date",
+    "signature",
+    "filing address"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nWRITTEN STATEMENT OF DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Responses",
+      "text": "1. In response to the plaint: {{response to allegations}}.",
+      "fields": [
+        "response to allegations"
+      ],
+      "instruction": "Address each numbered allegation specifically; distinguish admissions, denials and matters not admitted."
+    },
+    {
+      "id": "section-3",
+      "heading": "Defence facts",
+      "text": "2. The defendant relies on the following material facts and defences: {{defence facts}}.",
+      "fields": [
+        "defence facts"
+      ],
+      "instruction": "Provide the factual basis for each defence, relevant dates and referenced documents."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer",
+      "text": "WHEREFORE the defendant seeks {{relief}}.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Specify dismissal, costs or other relief supported by the case."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "fields": [
+        "date",
+        "signature",
+        "filing address"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

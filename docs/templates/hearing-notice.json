@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "hearing-notice",
+  "title": "Hearing notice",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "Notice of a fixed hearing in the court process example.",
+  "fields": [
+    "court",
+    "case number",
+    "recipient",
+    "hearing date",
+    "hearing time",
+    "hearing place",
+    "consequence",
+    "court seal"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nHEARING NOTICE",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Notice",
+      "text": "TO: {{recipient}}\nTAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, at {{hearing place}}.",
+      "fields": [
+        "recipient",
+        "hearing date",
+        "hearing time",
+        "hearing place"
+      ],
+      "instruction": "Use the actual court-fixed date, time, venue and correctly identified recipient."
+    },
+    {
+      "id": "section-3",
+      "heading": "Attendance",
+      "text": "If no appearance is made: {{consequence}}.",
+      "fields": [
+        "consequence"
+      ],
+      "instruction": "State the applicable consequence in the approved court form."
+    },
+    {
+      "id": "section-4",
+      "heading": "Court issue",
+      "text": "GIVEN under the hand and seal of the court: {{court seal}}",
+      "fields": [
+        "court seal"
+      ],
+      "instruction": "Complete only through the authorised court process."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

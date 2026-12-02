@@ -30,3 +30,16 @@ The included GitHub Actions workflow renders `docs/` to HTML and deploys the res
 ## Scope and source
 
 The source contains multiple related documents; each distinct example or variant has a separate guide, including the two types of service affidavit and the separate motion/affidavit pairs. Guidance adapts the sample structure rather than endorsing its dates, addresses, procedural statements or statutory references. The PDF extraction available for this project is limited to its first 30 pages; verify the original for additional material. Contributions should cite authoritative current sources and receive legal review.
+
+## Templates for retrieval-assisted drafting
+
+Every guide includes an annotated skeleton with paragraph-level filling directions. The corresponding structured records in [`docs/templates`](docs/templates) are also published alongside the guides. The single source of truth is `civil_pleadings/templates.py`; after changing it run `python scripts/update_guides.py` to regenerate the illustrations and JSON exports.
+
+```sh
+python -m civil_pleadings template plaint > plaint-template.json
+python -m civil_pleadings render plaint example.json
+```
+
+The versioned JSON record contains the document ID, jurisdiction, example-source URL, ordered sections, text with `{{field}}` placeholders, fields and paragraph-level drafting instructions. Use each section as a retrieval chunk with its document ID, section ID and source metadata. Retrieve verified, current legal material and case evidence separately; the example PDF is provenance for the skeleton, not authority for current law. The repository supplies templates, **not** a vector database, retrieval pipeline or AI model. Do not send confidential client data to an external model without appropriate safeguards.
+
+`render` substitutes nonempty string values once and leaves all other placeholders intact. It does not generate missing facts or validate them, resolve conditional paragraphs, compute deadlines, supply current legal authorities, issue court documents or execute affidavits. Case number, jurat, signature and seal placeholders may be unresolved until the proper stage. Have a qualified Ugandan lawyer review every output before use.

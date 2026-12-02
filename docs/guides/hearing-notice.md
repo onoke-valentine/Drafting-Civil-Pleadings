@@ -25,6 +25,59 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Consequence.
 - [ ] Court seal.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/hearing-notice.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+HEARING NOTICE
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`.
+
+### 2. Notice
+
+```text
+TO: {{recipient}}
+TAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, at {{hearing place}}.
+```
+
+→ **Fill / review:** Use the actual court-fixed date, time, venue and correctly identified recipient.
+
+→ **Placeholders:** `{{recipient}}`, `{{hearing date}}`, `{{hearing time}}`, `{{hearing place}}`.
+
+### 3. Attendance
+
+```text
+If no appearance is made: {{consequence}}.
+```
+
+→ **Fill / review:** State the applicable consequence in the approved court form.
+
+→ **Placeholders:** `{{consequence}}`.
+
+### 4. Court issue
+
+```text
+GIVEN under the hand and seal of the court: {{court seal}}
+```
+
+→ **Fill / review:** Complete only through the authorised court process.
+
+→ **Placeholders:** `{{court seal}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

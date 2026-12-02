@@ -29,6 +29,92 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Signature.
 - [ ] Filing address.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/summary-plaint.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+PLAINTIFF: {{plaintiff}}
+DEFENDANT: {{defendant}}
+PLAINT UNDER SUMMARY PROCEDURE
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`.
+
+### 2. Parties
+
+```text
+1. The parties and their addresses are: {{parties}}.
+```
+
+→ **Fill / review:** State names, capacity and service particulars.
+
+→ **Placeholders:** `{{parties}}`.
+
+### 3. Summary claim
+
+```text
+2. The plaintiff claims {{claim}} under summary procedure.
+```
+
+→ **Fill / review:** Identify the liquidated claim and check that the summary route is available.
+
+→ **Placeholders:** `{{claim}}`.
+
+### 4. Facts
+
+```text
+3. The relevant agreement, advance, due date and alleged default are: {{facts}}.
+```
+
+→ **Fill / review:** Give transaction chronology, calculations, payments and referenced documents.
+
+→ **Placeholders:** `{{facts}}`.
+
+### 5. Jurisdiction
+
+```text
+4. The jurisdictional facts are: {{jurisdiction}}.
+```
+
+→ **Fill / review:** Identify the territorial and monetary basis.
+
+→ **Placeholders:** `{{jurisdiction}}`.
+
+### 6. Prayer
+
+```text
+WHEREFORE the plaintiff seeks {{relief}}.
+```
+
+→ **Fill / review:** Specify the amount, basis for interest and costs as appropriate.
+
+→ **Placeholders:** `{{relief}}`.
+
+### 7. Execution and filing
+
+```text
+DATED: {{date}}
+SIGNED: {{signature}}
+DRAWN AND FILED BY: {{filing address}}
+```
+
+→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+
+→ **Placeholders:** `{{date}}`, `{{signature}}`, `{{filing address}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

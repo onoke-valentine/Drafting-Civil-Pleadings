@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "id": "leave-defend-affidavit",
+  "title": "Affidavit supporting leave to defend",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source supports the application with the defendant’s account and draft defence.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "service facts",
+    "defence facts",
+    "exhibits",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING LEAVE TO DEFEND",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify deponent and relationship to the application."
+    },
+    {
+      "id": "section-3",
+      "heading": "Service",
+      "text": "1. The facts about service and how I learned of the suit are {{service facts}}.",
+      "fields": [
+        "service facts"
+      ],
+      "instruction": "State dates, personal knowledge and the source of any information."
+    },
+    {
+      "id": "section-4",
+      "heading": "Defence",
+      "text": "2. My proposed defence is based on {{defence facts}}.",
+      "fields": [
+        "defence facts"
+      ],
+      "instruction": "Explain the factual defence, not merely a conclusion that it is good."
+    },
+    {
+      "id": "section-5",
+      "heading": "Exhibits",
+      "text": "3. The relevant documents are {{exhibits}}.",
+      "fields": [
+        "exhibits"
+      ],
+      "instruction": "Identify and label actual records and any draft defence consistently."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

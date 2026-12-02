@@ -27,6 +27,71 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/default-judgment.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+PLAINTIFF: {{plaintiff}}
+DEFENDANT: {{defendant}}
+APPLICATION FOR JUDGMENT IN SUMMARY SUIT
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`.
+
+### 2. Service
+
+```text
+The defendant was served on {{service date}}; proof is {{proof of service}}.
+```
+
+→ **Fill / review:** Identify the actual service and the affidavit or other proof on record.
+
+→ **Placeholders:** `{{service date}}`, `{{proof of service}}`.
+
+### 3. Default
+
+```text
+The alleged default is {{default}}.
+```
+
+→ **Fill / review:** Verify the current response period, computation, record and any extension before asserting default.
+
+→ **Placeholders:** `{{default}}`.
+
+### 4. Application
+
+```text
+The plaintiff applies for {{relief}}.
+```
+
+→ **Fill / review:** Identify the exact judgment, amount, interest and costs sought, with verified legal basis.
+
+→ **Placeholders:** `{{relief}}`.
+
+### 5. Execution and filing
+
+```text
+DATED: {{date}}
+SIGNED: {{signature}}
+```
+
+→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+
+→ **Placeholders:** `{{date}}`, `{{signature}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

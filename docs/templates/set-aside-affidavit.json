@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "set-aside-affidavit",
+  "title": "Affidavit supporting setting aside default judgment",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source describes alleged non-service, discovery of execution and a proposed defence.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "judgment details",
+    "service facts",
+    "defence facts",
+    "exhibits",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify the deponent and role."
+    },
+    {
+      "id": "section-3",
+      "heading": "Judgment",
+      "text": "1. The judgment and execution details known to me are {{judgment details}}.",
+      "fields": [
+        "judgment details"
+      ],
+      "instruction": "Identify the order, when it was discovered and any execution, with sources."
+    },
+    {
+      "id": "section-4",
+      "heading": "Service",
+      "text": "2. The relevant service facts are {{service facts}}.",
+      "fields": [
+        "service facts"
+      ],
+      "instruction": "State the chronology and evidence of any service problem and explain delay."
+    },
+    {
+      "id": "section-5",
+      "heading": "Defence",
+      "text": "3. The facts supporting my proposed defence are {{defence facts}}.",
+      "fields": [
+        "defence facts"
+      ],
+      "instruction": "Explain a concrete proposed defence and identify supporting evidence."
+    },
+    {
+      "id": "section-6",
+      "heading": "Exhibits",
+      "text": "4. I refer to {{exhibits}}.",
+      "fields": [
+        "exhibits"
+      ],
+      "instruction": "Attach and label actual records and draft defence as appropriate."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

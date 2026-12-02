@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "verifying-affidavit",
+  "title": "Affidavit verifying summary plaint",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source provides an affidavit verifying the summary-suit loan claim.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "claim",
+    "verification",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT VERIFYING SUMMARY PLAINT",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify the deponent, address and relationship to the claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Claim",
+      "text": "1. The facts and amount of the claim within my knowledge are {{claim}}.",
+      "fields": [
+        "claim"
+      ],
+      "instruction": "State the amount and how the deponent knows it, with relevant records."
+    },
+    {
+      "id": "section-4",
+      "heading": "Verification",
+      "text": "2. I verify the relevant contents of the plaint as follows: {{verification}}.",
+      "fields": [
+        "verification"
+      ],
+      "instruction": "Distinguish personal knowledge from information and identify its source."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "id": "substituted-service-motion",
+  "title": "Chamber summons for substituted service",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source uses an ex parte chamber summons to seek substituted service.",
+  "fields": [
+    "court",
+    "case number",
+    "applicant",
+    "respondent",
+    "orders sought",
+    "grounds",
+    "supporting affidavit",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAPPLICANT: {{applicant}}\nRESPONDENT: {{respondent}}\nCHAMBER SUMMONS FOR SUBSTITUTED SERVICE",
+      "fields": [
+        "court",
+        "case number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders",
+      "text": "LET the court hear the application for {{orders sought}}.",
+      "fields": [
+        "orders sought"
+      ],
+      "instruction": "Specify the documents, respondent and proposed alternative method; verify ex parte procedure."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "The grounds are {{grounds}}.",
+      "fields": [
+        "grounds"
+      ],
+      "instruction": "Summarise diligent attempts and why the proposed method is likely to give notice."
+    },
+    {
+      "id": "section-4",
+      "heading": "Support",
+      "text": "This application is supported by {{supporting affidavit}}.",
+      "fields": [
+        "supporting affidavit"
+      ],
+      "instruction": "Identify the deponent and the supporting affidavit and exhibits."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "fields": [
+        "date",
+        "signature"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}
