@@ -1116,3 +1116,8 @@ TEMPLATES['employment-reference-defamation-plaint'] = {
     'title': 'Plaint: employment reference defamation',
     'description': 'A claim concerning allegedly defamatory statements in an employment reference or vetting process.',
     'fields': ['court', 'case number', 'plaintiff', 'defendants', 'plaintiff description', 'service address', 'defendant descriptions', 'defendant service', 'claim', 'employment history', 'resignation and new position', 'relevant vetting or reference process', 'publication circumstances', 'words complained of', 'alleged meaning', 'recipients and manner', 'falsity and defamatory basis', 'particulars', 'causation and reputational harm', 'special damages and calculation', 'notice details', 'jurisdiction', 'declarations', 'special damages', 'other damages', 'injunction or other orders', 'interest and costs', 'place and date', 'filing details']}
+
+TEMPLATES['utility-billing-detention-plaint'] = {
+    'title': 'Plaint: utility billing and alleged detention',
+    'description': 'A multiparty claim concerning disputed utility demands and alleged detention and related wrongs.',
+    'fields': ['court', 'case number', 'plaintiffs', 'defendants', 'plaintiff descriptions', 'service address', 'defendant descriptions', 'defendant service', 'claim', 'utility and premises background', 'first demand and supporting bills', 'first alleged detention and payment', 'subsequent demand', 'subsequent alleged detention and payment', 'trespass particulars', 'defamation particulars', 'liability particulars', 'injury and loss', 'special damages particulars', 'notice details', 'jurisdiction', 'declarations', 'compensation and damages', 'injunction or other orders', 'interest and costs', 'place and date', 'filing details']}
