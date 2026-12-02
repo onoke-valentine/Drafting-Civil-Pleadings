@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.1",
+  "id": "chattel-supporting-affidavit",
+  "title": "Supporting affidavit: chattel mortgage",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised chattel mortgage proceeding",
+    "scope": "Private source; OCR dates and amounts require verification. Annexure contents are not published."
+  },
+  "purpose": "An affidavit supporting a chattel mortgage originating summons and identifying numbered annexures.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "deponent",
+    "deponent address",
+    "deponent capacity",
+    "principal facility",
+    "principal records",
+    "principal annexures",
+    "insurance facility",
+    "insurance records",
+    "insurance annexures",
+    "security particulars",
+    "security record",
+    "security annexure",
+    "alleged default",
+    "demand details",
+    "demand annexures",
+    "insurance balance",
+    "insurance statement annexure",
+    "principal balance",
+    "principal statement annexure",
+    "claimed balance",
+    "possession facts",
+    "entitlement facts",
+    "adviser",
+    "questions",
+    "procedure advice",
+    "grounds",
+    "jurat",
+    "commissioner",
+    "filing address"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nORIGINATING SUMMONS NO. {{case number}}\n\nBETWEEN\n{{plaintiff}} ................................ PLAINTIFF\nAND\n{{defendant}} .............................. DEFENDANT\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the originating summons and party roles."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear or affirm and state as follows:\n\n1. That I am {{deponent capacity}} and make this affidavit in that capacity.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "deponent capacity"
+      ],
+      "instruction": "Identify the person with knowledge, employment or other capacity, and actual authority."
+    },
+    {
+      "id": "section-3",
+      "heading": "Loan and security",
+      "text": "2. The principal credit facility and repayment terms are {{principal facility}}. Copies of {{principal records}} are attached and marked {{principal annexures}}.\n\n3. The insurance premium facility and repayment terms are {{insurance facility}}. Copies of {{insurance records}} are attached and marked {{insurance annexures}}.\n\n4. Repayment was secured by {{security particulars}}. A copy of {{security record}} is attached and marked {{security annexure}}.",
+      "fields": [
+        "principal facility",
+        "principal records",
+        "principal annexures",
+        "insurance facility",
+        "insurance records",
+        "insurance annexures",
+        "security particulars",
+        "security record",
+        "security annexure"
+      ],
+      "instruction": "Give dates and terms supported by records. Attach genuine documents as annexures and label them consistently; do not fabricate attachments."
+    },
+    {
+      "id": "section-4",
+      "heading": "Default and statements",
+      "text": "5. The alleged default is {{alleged default}}.\n\n6. The demand notices and dates are {{demand details}}. Copies are attached and marked {{demand annexures}}.\n\n7. Insurance facility payments and balance are {{insurance balance}}. The statement is attached and marked {{insurance statement annexure}}.\n\n8. Principal facility payments and balance are {{principal balance}}. The statement is attached and marked {{principal statement annexure}}.\n\n9. The claimed total and basis for enforcement are {{claimed balance}}.",
+      "fields": [
+        "alleged default",
+        "demand details",
+        "demand annexures",
+        "insurance balance",
+        "insurance statement annexure",
+        "principal balance",
+        "principal statement annexure",
+        "claimed balance"
+      ],
+      "instruction": "Check every date, payment, balance, calculation and annexure label against actual records. The OCR source contains inconsistent dates and amounts requiring verification."
+    },
+    {
+      "id": "section-5",
+      "heading": "Belief and legal advice",
+      "text": "10. The relevant facts concerning possession are {{possession facts}}.\n\n11. The factual basis of the claimed entitlement is {{entitlement facts}}.\n\n12. I am advised by {{adviser}} and believe the advice to be true that the questions are {{questions}}.\n\n13. The advice regarding the procedure is {{procedure advice}}.\n\n14. The factual grounds for this application are {{grounds}}.\n\n15. I make this affidavit in support of the originating summons.\n\n16. The matters stated are true to my knowledge and belief except where the source of information is disclosed.",
+      "fields": [
+        "possession facts",
+        "entitlement facts",
+        "adviser",
+        "questions",
+        "procedure advice",
+        "grounds"
+      ],
+      "instruction": "Separate personal knowledge from belief and legal advice. Only include truthful advice actually received, identifying the source."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat and filing",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat}}\n\n________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing address}}",
+      "fields": [
+        "deponent",
+        "jurat",
+        "commissioner",
+        "filing address"
+      ],
+      "instruction": "Complete the jurat before an authorised commissioner and insert the actual filing details. No signature or oath is supplied."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures."
+}

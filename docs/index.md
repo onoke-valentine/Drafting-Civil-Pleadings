@@ -31,6 +31,11 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 
 Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
 
+## Banking and securities
+
+- [Originating summons: chattel mortgage](guides/chattel-originating-summons.md)
+- [Supporting affidavit: chattel mortgage](guides/chattel-supporting-affidavit.md)
+
 ## Witness statements
 
 - [Plaintiff witness statement: land dispute](guides/land-witness-statement.md) | An anonymised structural adaptation with a translation certificate.

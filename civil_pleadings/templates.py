@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .chattel_templates import SUMMONS, AFFIDAVIT, section_records
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -147,6 +148,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised chattel mortgage proceeding', 'scope': 'Private source; OCR dates and amounts require verification. Annexure contents are not published.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUMMONS if slug == 'chattel-originating-summons' else AFFIDAVIT), 'safety': 'Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures.'}
     fields = entry['fields']
     sections = []
     if 'court' in fields:
