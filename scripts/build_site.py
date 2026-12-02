@@ -18,6 +18,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
+from civil_pleadings.fatal_accident_plaint import EXAMPLE as FATAL_ACCIDENT_EXAMPLE
 from civil_pleadings.project_funds_defence import EXAMPLE as PROJECT_DEFENCE_EXAMPLE
 from civil_pleadings.conditional_offer_defence import EXAMPLE as OFFER_DEFENCE_EXAMPLE
 from civil_pleadings.employment_defamation import EXAMPLE as EMPLOYMENT_DEFAMATION_EXAMPLE
@@ -55,7 +56,7 @@ GROUPS = [
     ('Project management disputes', ['project-funds-mismanagement-defence']),
     ('Employment offer disputes', ['conditional-offer-employment-defence']),
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
-    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint']),
+    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'fatal-road-accident-dependency-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint']),
@@ -136,6 +137,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'fatal-road-accident-dependency-plaint':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in FATAL_ACCIDENT_EXAMPLE]
     if slug == 'project-funds-mismanagement-defence':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in PROJECT_DEFENCE_EXAMPLE]
     if slug == 'conditional-offer-employment-defence':
