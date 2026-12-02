@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.1",
+  "id": "family-investment-evidence",
+  "title": "Summary of evidence: family investment dispute",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised family investment dispute",
+    "scope": "Private OCR source; verify text and labels against original."
+  },
+  "purpose": "A summary of proposed evidence, documents, witnesses and authorities for a property investment dispute.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs",
+    "defendant",
+    "evidence summary",
+    "disputed conduct",
+    "agreement",
+    "transfers and statements",
+    "photographs or other records",
+    "additional documents",
+    "witnesses",
+    "other witnesses",
+    "authorities",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs}} ........................ PLAINTIFFS\nVERSUS\n{{defendant}} ....................... DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs",
+        "defendant"
+      ],
+      "instruction": "Match the case caption to the plaint and court record."
+    },
+    {
+      "id": "section-2",
+      "heading": "Evidence summary",
+      "text": "The Plaintiffs shall adduce evidence to prove {{evidence summary}}.\n\nThe Plaintiffs further allege {{disputed conduct}}.",
+      "fields": [
+        "evidence summary",
+        "disputed conduct"
+      ],
+      "instruction": "Summarise the evidence and its relationship to the pleaded issues without treating allegations as findings."
+    },
+    {
+      "id": "section-3",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n\n1. {{agreement}}.\n2. {{transfers and statements}}.\n3. {{photographs or other records}}.\n4. {{additional documents}}.",
+      "fields": [
+        "agreement",
+        "transfers and statements",
+        "photographs or other records",
+        "additional documents"
+      ],
+      "instruction": "Identify genuine documents. Observe current disclosure and court directions; attach and mark annexures only where appropriate."
+    },
+    {
+      "id": "section-4",
+      "heading": "Witnesses and authorities",
+      "text": "LIST OF WITNESSES\n\n1. {{witnesses}}.\n2. {{other witnesses}}.\n\nLIST OF AUTHORITIES\n\n{{authorities}}.",
+      "fields": [
+        "witnesses",
+        "other witnesses",
+        "authorities"
+      ],
+      "instruction": "Identify witnesses and verify that cited authorities are current and applicable. Do not assume leave of court."
+    },
+    {
+      "id": "section-5",
+      "heading": "Close",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Complete the filing details and signature as required by the court."
+    }
+  ],
+  "safety": "Illustrative only; verify current law and facts. Do not invent signatures or attachments."
+}

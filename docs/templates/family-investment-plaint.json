@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "id": "family-investment-plaint",
+  "title": "Plaint: family investment dispute",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised family investment dispute",
+    "scope": "Private OCR source; verify text and labels against original."
+  },
+  "purpose": "A claim concerning contributions to property ventures and alleged exclusion.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs",
+    "defendant",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service arrangements",
+    "claim",
+    "relationship and background",
+    "rental understanding",
+    "recreation understanding",
+    "farm arrangement",
+    "transfers and amounts",
+    "alleged exclusion and diversion",
+    "supporting records",
+    "loss and damages",
+    "notice details",
+    "jurisdiction",
+    "principal relief",
+    "interest",
+    "general damages",
+    "costs",
+    "other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs}} ........................ PLAINTIFFS\nVERSUS\n{{defendant}} ....................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs",
+        "defendant"
+      ],
+      "instruction": "Identify the court, case number and the proper parties and capacities."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiff details}}. Their address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. The Plaintiffs undertake to effect service through {{service arrangements}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service arrangements",
+        "claim"
+      ],
+      "instruction": "Identify each party, service address and nature and amount of the claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Material facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{relationship and background}}.\n(b) {{rental understanding}}.\n(c) {{recreation understanding}}.\n(d) {{farm arrangement}}.\n(e) {{transfers and amounts}}.\n(f) {{alleged exclusion and diversion}}.\n\nThe relevant documents are {{supporting records}}.",
+      "fields": [
+        "relationship and background",
+        "rental understanding",
+        "recreation understanding",
+        "farm arrangement",
+        "transfers and amounts",
+        "alleged exclusion and diversion",
+        "supporting records"
+      ],
+      "instruction": "Set out the material facts chronologically and distinguish allegations from established facts. Verify the records and attach any required annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Loss and jurisdiction",
+      "text": "5. The Plaintiffs contend {{loss and damages}}.\n\n6. Notice or demand was {{notice details}}.\n\n7. The facts establishing this court’s jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "loss and damages",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Plead loss, notice and jurisdiction with supporting particulars, as applicable."
+    },
+    {
+      "id": "section-5",
+      "heading": "Relief and close",
+      "text": "WHEREFORE the Plaintiffs pray for judgment for:\n\n(a) {{principal relief}}.\n(b) {{interest}}.\n(c) {{general damages}}.\n(d) {{costs}}.\n(e) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal relief",
+        "interest",
+        "general damages",
+        "costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "State the relief and the basis for any interest accurately. Complete execution only by the appropriate person."
+    }
+  ],
+  "safety": "Illustrative only; verify current law and facts. Do not invent signatures or attachments."
+}
