@@ -83,54 +83,86 @@ PLAINT
 
 → **Placeholders:** `{{plaintiff description}}`, `{{service address}}`, `{{defendant description}}`, `{{defendant service details}}`, `{{claim}}`.
 
-### 3. Contract and guarantee
+### 3. Contract and security
 
 ```text
-4. The parties entered {{construction contract}}. {{contract annexure}}.
+4. The facts constituting the claim arose as follows:
 
-5. A bank issued {{performance guarantee}} and {{renewals}}. {{guarantee annexures}}.
+5. {{construction contract}}. {{contract annexure}}.
+
+6. {{performance guarantee}}. {{guarantee annexure}}.
+
+7. {{guarantee renewals}}. {{renewal annexures}}.
 ```
 
-→ **Fill / review:** Identify the contract, guarantee parties, terms, expiry, demand requirements and renewals; assess whether additional parties are necessary.
+→ **Fill / review:** Identify the contract, guarantee, parties, demand requirements and renewals. Verify whether additional parties are needed.
 
-→ **Placeholders:** `{{construction contract}}`, `{{contract annexure}}`, `{{performance guarantee}}`, `{{renewals}}`, `{{guarantee annexures}}`.
+→ **Placeholders:** `{{construction contract}}`, `{{contract annexure}}`, `{{performance guarantee}}`, `{{guarantee annexure}}`, `{{guarantee renewals}}`, `{{renewal annexures}}`.
 
-### 4. Performance and delay
+### 4. Performance and demand
 
 ```text
-6. The Plaintiff alleges {{performance and delays}}. {{delay annexures}}.
+8. {{delays and approvals}}. {{delay annexures}}.
 
-7. The Plaintiff alleges {{extensions and completion}}. {{progress annexures}}.
+9. {{extensions}}. {{extension annexures}}.
+
+10. {{performance and completion}}. {{progress annexure}}.
+
+11. {{guarantee demand}}. {{demand annexure}}.
 ```
 
-→ **Fill / review:** Distinguish alleged completion from certification. Identify delay events, extensions, contract notices and the status of the works.
+→ **Fill / review:** Distinguish alleged completion from certification and check notices, extensions, demand and status of the works.
 
-→ **Placeholders:** `{{performance and delays}}`, `{{delay annexures}}`, `{{extensions and completion}}`, `{{progress annexures}}`.
+→ **Placeholders:** `{{delays and approvals}}`, `{{delay annexures}}`, `{{extensions}}`, `{{extension annexures}}`, `{{performance and completion}}`, `{{progress annexure}}`, `{{guarantee demand}}`, `{{demand annexure}}`.
 
-### 5. Demand and disputes
+### 5. Arbitration and particulars
 
 ```text
-8. The Plaintiff alleges {{guarantee demand}}. {{demand annexure}}.
+12. The Plaintiff alleges {{arbitration clause challenge}}.
 
-9. The Plaintiff alleges {{breach and fraud particulars}}. The disputed arbitration provision is {{arbitration clause and challenge}}.
+13. The Plaintiff alleges {{breach fraud and illegality}}.
+
+PARTICULARS OF BREACH
+{{breach particulars}}.
+
+PARTICULARS OF FRAUD
+{{fraud particulars}}.
+
+PARTICULARS OF ALLEGED ILLEGALITY
+{{illegality particulars}}.
 ```
 
-→ **Fill / review:** Plead specific factual particulars of breach and any fraud. A foreign arbitration venue or a demand under a guarantee is not automatically unlawful; verify applicable law, clause, procedure and urgent relief.
+→ **Fill / review:** Plead supporting facts for each allegation. A foreign arbitration venue or guarantee demand is not automatically unlawful; verify the current law.
 
-→ **Placeholders:** `{{guarantee demand}}`, `{{demand annexure}}`, `{{breach and fraud particulars}}`, `{{arbitration clause and challenge}}`.
+→ **Placeholders:** `{{arbitration clause challenge}}`, `{{breach fraud and illegality}}`, `{{breach particulars}}`, `{{fraud particulars}}`, `{{illegality particulars}}`.
 
-### 6. Notice, jurisdiction and prayer
+### 6. Loss and jurisdiction
 
 ```text
-10. Notice or demand was {{notice details}}.
+14. The Plaintiff alleges {{loss}}.
 
-11. The facts establishing jurisdiction are {{jurisdiction}}.
+15. The facts establishing jurisdiction are {{jurisdiction}}.
+```
 
+→ **Fill / review:** State actual loss and verify jurisdiction, the arbitration agreement and procedural rules.
+
+→ **Placeholders:** `{{loss}}`, `{{jurisdiction}}`.
+
+### 7. Prayer and close
+
+```text
 WHEREFORE the Plaintiff prays for:
 
-(a) {{declarations and orders}}.
-(b) {{damages and interest}}.
-(c) {{costs and other relief}}.
+1. {{breach declaration}}.
+2. {{fraud declaration}}.
+3. {{performance declaration}}.
+4. {{completion certificate order}}.
+5. {{injunction}}.
+6. {{guarantee declaration}}.
+7. {{arbitration declaration}}.
+8. {{contract balance}}.
+9. {{general damages}}.
+10. {{costs}}.
 
 DATED at {{place and date}}.
 
@@ -141,9 +173,9 @@ DRAWN AND FILED BY:
 {{filing details}}
 ```
 
-→ **Fill / review:** Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy.
+→ **Fill / review:** Verify the source inconsistency about the party in breach and the factual and legal basis for every requested order.
 
-→ **Placeholders:** `{{notice details}}`, `{{jurisdiction}}`, `{{declarations and orders}}`, `{{damages and interest}}`, `{{costs and other relief}}`, `{{place and date}}`, `{{filing details}}`.
+→ **Placeholders:** `{{breach declaration}}`, `{{fraud declaration}}`, `{{performance declaration}}`, `{{completion certificate order}}`, `{{injunction}}`, `{{guarantee declaration}}`, `{{arbitration declaration}}`, `{{contract balance}}`, `{{general damages}}`, `{{costs}}`, `{{place and date}}`, `{{filing details}}`.
 
 <!-- illustration:end -->
 

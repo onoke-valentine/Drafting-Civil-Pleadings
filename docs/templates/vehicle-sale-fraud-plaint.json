@@ -18,24 +18,34 @@
     "defendant description",
     "defendant service details",
     "claim",
-    "vehicle sale agreement",
-    "agreement annexures",
-    "payments and balance",
-    "registration documents condition",
+    "offer and price",
+    "first agreement and deposit",
+    "first agreement annexure",
+    "additional payments and agreement",
+    "second agreement annexure",
+    "payment instructions",
+    "final payment and logbook terms",
+    "request and response",
     "search and encumbrance",
     "search annexures",
-    "registration discrepancy",
-    "registration annexure",
-    "fraud particulars",
-    "breach particulars",
+    "notice of encumbrance",
+    "alleged discrepancy",
+    "logbook annexure",
     "business loss",
-    "loss annexures",
-    "payments and losses calculation",
+    "termination annexure",
+    "alleged forged record",
+    "alleged knowledge of encumbrance",
+    "other fraud particulars",
     "notice details",
     "jurisdiction",
-    "declarations and orders",
-    "damages and interest",
-    "costs and other relief",
+    "purchase payment recovery",
+    "business loss claim",
+    "fraud declaration",
+    "breach declaration",
+    "interest",
+    "general damages",
+    "costs",
+    "other relief",
     "place and date",
     "filing details"
   ],
@@ -68,55 +78,73 @@
     {
       "id": "section-3",
       "heading": "Sale and payments",
-      "text": "4. The facts constituting the claim are:\n\n(a) {{vehicle sale agreement}}. {{agreement annexures}}.\n(b) {{payments and balance}}.\n(c) {{registration documents condition}}.",
+      "text": "4. The facts giving rise to the cause of action are:\n\n(a) {{offer and price}}.\n(b) {{first agreement and deposit}}. {{first agreement annexure}}.\n(c) {{additional payments and agreement}}. {{second agreement annexure}}.\n(d) {{payment instructions}}.\n(e) {{final payment and logbook terms}}.\n(f) {{request and response}}.",
       "fields": [
-        "vehicle sale agreement",
-        "agreement annexures",
-        "payments and balance",
-        "registration documents condition"
+        "offer and price",
+        "first agreement and deposit",
+        "first agreement annexure",
+        "additional payments and agreement",
+        "second agreement annexure",
+        "payment instructions",
+        "final payment and logbook terms",
+        "request and response"
       ],
-      "instruction": "Identify the agreement, vehicle, payment chronology and the actual terms governing delivery of registration records."
+      "instruction": "Set out the actual sale, dates, payments, balance and terms separately. Verify the agreements and attach genuine documents as annexures when appropriate."
     },
     {
       "id": "section-4",
-      "heading": "Search and alleged misrepresentation",
-      "text": "5. The Plaintiff alleges {{search and encumbrance}}. {{search annexures}}.\n\n6. The Plaintiff alleges {{registration discrepancy}}. {{registration annexure}}.\n\nPARTICULARS OF ALLEGED FRAUD\n{{fraud particulars}}.",
+      "heading": "Search and loss",
+      "text": "(g) {{search and encumbrance}}. {{search annexures}}.\n(h) {{notice of encumbrance}}.\n(i) {{alleged discrepancy}}. {{logbook annexure}}.\n\n5. The Plaintiff alleges {{business loss}}. {{termination annexure}}.",
       "fields": [
         "search and encumbrance",
         "search annexures",
-        "registration discrepancy",
-        "registration annexure",
-        "fraud particulars"
+        "notice of encumbrance",
+        "alleged discrepancy",
+        "logbook annexure",
+        "business loss",
+        "termination annexure"
       ],
-      "instruction": "Plead specific facts supporting each allegation of fraud, including the alleged misrepresentation, knowledge and reliance. Verify records and do not treat an allegation as a finding."
+      "instruction": "Verify title records, notices, alleged discrepancy, terminated contracts and each loss."
     },
     {
       "id": "section-5",
-      "heading": "Breach and loss",
-      "text": "7. The Plaintiff alleges {{breach particulars}}.\n\n8. The Plaintiff alleges {{business loss}}. {{loss annexures}}.\n\n9. The sums claimed and their calculation are {{payments and losses calculation}}.",
+      "heading": "Particulars of fraud",
+      "text": "6. The Plaintiff alleges fraud.\n\nPARTICULARS OF FRAUD\n\n(a) {{alleged forged record}}.\n(b) {{alleged knowledge of encumbrance}}.\n(c) {{other fraud particulars}}.",
       "fields": [
-        "breach particulars",
-        "business loss",
-        "loss annexures",
-        "payments and losses calculation"
+        "alleged forged record",
+        "alleged knowledge of encumbrance",
+        "other fraud particulars"
       ],
-      "instruction": "Reconcile payment and loss figures, plead special damages precisely, and check evidence of causation and mitigation."
+      "instruction": "Plead each alleged misrepresentation and supporting material fact accurately. Fraud is an allegation, not a finding."
     },
     {
       "id": "section-6",
-      "heading": "Notice, jurisdiction and prayer",
-      "text": "10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declarations and orders}}.\n(b) {{damages and interest}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "heading": "Notice and jurisdiction",
+      "text": "7. Notice of intention to sue was {{notice details}}.\n\n8. The facts establishing jurisdiction are {{jurisdiction}}.",
       "fields": [
         "notice details",
-        "jurisdiction",
-        "declarations and orders",
-        "damages and interest",
-        "costs and other relief",
+        "jurisdiction"
+      ],
+      "instruction": "Verify notice, limitation and the correct court under current law."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{purchase payment recovery}}.\n(b) {{business loss claim}}.\n(c) {{fraud declaration}}.\n(d) {{breach declaration}}.\n(e) {{interest}}.\n(f) {{general damages}}.\n(g) {{costs}}.\n(h) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "purchase payment recovery",
+        "business loss claim",
+        "fraud declaration",
+        "breach declaration",
+        "interest",
+        "general damages",
+        "costs",
+        "other relief",
         "place and date",
         "filing details"
       ],
-      "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
+      "instruction": "Particularise the sums, reconcile the figures and verify the basis for each remedy."
     }
   ],
-  "safety": "The source has conflicting figures for claimed business loss. Verify written and numeric amounts, payments, title records, fraud particulars and annexures against the originals."
+  "safety": "The source gives UGX 27,000,000 in figures but a different amount in words for business loss. Verify this, payments, dates, fraud particulars and annexure labels against the original. Retained dates and financial details may identify the matter."
 }
