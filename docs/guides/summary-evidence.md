@@ -12,7 +12,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 
 - Explain what evidence supports the liquidated debt and its calculation.
 - List the agreement, relevant payment and demand records, witnesses and current applicable authorities accurately.
-- Cross-check all amounts and exhibit labels with the plaint and verifying affidavit; confirm disclosure rules.
+- Cross-check all amounts and annexure labels with the plaint and verifying affidavit; confirm disclosure rules.
 
 ## Working checklist
 

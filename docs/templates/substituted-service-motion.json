@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "substituted-service-motion",
   "title": "Chamber summons for substituted service",
   "jurisdiction": "Uganda",
@@ -65,7 +65,7 @@
       "fields": [
         "supporting affidavit"
       ],
-      "instruction": "Identify the deponent and the supporting affidavit and exhibits."
+      "instruction": "Identify the deponent and the supporting affidavit and annexures."
     },
     {
       "id": "section-5",

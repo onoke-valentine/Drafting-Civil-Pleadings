@@ -11,7 +11,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 ## Drafting directions
 
 - Identify the process server, the process received and every document served.
-- Describe when, where and how each recipient was identified and served, acknowledgement or refusal, and any identifying witness; exhibit proof where appropriate.
+- Describe when, where and how each recipient was identified and served, acknowledgement or refusal, and any identifying witness; attach proof as an annexure where appropriate.
 - Separate personal knowledge from sourced information and complete the oath or affirmation before an authorised commissioner; do not assert service that did not occur.
 
 ## Working checklist
@@ -29,7 +29,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Commissioner.
 - [ ] Date process received.
 - [ ] Service response and witnesses.
-- [ ] Service exhibits.
+- [ ] Service annexures.
 - [ ] Filing address.
 
 <!-- illustration:start -->
@@ -82,12 +82,12 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.
 
-5. I refer to the following proof or exhibits: {{service exhibits}}.
+5. A copy of the proof of service is attached and marked as follows: {{service annexures}}.
 ```
 
-→ **Fill / review:** Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits.
+→ **Fill / review:** Give identification, exact method, acknowledgment or refusal, witnesses and supporting annexures.
 
-→ **Placeholders:** `{{service date}}`, `{{service place}}`, `{{method}}`, `{{service response and witnesses}}`, `{{service exhibits}}`.
+→ **Placeholders:** `{{service date}}`, `{{service place}}`, `{{method}}`, `{{service response and witnesses}}`, `{{service annexures}}`.
 
 ### 5. Truth
 

@@ -12,7 +12,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 
 - Identify the process server and the documents and recipient involved.
 - Give dates, locations, inquiries, results and sources of knowledge for each attempted service; distinguish attempted from completed service.
-- Explain the factual basis for the proposed alternative method and exhibit relevant records; swear or affirm before an authorised commissioner.
+- Explain the factual basis for the proposed alternative method and attach relevant records as annexures; swear or affirm before an authorised commissioner.
 
 ## Working checklist
 

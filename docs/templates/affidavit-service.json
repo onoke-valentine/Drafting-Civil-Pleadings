@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "affidavit-service",
   "title": "Affidavit of service",
   "jurisdiction": "Uganda",
@@ -23,7 +23,7 @@
     "commissioner",
     "date process received",
     "service response and witnesses",
-    "service exhibits",
+    "service annexures",
     "filing address"
   ],
   "sections": [
@@ -61,15 +61,15 @@
     {
       "id": "section-4",
       "heading": "Service",
-      "text": "2. On {{service date}}, I went to {{service place}} for the purpose of service.\n\n3. I identified the recipient and effected service as follows: {{method}}.\n\n4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.\n\n5. I refer to the following proof or exhibits: {{service exhibits}}.",
+      "text": "2. On {{service date}}, I went to {{service place}} for the purpose of service.\n\n3. I identified the recipient and effected service as follows: {{method}}.\n\n4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.\n\n5. A copy of the proof of service is attached and marked as follows: {{service annexures}}.",
       "fields": [
         "service date",
         "service place",
         "method",
         "service response and witnesses",
-        "service exhibits"
+        "service annexures"
       ],
-      "instruction": "Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits."
+      "instruction": "Give identification, exact method, acknowledgment or refusal, witnesses and supporting annexures."
     },
     {
       "id": "section-5",

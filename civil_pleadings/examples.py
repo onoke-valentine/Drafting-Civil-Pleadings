@@ -40,12 +40,12 @@ BASE = {
  'verification':'the account of the agreement and amount in the plaint is true to my personal knowledge',
  'jurat':'[place and date of actual swearing or affirmation to be completed]',
  'commissioner':'[authorised commissioner to complete; no oath taken]',
- 'claim exhibits':'the agreement and transfer record, identified as Annexures A and B',
+ 'claim annexures':'the agreement and transfer record, identified as Annexures A and B',
  'information sources':'no second-hand information is relied on in this fictional example',
  'documents served':'the summons and plaint', 'service date':'20 March 20XX', 'service place':'a fictional address in Kampala',
  'method':'I identified Kato Samuel by his confirmation of his name and handed the documents to him personally',
  'date process received':'18 March 20XX', 'service response and witnesses':'he acknowledged receipt; the plaintiff’s agent was present',
- 'service exhibits':'a copy of the acknowledged summons, marked Annexure A',
+ 'service annexures':'a copy of the acknowledged summons, marked Annexure A',
  'response to allegations':'paragraph 1 is admitted; paragraph 2 is admitted as to identity; paragraph 3 is denied as to the outstanding balance',
  'defence facts':'Kato Samuel says that he repaid UGX 3,000,000 on 1 February 20XX',
  'defence particulars':'the alleged payment was made by transfer and was intended to settle the loan in full',
@@ -65,7 +65,7 @@ BASE = {
  'interest':'an alleged equitable mortgage over that property arising from a deposit of title',
  'questions':'1. What interest, if any, does the applicant hold?\n2. What orders, if any, are available under current law?',
  'service facts':'Kato Samuel says he did not receive the summons and first learned of the suit from counsel on 1 April 20XX',
- 'exhibits':'the proposed defence and payment receipt, marked Annexures A and B',
+ 'annexures':'the proposed defence and payment receipt, marked Annexures A and B',
  'defence evidence':'a bank transfer receipt dated 1 February 20XX',
  'proof of service':'the process server’s affidavit on the fictional court record',
  'default':'no application is shown on the assumed court record, subject to an actual registry check',
@@ -78,15 +78,17 @@ BASE = {
  'dismissal details':'a hypothetical order dismissing the suit for non-appearance on 15 June 20XX',
  'reason for absence':'counsel mistakenly recorded the hearing on the wrong date',
  'timeline':'the dismissal was discovered on 16 June 20XX and counsel took steps to seek reinstatement',
- 'supporting sources':'counsel’s diary and registry information, to be exhibited if available',
+ 'supporting sources':'counsel’s diary and registry information, to be attached as an annexure if available',
 }
 
 
 def example_values(slug):
-    if slug == 'land-witness-statement':
+    if slug in {'land-witness-statement', 'land-neighbour-witness', 'land-community-witness'}:
         # Deliberately illustrative labels, not a reconstruction of private facts.
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'court': 'THE [COURT] AT [COURT STATION]', 'case number': '[CASE NUMBER AND YEAR]', 'plaintiff': 'XXXX', 'defendant': 'YYYY', 'witness': 'XXXX', 'witness address': '[address withheld]', 'witness capacity': 'the plaintiff and witness', 'translator': 'ZZZZ', 'commissioner': '[authorised commissioner, if applicable]', 'filing address': 'MMMM, advocates [address withheld]', 'jurat': '[place and date to be completed]', 'translation certificate': '[languages, translation and reading-back details, if applicable]'})
+        if slug != 'land-witness-statement':
+            values.update({'witness': 'ZZZZ', 'witness capacity': 'a witness for the plaintiff', 'translator': 'NNNN'})
         return values
     values = dict(BASE)
     if slug in {'defence', 'defence-evidence', 'leave-defend-motion', 'leave-defend-affidavit', 'set-aside-motion', 'set-aside-affidavit'}:

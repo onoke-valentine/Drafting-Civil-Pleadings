@@ -40,7 +40,7 @@ python -m civil_pleadings template plaint > plaint-template.json
 python -m civil_pleadings render plaint example.json
 ```
 
-The versioned JSON record contains the document ID, jurisdiction, example-source URL, ordered sections, text with `{{field}}` placeholders, fields and paragraph-level drafting instructions. Use each section as a retrieval chunk with its document ID, section ID and source metadata. Retrieve verified, current legal material and case evidence separately; the example PDF is provenance for the skeleton, not authority for current law. The repository supplies templates, **not** a vector database, retrieval pipeline or AI model. Do not send confidential client data to an external model without appropriate safeguards.
+Template schema 1.1 uses annexure field names; integrations using older field names must update their mappings. The versioned JSON record contains the document ID, jurisdiction, example-source URL, ordered sections, text with `{{field}}` placeholders, fields and paragraph-level drafting instructions. Use each section as a retrieval chunk with its document ID, section ID and source metadata. Retrieve verified, current legal material and case evidence separately; the example PDF is provenance for the skeleton, not authority for current law. The repository supplies templates, **not** a vector database, retrieval pipeline or AI model. Do not send confidential client data to an external model without appropriate safeguards.
 
 `render` substitutes nonempty string values once and leaves all other placeholders intact. It does not generate missing facts or validate them, resolve conditional paragraphs, compute deadlines, supply current legal authorities, issue court documents or execute affidavits. Case number, jurat, signature and seal placeholders may be unresolved until the proper stage. Have a qualified Ugandan lawyer review every output before use.
 
@@ -48,3 +48,21 @@ The versioned JSON record contains the document ID, jurisdiction, example-source
 ## Website PDF templates and worked examples
 
 The site build requires `Markdown==3.7` and `reportlab==4.4.3`. Install them in a virtual environment and run `python scripts/build_site.py`; `_site/` contains the website and one printable, selectable-text PDF template per guide. Each guide also displays a separate fictional worked illustration. Names, events, court details and dates in those examples are invented, and official signatures, seals and oaths are not supplied. PDF templates adapt the historical source examples and are not official forms. JSON records remain available for RAG use.
+
+## Processing monitor on port 8080
+
+The optional monitor can locally queue PDF uploads, extract embedded text or use local OCR, classify documents, and display persistent job status. It allows up to 50 concurrent worker tasks; OCR is serialized to limit memory and because the PDF renderer is not thread-safe. It is a single-instance development tool, not a production multi-user service. The status page hides original filenames and source text. PDFs and job metadata are stored under `.portal-data/`, which is excluded from Git; treat that directory and machine as confidential.
+
+```sh
+python -m venv .venv
+.venv/bin/pip install -r requirements-portal.txt
+# Linux servers without libGL can use the headless OpenCV build instead:
+.venv/bin/pip uninstall -y opencv-python
+.venv/bin/pip install opencv-python-headless==4.12.0.88
+# Set PORTAL_TOKEN in your own environment before starting to enable uploads.
+.venv/bin/python -m portal.app
+```
+
+Open port 8080. Upload requests require the configured `PORTAL_TOKEN`; when it is unset the dashboard is read-only. Do not use the Flask development server for a public or production deployment. Add authentication, TLS, access control and resource limits before exposing sensitive documents. The current preview is not an authenticated private dashboard.
+
+**Current limits:** The conversation's Google Drive connector is not exposed to this standalone process, and this sandbox cannot directly connect to Google Drive. There is no autonomous Drive discovery or download. OCR can miss or reorder text; mixed and empty pages are flagged. Classification is a basic keyword heuristic. The portal does **not** generate document-specific guides or redact case details, and it does **not** publish automatically. Completed extraction jobs are marked as needing review, not published. Local deletion is manual: stop the server and remove `.portal-data/` when the data is no longer needed. Do not copy source PDFs or unreviewed case facts into the repository.

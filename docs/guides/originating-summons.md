@@ -12,7 +12,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 
 - Confirm originating summons is procedurally appropriate and identify the property, parties and claimed mortgage interest accurately.
 - Set out the questions for determination and requested relief, including the debt and basis for foreclosure or sale; check current mortgage law and required notices.
-- Prepare an affidavit from a person with knowledge and relevant exhibits; obtain court issuance and use a court-fixed hearing date.
+- Prepare an affidavit from a person with knowledge and relevant annexures; obtain court issuance and use a court-fixed hearing date.
 
 ## Working checklist
 

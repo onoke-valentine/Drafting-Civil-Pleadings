@@ -75,7 +75,7 @@ PLAINTIFF'S WITNESS STATEMENT'''),
 
 33. That the Defendant encroached by way of building three grass-thatched huts and he was joined by his brothers RRRR, who built four grass-thatched huts, while SSSS built one hut on different portions of the land.
 
-34. That I took the matter to police at [police station], where a case of criminal trespass was opened against the Defendant, RRRR and SSSS. A copy of the relevant police reference is attached as an annexure [mark to be confirmed].'''),
+34. That I took the matter to police at [police station], where a case of criminal trespass was opened against the Defendant, RRRR and SSSS. A copy of the police reference is attached and marked Annexure [label to be confirmed].'''),
 ('Mediation and agreement', '''35. That having heard of this report at police, the cultural chief of [clan], through the chief's representative TTTT, sought to have the matter resolved by mediation. I did not oppose the suggestion because I understood that the Defendant and his brothers were entitled to a portion of their father's customary land to the north, but not my father's land to the south.
 
 36. That during mediation, the Defendant and his brothers pleaded that they were no longer interested in their customary land and that I should allow them to stay since they had already constructed grass-thatched huts.
