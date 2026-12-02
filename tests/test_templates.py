@@ -38,6 +38,15 @@ class TemplateTests(unittest.TestCase):
                         self.assertTrue(values[field])
                 self.assertNotIn('{{', render(slug, values))
 
+    def test_anonymised_witness_pilot(self):
+        template = get_template('land-witness-statement')
+        self.assertNotIn('url', template['source'])
+        sample = render('land-witness-statement', example_values('land-witness-statement'))
+        for alias in ('XXXX', 'YYYY', 'ZZZZ', 'MMMM'):
+            self.assertIn(alias, sample)
+        self.assertIn('CERTIFICATE OF TRANSLATION', sample)
+        self.assertNotIn('{{', sample)
+
     def test_expanded_plaint_and_motion_fields(self):
         plaint = get_template('plaint')
         self.assertIn('breach or wrongful act', plaint['fields'])

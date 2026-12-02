@@ -83,6 +83,11 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'land-witness-statement':
+        # Deliberately illustrative labels, not a reconstruction of private facts.
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'court': 'THE [COURT] AT [COURT STATION]', 'case number': '[CASE NUMBER AND YEAR]', 'plaintiff': 'XXXX', 'defendant': 'YYYY', 'witness': 'XXXX', 'witness address': '[address withheld]', 'witness capacity': 'the plaintiff and witness', 'translator': 'ZZZZ', 'commissioner': '[authorised commissioner, if applicable]', 'filing address': 'MMMM, advocates [address withheld]', 'jurat': '[place and date to be completed]', 'translation certificate': '[languages, translation and reading-back details, if applicable]'})
+        return values
     values = dict(BASE)
     if slug in {'defence', 'defence-evidence', 'leave-defend-motion', 'leave-defend-affidavit', 'set-aside-motion', 'set-aside-affidavit'}:
         values.update({'applicant':'KATO SAMUEL', 'respondent':'NABIRYE AMINA', 'deponent':'Kato Samuel of Kampala', 'capacity':'the defendant with personal knowledge of the alleged repayment', 'signature':'[unsigned illustration, counsel for Kato Samuel]'})
