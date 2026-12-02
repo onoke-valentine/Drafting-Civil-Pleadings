@@ -31,6 +31,11 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 
 Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
 
+## Property investment disputes
+
+- [Family investment plaint](guides/family-investment-plaint.md)
+- [Family investment summary of evidence](guides/family-investment-evidence.md)
+
 ## Banking and securities
 
 - [Originating summons: chattel mortgage](guides/chattel-originating-summons.md)
