@@ -18,6 +18,8 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
+from civil_pleadings.employment_defamation import EXAMPLE as EMPLOYMENT_DEFAMATION_EXAMPLE
+from civil_pleadings.utility_dispute import EXAMPLE as UTILITY_DISPUTE_EXAMPLE
 from civil_pleadings.land_witness_example import LAND_WITNESS_WORKED
 from civil_pleadings.land_witness_variants import NEIGHBOUR, COMMUNITY
 from civil_pleadings.chattel_templates import SUMMONS_EXAMPLE, AFFIDAVIT_EXAMPLE
@@ -131,6 +133,9 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug in {'employment-reference-defamation-plaint', 'utility-billing-detention-plaint'}:
+        variant = EMPLOYMENT_DEFAMATION_EXAMPLE if slug == 'employment-reference-defamation-plaint' else UTILITY_DISPUTE_EXAMPLE
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
     if slug == 'land-witness-statement':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in LAND_WITNESS_WORKED]
     if slug in {'land-neighbour-witness', 'land-community-witness'}:
@@ -177,11 +182,11 @@ def guide(slug, item):
     if slug == 'utility-billing-detention-plaint':
         source_note = 'Structure informed by a private OCR plaint; original documents are not published.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Schematic placeholders only, not a transcription or findings. Verify each allegation, loss, applicable law and source record.'
+        example_note = 'Names and locations are masked, but retained facts and amounts may identify the case. Allegations are not findings. Check OCR, bills, exact words, damages, jurisdiction and applicable law. Source documents are private.'
     if slug == 'employment-reference-defamation-plaint':
         source_note = 'Structure informed by a private OCR plaint; original documents are not published.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Schematic placeholders only, not the source allegations. Do not invent words or evidence. Verify law, facts, loss and possible defences.'
+        example_note = 'Names and identifiers are masked, but retained facts and amounts may identify the case. Allegations are not findings; words are summarised, not quoted. Verify OCR, calculations, annexure labels, law and possible defences. Source documents are private.'
     if slug == 'disability-compensation-plaint':
         source_note = 'Adapted from a private OCR source. Identifying and sensitive details are withheld; supporting records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'

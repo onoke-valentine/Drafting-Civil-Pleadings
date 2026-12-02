@@ -51,7 +51,7 @@ The site build requires `Markdown==3.7` and `reportlab==4.4.3`. Install them in 
 
 ## Processing monitor on port 8080
 
-The optional monitor can locally queue PDF uploads, extract embedded text or use local OCR, classify documents, and display persistent job status. It allows up to 100 concurrent worker tasks; OCR is serialized to limit memory and because the PDF renderer is not thread-safe. It is a single-instance development tool, not a production multi-user service. The status page hides original filenames and source text. PDFs and job metadata are stored under `.portal-data/`, which is excluded from Git; treat that directory and machine as confidential.
+The optional monitor can locally queue PDF uploads, extract embedded text or use local OCR, classify documents, and display persistent job status. It allows up to 200 concurrent worker tasks; Higher concurrency can increase CPU, memory and I/O use; OCR is serialized to limit memory and because the PDF renderer is not thread-safe. It is a single-instance development tool, not a production multi-user service. The status page hides original filenames and source text. PDFs and job metadata are stored under `.portal-data/`, which is excluded from Git; treat that directory and machine as confidential.
 
 ```sh
 python -m venv .venv
@@ -73,7 +73,7 @@ The portal can poll a Drive folder and its subfolders for PDFs, using **Google A
 # After configuring ADC locally and granting it access to the source folder:
 export DRIVE_FOLDER_ID='your-folder-id'
 export DRIVE_SCAN_INTERVAL=300  # seconds, minimum 10
-export PORTAL_WORKERS=100  # 1 to 100, default 50
+export PORTAL_WORKERS=200  # 1 to 200, default 50
 export PORTAL_TOKEN='a-long-random-local-upload-token'
 .venv/bin/python -m portal.app
 ```

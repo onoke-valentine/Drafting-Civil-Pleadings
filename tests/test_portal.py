@@ -63,7 +63,7 @@ class PortalTests(unittest.TestCase):
     def test_worker_limit(self):
         from portal.engine import Engine
         with self.assertRaises(ValueError):
-            Engine(self.tmp.name, workers=101)
+            Engine(self.tmp.name, workers=201)
 
     def test_dashboard(self):
         response = self.client.get('/')
@@ -87,7 +87,7 @@ class MainPleadingSelectionTests(unittest.TestCase):
     def test_support_and_unknown_not_published(self):
         from portal.engine import Engine
         with tempfile.TemporaryDirectory() as tmp:
-            engine = Engine(tmp, workers=100, extractor=lambda _: ('SUMMARY OF EVIDENCE\nprivate', 1, 0))
+            engine = Engine(tmp, workers=200, extractor=lambda _: ('SUMMARY OF EVIDENCE\nprivate', 1, 0))
             try:
                 job, _ = engine.enqueue(b'%PDF-evidence')
                 engine.futures[job].result(timeout=5)

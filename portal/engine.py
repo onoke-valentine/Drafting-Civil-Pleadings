@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-MAX_WORKERS = 100
+MAX_WORKERS = 200
 OCR_LOCK = threading.Lock()
 OCR_ENGINE = None
 
@@ -101,10 +101,10 @@ def extract_pdf(path):
 
 
 class Engine:
-    """SQLite-backed job ledger with up to 100 concurrent extraction tasks."""
+    """SQLite-backed job ledger with up to 200 concurrent extraction tasks."""
     def __init__(self, data_dir, workers=MAX_WORKERS, extractor=extract_pdf):
         if not 1 <= workers <= MAX_WORKERS:
-            raise ValueError('Worker count must be between 1 and 100')
+            raise ValueError('Worker count must be between 1 and 200')
         self.root = Path(data_dir).resolve()
         self.root.mkdir(parents=True, exist_ok=True, mode=0o700)
         self.sources = self.root / 'sources'
