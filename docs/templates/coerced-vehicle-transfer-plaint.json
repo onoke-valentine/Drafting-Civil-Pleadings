@@ -116,5 +116,5 @@
       "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
     }
   ],
-  "safety": "Dates and registration details in the OCR conflict. Verify the original, court order, possession and jurisdiction. Sensitive underlying records are not reproduced."
+  "safety": "The source contains conflicting registration numbers and an apparent inconsistency in the complaint date. Subparagraph lettering here is normalised because extraction was damaged; verify the private original, court order and disputed allegations. Retained details may identify the matter. Annexures are not reproduced."
 }

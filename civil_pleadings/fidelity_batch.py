@@ -134,3 +134,93 @@ UGX 3,080,000 being the amount due to the Plaintiff. Annexure B is a notice ackn
 (e) Costs of the suit.
 
 '''+CLOSE)]
+
+CHEQUE = [
+ ('Caption', COURT + 'XXXX ................................ PLAINTIFF\nVERSUS\nYYYY ................................ DEFENDANT\n\nPLAINT BY SUMMARY SUIT\n(Under Order 36, Civil Procedure Rules)'),
+ ('Parties and claim', '''1. The Plaintiff is a male adult Ugandan citizen of sound mind, whose address for purposes of this suit shall be c/o MMMM Advocates, [address withheld].
+
+2. The Defendant is a female adult Ugandan presumed to be of sound mind. The Plaintiff's advocates undertake to effect service of court process on the Defendant.
+
+3. The Plaintiff brings this suit against the Defendant for recovery of UGX 6,400,000 as money outstanding from a friendly loan advance, interest and costs of the suit.'''),
+ ('Facts', '''4. The facts giving rise to the cause of action are as follows:
+
+(a) On or about July 2021 the Defendant approached the Plaintiff and requested a friendly loan of UGX 5,400,000 (Six Million Four Hundred Thousand Shillings). The Plaintiff gave the Defendant the money and she issued him a bank cheque dated 3 August 2021, payable after one month, and dated it 3 August 2027.
+
+(b) The Defendant did not pay as promised. When the Plaintiff banked the cheque it was dishonoured due to insufficient funds in the Defendant's account. A statement of dishonour and photocopy of the cheque are attached as Annexure A. The Defendant was notified of the dishonour.
+
+(c) The Defendant also gave the Plaintiff a photocopy of the logbook for her motor vehicle. A photocopy is attached as Annexure B. The registration number is withheld.
+
+(d) The whole sum advanced to the Defendant is said to remain due and outstanding.
+
+5. The Plaintiff contends that money meant to be repaid in one month has not been paid as agreed and remains outstanding at filing.
+
+6. The Plaintiff alleges inconvenience, breach of trust and breach of agreement due to non-payment and prays for interest.
+
+7. The Plaintiff alleges that non-payment prevented him from using his money and claims interest at a commercial rate from default until payment in full.
+
+8. The Plaintiff alleges that the Defendant is indebted in the suit claim and has no valid defence.
+
+9. The cause of action arose in Kampala within this Court's jurisdiction.'''),
+ ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
+
+(i) Recovery of UGX 6,400,000.
+(ii) Interest at court rate from filing until payment in full.
+(iii) Costs of the suit.
+
+'''+CLOSE)]
+
+VEHICLE = [
+ ('Caption', "THE REPUBLIC OF UGANDA\nIN THE MAGISTRATE'S COURT OF KAMPALA\nHOLDEN AT [COURT STATION]\nCIVIL SUIT NO. [NUMBER] OF 2022\n\nXXXX ................................ PLAINTIFF\nVERSUS\nYYYY ................................ DEFENDANT\n\nPLAINT"),
+ ('Parties and relief', '''1. The Plaintiff is a male adult Ugandan of sound mind whose address for service is c/o MMMM Advocates, [address withheld].
+
+2. The Defendant is a male adult Ugandan presumed to be of sound mind. The Plaintiff's advocates undertake to serve court process on him.
+
+3. The Plaintiff claims recovery of his car from the Defendant, alleging that the Defendant obtained physical possession illegally through coercion and duress. Vehicle registration details are withheld.
+
+4. The Plaintiff seeks orders that the Defendant relinquish physical possession of the car, declarations that the Plaintiff lawfully owns it and that the Defendant fraudulently acquired it, general damages and costs.'''),
+ ('Facts', '''5. The facts constituting the cause of action are as follows:
+
+(a) Sometime in July 2021, ZZZZ and NNNN approached the Plaintiff, saying they had won a contract to transport construction machines from Uganda to Rwanda, and requested use of his US dollar account for the transportation money.
+(b) The Plaintiff agreed and gave them his US dollar account details at PPPP Bank on a promise of commission. Account identifiers are withheld.
+(c) Shortly thereafter USD 8,000 was wired to the account. The Plaintiff withdrew it and handed it to ZZZZ and NNNN.
+(d) In October 2021, the Plaintiff received a call from persons requesting a business meeting. He agreed and met them at a shopping centre, where plain-clothed persons arrested him and detained him at a police station.
+(e) Those persons, whom the Plaintiff says he later learned were police officers, told him to pay the USD 8,000 received in his account in July 2021.
+(f) The Plaintiff says he remained in police custody for six days and was released on an order from investigative officers, who told him that the State Attorney was unwilling to prosecute the matter.
+(g) On 12 November 2021, the Plaintiff alleges that plain-clothed persons identifying themselves as military intelligence officers kidnapped him from a fuel station.
+(h) One of those persons, QQQQ, identified himself as the complainant in the earlier matter.
+(i) The Plaintiff alleges he was taken to an ungazetted detention facility, commonly known as a safe house, and detained for almost 14 days.
+(j) At the facility, the Plaintiff was told to call his wife to bring his car as security for the USD 8,000 received in his account.
+(k) The Plaintiff alleges that he was tortured and denied access to his relatives and lawyers.
+(l) The Plaintiff called his wife, who brought the car together with his brother-in-law.
+(m) The Plaintiff alleges that QQQQ and others ordered him at gunpoint to sign a transfer form bearing the Defendant's name, saying that the Defendant had already paid QQQQ UGX 25,000,000 directly.
+(n) The Plaintiff says that because of the torture and treatment in custody, and to secure his freedom, he agreed and executed the transfer forms naming the Defendant as transferee.
+(o) The Plaintiff says he was released after executing the forms and left the car at the facility against his will.'''),
+ ('Subsequent events and particulars', '''(p) After release, the Plaintiff asked the Chief Licensing Officer to cancel the application to transfer the vehicle's registration from his name to the Defendant's, but received no response. A copy of the request is attached as Annexure A.
+(q) The Plaintiff says that on 22 November 2022, through his lawyers, he complained to the Resident State Attorney of kidnap, torture and inhuman crimes. The complaint is attached as Annexure B.
+(r) The Plaintiff obtained an order on 16 December 2021 from a Chief Magistrates Court for reinstatement of his name on the vehicle registration book. A copy is attached as Annexure C.
+(s) The Plaintiff notified the Uganda Revenue Authority of the order and paid the required fees. His name was reinstated on the registration book, a copy of which is attached as Annexure D.
+(t) The Plaintiff says he has sought physical possession of the car from the Defendant since reinstatement, but without success.
+
+PARTICULARS OF FRAUD
+
+(a) Alleged fraudulent transfer of the registration book into the Defendant's name without the Plaintiff's approval.
+(b) Alleged fraudulent physical possession of the chattel without legal possession.
+
+PARTICULARS OF DURESS
+
+(a) Forced execution of the transfer documents at gunpoint.
+(b) Beatings, intimidation and threats of the Plaintiff by security operatives during ungazetted custody to effect the transfer.
+(c) Forced surrender of physical possession of the chattel as a precondition for release from detention.
+
+6. The car is valued at UGX 20,000,000, which the Plaintiff says is within the jurisdiction of this Court.
+
+7. The cause of action arose within the jurisdiction of this Honourable Court.'''),
+ ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
+
+(i) An order requiring the Defendant to relinquish physical possession of the car to the Plaintiff.
+(ii) A declaration that the car is lawfully owned by the Plaintiff.
+(iii) A declaration that the Defendant fraudulently acquired and obtained the car.
+(iv) General damages.
+(v) Costs.
+
+'''+CLOSE)]
