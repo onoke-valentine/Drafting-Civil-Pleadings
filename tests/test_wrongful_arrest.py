@@ -9,5 +9,6 @@ class WrongfulArrestTest(unittest.TestCase):
         self.assertGreaterEqual(len(get_template(slug)['sections']), 6)
         self.assertNotIn('{{', render(slug, example_values(slug)))
         illustration = ' '.join(text for _, text in EXAMPLE)
-        self.assertIn('allegations, not findings', illustration)
-        self.assertIn('must be checked against the original', illustration)
+        self.assertIn('Annexure J', illustration)
+        self.assertIn('UGX 41,472,200', illustration)
+        self.assertIn('UGX 41,472,000', illustration)

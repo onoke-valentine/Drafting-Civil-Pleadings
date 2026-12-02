@@ -191,7 +191,7 @@ def guide(slug, item):
     if slug == 'wrongful-arrest-plaint':
         source_note = 'Adapted from a private OCR source. Identifying details are withheld and the underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names, dates, amounts and locations are withheld, but retained details may still identify the case. The example summarises allegations, not findings. OCR order and annexure labels require checking against the private original.'
+        example_note = 'Names, account and direct identifiers are masked, but retained facts may still identify the case. Allegations are not findings. The source uses inconsistent amounts and an unclear label for the later resignation letter. Verify the original, figures and annexure labels. Annexures are not reproduced.'
     if slug == 'land-sale-specific-performance':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
