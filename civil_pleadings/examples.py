@@ -1,5 +1,6 @@
 """Fictional, deterministic worked illustrations; not evidence or court records."""
 from .templates import get_template
+from .batch_plaints import DATA as BATCH_PLAINTS
 
 # One invented scenario, adapted to each document's procedural position.
 BASE = {
@@ -83,6 +84,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug in BATCH_PLAINTS:
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'property-rates-recovery-plaint':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX TOWN COUNCIL', 'defendant': 'YYYY LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})

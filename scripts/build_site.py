@@ -30,6 +30,7 @@ from civil_pleadings.land_sale import EXAMPLE as LAND_SALE_EXAMPLE
 from civil_pleadings.park_eviction import EXAMPLE as PARK_EXAMPLE
 from civil_pleadings.estate_account import EXAMPLE as ESTATE_ACCOUNT_EXAMPLE
 from civil_pleadings.property_rates import EXAMPLE as RATES_EXAMPLE
+from civil_pleadings.batch_plaints import DATA as BATCH_PLAINTS
 from civil_pleadings.templates import PATTERN
 source = root / 'docs'
 target = root / '_site'
@@ -48,6 +49,7 @@ GROUPS = [
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint']),
+    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
     ('Business premises disputes', ['taxi-park-eviction-plaint']),
@@ -156,6 +158,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ESTATE_ACCOUNT_EXAMPLE]
     if slug == 'property-rates-recovery-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in RATES_EXAMPLE]
+    if slug in BATCH_PLAINTS:
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in BATCH_PLAINTS[slug]['example']]
     source_note = 'Adapted from an anonymised scanned witness statement. Names and direct identifiers are masked; OCR numbering requires verification.' if slug in {'land-witness-statement', 'land-neighbour-witness', 'land-community-witness'} else 'Adapted from the Judiciary examples, not an exact or official form.'
     source_resource = '<span class="source-private">Private source not published</span>' if slug in {'land-witness-statement', 'land-neighbour-witness', 'land-community-witness'} else f'<a href="{SOURCE}">Judiciary source PDF ↗</a>'
     example_note = 'Names, organisations and places are masked. The source OCR had conflicting numbering and out-of-order text, so this is a reorganised example, not a verified transcription. Relationships, dates and other details may still allow identification.' if slug in {'land-witness-statement', 'land-neighbour-witness', 'land-community-witness'} else 'Names and facts in this example are invented. Applicable law, deadlines and procedural eligibility require legal review. Court issuance, signatures and oaths must be completed by the proper person.'
@@ -203,6 +207,10 @@ def guide(slug, item):
         source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
         example_note = 'The account contains allegations, not findings. Source figures conflict and are omitted: reconcile the originals and check the law, calculations and annexure labels. Retained facts may still identify the matter.'
+    if slug in BATCH_PLAINTS:
+        source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
+        source_resource = '<span class="source-private">Private source not published</span>'
+        example_note = BATCH_PLAINTS[slug]['warning'] + ' Allegations are not findings; retained facts may still identify the matter.'
     return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#worked-example">Worked example</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../pdf/{slug}.pdf" download>Download PDF template ↓</a><a href="../templates/{slug}.json">RAG JSON template ↗</a>{source_resource}</div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></div></header><section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>{source_note} Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><section id="worked-example"><div class="preview-intro"><div><span class="eyebrow">See it in context</span><h2 class="guide-section-title">Worked example</h2><p>See how a complete draft may read, alongside the annotated structure above.</p></div><span class="preview-badge">Worked example</span></div><div class="workspace example-workspace"><div class="paper" aria-label="Worked document"><div class="paper-label">Worked example</div>{''.join(example)}</div><aside class="notes"><h3>About this example</h3><p>{example_note}</p><p>Compare each paragraph with the numbered drafting notes above, then return to the blank PDF template.</p><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></aside></div></section><div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
 
 (target / 'index.html').write_text(layout('Home', home()), encoding='utf-8')
