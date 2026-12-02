@@ -179,7 +179,7 @@ def guide(slug, item):
     if slug in {'vehicle-dispute-defence', 'vehicle-dispute-reply'}:
         source_note = 'Adapted from a private OCR source. Identifiers are masked and receipts are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names, addresses and vehicle identifiers are masked, but retained transaction details may still identify the case. The pleadings contain opposing allegations, not findings. OCR paragraph references require verification against the originals.'
+        example_note = 'Names, addresses and vehicle identifiers are masked, but retained transaction details may still identify the case. The pleadings contain opposing allegations, not findings. The source has inconsistent references to the plaint and the defence, and OCR ordering requires verification against the originals.'
     if slug == 'loan-dispute-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'

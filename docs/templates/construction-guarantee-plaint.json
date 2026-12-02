@@ -21,21 +21,34 @@
     "construction contract",
     "contract annexure",
     "performance guarantee",
-    "renewals",
-    "guarantee annexures",
-    "performance and delays",
+    "guarantee annexure",
+    "guarantee renewals",
+    "renewal annexures",
+    "delays and approvals",
     "delay annexures",
-    "extensions and completion",
-    "progress annexures",
+    "extensions",
+    "extension annexures",
+    "performance and completion",
+    "progress annexure",
     "guarantee demand",
     "demand annexure",
-    "breach and fraud particulars",
-    "arbitration clause and challenge",
-    "notice details",
+    "arbitration clause challenge",
+    "breach fraud and illegality",
+    "breach particulars",
+    "fraud particulars",
+    "illegality particulars",
+    "loss",
     "jurisdiction",
-    "declarations and orders",
-    "damages and interest",
-    "costs and other relief",
+    "breach declaration",
+    "fraud declaration",
+    "performance declaration",
+    "completion certificate order",
+    "injunction",
+    "guarantee declaration",
+    "arbitration declaration",
+    "contract balance",
+    "general damages",
+    "costs",
     "place and date",
     "filing details"
   ],
@@ -67,56 +80,77 @@
     },
     {
       "id": "section-3",
-      "heading": "Contract and guarantee",
-      "text": "4. The parties entered {{construction contract}}. {{contract annexure}}.\n\n5. A bank issued {{performance guarantee}} and {{renewals}}. {{guarantee annexures}}.",
+      "heading": "Contract and security",
+      "text": "4. The facts constituting the claim arose as follows:\n\n5. {{construction contract}}. {{contract annexure}}.\n\n6. {{performance guarantee}}. {{guarantee annexure}}.\n\n7. {{guarantee renewals}}. {{renewal annexures}}.",
       "fields": [
         "construction contract",
         "contract annexure",
         "performance guarantee",
-        "renewals",
-        "guarantee annexures"
+        "guarantee annexure",
+        "guarantee renewals",
+        "renewal annexures"
       ],
-      "instruction": "Identify the contract, guarantee parties, terms, expiry, demand requirements and renewals; assess whether additional parties are necessary."
+      "instruction": "Identify the contract, guarantee, parties, demand requirements and renewals. Verify whether additional parties are needed."
     },
     {
       "id": "section-4",
-      "heading": "Performance and delay",
-      "text": "6. The Plaintiff alleges {{performance and delays}}. {{delay annexures}}.\n\n7. The Plaintiff alleges {{extensions and completion}}. {{progress annexures}}.",
+      "heading": "Performance and demand",
+      "text": "8. {{delays and approvals}}. {{delay annexures}}.\n\n9. {{extensions}}. {{extension annexures}}.\n\n10. {{performance and completion}}. {{progress annexure}}.\n\n11. {{guarantee demand}}. {{demand annexure}}.",
       "fields": [
-        "performance and delays",
+        "delays and approvals",
         "delay annexures",
-        "extensions and completion",
-        "progress annexures"
+        "extensions",
+        "extension annexures",
+        "performance and completion",
+        "progress annexure",
+        "guarantee demand",
+        "demand annexure"
       ],
-      "instruction": "Distinguish alleged completion from certification. Identify delay events, extensions, contract notices and the status of the works."
+      "instruction": "Distinguish alleged completion from certification and check notices, extensions, demand and status of the works."
     },
     {
       "id": "section-5",
-      "heading": "Demand and disputes",
-      "text": "8. The Plaintiff alleges {{guarantee demand}}. {{demand annexure}}.\n\n9. The Plaintiff alleges {{breach and fraud particulars}}. The disputed arbitration provision is {{arbitration clause and challenge}}.",
+      "heading": "Arbitration and particulars",
+      "text": "12. The Plaintiff alleges {{arbitration clause challenge}}.\n\n13. The Plaintiff alleges {{breach fraud and illegality}}.\n\nPARTICULARS OF BREACH\n{{breach particulars}}.\n\nPARTICULARS OF FRAUD\n{{fraud particulars}}.\n\nPARTICULARS OF ALLEGED ILLEGALITY\n{{illegality particulars}}.",
       "fields": [
-        "guarantee demand",
-        "demand annexure",
-        "breach and fraud particulars",
-        "arbitration clause and challenge"
+        "arbitration clause challenge",
+        "breach fraud and illegality",
+        "breach particulars",
+        "fraud particulars",
+        "illegality particulars"
       ],
-      "instruction": "Plead specific factual particulars of breach and any fraud. A foreign arbitration venue or a demand under a guarantee is not automatically unlawful; verify applicable law, clause, procedure and urgent relief."
+      "instruction": "Plead supporting facts for each allegation. A foreign arbitration venue or guarantee demand is not automatically unlawful; verify the current law."
     },
     {
       "id": "section-6",
-      "heading": "Notice, jurisdiction and prayer",
-      "text": "10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declarations and orders}}.\n(b) {{damages and interest}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "heading": "Loss and jurisdiction",
+      "text": "14. The Plaintiff alleges {{loss}}.\n\n15. The facts establishing jurisdiction are {{jurisdiction}}.",
       "fields": [
-        "notice details",
-        "jurisdiction",
-        "declarations and orders",
-        "damages and interest",
-        "costs and other relief",
+        "loss",
+        "jurisdiction"
+      ],
+      "instruction": "State actual loss and verify jurisdiction, the arbitration agreement and procedural rules."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n1. {{breach declaration}}.\n2. {{fraud declaration}}.\n3. {{performance declaration}}.\n4. {{completion certificate order}}.\n5. {{injunction}}.\n6. {{guarantee declaration}}.\n7. {{arbitration declaration}}.\n8. {{contract balance}}.\n9. {{general damages}}.\n10. {{costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "breach declaration",
+        "fraud declaration",
+        "performance declaration",
+        "completion certificate order",
+        "injunction",
+        "guarantee declaration",
+        "arbitration declaration",
+        "contract balance",
+        "general damages",
+        "costs",
         "place and date",
         "filing details"
       ],
-      "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
+      "instruction": "Verify the source inconsistency about the party in breach and the factual and legal basis for every requested order."
     }
   ],
-  "safety": "The source includes a contradictory declaration about breach. A foreign arbitration venue does not by itself establish invalidity. Verify the agreement and current law."
+  "safety": "The source prayer identifies the Plaintiff as the party in breach, contrary to other allegations. Verify the original and instructions. The arbitration and guarantee allegations are disputed, not findings. Retained dates and sums may identify the matter."
 }

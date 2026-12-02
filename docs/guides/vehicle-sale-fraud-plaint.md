@@ -86,58 +86,75 @@ PLAINT
 ### 3. Sale and payments
 
 ```text
-4. The facts constituting the claim are:
+4. The facts giving rise to the cause of action are:
 
-(a) {{vehicle sale agreement}}. {{agreement annexures}}.
-(b) {{payments and balance}}.
-(c) {{registration documents condition}}.
+(a) {{offer and price}}.
+(b) {{first agreement and deposit}}. {{first agreement annexure}}.
+(c) {{additional payments and agreement}}. {{second agreement annexure}}.
+(d) {{payment instructions}}.
+(e) {{final payment and logbook terms}}.
+(f) {{request and response}}.
 ```
 
-→ **Fill / review:** Identify the agreement, vehicle, payment chronology and the actual terms governing delivery of registration records.
+→ **Fill / review:** Set out the actual sale, dates, payments, balance and terms separately. Verify the agreements and attach genuine documents as annexures when appropriate.
 
-→ **Placeholders:** `{{vehicle sale agreement}}`, `{{agreement annexures}}`, `{{payments and balance}}`, `{{registration documents condition}}`.
+→ **Placeholders:** `{{offer and price}}`, `{{first agreement and deposit}}`, `{{first agreement annexure}}`, `{{additional payments and agreement}}`, `{{second agreement annexure}}`, `{{payment instructions}}`, `{{final payment and logbook terms}}`, `{{request and response}}`.
 
-### 4. Search and alleged misrepresentation
+### 4. Search and loss
 
 ```text
-5. The Plaintiff alleges {{search and encumbrance}}. {{search annexures}}.
+(g) {{search and encumbrance}}. {{search annexures}}.
+(h) {{notice of encumbrance}}.
+(i) {{alleged discrepancy}}. {{logbook annexure}}.
 
-6. The Plaintiff alleges {{registration discrepancy}}. {{registration annexure}}.
-
-PARTICULARS OF ALLEGED FRAUD
-{{fraud particulars}}.
+5. The Plaintiff alleges {{business loss}}. {{termination annexure}}.
 ```
 
-→ **Fill / review:** Plead specific facts supporting each allegation of fraud, including the alleged misrepresentation, knowledge and reliance. Verify records and do not treat an allegation as a finding.
+→ **Fill / review:** Verify title records, notices, alleged discrepancy, terminated contracts and each loss.
 
-→ **Placeholders:** `{{search and encumbrance}}`, `{{search annexures}}`, `{{registration discrepancy}}`, `{{registration annexure}}`, `{{fraud particulars}}`.
+→ **Placeholders:** `{{search and encumbrance}}`, `{{search annexures}}`, `{{notice of encumbrance}}`, `{{alleged discrepancy}}`, `{{logbook annexure}}`, `{{business loss}}`, `{{termination annexure}}`.
 
-### 5. Breach and loss
+### 5. Particulars of fraud
 
 ```text
-7. The Plaintiff alleges {{breach particulars}}.
+6. The Plaintiff alleges fraud.
 
-8. The Plaintiff alleges {{business loss}}. {{loss annexures}}.
+PARTICULARS OF FRAUD
 
-9. The sums claimed and their calculation are {{payments and losses calculation}}.
+(a) {{alleged forged record}}.
+(b) {{alleged knowledge of encumbrance}}.
+(c) {{other fraud particulars}}.
 ```
 
-→ **Fill / review:** Reconcile payment and loss figures, plead special damages precisely, and check evidence of causation and mitigation.
+→ **Fill / review:** Plead each alleged misrepresentation and supporting material fact accurately. Fraud is an allegation, not a finding.
 
-→ **Placeholders:** `{{breach particulars}}`, `{{business loss}}`, `{{loss annexures}}`, `{{payments and losses calculation}}`.
+→ **Placeholders:** `{{alleged forged record}}`, `{{alleged knowledge of encumbrance}}`, `{{other fraud particulars}}`.
 
-### 6. Notice, jurisdiction and prayer
+### 6. Notice and jurisdiction
 
 ```text
-10. Notice or demand was {{notice details}}.
+7. Notice of intention to sue was {{notice details}}.
 
-11. The facts establishing jurisdiction are {{jurisdiction}}.
+8. The facts establishing jurisdiction are {{jurisdiction}}.
+```
 
+→ **Fill / review:** Verify notice, limitation and the correct court under current law.
+
+→ **Placeholders:** `{{notice details}}`, `{{jurisdiction}}`.
+
+### 7. Prayer and close
+
+```text
 WHEREFORE the Plaintiff prays for:
 
-(a) {{declarations and orders}}.
-(b) {{damages and interest}}.
-(c) {{costs and other relief}}.
+(a) {{purchase payment recovery}}.
+(b) {{business loss claim}}.
+(c) {{fraud declaration}}.
+(d) {{breach declaration}}.
+(e) {{interest}}.
+(f) {{general damages}}.
+(g) {{costs}}.
+(h) {{other relief}}.
 
 DATED at {{place and date}}.
 
@@ -148,9 +165,9 @@ DRAWN AND FILED BY:
 {{filing details}}
 ```
 
-→ **Fill / review:** Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy.
+→ **Fill / review:** Particularise the sums, reconcile the figures and verify the basis for each remedy.
 
-→ **Placeholders:** `{{notice details}}`, `{{jurisdiction}}`, `{{declarations and orders}}`, `{{damages and interest}}`, `{{costs and other relief}}`, `{{place and date}}`, `{{filing details}}`.
+→ **Placeholders:** `{{purchase payment recovery}}`, `{{business loss claim}}`, `{{fraud declaration}}`, `{{breach declaration}}`, `{{interest}}`, `{{general damages}}`, `{{costs}}`, `{{other relief}}`, `{{place and date}}`, `{{filing details}}`.
 
 <!-- illustration:end -->
 
