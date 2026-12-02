@@ -13,6 +13,7 @@ from .loan_dispute import SECTIONS as LOAN_SECTIONS
 from .wrongful_arrest import SECTIONS as ARREST_SECTIONS
 from .land_sale import SECTIONS as LAND_SALE_SECTIONS
 from .park_eviction import SECTIONS as PARK_SECTIONS
+from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -155,6 +156,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'estate-bank-account-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised estate bank account plaint', 'scope': 'Private OCR source; verify grant, chronology and annexure labels.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ESTATE_ACCOUNT_SECTIONS), 'safety': 'Illustrative only. Verify facts, authority, current law and procedure.'}
     if slug == 'taxi-park-eviction-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised taxi-park eviction plaint', 'scope': 'Private OCR source; verify chronology, calculations and annexure labels.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(PARK_SECTIONS), 'safety': 'Illustrative only. Verify facts, current law, proper parties and procedure.'}
     if slug == 'land-sale-specific-performance':
