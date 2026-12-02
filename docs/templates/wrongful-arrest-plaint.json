@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "wrongful-arrest-plaint",
+  "title": "Plaint: alleged wrongful arrest and detention",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised wrongful arrest plaint",
+    "scope": "Private OCR source; sensitive details withheld and annexure references require verification."
+  },
+  "purpose": "A claim for damages arising from alleged wrongful arrest and detention.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff description",
+    "plaintiff service address",
+    "defendant description",
+    "defendant service address",
+    "claim",
+    "employment history",
+    "employment dispute background",
+    "resignation correspondence",
+    "requested repayment and payments",
+    "handover",
+    "employment and payment records",
+    "invitation and attendance",
+    "arrest and detention",
+    "release circumstances",
+    "detention records",
+    "liability and responsibility",
+    "loss and damages",
+    "notice details",
+    "jurisdiction",
+    "aggravated or punitive damages",
+    "general damages",
+    "interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the proper court, case and parties. Verify their capacities before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff description}} and the address for service is {{plaintiff service address}}.\n\n2. The Defendant is {{defendant description}} and service will be effected at {{defendant service address}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "plaintiff service address",
+        "defendant description",
+        "defendant service address",
+        "claim"
+      ],
+      "instruction": "Describe the parties and state the nature of the claim. Verify the proper defendants and service particulars."
+    },
+    {
+      "id": "section-3",
+      "heading": "Employment and payments",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{employment history}}.\n(b) {{employment dispute background}}.\n(c) {{resignation correspondence}}.\n(d) {{requested repayment and payments}}.\n(e) {{handover}}.\n\nThe supporting records are {{employment and payment records}}.",
+      "fields": [
+        "employment history",
+        "employment dispute background",
+        "resignation correspondence",
+        "requested repayment and payments",
+        "handover",
+        "employment and payment records"
+      ],
+      "instruction": "Explain the material background and the evidence relied upon. Confirm chronology, figures and any annexure labels against actual records."
+    },
+    {
+      "id": "section-4",
+      "heading": "Arrest and detention",
+      "text": "5. The Plaintiff alleges that {{invitation and attendance}}.\n\n6. The Plaintiff alleges that {{arrest and detention}}.\n\n7. The Plaintiff says {{release circumstances}}. The supporting records are {{detention records}}.\n\n8. The Plaintiff contends {{liability and responsibility}}.",
+      "fields": [
+        "invitation and attendance",
+        "arrest and detention",
+        "release circumstances",
+        "detention records",
+        "liability and responsibility"
+      ],
+      "instruction": "Identify who did what, when, where, how long detention lasted and the factual basis for alleged liability. Distinguish allegations from findings and verify the proper parties."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss, notice and jurisdiction",
+      "text": "9. The Plaintiff alleges {{loss and damages}}.\n\n10. The relevant notice or demand is {{notice details}}.\n\n11. The facts establishing this court’s jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "loss and damages",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Plead material loss, notice and jurisdiction. Check limitation, procedural requirements and available causes of action under current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{aggravated or punitive damages}}.\n(b) {{general damages}}.\n(c) {{interest}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "aggravated or punitive damages",
+        "general damages",
+        "interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Specify relief with a verified factual and legal basis. Verify the distinction and availability of aggravated, exemplary and other damages."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, current law, proper parties and procedure."
+}

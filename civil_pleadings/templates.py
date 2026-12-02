@@ -10,6 +10,7 @@ from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
 from .disability_source import SECTIONS as DISABILITY_SECTIONS
 from .vehicle_dispute import DEFENCE as VEHICLE_DEFENCE, REPLY as VEHICLE_REPLY, EVIDENCE as VEHICLE_EVIDENCE
 from .loan_dispute import SECTIONS as LOAN_SECTIONS
+from .wrongful_arrest import SECTIONS as ARREST_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -152,6 +153,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'wrongful-arrest-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised wrongful arrest plaint', 'scope': 'Private OCR source; sensitive details withheld and annexure references require verification.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ARREST_SECTIONS), 'safety': 'Illustrative only. Verify facts, current law, proper parties and procedure.'}
     if slug == 'vehicle-dispute-evidence':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised vehicle dispute summary of evidence', 'scope': 'Private OCR source; verify against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(VEHICLE_EVIDENCE), 'safety': 'Illustrative only. Verify facts, law and procedure.'}
     if slug == 'loan-dispute-plaint':

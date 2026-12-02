@@ -39,6 +39,8 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 ## Compensation claims
 
+- [Wrongful arrest and detention plaint](guides/wrongful-arrest-plaint.md)
+
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
 ## Property investment disputes
