@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.1",
+  "id": "conditional-offer-employment-defence",
+  "title": "Defence: withdrawal of conditional employment offer",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Private conditional-offer defence",
+    "scope": "Source-informed structure; private source and attachments not reproduced."
+  },
+  "purpose": "A response to a claim following withdrawal of a conditional employment offer.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "general response",
+    "admissions and service address",
+    "preliminary objections",
+    "response to relief claimed",
+    "plaint paragraphs",
+    "offer and role",
+    "conditions and contract requirement",
+    "acceptance",
+    "reference and withdrawal",
+    "communications and records",
+    "paragraph specific responses",
+    "contract formation position",
+    "causation and loss response",
+    "notice response",
+    "jurisdiction response",
+    "relief and costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................. PLAINTIFF\nVERSUS\n{{defendant}} ................. DEFENDANT\n\nWRITTEN STATEMENT OF DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the court, suit and parties consistently with the plaint."
+    },
+    {
+      "id": "section-2",
+      "heading": "Preliminary response",
+      "text": "1. {{general response}}.\n\n2. {{admissions and service address}}.\n\n3. {{preliminary objections}}.\n\n4. {{response to relief claimed}}.",
+      "fields": [
+        "general response",
+        "admissions and service address",
+        "preliminary objections",
+        "response to relief claimed"
+      ],
+      "instruction": "Make specific admissions, denials and matters not admitted, referencing the actual plaint. Raise objections only with a verified basis and in the correct procedure."
+    },
+    {
+      "id": "section-3",
+      "heading": "Offer and conditions",
+      "text": "5. In response to {{plaint paragraphs}}, the Defendant avers:\n\n(a) {{offer and role}}.\n(b) {{conditions and contract requirement}}.\n(c) {{acceptance}}.\n(d) {{reference and withdrawal}}.\n(e) {{communications and records}}.",
+      "fields": [
+        "plaint paragraphs",
+        "offer and role",
+        "conditions and contract requirement",
+        "acceptance",
+        "reference and withdrawal",
+        "communications and records"
+      ],
+      "instruction": "Set out the offer, acceptance, conditions, reference and withdrawal chronologically. Verify the actual documents and distinguish allegations from proven facts. Handle personal and medical records confidentially."
+    },
+    {
+      "id": "section-4",
+      "heading": "Paragraph responses and position",
+      "text": "6. {{paragraph specific responses}}.\n\n7. {{contract formation position}}.\n\n8. {{causation and loss response}}.\n\n9. {{notice response}}.\n\n10. {{jurisdiction response}}.",
+      "fields": [
+        "paragraph specific responses",
+        "contract formation position",
+        "causation and loss response",
+        "notice response",
+        "jurisdiction response"
+      ],
+      "instruction": "Answer each material allegation fairly and specifically. Consider alternative liability, causation and loss; do not assume that a label on an offer conclusively decides contract formation. Verify limitation, jurisdiction and current law."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Defendant prays for {{relief and costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE DEFENDANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "relief and costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "State the requested relief, costs and filing details, subject to the applicable rules and actual instructions."
+    }
+  ],
+  "safety": "Illustrative only. Verify pleadings, evidence, applicable law and proper procedure."
+}

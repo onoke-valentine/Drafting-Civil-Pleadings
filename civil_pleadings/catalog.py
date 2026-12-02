@@ -1121,3 +1121,8 @@ TEMPLATES['utility-billing-detention-plaint'] = {
     'title': 'Plaint: utility billing and alleged detention',
     'description': 'A multiparty claim concerning disputed utility demands and alleged detention and related wrongs.',
     'fields': ['court', 'case number', 'plaintiffs', 'defendants', 'plaintiff descriptions', 'service address', 'defendant descriptions', 'defendant service', 'claim', 'utility and premises background', 'first demand and supporting bills', 'first alleged detention and payment', 'subsequent demand', 'subsequent alleged detention and payment', 'trespass particulars', 'defamation particulars', 'liability particulars', 'injury and loss', 'special damages particulars', 'notice details', 'jurisdiction', 'declarations', 'compensation and damages', 'injunction or other orders', 'interest and costs', 'place and date', 'filing details']}
+
+TEMPLATES['conditional-offer-employment-defence'] = {
+    'title': 'Defence: withdrawal of conditional employment offer',
+    'description': 'A response to a claim following withdrawal of a conditional employment offer.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'general response', 'admissions and service address', 'preliminary objections', 'response to relief claimed', 'plaint paragraphs', 'offer and role', 'conditions and contract requirement', 'acceptance', 'reference and withdrawal', 'communications and records', 'paragraph specific responses', 'contract formation position', 'causation and loss response', 'notice response', 'jurisdiction response', 'relief and costs', 'place and date', 'filing details']}

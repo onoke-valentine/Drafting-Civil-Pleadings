@@ -7,6 +7,7 @@ import re
 from .catalog import TEMPLATES
 from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .utility_dispute import SECTIONS as UTILITY_DISPUTE_SECTIONS
+from .conditional_offer_defence import SECTIONS as OFFER_DEFENCE_SECTIONS
 from .chattel_templates import SUMMONS, AFFIDAVIT, section_records
 from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
 from .disability_source import SECTIONS as DISABILITY_SECTIONS
@@ -160,6 +161,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'conditional-offer-employment-defence':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Private conditional-offer defence', 'scope': 'Source-informed structure; private source and attachments not reproduced.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(OFFER_DEFENCE_SECTIONS), 'safety': 'Illustrative only. Verify pleadings, evidence, applicable law and proper procedure.'}
     if slug == 'utility-billing-detention-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Private utility dispute plaint', 'scope': 'Source-informed structure; private source and attachments not reproduced.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(UTILITY_DISPUTE_SECTIONS), 'safety': 'Illustrative only. Verify facts, individual liability, damages, current law and procedure.'}
     if slug == 'employment-reference-defamation-plaint':

@@ -18,6 +18,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
+from civil_pleadings.conditional_offer_defence import EXAMPLE as OFFER_DEFENCE_EXAMPLE
 from civil_pleadings.employment_defamation import EXAMPLE as EMPLOYMENT_DEFAMATION_EXAMPLE
 from civil_pleadings.utility_dispute import EXAMPLE as UTILITY_DISPUTE_EXAMPLE
 from civil_pleadings.land_witness_example import LAND_WITNESS_WORKED
@@ -51,6 +52,7 @@ GROUPS = [
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
+    ('Employment offer disputes', ['conditional-offer-employment-defence']),
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
@@ -133,6 +135,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'conditional-offer-employment-defence':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in OFFER_DEFENCE_EXAMPLE]
     if slug in {'employment-reference-defamation-plaint', 'utility-billing-detention-plaint'}:
         variant = EMPLOYMENT_DEFAMATION_EXAMPLE if slug == 'employment-reference-defamation-plaint' else UTILITY_DISPUTE_EXAMPLE
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
@@ -179,6 +183,10 @@ def guide(slug, item):
         source_note = 'Adapted from a private OCR source. Identifiers are masked and supporting records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
         example_note = 'Names and locations are masked, but financial and relationship details may still identify the case. OCR ordering and annexure labels need verification against the original. Attachments are not published.'
+    if slug == 'conditional-offer-employment-defence':
+        source_note = 'Adapted from a private OCR-extracted defence; direct identifiers and private records are withheld.'
+        source_resource = '<span class="source-private">Private source not published</span>'
+        example_note = 'Names and direct identifiers are masked, but retained facts may identify the case. This is one party’s position, not a finding; the plaint was not reviewed. Check original documents, OCR, applicable law and annexure references. Medical details and references are not published.'
     if slug == 'utility-billing-detention-plaint':
         source_note = 'Structure informed by a private OCR plaint; original documents are not published.'
         source_resource = '<span class="source-private">Private source not published</span>'
