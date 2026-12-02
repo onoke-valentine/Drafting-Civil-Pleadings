@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.1",
+  "id": "fatal-road-accident-dependency-plaint",
+  "title": "Plaint: fatal road accident and dependency",
+  "jurisdiction": "Uganda",
+  "purpose": "A claim for negligence, dependency and funeral expenses following a fatal road accident.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff description and capacity",
+    "service address",
+    "defendant description",
+    "defendant service",
+    "claim",
+    "deceased background",
+    "journey and collision",
+    "driver and employment",
+    "injury and death",
+    "accident records and annexures",
+    "vicarious liability",
+    "negligence particulars",
+    "income and contributions",
+    "dependants and relationships",
+    "dependency and other loss",
+    "special damages particulars",
+    "notice details",
+    "jurisdiction",
+    "declarations",
+    "special damages",
+    "general damages",
+    "interest and costs",
+    "other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the proper court and parties."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff description and capacity}}. The address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}}. Service shall be effected as follows: {{defendant service}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff description and capacity",
+        "service address",
+        "defendant description",
+        "defendant service",
+        "claim"
+      ],
+      "instruction": "Verify the claimant’s capacity and standing, the persons for whose benefit each claim is brought, the proper defendant and any representative authority required."
+    },
+    {
+      "id": "section-3",
+      "heading": "Accident and negligence",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{deceased background}}.\n(b) {{journey and collision}}.\n(c) {{driver and employment}}.\n(d) {{injury and death}}. {{accident records and annexures}}.\n\n5. The Defendant is liable because {{vicarious liability}}.\n\nPARTICULARS OF NEGLIGENCE\n{{negligence particulars}}.",
+      "fields": [
+        "deceased background",
+        "journey and collision",
+        "driver and employment",
+        "injury and death",
+        "accident records and annexures",
+        "vicarious liability",
+        "negligence particulars"
+      ],
+      "instruction": "Set out who did what, when and where, the alleged causal connection and the basis of each defendant’s liability. Particularise negligence using evidence, without assuming it from the accident alone."
+    },
+    {
+      "id": "section-4",
+      "heading": "Dependency and loss",
+      "text": "6. The deceased’s earnings and support were {{income and contributions}}.\n\n7. The dependants are {{dependants and relationships}}.\n\n8. The loss suffered is {{dependency and other loss}}.\n\n9. Particulars of special damages are:\n{{special damages particulars}}.",
+      "fields": [
+        "income and contributions",
+        "dependants and relationships",
+        "dependency and other loss",
+        "special damages particulars"
+      ],
+      "instruction": "Identify the relevant dependants, support, periods and supporting documents. Particularise and prove each special loss; distinguish estate and dependency claims and avoid double recovery."
+    },
+    {
+      "id": "section-5",
+      "heading": "Notice and jurisdiction",
+      "text": "10. {{notice details}}.\n\n11. The cause of action arose {{jurisdiction}}.",
+      "fields": [
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Verify any statutory notice, limitation, representative capacity, jurisdiction and current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declarations}}.\n(b) {{special damages}}.\n(c) {{general damages}}.\n(d) {{interest and costs}}.\n(e) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declarations",
+        "special damages",
+        "general damages",
+        "interest and costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Match each remedy and interest request to its factual and legal basis. Verify the applicable procedure before filing."
+    }
+  ],
+  "safety": "Illustrative only. Verify standing, facts, law and procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

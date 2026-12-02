@@ -1131,3 +1131,8 @@ TEMPLATES['project-funds-mismanagement-defence'] = {
     'title': 'Defence: alleged project-fund mismanagement',
     'description': 'A project director responds to allegations of project losses and mismanagement.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'general response', 'admissions and service address', 'response to relief', 'plaint paragraphs', 'role and project history', 'grant and project phases', 'employment termination and related proceedings', 'response to mismanagement', 'procurement process and approvals', 'payments and oversight', 'audit objections and earlier audits', 'other participants and responsibility', 'response to special loss', 'remaining paragraph responses', 'relief and costs', 'place and date', 'filing details']}
+
+TEMPLATES['fatal-road-accident-dependency-plaint'] = {
+    'title': 'Plaint: fatal road accident and dependency',
+    'description': 'A claim for negligence, dependency and funeral expenses following a fatal road accident.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff description and capacity', 'service address', 'defendant description', 'defendant service', 'claim', 'deceased background', 'journey and collision', 'driver and employment', 'injury and death', 'accident records and annexures', 'vicarious liability', 'negligence particulars', 'income and contributions', 'dependants and relationships', 'dependency and other loss', 'special damages particulars', 'notice details', 'jurisdiction', 'declarations', 'special damages', 'general damages', 'interest and costs', 'other relief', 'place and date', 'filing details']}

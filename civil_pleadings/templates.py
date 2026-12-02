@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .fatal_accident_plaint import SECTIONS as FATAL_ACCIDENT_SECTIONS
 from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .utility_dispute import SECTIONS as UTILITY_DISPUTE_SECTIONS
 from .conditional_offer_defence import SECTIONS as OFFER_DEFENCE_SECTIONS
@@ -162,6 +163,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'fatal-road-accident-dependency-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(FATAL_ACCIDENT_SECTIONS), 'safety': 'Illustrative only. Verify standing, facts, law and procedure.'}
     if slug == 'project-funds-mismanagement-defence':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Private project-fund defence', 'scope': 'Source-informed structure; private source and project records not reproduced.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(PROJECT_DEFENCE_SECTIONS), 'safety': 'Illustrative only. Verify pleadings, evidence, current law and procedure.'}
     if slug == 'conditional-offer-employment-defence':
