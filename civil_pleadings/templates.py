@@ -8,6 +8,7 @@ from .catalog import TEMPLATES
 from .chattel_templates import SUMMONS, AFFIDAVIT, section_records
 from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
 from .disability_source import SECTIONS as DISABILITY_SECTIONS
+from .vehicle_dispute import DEFENCE as VEHICLE_DEFENCE, REPLY as VEHICLE_REPLY
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -150,6 +151,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug in {'vehicle-dispute-defence', 'vehicle-dispute-reply'}:
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised vehicle dispute pleading', 'scope': 'Private OCR source; verify paragraph references and annexures against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(VEHICLE_DEFENCE if slug == 'vehicle-dispute-defence' else VEHICLE_REPLY), 'safety': 'Illustrative only; verify facts and current law. Do not invent evidence, signatures or annexures.'}
     if slug == 'disability-compensation-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised disability compensation plaint', 'scope': 'Private OCR source. Individual medical details withheld; verify against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(DISABILITY_SECTIONS), 'safety': 'Illustrative only. Verify current law, facts, notice, limitation and remedies.'}
     if slug in {'family-investment-plaint', 'family-investment-evidence'}:

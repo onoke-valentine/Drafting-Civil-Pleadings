@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.1",
+  "id": "vehicle-dispute-reply",
+  "title": "Reply: vehicle purchase dispute",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised vehicle dispute pleading",
+    "scope": "Private OCR source; verify paragraph references and annexures against original."
+  },
+  "purpose": "A plaintiff’s reply addressing new matters in a vehicle dispute defence.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "defence paragraph references",
+    "initial responses",
+    "guarantor response",
+    "deposit and purchase terms",
+    "response to alleged payments",
+    "response to claimed authority",
+    "possession paragraph",
+    "possession response",
+    "remaining responses",
+    "relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nREPLY TO WRITTEN STATEMENT OF DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Use the same case caption and party roles as the existing pleadings."
+    },
+    {
+      "id": "section-2",
+      "heading": "Opening",
+      "text": "1. The Plaintiff repeats the material allegations in the plaint to the extent necessary.\n\n2. In response to {{defence paragraph references}}, the Plaintiff states {{initial responses}}.",
+      "fields": [
+        "defence paragraph references",
+        "initial responses"
+      ],
+      "instruction": "Check whether a reply is procedurally permitted or required. Address new matters, admissions and denials specifically rather than simply repeating the plaint."
+    },
+    {
+      "id": "section-3",
+      "heading": "Vehicle transaction",
+      "text": "3. In response to the Defendant’s account, the Plaintiff states:\n\n(a) {{guarantor response}}.\n(b) {{deposit and purchase terms}}.\n(c) {{response to alleged payments}}.\n(d) {{response to claimed authority}}.",
+      "fields": [
+        "guarantor response",
+        "deposit and purchase terms",
+        "response to alleged payments",
+        "response to claimed authority"
+      ],
+      "instruction": "Identify which defence paragraphs are answered and distinguish what is admitted, denied or explained. Verify dates, terms and payment evidence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Possession and remaining allegations",
+      "text": "4. In response to {{possession paragraph}}, the Plaintiff states {{possession response}}.\n\n5. The Plaintiff’s response to the remaining new matters is {{remaining responses}}.",
+      "fields": [
+        "possession paragraph",
+        "possession response",
+        "remaining responses"
+      ],
+      "instruction": "Respond only to relevant matters, including the alleged handover and possession. Do not imply disputed allegations are judicial findings."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for {{relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Keep relief consistent with the plaint unless a permitted amendment is made. Verify execution and filing requirements."
+    }
+  ],
+  "safety": "Illustrative only; verify facts and current law. Do not invent evidence, signatures or annexures."
+}

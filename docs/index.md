@@ -31,6 +31,11 @@ A practical, rule-based companion to the [Judiciary Civil Proceedings examples](
 
 Each guide contains an annotated document illustration and a downloadable structured JSON template for retrieval-assisted drafting. Placeholders are prompts, not evidence or completed court documents.
 
+## Vehicle purchase disputes
+
+- [Vehicle dispute defence](guides/vehicle-dispute-defence.md)
+- [Vehicle dispute reply](guides/vehicle-dispute-reply.md)
+
 ## Compensation claims
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)

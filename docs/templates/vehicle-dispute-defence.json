@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "id": "vehicle-dispute-defence",
+  "title": "Defence: vehicle purchase dispute",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised vehicle dispute pleading",
+    "scope": "Private OCR source; verify paragraph references and annexures against original."
+  },
+  "purpose": "A defendant’s response concerning a vehicle purchase, alleged default and possession.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "defendant service address",
+    "preliminary matters",
+    "preliminary particulars",
+    "response to claim",
+    "plaint paragraph references",
+    "vehicle transaction",
+    "purchase terms and deposit",
+    "payments and alleged default",
+    "return and subsequent purchase",
+    "payment and possession",
+    "supporting documents",
+    "remaining paragraphs",
+    "remaining responses",
+    "loss response",
+    "jurisdiction response",
+    "relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nWRITTEN STATEMENT OF DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the court, case number and parties to the filed plaint."
+    },
+    {
+      "id": "section-2",
+      "heading": "Opening and service",
+      "text": "1. Except as expressly admitted, the Defendant responds to the allegations in the plaint as set out below.\n\n2. The Defendant’s address for service is {{defendant service address}}.",
+      "fields": [
+        "defendant service address"
+      ],
+      "instruction": "Identify service details and respond to each material allegation specifically. Avoid relying only on a blanket denial."
+    },
+    {
+      "id": "section-3",
+      "heading": "Preliminary matters",
+      "text": "3. The Defendant raises {{preliminary matters}}, based on {{preliminary particulars}}.\n\n4. In answer to the claim for relief, the Defendant states {{response to claim}}.",
+      "fields": [
+        "preliminary matters",
+        "preliminary particulars",
+        "response to claim"
+      ],
+      "instruction": "State any properly founded objection and supporting particulars. Verify the applicable rules and whether an objection should be raised by a separate application."
+    },
+    {
+      "id": "section-4",
+      "heading": "Transaction and possession",
+      "text": "5. In response to {{plaint paragraph references}}, the Defendant states:\n\n(a) {{vehicle transaction}}.\n(b) {{purchase terms and deposit}}.\n(c) {{payments and alleged default}}.\n(d) {{return and subsequent purchase}}.\n(e) {{payment and possession}}.\n\n{{supporting documents}}.",
+      "fields": [
+        "plaint paragraph references",
+        "vehicle transaction",
+        "purchase terms and deposit",
+        "payments and alleged default",
+        "return and subsequent purchase",
+        "payment and possession",
+        "supporting documents"
+      ],
+      "instruction": "Set out the defence account paragraph by paragraph, including the transaction, payment, alleged default and possession. Attach genuine documents as annexures only where appropriate."
+    },
+    {
+      "id": "section-5",
+      "heading": "Further responses",
+      "text": "6. In response to {{remaining paragraphs}}, the Defendant states {{remaining responses}}.\n\n7. As to loss, the Defendant states {{loss response}}.\n\n8. As to jurisdiction, the Defendant states {{jurisdiction response}}.",
+      "fields": [
+        "remaining paragraphs",
+        "remaining responses",
+        "loss response",
+        "jurisdiction response"
+      ],
+      "instruction": "Admit, deny or explain each relevant allegation, and state material facts supporting each defence."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Defendant prays for {{relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE DEFENDANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "State the relief sought and complete filing and signature requirements without inventing any court endorsement."
+    }
+  ],
+  "safety": "Illustrative only; verify facts and current law. Do not invent evidence, signatures or annexures."
+}
