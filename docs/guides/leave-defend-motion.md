@@ -26,6 +26,9 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 - [ ] Hearing details.
+- [ ] Related suit.
+- [ ] Procedural basis.
+- [ ] Filing address.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,15 +43,20 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
-APPLICANT: {{applicant}}
-RESPONDENT: {{respondent}}
+
+{{applicant}} ........................ APPLICANT
+
+VERSUS
+{{respondent}} ........................ RESPONDENT
+(ARISING FROM {{related suit}})
 
 MOTION FOR LEAVE TO APPEAR AND DEFEND
+(Brought under {{procedural basis}})
 ```
 
 → **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{applicant}}`, `{{respondent}}`, `{{related suit}}`, `{{procedural basis}}`.
 
 ### 2. Orders
 
@@ -95,11 +103,14 @@ DATED: {{date}}
 
 ____________________________
 {{signature}}
+
+DRAWN AND FILED BY:
+{{filing address}}
 ```
 
 → **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
 
-→ **Placeholders:** `{{date}}`, `{{signature}}`.
+→ **Placeholders:** `{{date}}`, `{{signature}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

@@ -24,7 +24,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nSUMMONS TO FILE DEFENCE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nSUMMONS TO FILE DEFENCE",
       "fields": [
         "court",
         "case number",

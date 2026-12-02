@@ -33,7 +33,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nPLAINT UNDER SUMMARY PROCEDURE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT UNDER SUMMARY PROCEDURE",
       "fields": [
         "court",
         "case number",
@@ -96,7 +96,7 @@
     {
       "id": "section-7",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
         "date",
         "signature",

@@ -39,8 +39,11 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
-PLAINTIFF: {{plaintiff}}
-DEFENDANT: {{defendant}}
+
+{{plaintiff}} ........................ PLAINTIFF
+
+VERSUS
+{{defendant}} ........................ DEFENDANT
 
 SUMMONS IN SUMMARY SUIT
 ```

@@ -30,6 +30,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date process received.
 - [ ] Service response and witnesses.
 - [ ] Service exhibits.
+- [ ] Filing address.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -99,6 +100,8 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 6. Jurat
 
 ```text
+What is stated above is true to the best of my knowledge, except where a source is identified.
+
 SWORN / AFFIRMED by the deponent
 At the place and on the date stated: {{jurat}}
 
@@ -113,6 +116,17 @@ COMMISSIONER FOR OATHS
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
 
 → **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
+
+### 7. Drawn and filed by
+
+```text
+DRAWN AND FILED BY:
+{{filing address}}
+```
+
+→ **Fill / review:** Identify the actual filing party or representative and their address.
+
+→ **Placeholders:** `{{filing address}}`.
 
 <!-- illustration:end -->
 

@@ -43,3 +43,8 @@ python -m civil_pleadings render plaint example.json
 The versioned JSON record contains the document ID, jurisdiction, example-source URL, ordered sections, text with `{{field}}` placeholders, fields and paragraph-level drafting instructions. Use each section as a retrieval chunk with its document ID, section ID and source metadata. Retrieve verified, current legal material and case evidence separately; the example PDF is provenance for the skeleton, not authority for current law. The repository supplies templates, **not** a vector database, retrieval pipeline or AI model. Do not send confidential client data to an external model without appropriate safeguards.
 
 `render` substitutes nonempty string values once and leaves all other placeholders intact. It does not generate missing facts or validate them, resolve conditional paragraphs, compute deadlines, supply current legal authorities, issue court documents or execute affidavits. Case number, jurat, signature and seal placeholders may be unresolved until the proper stage. Have a qualified Ugandan lawyer review every output before use.
+
+
+## Website PDF templates and worked examples
+
+The site build requires `Markdown==3.7` and `reportlab==4.4.3`. Install them in a virtual environment and run `python scripts/build_site.py`; `_site/` contains the website and one printable, selectable-text PDF template per guide. Each guide also displays a separate fictional worked illustration. Names, events, court details and dates in those examples are invented, and official signatures, seals and oaths are not supplied. PDF templates adapt the historical source examples and are not official forms. JSON records remain available for RAG use.

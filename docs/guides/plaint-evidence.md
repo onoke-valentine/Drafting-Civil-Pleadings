@@ -26,6 +26,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Authorities.
 - [ ] Date.
 - [ ] Signature.
+- [ ] Filing address.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,8 +41,11 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
-PLAINTIFF: {{plaintiff}}
-DEFENDANT: {{defendant}}
+
+{{plaintiff}} ........................ PLAINTIFF
+
+VERSUS
+{{defendant}} ........................ DEFENDANT
 
 PLAINTIFF EVIDENCE AND LISTS
 ```
@@ -113,11 +117,14 @@ DATED: {{date}}
 
 ____________________________
 {{signature}}
+
+DRAWN AND FILED BY:
+{{filing address}}
 ```
 
 → **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
 
-→ **Placeholders:** `{{date}}`, `{{signature}}`.
+→ **Placeholders:** `{{date}}`, `{{signature}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

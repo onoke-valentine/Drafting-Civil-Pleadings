@@ -19,13 +19,14 @@
     "witnesses",
     "authorities",
     "date",
-    "signature"
+    "signature",
+    "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nDEFENDANT EVIDENCE AND LISTS",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nDEFENDANT EVIDENCE AND LISTS",
       "fields": [
         "court",
         "case number",
@@ -73,10 +74,11 @@
     {
       "id": "section-6",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
         "date",
-        "signature"
+        "signature",
+        "filing address"
       ],
       "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
     }

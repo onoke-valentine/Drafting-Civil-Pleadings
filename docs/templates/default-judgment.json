@@ -22,13 +22,14 @@
     "signature",
     "served process",
     "deadline calculation",
-    "legal basis"
+    "legal basis",
+    "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nAPPLICATION FOR JUDGMENT IN SUMMARY SUIT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nAPPLICATION FOR JUDGMENT IN SUMMARY SUIT",
       "fields": [
         "court",
         "case number",
@@ -71,10 +72,11 @@
     {
       "id": "section-5",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
         "date",
-        "signature"
+        "signature",
+        "filing address"
       ],
       "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
     }

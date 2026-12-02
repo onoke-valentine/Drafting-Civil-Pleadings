@@ -1,0 +1,100 @@
+"""Fictional, deterministic worked illustrations; not evidence or court records."""
+from .templates import get_template
+
+# One invented scenario, adapted to each document's procedural position.
+BASE = {
+ 'court':'THE HIGH COURT OF UGANDA AT KAMPALA', 'case number':'CS 000 of 20XX (illustrative only)',
+ 'plaintiff':'NABIRYE AMINA', 'defendant':'KATO SAMUEL', 'applicant':'NABIRYE AMINA', 'respondent':'KATO SAMUEL',
+ 'recipient':'Kato Samuel, Kampala, Uganda', 'client':'Nabirye Amina', 'reference':'EXAMPLE/001',
+ 'date':'10 March 20XX (illustrative)', 'signature':'[unsigned illustration, counsel for Nabirye Amina]',
+ 'filing address':'Example Legal Chambers, Kampala, Uganda (fictional)',
+ 'parties':'The parties are adult individuals resident in Kampala',
+ 'plaintiff description':'Nabirye Amina, an adult resident of Kampala', 'plaintiff address':'care of Example Legal Chambers, Kampala',
+ 'defendant description':'Kato Samuel, an adult resident of Kampala', 'defendant address':'Kampala, with service particulars to be confirmed',
+ 'claim':'recovery of UGX 3,000,000 said to be outstanding under a loan agreement',
+ 'transaction or background':'on 5 January 20XX the plaintiff and defendant signed an agreement concerning a loan of UGX 3,000,000',
+ 'obligation or duty':'the agreement provided for repayment on 5 February 20XX',
+ 'breach or wrongful act':'the plaintiff alleges that the amount was not paid when due',
+ 'loss and damage':'the plaintiff alleges loss of use of the money, with further particulars to be proved',
+ 'demand or notice':'a written demand dated 15 February 20XX was sent to the defendant',
+ 'facts':'the written agreement and demand are identified as Annexures A and B respectively in this fictional illustration',
+ 'jurisdiction':'the agreement was made and performance was due in Kampala, subject to confirmation of the court’s jurisdiction',
+ 'relief':'(a) UGX 3,000,000; (b) interest on a verified legal basis; and (c) costs',
+ 'complaint':'the alleged non-payment of UGX 3,000,000 after the agreed repayment date',
+ 'demand':'payment of UGX 3,000,000 or a written proposal for settlement',
+ 'response details':'Example Legal Chambers, Kampala; the applicable notice period must be independently verified',
+ 'summary procedure basis':'a claim for a fixed debt said to arise from a written agreement, subject to verification of eligibility',
+ 'agreement details':'the parties signed a written loan agreement on 5 January 20XX',
+ 'advance or performance':'UGX 3,000,000 was advanced on that date',
+ 'repayment terms and due date':'the agreed repayment date was 5 February 20XX',
+ 'default and demands':'no repayment was received by the due date and a demand followed on 15 February 20XX',
+ 'payments and balance calculation':'the plaintiff alleges no payment has been made, leaving UGX 3,000,000 outstanding',
+ 'summary of evidence':'Nabirye Amina would testify about the agreement, transfer and demand; the agreement and transfer record would be produced',
+ 'documents':'1. Loan agreement dated 5 January 20XX\n2. Transfer record dated 5 January 20XX\n3. Demand dated 15 February 20XX',
+ 'witnesses':'1. Nabirye Amina, on the agreement and payment\n2. A relevant records witness, if required',
+ 'authorities':'[Current applicable legislation, rules and authorities to be verified by counsel]',
+ 'response deadline':'the period specified in the summons after service, to be verified under current rules',
+ 'consequence':'the plaintiff may seek appropriate orders if the defendant does not respond, subject to the rules and court direction',
+ 'court seal':'[reserved for the court; not issued or sealed]',
+ 'deponent':'Nabirye Amina of Kampala', 'capacity':'the plaintiff, with personal knowledge of the agreement',
+ 'verification':'the account of the agreement and amount in the plaint is true to my personal knowledge',
+ 'jurat':'[place and date of actual swearing or affirmation to be completed]',
+ 'commissioner':'[authorised commissioner to complete; no oath taken]',
+ 'claim exhibits':'the agreement and transfer record, identified as Annexures A and B',
+ 'information sources':'no second-hand information is relied on in this fictional example',
+ 'documents served':'the summons and plaint', 'service date':'20 March 20XX', 'service place':'a fictional address in Kampala',
+ 'method':'I identified Kato Samuel by his confirmation of his name and handed the documents to him personally',
+ 'date process received':'18 March 20XX', 'service response and witnesses':'he acknowledged receipt; the plaintiff’s agent was present',
+ 'service exhibits':'a copy of the acknowledged summons, marked Annexure A',
+ 'response to allegations':'paragraph 1 is admitted; paragraph 2 is admitted as to identity; paragraph 3 is denied as to the outstanding balance',
+ 'defence facts':'Kato Samuel says that he repaid UGX 3,000,000 on 1 February 20XX',
+ 'defence particulars':'the alleged payment was made by transfer and was intended to settle the loan in full',
+ 'defence documents':'a transfer receipt dated 1 February 20XX, marked Annexure A',
+ 'hearing date':'15 June 20XX', 'hearing time':'10:00 a.m.', 'hearing place':'the court at Kampala',
+ 'orders sought':'1. The requested procedural order be granted.\n2. Costs be provided for',
+ 'grounds':'1. The relevant factual grounds are set out in the supporting affidavit.\n2. The applicant seeks a hearing on the merits',
+ 'supporting affidavit':'the affidavit of Nabirye Amina, filed with this illustration',
+ 'hearing details':'a date and time to be fixed by the court',
+ 'related suit':'Civil Suit 000 of 20XX (fictional)',
+ 'procedural basis':'[current applicable rules to be verified]',
+ 'attempts':'on 20 March and 22 March 20XX I attended the last known address in Kampala, but found no one there',
+ 'service enquiries':'a neighbour stated that Kato Samuel had moved and did not know his present address',
+ 'attempt records':'a process server’s attendance note marked Annexure A',
+ 'proposed method':'publication in a newspaper reasonably likely to reach him, subject to court approval',
+ 'property':'the fictional land described as Block 000 Plot 00, Kampala',
+ 'interest':'an alleged equitable mortgage over that property arising from a deposit of title',
+ 'questions':'1. What interest, if any, does the applicant hold?\n2. What orders, if any, are available under current law?',
+ 'service facts':'Kato Samuel says he did not receive the summons and first learned of the suit from counsel on 1 April 20XX',
+ 'exhibits':'the proposed defence and payment receipt, marked Annexures A and B',
+ 'defence evidence':'a bank transfer receipt dated 1 February 20XX',
+ 'proof of service':'the process server’s affidavit on the fictional court record',
+ 'default':'no application is shown on the assumed court record, subject to an actual registry check',
+ 'served process':'the summary summons and plaint',
+ 'deadline calculation':'the applicable period and any extension must be verified from the actual court record',
+ 'legal basis':'the applicable current procedural rule must be verified',
+ 'judgment details':'a hypothetical default judgment entered in the suit on 20 April 20XX',
+ 'discovery details':'the applicant learned of the judgment on 25 April 20XX from counsel',
+ 'steps and delay':'the applicant contacted counsel promptly and asked for the court record; no unexplained delay is alleged',
+ 'dismissal details':'a hypothetical order dismissing the suit for non-appearance on 15 June 20XX',
+ 'reason for absence':'counsel mistakenly recorded the hearing on the wrong date',
+ 'timeline':'the dismissal was discovered on 16 June 20XX and counsel took steps to seek reinstatement',
+ 'supporting sources':'counsel’s diary and registry information, to be exhibited if available',
+}
+
+
+def example_values(slug):
+    values = dict(BASE)
+    if slug in {'defence', 'defence-evidence', 'leave-defend-motion', 'leave-defend-affidavit', 'set-aside-motion', 'set-aside-affidavit'}:
+        values.update({'applicant':'KATO SAMUEL', 'respondent':'NABIRYE AMINA', 'deponent':'Kato Samuel of Kampala', 'capacity':'the defendant with personal knowledge of the alleged repayment', 'signature':'[unsigned illustration, counsel for Kato Samuel]'})
+    if slug in {'affidavit-service', 'failed-service-affidavit'}:
+        values.update({'deponent':'Musa Okello of Kampala', 'capacity':'a process server with personal knowledge of the steps described'})
+    if slug == 'notice-intention-to-sue': values['facts'] = 'on 5 January 20XX our client advanced UGX 3,000,000 to Kato Samuel under a written agreement, repayable on 5 February 20XX'
+    if slug == 'defence': values['relief'] = 'dismissal of the suit with costs'
+    if slug == 'defence-evidence': values.update({'summary of evidence':'Kato Samuel would testify that he repaid the loan, supported by the transfer receipt', 'documents':'1. Transfer receipt dated 1 February 20XX', 'witnesses':'1. Kato Samuel\n2. A relevant records witness, if required'})
+    if slug == 'substituted-service-motion': values.update({'orders sought':'1. Leave to serve the summons and plaint by the method approved by court.\n2. Costs be provided for', 'grounds':'1. The process server made unsuccessful attempts at personal service.\n2. The proposed method is likely to bring notice of the suit to the respondent', 'supporting affidavit':'the affidavit of Musa Okello, process server'})
+    if slug == 'leave-defend-motion': values.update({'orders sought':'1. Leave to appear and defend the summary suit.\n2. Costs be provided for', 'grounds':'1. The applicant disputes the alleged outstanding balance.\n2. The proposed defence is supported by the payment receipt', 'supporting affidavit':'the affidavit of Kato Samuel'})
+    if slug == 'set-aside-motion': values.update({'orders sought':'1. The default judgment and decree be set aside.\n2. Leave to defend be granted.\n3. Appropriate relief concerning execution be granted.\n4. Costs be provided for', 'grounds':'1. The applicant says summons was not received.\n2. The applicant alleges repayment and seeks to defend', 'supporting affidavit':'the affidavit of Kato Samuel'})
+    if slug == 'reinstatement-motion': values.update({'orders sought':'1. The dismissal order be set aside.\n2. The suit be reinstated for hearing.\n3. Costs be provided for', 'grounds':'1. Counsel says the hearing date was mistakenly recorded.\n2. The applicant seeks to pursue the suit', 'supporting affidavit':'the affidavit of counsel in personal conduct of the matter'})
+    if slug == 'reinstatement-affidavit': values.update({'deponent':'Grace Naki of Kampala', 'capacity':'counsel in personal conduct of the fictional suit'})
+    if slug == 'originating-summons': values['relief']='determination of the questions, any lawful consequential relief, and costs'
+    return {field: values[field] for section in get_template(slug)['sections'] for field in section['fields']}
