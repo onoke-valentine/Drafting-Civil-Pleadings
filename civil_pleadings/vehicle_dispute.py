@@ -146,3 +146,46 @@ DEPUTY REGISTRAR
 
 DRAWN AND FILED BY:
 MMMM Advocates, [address withheld]''')]
+
+REPLY_EXAMPLE = [
+ ('Caption', EXAMPLE_CAPTION+'REPLY TO WRITTEN STATEMENT OF DEFENCE'),
+ ('Opening and responses', '''1. The Plaintiff repeats the contents of his pleading contained in the plaint filed in this Honourable Court.
+
+2. The Defendant's defences and claims in the written statement of defence are, according to the Plaintiff, technical denials and false claims incapable of defeating the Plaintiff's lawful claims.
+
+3. The Plaintiff admits the contents of paragraph 2 of the written statement of defence.
+
+4. In response to paragraph 3 of the written statement of defence, the Plaintiff avers that he has a cause of action against the Defendant which is not misconceived, prolix, frivolous or vexatious, is good in law and is not an abuse of court process. He shall adduce evidence to prove the allegations in the plaint.
+
+5. In response to paragraph 4, the Plaintiff repeats the contents of paragraph 3 of the plaint.
+
+6. The contents of paragraph 5 of the written statement of defence are noted, but the Plaintiff repeats paragraph 4(a) to (c) of the plaint.'''),
+ ('Transaction', '''7. In reply to paragraph 6 of the written statement of defence, the Plaintiff avers:
+
+(a) In reply to paragraph 6(a), the Defendant did not introduce him to ZZZZ Ltd to purchase the vehicle, but helped him by acting as guarantor to obtain it.
+(b) In reply to paragraph 6(b), the Plaintiff acknowledges that the vendor's director requested a deposit of UGX 16,000,000 to release the vehicle, with the purchase price to be completed in instalments within one year.
+(c) The Plaintiff denies the contents of paragraphs 6(d), (e), (f) and (g) of the written statement of defence.
+(d) In reply to paragraph 6(h), the Defendant has never paid any money to the Plaintiff. At the time when the Defendant claims to have paid him, the Plaintiff says he was away on a journey to Juba, South Sudan, and there was no formal communication authorising the Defendant to give money to the alleged Plaintiff's wife.
+(e) The contents of paragraph 6(i) of the written statement of defence are denied.'''),
+ ('Further responses', '''8. In specific response to paragraph 7, the Plaintiff repeats paragraph 4(d) of the plaint.
+
+9. In reply to paragraph 8, the Plaintiff avers that he has never been in negotiations with the Defendant and never instructed his driver to hand the keys to the Defendant. He says he was surprised that the vehicle was removed from the driver and given to another person on the Defendant's orders.
+
+10. In reply to paragraph 9 of the written statement of defence, the Plaintiff repeats paragraph 4(e) to (i) of the plaint.
+
+11. In response to paragraph 10, the Plaintiff avers that the Defendant is illegally holding the suit vehicle and that his action is injudicious and unjust.
+
+12. The contents of paragraph 11 of the written statement of defence are denied.
+
+13. In reply to paragraph 12, the Plaintiff upholds paragraph 7 of the plaint.
+
+14. In reply to paragraph 13, the Plaintiff avers that he has a cause of action against the Defendant and shall adduce evidence to prove the allegations.'''),
+ ('Prayer and close', '''WHEREFORE the Plaintiff prays that judgment be entered against the Defendant with the reliefs sought in the plaint.
+
+DATED at [place] this [day] of [month], 2022.
+
+____________________________
+COUNSEL FOR THE PLAINTIFF
+
+DRAWN AND FILED BY:
+NNNN Advocates, [address withheld]''')]
