@@ -48,6 +48,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence']),
+    ('Defamation disputes', ['employment-reference-defamation-plaint']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
@@ -172,6 +173,10 @@ def guide(slug, item):
         source_note = 'Adapted from a private OCR source. Identifiers are masked and supporting records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
         example_note = 'Names and locations are masked, but financial and relationship details may still identify the case. OCR ordering and annexure labels need verification against the original. Attachments are not published.'
+    if slug == 'employment-reference-defamation-plaint':
+        source_note = 'Structure informed by a private OCR plaint; original documents are not published.'
+        source_resource = '<span class="source-private">Private source not published</span>'
+        example_note = 'Schematic placeholders only, not the source allegations. Do not invent words or evidence. Verify law, facts, loss and possible defences.'
     if slug == 'disability-compensation-plaint':
         source_note = 'Adapted from a private OCR source. Identifying and sensitive details are withheld; supporting records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'

@@ -84,6 +84,8 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'employment-reference-defamation-plaint':
+        return {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
     if slug in BATCH_PLAINTS:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})
