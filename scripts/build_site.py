@@ -1,4 +1,5 @@
-"""Render the Markdown guides to a static site for GitHub Pages."""
+"""Build a static, document-focused guide site for GitHub Pages."""
+import json
 import re
 import shutil
 from html import escape
@@ -12,19 +13,61 @@ target = root / '_site'
 if target.exists():
     shutil.rmtree(target)
 target.mkdir()
-for path in source.rglob('*.md'):
-    text = path.read_text(encoding='utf-8')
-    # Local Markdown links must point to their rendered HTML counterparts.
-    text = re.sub(r'(\]\((?!https?://|#)[^)]*?)\.md(?=\))', r'\1.html', text)
-    title = text.splitlines()[0].lstrip('# ').strip()
-    body = markdown.markdown(text, extensions=['fenced_code', 'tables'])
-    output = target / path.relative_to(source).with_suffix('.html')
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} | Civil pleadings</title>
-<style>html{{color-scheme:light;background:#fff}}body{{font:16px/1.65 system-ui,sans-serif;max-width:70ch;margin:2rem auto;padding:0 1.25rem;color:#202b36;background:#fff}}a{{color:#075da5}}pre{{overflow:auto;background:#f7f7f7;padding:1rem}}h1,h2{{line-height:1.2}}li{{margin:.35em 0}}</style>
-</head><body><main>{body}</main></body></html>''', encoding='utf-8')
-
-# Publish the same structured records linked from each guide.
 shutil.copytree(source / 'templates', target / 'templates')
+shutil.copytree(source / 'assets', target / 'assets')
+records = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in sorted((source / 'templates').glob('*.json'))}
+SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
+REPO = 'https://github.com/onoke-valentine/Drafting-Civil-Pleadings'
+GROUPS = [
+    ('Before filing', ['notice-intention-to-sue']),
+    ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
+    ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice']),
+    ('Service of court process', ['affidavit-service', 'substituted-service-motion', 'failed-service-affidavit']),
+    ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
+]
+assert {s for _, group in GROUPS for s in group} == set(records)
+
+
+def layout(title, body, prefix=''):
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Illustrated drafting guides for Uganda civil proceedings."><title>{escape(title)} | Civil Pleadings Guide</title><link rel="stylesheet" href="{prefix}assets/site.css"></head><body><a class="skip" href="#content">Skip to content</a><header class="topbar"><div class="top-inner"><a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">§</span><span><strong>CIVIL PLEADINGS</strong><small>Uganda drafting guide</small></span></a><nav class="topnav" aria-label="Main navigation"><a href="{prefix}index.html#guides">Explore guides</a><a href="{REPO}">For developers</a><a class="source" href="{SOURCE}">View source PDF ↗</a></nav></div></header><main id="content">{body}</main><div class="shell"><footer class="footer"><span>Educational drafting support. Verify all law and court requirements.</span><span><a href="{SOURCE}">Judiciary source</a> &nbsp; · &nbsp; <a href="{REPO}">GitHub repository</a></span></footer></div></body></html>'''
+
+
+art = '''<svg viewBox="0 0 500 260" role="img" aria-label="Line illustration of legal documents and scales"><circle cx="285" cy="130" r="115" fill="#f3f6f1"/><circle cx="283" cy="130" r="86" fill="none" stroke="#d5e1d5" stroke-width="1"/><path d="M65 212h370" stroke="#c9d8cb"/><rect x="101" y="49" width="171" height="158" rx="2" fill="#fff" stroke="#9db7a2"/><rect x="112" y="39" width="171" height="158" rx="2" fill="#fff" stroke="#809d87"/><path d="M139 72h76M139 90h115M139 102h115M139 114h92M139 142h115M139 154h101M139 166h73" stroke="#d4dfd4" stroke-width="2"/><path d="M229 69h24M229 76h24" stroke="#bfa67b" stroke-width="2"/><path d="M356 62v126m-45-82 45-17 45 17m-45-17V74m-10-12h20m-49 44-19 43h38zm78 0-19 43h38zM330 195h52m-41-7h30" fill="none" stroke="#769581" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="356" cy="67" r="5" fill="#b99b6b"/><path d="M73 89h15M80 82v15M420 54h14M427 47v14M424 185h9M428.5 180v10" stroke="#bda779"/></svg>'''
+
+
+def home():
+    categories = []
+    count = 0
+    for heading, slugs in GROUPS:
+        cards = []
+        for slug in slugs:
+            count += 1
+            item = records[slug]
+            cards.append(f'''<a class="card" href="guides/{slug}.html" data-search="{escape((item['title'] + ' ' + item['purpose']).lower(), quote=True)}"><div class="card-top"><span class="card-icon" aria-hidden="true">▤</span><span>{count:02}</span></div><h4>{escape(item['title'])}</h4><p>{escape(item['purpose'])}</p><span class="card-bottom">VIEW GUIDE &nbsp; ↗</span></a>''')
+        categories.append(f'<section class="guide-group"><div class="category"><h3>{escape(heading)}</h3></div><div class="grid">{"".join(cards)}</div></section>')
+    return f'''<div class="shell"><section class="hero"><div class="hero-copy"><span class="eyebrow">A practical resource for civil proceedings</span><h1>Clearer drafting starts<br>with a good guide.</h1><p>Explore illustrated civil pleading formats, understand what belongs in each paragraph, and build a more confident first draft.</p></div><div class="hero-art">{art}</div></section><section id="guides"><div class="section-head"><div><span class="eyebrow">The drafting library</span><h2>Find a document guide</h2><p>22 formats, from the first notice to post-judgment applications.</p></div><label><span class="skip">Search guides</span><input class="search" id="search" type="search" placeholder="Search documents..." aria-label="Search document guides"></label></div><p id="empty" class="empty" role="status">No guides match your search. Try another term.</p>{''.join(categories)}</section><aside class="notice"><strong>A note before you begin.</strong> These illustrations are educational drafting aids, not legal advice or court-approved forms. Verify current Ugandan law, procedure, deadlines and court requirements with a qualified lawyer.</aside></div><script>const input=document.querySelector('#search');input.addEventListener('input',()=>{{const q=input.value.trim().toLowerCase();let count=0;document.querySelectorAll('.guide-group').forEach(group=>{{let n=0;group.querySelectorAll('.card').forEach(card=>{{const show=card.dataset.search.includes(q);card.hidden=!show;if(show){{n++;count++}}}});group.hidden=!n}});document.querySelector('#empty').style.display=count?'none':'block'}});</script>'''
+
+
+def section_html(text, heading):
+    match = re.search(r'^## ' + re.escape(heading) + r'\s*\n(.*?)(?=^## |\Z)', text, re.M | re.S)
+    return markdown.markdown(match.group(1).strip()) if match else ''
+
+
+def draft_text(text):
+    # Escape before adding markup so data cannot inject HTML.
+    return re.sub(r'\{\{([^{}]+)\}\}', lambda m: '<span class="placeholder">[' + escape(m.group(1)) + ']</span>', escape(text))
+
+
+def guide(slug, item):
+    text = (source / 'guides' / (slug + '.md')).read_text(encoding='utf-8')
+    paper, notes = [], []
+    for idx, sec in enumerate(item['sections'], 1):
+        paper.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}"><a class="marker" href="#note-{idx}" aria-label="Read note {idx}">{idx}</a>{draft_text(sec["text"])}</div>')
+        fields = ', '.join('[' + f + ']' for f in sec['fields'])
+        notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../templates/{slug}.json">Structured JSON template ↗</a><a href="{SOURCE}">Judiciary source PDF ↗</a></div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../templates/{slug}.json">Download JSON template ↗</a></div></header><section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
+
+(target / 'index.html').write_text(layout('Home', home()), encoding='utf-8')
+(target / 'guides').mkdir()
+for slug, item in records.items():
+    (target / 'guides' / (slug + '.html')).write_text(layout(item['title'], guide(slug, item), '../'), encoding='utf-8')
