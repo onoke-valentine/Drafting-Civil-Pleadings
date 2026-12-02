@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.1",
+  "id": "chattel-originating-summons",
+  "title": "Originating summons: chattel mortgage",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised chattel mortgage proceeding",
+    "scope": "Private source; OCR dates and amounts require verification. Annexure contents are not published."
+  },
+  "purpose": "A chattel mortgage originating summons seeking determination of foreclosure, sale and possession questions.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "transaction",
+    "procedural basis",
+    "plaintiff address",
+    "mortgage interest",
+    "foreclosure question",
+    "principal facility",
+    "insurance facility",
+    "security particulars",
+    "alleged default",
+    "claimed balance",
+    "sale question",
+    "possession question",
+    "hearing details",
+    "date",
+    "signature",
+    "registry details",
+    "court seal",
+    "filing address"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nORIGINATING SUMMONS NO. {{case number}}\n\nBETWEEN\n{{plaintiff}} ................................ PLAINTIFF\nAND\n{{defendant}} .............................. DEFENDANT\n\nORIGINATING SUMMONS\n(Arising out of {{transaction}}; brought under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "transaction",
+        "procedural basis"
+      ],
+      "instruction": "Identify the court, parties, transaction and current applicable procedure. Verify the historical source citation before relying on it."
+    },
+    {
+      "id": "section-2",
+      "heading": "Addressee and capacity",
+      "text": "TO: {{defendant}}\n\nWHEREAS {{plaintiff}} of {{plaintiff address}}, who claims an interest as {{mortgage interest}}, has applied for the determination of the following questions:",
+      "fields": [
+        "defendant",
+        "plaintiff",
+        "plaintiff address",
+        "mortgage interest"
+      ],
+      "instruction": "Identify the recipient, service address and the applicant’s claimed interest; do not assume the claim is established."
+    },
+    {
+      "id": "section-3",
+      "heading": "Questions and grounds",
+      "text": "1. Whether {{foreclosure question}}, based on the following facts:\n\n(a) {{principal facility}}.\n(b) {{insurance facility}}.\n(c) {{security particulars}}.\n(d) {{alleged default}}.\n(e) {{claimed balance}}.\n\n2. Whether {{sale question}}.\n\n3. Whether {{possession question}}.",
+      "fields": [
+        "foreclosure question",
+        "principal facility",
+        "insurance facility",
+        "security particulars",
+        "alleged default",
+        "claimed balance",
+        "sale question",
+        "possession question"
+      ],
+      "instruction": "Set out each question and supporting material fact accurately; verify arithmetic, security, applicable notices and available remedies."
+    },
+    {
+      "id": "section-4",
+      "heading": "Attendance and issuance",
+      "text": "YOU ARE REQUIRED, if you desire to be heard, to appear personally or by advocate on {{hearing details}}, when the court may make such orders as it considers appropriate.\n\nDATED: {{date}}\n\n{{signature}}\nCOUNSEL FOR THE PLAINTIFF\n\nLODGED IN THE REGISTRY: {{registry details}}\n\n{{court seal}}\nMAGISTRATE",
+      "fields": [
+        "hearing details",
+        "date",
+        "signature",
+        "registry details",
+        "court seal"
+      ],
+      "instruction": "Use the court-fixed hearing details and leave issuance and signature to the authorised person. Do not invent a seal."
+    },
+    {
+      "id": "section-5",
+      "heading": "Filing address",
+      "text": "DRAWN AND FILED BY:\n{{filing address}}",
+      "fields": [
+        "filing address"
+      ],
+      "instruction": "Use the actual drafter and address only in a real filing."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures."
+}
