@@ -25,7 +25,7 @@ class SiteTests(unittest.TestCase):
             page = Path('_site/guides', slug + '.html').read_text()
             self.assertIn('class="paper"', page)
             self.assertIn('Drafting notes', page)
-            self.assertIn('Fictional worked example', page)
+            self.assertIn('Worked example', page)
             self.assertIn('Download PDF template', page)
             self.assertIn('../pdf/' + slug + '.pdf', page)
             pdf = Path('_site/pdf', slug + '.pdf').read_bytes()
@@ -34,6 +34,11 @@ class SiteTests(unittest.TestCase):
             self.assertIn('../templates/' + slug + '.json', page)
             self.assertNotIn('—', page)
         self.assertNotIn('—', home)
+        pilot = Path('_site/guides/land-witness-statement.html').read_text()
+        self.assertIn('17 acres', pilot)
+        self.assertIn('20 acres', pilot)
+        self.assertIn('CERTIFICATE OF TRANSLATION', pilot)
+        self.assertIn('conflicting numbering', pilot)
 
 if __name__ == '__main__':
     unittest.main()
