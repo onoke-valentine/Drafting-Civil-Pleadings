@@ -43,6 +43,10 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
+## Land sale disputes
+
+- [Land sale and specific performance plaint](guides/land-sale-specific-performance.md)
+
 ## Property investment disputes
 
 - [Family investment plaint](guides/family-investment-plaint.md)
