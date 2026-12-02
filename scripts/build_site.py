@@ -183,7 +183,7 @@ def guide(slug, item):
     if slug == 'loan-dispute-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names and property identifiers are masked, but retained financial details may still identify the case. OCR wording, figures and annexure labels require checking against the original. Allegations are not findings.'
+        example_note = 'Names and property identifiers are masked, but retained financial details may still identify the case. The source prayer states that the bank owes the borrower a sum, although its account allegations suggest a different meaning. Verify the original, interest, calculations and annexure labels. Allegations are not findings.'
     if slug == 'vehicle-dispute-evidence':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
@@ -207,7 +207,7 @@ def guide(slug, item):
     if slug == 'property-rates-recovery-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'The account contains allegations, not findings. Source figures conflict and are omitted: reconcile the originals and check the law, calculations and annexure labels. Retained facts may still identify the matter.'
+        example_note = 'The account contains allegations, not findings. The pleaded annual figure and rateable value do not reconcile; the statement and demand also differ from the claim. Verify the original, calculations, law and annexure labels. Retained facts may still identify the matter. Annexures are not reproduced.'
     if slug in BATCH_PLAINTS:
         source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
