@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .chattel_templates import SUMMONS, AFFIDAVIT, section_records
 from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
 from .disability_source import SECTIONS as DISABILITY_SECTIONS
@@ -158,6 +159,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'employment-reference-defamation-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Private employment-related defamation plaint', 'scope': 'Source-informed structure; private source and attachments not reproduced.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EMPLOYMENT_DEFAMATION_SECTIONS), 'safety': 'Illustrative only. Verify the exact words, publication, losses, current law and defences.'}
     if slug in BATCH_PLAINTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised private plaint', 'scope': 'Private OCR source. Verify source, annexures and current law.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(BATCH_PLAINTS[slug]['sections']), 'safety': BATCH_PLAINTS[slug]['warning']}
     if slug == 'property-rates-recovery-plaint':

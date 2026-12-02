@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "employment-reference-defamation-plaint",
+  "title": "Plaint: employment reference defamation",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Private employment-related defamation plaint",
+    "scope": "Source-informed structure; private source and attachments not reproduced."
+  },
+  "purpose": "A claim concerning allegedly defamatory statements in an employment reference or vetting process.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "plaintiff description",
+    "service address",
+    "defendant descriptions",
+    "defendant service",
+    "claim",
+    "employment history",
+    "resignation and new position",
+    "relevant vetting or reference process",
+    "publication circumstances",
+    "words complained of",
+    "alleged meaning",
+    "recipients and manner",
+    "falsity and defamatory basis",
+    "particulars",
+    "causation and reputational harm",
+    "special damages and calculation",
+    "notice details",
+    "jurisdiction",
+    "declarations",
+    "special damages",
+    "other damages",
+    "injunction or other orders",
+    "interest and costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendants}} ................ DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Identify the correct court and each party; verify the court’s jurisdiction."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff description}}. The address for service is {{service address}}.\n\n2. The Defendants are {{defendant descriptions}}. Service will be effected as follows: {{defendant service}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "service address",
+        "defendant descriptions",
+        "defendant service",
+        "claim"
+      ],
+      "instruction": "State each party’s capacity, correct identity, service particulars and the nature of the claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Employment background",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{employment history}}.\n(b) {{resignation and new position}}.\n(c) {{relevant vetting or reference process}}.",
+      "fields": [
+        "employment history",
+        "resignation and new position",
+        "relevant vetting or reference process"
+      ],
+      "instruction": "Identify the dates and relevant roles; do not assume that a regulatory vetting requirement applies without verification."
+    },
+    {
+      "id": "section-4",
+      "heading": "Publication and meaning",
+      "text": "5. The Plaintiff alleges that {{publication circumstances}}.\n\n6. The words complained of are {{words complained of}}. The Plaintiff says they refer to the Plaintiff and mean {{alleged meaning}}.\n\n7. The recipients and manner of publication were {{recipients and manner}}.\n\n8. The Plaintiff alleges that the words were false and defamatory because {{falsity and defamatory basis}}. The particulars relied on are {{particulars}}.",
+      "fields": [
+        "publication circumstances",
+        "words complained of",
+        "alleged meaning",
+        "recipients and manner",
+        "falsity and defamatory basis",
+        "particulars"
+      ],
+      "instruction": "Plead the actual words where ascertainable, who published them, to whom, when and how; explain identification and meaning. Investigate the source and avoid inventing quotations or malice. Consider applicable privilege and other defences."
+    },
+    {
+      "id": "section-5",
+      "heading": "Causation, loss and notice",
+      "text": "9. The Plaintiff alleges {{causation and reputational harm}}.\n\n10. The Plaintiff claims special damages of {{special damages and calculation}}.\n\n11. Relevant notice or demand is {{notice details}}.\n\n12. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "causation and reputational harm",
+        "special damages and calculation",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Distinguish alleged publication, regulator or employer decisions and proven loss. Particularise and substantiate each item, period, assumptions and mitigation; future income is not automatically recoverable as special damages. Verify notice, limitation and jurisdiction."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declarations}}.\n(b) {{special damages}}.\n(c) {{other damages}}.\n(d) {{injunction or other orders}}.\n(e) {{interest and costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declarations",
+        "special damages",
+        "other damages",
+        "injunction or other orders",
+        "interest and costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Specify each remedy with a verified legal and factual basis; consider proportionality, available remedies, proper interest and procedural requirements."
+    }
+  ],
+  "safety": "Illustrative only. Verify the exact words, publication, losses, current law and defences."
+}

@@ -1110,3 +1110,9 @@ TEMPLATES = {'notice-intention-to-sue': {'title': 'Notice of intention to sue',
                                                 'costs and other relief',
                                                 'place and date',
                                                 'filing details']}}
+
+
+TEMPLATES['employment-reference-defamation-plaint'] = {
+    'title': 'Plaint: employment reference defamation',
+    'description': 'A claim concerning allegedly defamatory statements in an employment reference or vetting process.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendants', 'plaintiff description', 'service address', 'defendant descriptions', 'defendant service', 'claim', 'employment history', 'resignation and new position', 'relevant vetting or reference process', 'publication circumstances', 'words complained of', 'alleged meaning', 'recipients and manner', 'falsity and defamatory basis', 'particulars', 'causation and reputational harm', 'special damages and calculation', 'notice details', 'jurisdiction', 'declarations', 'special damages', 'other damages', 'injunction or other orders', 'interest and costs', 'place and date', 'filing details']}
