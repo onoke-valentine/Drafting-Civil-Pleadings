@@ -67,3 +67,32 @@ COUNSEL FOR THE PLAINTIFF
 
 DRAWN AND FILED BY:
 NNNN Advocates, [address withheld]''')]
+EVIDENCE = [
+ ('Caption', CAPTION+'SUMMARY OF EVIDENCE', 'Match the caption and party roles to the case file.'),
+ ('Summary', 'The Plaintiff shall adduce evidence to prove {{evidence summary}}.', 'Summarise the evidence to be offered on the pleaded issues; disputed assertions are not findings.'),
+ ('Witnesses', 'LIST OF WITNESSES\n\n1. {{principal witness}}.\n2. {{other witnesses}}.', 'Identify actual witnesses and verify any disclosure and leave requirements.'),
+ ('Documents', 'LIST OF DOCUMENTS\n\n1. {{purchase agreement}}.\n2. {{payment receipts}}.\n3. {{vehicle photographs}}.\n4. {{demand notice}}.\n5. {{police reference}}.\n6. {{other documents}}.', 'List genuine available records, not invented items. Protect sensitive information and observe court directions on disclosure and annexures.'),
+ ('Authorities and close', 'LIST OF AUTHORITIES\n\n{{authorities}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Verify all authorities and requirements under current law. Leave the signature and date for proper completion.')]
+EVIDENCE_EXAMPLE = [('Caption', EXAMPLE_CAPTION+'SUMMARY OF EVIDENCE'), ('Summary', '''The Plaintiff shall adduce evidence that he purchased the vehicle and that the Defendant unlawfully took it away and failed to return it. The Defendant disputes that account.'''), ('Lists', '''LIST OF WITNESSES
+1. XXXX, the Plaintiff.
+2. Other witnesses, subject to leave of court.
+
+LIST OF DOCUMENTS
+1. Purchase agreement.
+2. Payment receipts.
+3. Photographs of the vehicle.
+4. Demand notice.
+5. Police case reference, with identifying details withheld.
+6. Other documents, subject to leave of court.
+
+LIST OF AUTHORITIES
+1. Evidence Act.
+2. Civil Procedure Act.
+3. Civil Procedure Rules.
+4. Other authorities, subject to leave of court. Verify current versions and relevance.'''), ('Close', '''DATED at [place] this [day] of [month], [year].
+
+____________________________
+COUNSEL FOR THE PLAINTIFF
+
+DRAWN AND FILED BY:
+NNNN Advocates, [address withheld]''')]
