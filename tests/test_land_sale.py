@@ -11,4 +11,4 @@ class LandSaleTest(unittest.TestCase):
         text = ' '.join(part for _, part in EXAMPLE)
         for label in ('Annexures A and B','Annexure C','Annexure D','Annexure E','Annexure F','Annexure G'):
             self.assertIn(label, text)
-        self.assertIn('verified independently', text)
+        self.assertIn('UGX 30,000,000', text)

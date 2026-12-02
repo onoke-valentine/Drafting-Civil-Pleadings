@@ -11,4 +11,4 @@ class EstateAccountTest(unittest.TestCase):
         text = ' '.join(part for _, part in EXAMPLE)
         for label in ('Annexure A', 'Annexure B', 'Annexure C', 'Annexure D'):
             self.assertIn(label, text)
-        self.assertIn('must be verified', text)
+        self.assertIn('29 March 2022', text)

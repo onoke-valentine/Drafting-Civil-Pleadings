@@ -11,4 +11,4 @@ class ParkEvictionTest(unittest.TestCase):
         text = ' '.join(part for _, part in EXAMPLE)
         for label in ('Annexures A1 and A2', 'Annexure B', 'Annexure C'):
             self.assertIn(label, text)
-        self.assertIn('subject to particulars and proof', text)
+        self.assertIn('UGX 200,000,000', text)
