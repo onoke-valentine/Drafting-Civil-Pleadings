@@ -11,7 +11,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-MAX_WORKERS = 50
+MAX_WORKERS = 100
 OCR_LOCK = threading.Lock()
 OCR_ENGINE = None
 
@@ -55,6 +55,27 @@ def classify(text):
     return 'Unclassified'
 
 
+# Prefer actual document headings over keywords embedded in captions or body text.
+# These are intentionally conservative: a scanner must not treat a mere mention
+# of a plaint as a main pleading or publish an evidence summary as one.
+HEADING_TYPES = [
+    ('Supporting document', re.compile(r'^\s*(?:SUMMARY OF EVIDENCE|LIST OF (?:DOCUMENTS|WITNESSES|AUTHORITIES)|SCHEDULING NOTES|TRIAL BUNDLE|WITNESS\s*STATEMENT|AFFIDAVIT(?: IN SUPPORT)?)\s*[:.]*\s*$', re.I | re.M)),
+    ('Originating summons', re.compile(r'^\s*ORIGINATING\s+SUMMONS\s*[:.]*\s*$', re.I | re.M)),
+    ('Written statement of defence', re.compile(r'^\s*WRITTEN\s+STATEMENT\s+OF\s+DEFEN[CS]E\s*[:.]*\s*$', re.I | re.M)),
+    ('Reply to defence', re.compile(r'^\s*REPLY\s+TO\s+(?:WRITTEN\s+STATEMENT\s+OF\s+)?DEFEN[CS]E\s*[:.]*\s*$', re.I | re.M)),
+    ('Notice of motion', re.compile(r'^\s*NOTICE\s+OF\s+MOTION\s*[:.]*\s*$', re.I | re.M)),
+    ('Plaint', re.compile(r'^\s*PLAINT\s*[:.]*\s*$', re.I | re.M)),
+]
+
+
+def main_document_kind(text):
+    # Use the first recognised document heading: later annexures in a combined
+    # PDF must not change its primary classification. Unknown OCR is not skipped.
+    matches = [(m.start(), label) for label, pattern in HEADING_TYPES
+               if (m := pattern.search(text[:12000]))]
+    return min(matches, default=(0, 'Uncertain'))[1]
+
+
 class PipelineError(Exception):
     pass
 
@@ -80,10 +101,10 @@ def extract_pdf(path):
 
 
 class Engine:
-    """SQLite-backed job ledger with 50 max concurrent extraction tasks."""
+    """SQLite-backed job ledger with up to 100 concurrent extraction tasks."""
     def __init__(self, data_dir, workers=MAX_WORKERS, extractor=extract_pdf):
         if not 1 <= workers <= MAX_WORKERS:
-            raise ValueError('Worker count must be between 1 and 50')
+            raise ValueError('Worker count must be between 1 and 100')
         self.root = Path(data_dir).resolve()
         self.root.mkdir(parents=True, exist_ok=True, mode=0o700)
         self.sources = self.root / 'sources'
@@ -154,14 +175,20 @@ class Engine:
             self._set(job_id, status='processing', stage='Extracting text', error=None)
             text, pages, missing_pages = self.extractor(self.sources / (job_id + '.pdf'))
             self._set(job_id, stage='Classifying', pages=pages, missing_pages=missing_pages)
-            category = classify(text)
+            category = main_document_kind(text)
             # Do not persist extracted source text or publish unreviewed case details.
             if missing_pages:
                 self._set(job_id, status='needs_attention', stage='Incomplete extraction', category=category,
                           error=f'{missing_pages} page(s) had no extractable text; OCR is required.')
+            elif category == 'Supporting document':
+                self._set(job_id, status='excluded', stage='Supporting material excluded', category=category,
+                          error='Excluded from main-pleading workflow; no document was published.')
+            elif category == 'Uncertain':
+                self._set(job_id, status='needs_attention', stage='Classification uncertain', category=category,
+                          error='Could not confidently identify a main pleading. Inspect the source privately.')
             else:
-                self._set(job_id, status='needs_review', stage='Classification complete', category=category,
-                          error='Template generation and anonymisation are not configured; nothing was published.')
+                self._set(job_id, status='needs_review', stage='Main pleading identified', category=category,
+                          error='Source-specific drafting, anonymisation and publishing are not configured; nothing was published.')
         except Exception as exc:
             # Library exceptions can contain private text or paths. Store only known safe messages.
             safe = str(exc) if isinstance(exc, PipelineError) else 'PDF processing failed. Inspect the source privately.'
@@ -172,7 +199,7 @@ class Engine:
             rows = db.execute('SELECT status, COUNT(*) AS n FROM jobs GROUP BY status').fetchall()
             jobs = db.execute('''SELECT id,status,stage,category,pages,missing_pages,error,created_at,updated_at
                                FROM jobs ORDER BY created_at DESC, rowid DESC LIMIT 100''').fetchall()
-        counts = {status: 0 for status in ('queued', 'processing', 'needs_review', 'needs_attention', 'failed', 'published')}
+        counts = {status: 0 for status in ('queued', 'processing', 'needs_review', 'needs_attention', 'excluded', 'failed', 'published')}
         for row in rows:
             counts[row['status']] = row['n']
         return {'counts': counts, 'total': sum(counts.values()), 'workers': self.workers,
