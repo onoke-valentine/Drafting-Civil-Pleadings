@@ -4,9 +4,7 @@
   "title": "Summons to file defence",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
   "purpose": "The court-issued ordinary summons accompanying the plaint.",
   "fields": [
@@ -51,7 +49,7 @@
         "response deadline",
         "consequence"
       ],
-      "instruction": "Insert the court-approved obligation and independently verified deadline and consequences; do not assume the source’s sample period."
+      "instruction": "Insert the court-approved obligation and independently verified deadline and consequences; independently verify the applicable deadline."
     },
     {
       "id": "section-4",

@@ -4,8 +4,7 @@
   "title": "Plaint: disputed loan balance",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Anonymised disputed loan plaint",
-    "scope": "Private OCR source; check calculations and annexure labels against original."
+    "title": "Civil pleading template"
   },
   "purpose": "A borrower’s claim concerning an alleged loan balance, interest and security.",
   "fields": [

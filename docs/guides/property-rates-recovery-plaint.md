@@ -1,6 +1,5 @@
 # Plaint: recovery of property rates
 
-This illustration is adapted from an OCR-extracted private plaint. Names, location, dates, amounts and property identifiers are withheld. Source records are not published. Retained factual details may still identify the matter. The pleading and accompanying statement contain inconsistent figures and the OCR contains apparent numerical errors. Do not use those numbers without checking the originals and reconciling the account.
 
 ## When to use and limits
 

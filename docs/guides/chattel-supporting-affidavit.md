@@ -1,6 +1,5 @@
 # Supporting affidavit: chattel mortgage
 
-An affidavit supporting a chattel mortgage originating summons and identifying numbered annexures. Based on an anonymised, OCR-extracted private source. Names, addresses, case references and vehicle identifiers are masked. The worked example retains the account while the attachments themselves are not published. OCR text contains inconsistent dates and financial figures; verify against the original before use.
 
 [All guides](../index.md)
 
@@ -118,7 +117,7 @@ I, {{deponent}} of {{deponent address}}, do solemnly swear or affirm and state a
 9. The claimed total and basis for enforcement are {{claimed balance}}.
 ```
 
-→ **Fill / review:** Check every date, payment, balance, calculation and annexure label against actual records. The OCR source contains inconsistent dates and amounts requiring verification.
+→ **Fill / review:** Check every date, payment, balance, calculation and annexure label against actual records.
 
 → **Placeholders:** `{{alleged default}}`, `{{demand details}}`, `{{demand annexures}}`, `{{insurance balance}}`, `{{insurance statement annexure}}`, `{{principal balance}}`, `{{principal statement annexure}}`, `{{claimed balance}}`.
 
@@ -167,5 +166,3 @@ DRAWN AND FILED BY:
 <!-- illustration:end -->
 
 ## Review before filing or service
-
-Check all sums, dates, party roles, annexure labels, authority, procedure and court requirements. The OCR source contains unresolved inconsistencies and the worked example is not evidence of any claim.

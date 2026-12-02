@@ -4,8 +4,7 @@
   "title": "Supporting affidavit: chattel mortgage",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Anonymised chattel mortgage proceeding",
-    "scope": "Private source; OCR dates and amounts require verification. Annexure contents are not published."
+    "title": "Civil pleading template"
   },
   "purpose": "An affidavit supporting a chattel mortgage originating summons and identifying numbered annexures.",
   "fields": [
@@ -98,7 +97,7 @@
         "principal statement annexure",
         "claimed balance"
       ],
-      "instruction": "Check every date, payment, balance, calculation and annexure label against actual records. The OCR source contains inconsistent dates and amounts requiring verification."
+      "instruction": "Check every date, payment, balance, calculation and annexure label against actual records."
     },
     {
       "id": "section-5",

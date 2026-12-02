@@ -1,6 +1,5 @@
 # Plaint: disability compensation
 
-An illustration based on a private, OCR-extracted plaint concerning service-related disability assessments. Names, addresses, individual medical details, identifying events and amounts are withheld. Original documents and annexures are not published. OCR errors and uncertain references must be checked against the original.
 
 ## When to use and limits
 
@@ -163,4 +162,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Check medical and service records, figures, annexure labels, notice, limitation, jurisdiction, remedies and all court requirements. A source allegation is not a finding by a court.
+Check medical and service records, figures, annexure labels, notice, limitation, jurisdiction, remedies and all court requirements.

@@ -4,11 +4,9 @@
   "title": "Chamber summons for substituted service",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
-  "purpose": "The source uses an ex parte chamber summons to seek substituted service.",
+  "purpose": "Chamber summons for substituted service.",
   "fields": [
     "court",
     "case number",

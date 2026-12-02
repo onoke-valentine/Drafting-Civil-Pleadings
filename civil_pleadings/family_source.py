@@ -26,7 +26,7 @@ PLAINT_EXAMPLE=[('Caption',CAPTION+'PLAINT'),('Parties and claim', '''1. The Pla
 (c) Under another understanding, the Plaintiffs contributed to developing a recreation facility in return for a 60% share.
 (d) The Defendant also supervised the Plaintiffs' farm as caretaker and received money for activities there.
 (e) The Plaintiffs sent money on different dates through different payment systems, including through an intermediary, totalling approximately UGX 408,897,068. Copies of transfers and bank statements are attached collectively and marked Annexure B.
-(f) The Defendant allegedly excluded the Plaintiffs from the rental and recreation developments and diverted money intended for the farm to develop neighbouring land. Photographs are referred to in the source; their labels must be checked against the original.'''),('Loss and jurisdiction', '''5. The Plaintiffs allege loss of trust, inability to continue the ventures, inconvenience and mental anguish.
+(f) The Defendant allegedly excluded the Plaintiffs from the rental and recreation developments and diverted money intended for the farm to develop neighbouring land. [Photographs, if available, to be identified and attached.]'''),('Loss and jurisdiction', '''5. The Plaintiffs allege loss of trust, inability to continue the ventures, inconvenience and mental anguish.
 
 6. Notice of intention to sue was communicated but allegedly ignored.
 

@@ -1,6 +1,5 @@
 # Plaint: bank title release and alleged negligence
 
-This guide is adapted from a private OCR-extracted main pleading. Names and identifiers are masked and source records are not published. Retained facts may still identify a matter. Medical information and identifiers are withheld. The causal connection, special-damage arithmetic, appropriate parties and relief require independent verification.
 
 ## Drafting directions
 

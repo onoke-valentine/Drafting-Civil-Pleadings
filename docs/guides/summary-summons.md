@@ -11,7 +11,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 ## Drafting directions
 
 - Use the correct summary-suit form and attach the required plaint and annexures.
-- Explain the leave-to-defend procedure and consequence of default as required by the court. The source example says 10 days; independently verify the current period and computation.
+- Explain the leave-to-defend procedure and consequence of default as required by the court. Independently verify the current period and computation.
 - Obtain court issuance and seal; verify valid service before calculating any response date.
 
 ## Working checklist

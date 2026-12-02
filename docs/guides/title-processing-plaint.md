@@ -1,6 +1,5 @@
 # Plaint: delayed land title processing
 
-Adapted from a private OCR-extracted main pleading. Identifiers are masked and source records are not published. Retained facts may still identify a matter. The source contains inconsistent amounts in different passages. Verify payment, status of title, applicable law and alternative remedies before use.
 
 ## Drafting directions
 

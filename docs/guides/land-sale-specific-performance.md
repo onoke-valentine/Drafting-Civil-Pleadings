@@ -1,6 +1,5 @@
 # Plaint: land sale and specific performance
 
-An illustration adapted from a private OCR-extracted plaint. Names, addresses, dates, case and property identifiers are withheld. Amounts and transaction details remain and may identify the matter. Supporting records are not published. Check OCR, calculations and annexure labels against the original.
 
 ## When to use and limits
 

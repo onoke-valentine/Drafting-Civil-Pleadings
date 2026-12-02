@@ -1,6 +1,5 @@
 # Summary of evidence: vehicle purchase dispute
 
-A private OCR-extracted source informs this illustration. Names, addresses, case and vehicle identifiers are withheld. The opposing parties dispute the underlying facts. Original documents are not published.
 
 ## When to use and limits
 
@@ -122,4 +121,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Verify the OCR, each witness and document, authorities, disclosure, filing and service requirements against the original and current law.
+Verify each witness and document, authorities, disclosure, filing and service requirements under current law.

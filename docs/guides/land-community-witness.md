@@ -1,6 +1,5 @@
 # Plaintiff witness statement: community leader
 
-A community witness describes a land dispute, mediation and knowledge of the property. This is a structural adaptation from a private source. The worked example masks names, places, addresses and direct identifiers while retaining the sequence and substance of the account. The OCR produced out-of-order text; paragraph order was reconstructed.
 
 [All guides](../index.md)
 
@@ -217,7 +216,7 @@ DEPONENT / WITNESS
 BEFORE ME: {{commissioner}}
 ```
 
-→ **Fill / review:** The source appears to contain a jurat. Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath.
+→ **Fill / review:** Verify whether the applicable court requires a sworn affidavit or an ordinary witness statement. Never simulate an actual signature or oath.
 
 → **Placeholders:** `{{witness}}`, `{{jurat}}`, `{{commissioner}}`.
 
@@ -228,7 +227,7 @@ DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Insert the authorised drafter and service details only in a real filing. No source lawyer or contact details are reproduced here.
+→ **Fill / review:** Insert the authorised drafter and service details only in a real filing.
 
 → **Placeholders:** `{{filing address}}`.
 

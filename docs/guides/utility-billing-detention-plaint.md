@@ -1,6 +1,5 @@
 # Plaint: utility billing and alleged detention
 
-This structure is informed by a private OCR-extracted multiparty plaint involving utility demands and alleged detention and related wrongs. The public worked illustration summarises allegations with direct identifiers masked; retained facts may still identify the case. Supporting material is not reproduced.
 
 ## When to use and limits
 
@@ -12,7 +11,7 @@ Use as a starting point for review by a qualified Ugandan lawyer. Verify current
 - Set out utility bills, demands and payments chronologically; plead fraud only with supported particulars, not merely because a bill is disputed.
 - For any defamation claim identify the actual words, speaker, recipients, date, meaning and reliable translation if required. Never invent quotations.
 - Particularise and support each special loss; avoid double recovery. Review any request for injunctive relief and whether a separate application is needed.
-- Verify the original documents, OCR and any annexure labels. Keep sensitive materials private.
+- Verify the documents and annexure labels. Keep sensitive materials private.
 
 <!-- illustration:start -->
 ## Annotated document illustration

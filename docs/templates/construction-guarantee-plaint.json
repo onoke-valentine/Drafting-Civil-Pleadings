@@ -4,8 +4,7 @@
   "title": "Plaint: construction contract and performance guarantee",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Anonymised private plaint",
-    "scope": "Private OCR source. Verify source, annexures and current law."
+    "title": "Civil pleading template"
   },
   "purpose": "A contractor disputes a guarantee demand and seeks completion and contract relief.",
   "fields": [
@@ -149,7 +148,7 @@
         "place and date",
         "filing details"
       ],
-      "instruction": "Verify the source inconsistency about the party in breach and the factual and legal basis for every requested order."
+      "instruction": "Verify the party in breach and the factual and legal basis for every requested order."
     }
   ],
   "safety": "The source prayer identifies the Plaintiff as the party in breach, contrary to other allegations. Verify the original and instructions. The arbitration and guarantee allegations are disputed, not findings. Retained dates and sums may identify the matter."

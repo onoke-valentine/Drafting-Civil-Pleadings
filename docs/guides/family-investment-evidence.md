@@ -1,6 +1,5 @@
 # Summary of evidence: family investment dispute
 
-A summary of proposed evidence, documents, witnesses and authorities for a property investment dispute. This illustration adapts a private OCR source. Identifiers and locations are masked, but retained financial and relationship details may still identify the matter. The OCR is disordered and must be checked against the original. Attachments are not published.
 
 ## When to use and limits
 
@@ -122,4 +121,4 @@ DRAWN AND FILED BY:
 
 ## Review before filing or service
 
-Review the chronology, figures, legal basis, remedies and execution. OCR ordering and labels are uncertain.
+Review the chronology, figures, legal basis, remedies and execution.

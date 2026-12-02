@@ -1,6 +1,5 @@
 # Plaint: vehicle sale and alleged fraud
 
-This guide is adapted from a private OCR-extracted main pleading. Names and identifiers are masked and source records are not published. Retained facts may still identify a matter. The source has conflicting figures for claimed business loss. Verify written and numeric amounts, payments, title records, fraud particulars and annexures against the originals.
 
 ## Drafting directions
 

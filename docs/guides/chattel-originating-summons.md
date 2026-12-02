@@ -1,6 +1,5 @@
 # Originating summons: chattel mortgage
 
-A chattel mortgage originating summons seeking determination of foreclosure, sale and possession questions. Based on an anonymised, OCR-extracted private source. Names, addresses, case references and vehicle identifiers are masked. The worked example retains the account while the attachments themselves are not published. OCR text contains inconsistent dates and financial figures; verify against the original before use.
 
 [All guides](../index.md)
 
@@ -64,7 +63,7 @@ ORIGINATING SUMMONS
 (Arising out of {{transaction}}; brought under {{procedural basis}})
 ```
 
-→ **Fill / review:** Identify the court, parties, transaction and current applicable procedure. Verify the historical source citation before relying on it.
+→ **Fill / review:** Identify the court, parties, transaction and current applicable procedure. Verify applicable law and procedure.
 
 → **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`, `{{transaction}}`, `{{procedural basis}}`.
 
@@ -134,5 +133,3 @@ DRAWN AND FILED BY:
 <!-- illustration:end -->
 
 ## Review before filing or service
-
-Check all sums, dates, party roles, annexure labels, authority, procedure and court requirements. The OCR source contains unresolved inconsistencies and the worked example is not evidence of any claim.

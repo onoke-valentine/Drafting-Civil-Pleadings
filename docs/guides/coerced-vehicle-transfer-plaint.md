@@ -1,6 +1,5 @@
 # Plaint: recovery of vehicle after alleged duress
 
-Adapted from a private OCR-extracted main pleading. Identifiers are masked and source records are not published. Retained facts may still identify a matter. Dates and registration details in the OCR conflict. Verify the original, court order, possession and jurisdiction. Sensitive underlying records are not reproduced.
 
 ## Drafting directions
 

@@ -1,6 +1,5 @@
 # Defence: alleged project-fund mismanagement
 
-This illustration is adapted from a private OCR-extracted written statement of defence. Direct identifiers are masked but retained facts and sums may identify the matter. The plaint, audit reports and other project records were not reviewed or published; the example records one party's position, not findings.
 
 ## When to use and limits
 
@@ -12,7 +11,7 @@ A qualified Ugandan lawyer should review the actual claim, project documents, lo
 - Explain roles, authority, procurement, approvals, payments and oversight using verified documents.
 - Identify genuine audit objections and any earlier audits without inventing an expert conclusion.
 - Respond to each claimed loss and verify the legal basis of the defence. Keep confidential records private.
-- Check the original OCR, dates, amounts and filing requirements.
+- Check dates, amounts and filing requirements.
 
 <!-- illustration:start -->
 ## Annotated document illustration

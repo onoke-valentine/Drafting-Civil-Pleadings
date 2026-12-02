@@ -4,11 +4,9 @@
   "title": "Affidavit supporting setting aside default judgment",
   "jurisdiction": "Uganda",
   "source": {
-    "title": "Civil Proceedings, Uganda Judiciary",
-    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
-    "scope": "Illustrative examples; verify current law and court requirements."
+    "title": "Civil pleading template"
   },
-  "purpose": "The source describes alleged non-service, discovery of execution and a proposed defence.",
+  "purpose": "Affidavit supporting setting aside default judgment.",
   "fields": [
     "court",
     "case number",

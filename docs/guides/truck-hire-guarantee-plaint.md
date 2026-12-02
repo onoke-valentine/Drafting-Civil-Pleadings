@@ -1,6 +1,5 @@
 # Plaint: truck hire arrears and guarantee
 
-Adapted from a private OCR-extracted main pleading. Identifiers are masked and source records are not published. Retained facts may still identify a matter. Verify the guarantee, account, vehicle condition and loss. The source contains OCR and party-description ambiguities.
 
 ## Drafting directions
 

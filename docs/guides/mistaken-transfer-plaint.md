@@ -1,6 +1,5 @@
 # Plaint: mistaken transfer and restitution
 
-Adapted from a private OCR-extracted main pleading. Identifiers are masked and source records are not published. Retained facts may still identify a matter. Verify the bank records, remaining balance, identity of the recipient and basis of each individual defendant’s liability. Allegations are not findings.
 
 ## Drafting directions
 

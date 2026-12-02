@@ -1,6 +1,5 @@
 # Plaint: construction contract and performance guarantee
 
-This guide is adapted from a private OCR-extracted main pleading. Names and identifiers are masked and source records are not published. Retained facts may still identify a matter. The source includes a contradictory declaration about breach. A foreign arbitration venue does not by itself establish invalidity. Verify the agreement and current law.
 
 ## Drafting directions
 
@@ -173,7 +172,7 @@ DRAWN AND FILED BY:
 {{filing details}}
 ```
 
-→ **Fill / review:** Verify the source inconsistency about the party in breach and the factual and legal basis for every requested order.
+→ **Fill / review:** Verify the party in breach and the factual and legal basis for every requested order.
 
 → **Placeholders:** `{{breach declaration}}`, `{{fraud declaration}}`, `{{performance declaration}}`, `{{completion certificate order}}`, `{{injunction}}`, `{{guarantee declaration}}`, `{{arbitration declaration}}`, `{{contract balance}}`, `{{general damages}}`, `{{costs}}`, `{{place and date}}`, `{{filing details}}`.
 

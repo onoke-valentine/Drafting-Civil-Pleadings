@@ -1,6 +1,5 @@
 # Summary plaint: loan and dishonoured cheque
 
-Adapted from a private OCR-extracted main pleading. Identifiers are masked and source records are not published. Retained facts may still identify a matter. The source disagrees on the loan amount and interest description. Reconcile the cheque, loan and payments and verify summary procedure before filing.
 
 ## Drafting directions
 
