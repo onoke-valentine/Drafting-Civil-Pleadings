@@ -16,7 +16,7 @@ class PortalTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.token_patch = patch.dict(os.environ, {'PORTAL_TOKEN': 'test-token'})
         self.token_patch.start()
-        self.app = create_app(self.tmp.name, workers=2, extractor=lambda _: ('PLAINTIFF WITNESS STATEMENT private content', 1, 0))
+        self.app = create_app(self.tmp.name, workers=2, extractor=lambda _: ('THE COURT\nPLAINT\nprivate content', 1, 0))
         self.client = self.app.test_client()
 
     def tearDown(self):
@@ -34,7 +34,7 @@ class PortalTests(unittest.TestCase):
         result = self.client.get('/api/status').get_json()
         self.assertEqual(result['counts']['needs_review'], 1)
         self.assertEqual(result['counts']['published'], 0)
-        self.assertEqual(result['jobs'][0]['category'], 'Witness statement')
+        self.assertEqual(result['jobs'][0]['category'], 'Plaint')
         self.assertNotIn('private content', str(result))
         self.assertNotIn('private-filename', str(result))
         self.assertEqual(send().get_json()['created'], False)
@@ -63,7 +63,7 @@ class PortalTests(unittest.TestCase):
     def test_worker_limit(self):
         from portal.engine import Engine
         with self.assertRaises(ValueError):
-            Engine(self.tmp.name, workers=51)
+            Engine(self.tmp.name, workers=101)
 
     def test_dashboard(self):
         response = self.client.get('/')
@@ -73,3 +73,29 @@ class PortalTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+@unittest.skipUnless(AVAILABLE, 'portal requires Flask and pypdf')
+class MainPleadingSelectionTests(unittest.TestCase):
+    def test_headings_and_order(self):
+        from portal.engine import main_document_kind
+        self.assertEqual(main_document_kind('XXXX PLAINTIFF\nSUMMARY OF EVIDENCE\nThe plaint is discussed'), 'Supporting document')
+        self.assertEqual(main_document_kind('XXXX PLAINTIFF\nPLAINT\nAFFIDAVIT IN SUPPORT'), 'Plaint')
+        self.assertEqual(main_document_kind('XXXX PLAINTIFF\nWRITTEN STATEMENT OF DEFENCE\n'), 'Written statement of defence')
+        self.assertEqual(main_document_kind('XXXX PLAINTIFF\nORIGINATING SUMMONS\n'), 'Originating summons')
+        self.assertEqual(main_document_kind('XXXX PLAINTIFF\nREPLY TO WRITTEN STATEMENT OF DEFENCE\n'), 'Reply to defence')
+        self.assertEqual(main_document_kind('PLAINTIFF mentioned only'), 'Uncertain')
+    def test_support_and_unknown_not_published(self):
+        from portal.engine import Engine
+        with tempfile.TemporaryDirectory() as tmp:
+            engine = Engine(tmp, workers=100, extractor=lambda _: ('SUMMARY OF EVIDENCE\nprivate', 1, 0))
+            try:
+                job, _ = engine.enqueue(b'%PDF-evidence')
+                engine.futures[job].result(timeout=5)
+                self.assertEqual(engine.stats()['counts']['excluded'], 1)
+                engine.extractor = lambda _: ('unreadable headline', 1, 0)
+                job, _ = engine.enqueue(b'%PDF-unknown')
+                engine.futures[job].result(timeout=5)
+                self.assertEqual(engine.stats()['counts']['needs_attention'], 1)
+                self.assertEqual(engine.stats()['counts']['published'], 0)
+            finally:
+                engine.close()

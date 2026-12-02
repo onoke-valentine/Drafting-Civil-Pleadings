@@ -12,10 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 25 * 1024 * 1024
 
 
-def create_app(data_dir=None, workers=50, extractor=None):
+def create_app(data_dir=None, workers=None, extractor=None):
     app = Flask(__name__)
     app.config['MAX_CONTENT_LENGTH'] = MAX_BYTES + 256 * 1024
-    opts = {'workers': workers}
+    opts = {'workers': workers if workers is not None else int(os.environ.get('PORTAL_WORKERS', '50'))}
     if extractor:
         opts['extractor'] = extractor
     engine = Engine(data_dir or os.environ.get('PORTAL_DATA_DIR', ROOT / '.portal-data'), **opts)
