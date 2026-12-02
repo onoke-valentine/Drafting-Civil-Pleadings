@@ -25,6 +25,69 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Jurat.
 - [ ] Commissioner.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/verifying-affidavit.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+AFFIDAVIT VERIFYING SUMMARY PLAINT
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`.
+
+### 2. Identity
+
+```text
+I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+```
+
+→ **Fill / review:** Identify the deponent, address and relationship to the claim.
+
+→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+
+### 3. Claim
+
+```text
+1. The facts and amount of the claim within my knowledge are {{claim}}.
+```
+
+→ **Fill / review:** State the amount and how the deponent knows it, with relevant records.
+
+→ **Placeholders:** `{{claim}}`.
+
+### 4. Verification
+
+```text
+2. I verify the relevant contents of the plaint as follows: {{verification}}.
+```
+
+→ **Fill / review:** Distinguish personal knowledge from information and identify its source.
+
+→ **Placeholders:** `{{verification}}`.
+
+### 5. Jurat
+
+```text
+SWORN / AFFIRMED: {{jurat}}
+BEFORE: {{commissioner}}
+```
+
+→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
+
+→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

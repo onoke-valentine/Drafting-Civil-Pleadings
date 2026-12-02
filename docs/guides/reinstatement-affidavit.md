@@ -27,6 +27,79 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Jurat.
 - [ ] Commissioner.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/reinstatement-affidavit.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+AFFIDAVIT SUPPORTING REINSTATEMENT
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`.
+
+### 2. Identity
+
+```text
+I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+```
+
+→ **Fill / review:** Identify deponent and how the deponent knows the facts.
+
+→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+
+### 3. Dismissal
+
+```text
+1. The suit was fixed for {{hearing date}} and the dismissal details are {{dismissal details}}.
+```
+
+→ **Fill / review:** State the hearing and order accurately and identify supporting records.
+
+→ **Placeholders:** `{{hearing date}}`, `{{dismissal details}}`.
+
+### 4. Absence
+
+```text
+2. The reason for non-appearance was {{reason for absence}}.
+```
+
+→ **Fill / review:** Give a candid factual account and identify sources of information.
+
+→ **Placeholders:** `{{reason for absence}}`.
+
+### 5. Subsequent steps
+
+```text
+3. The subsequent chronology is {{timeline}}.
+```
+
+→ **Fill / review:** State when the dismissal was discovered and what was done thereafter; explain delay.
+
+→ **Placeholders:** `{{timeline}}`.
+
+### 6. Jurat
+
+```text
+SWORN / AFFIRMED: {{jurat}}
+BEFORE: {{commissioner}}
+```
+
+→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
+
+→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

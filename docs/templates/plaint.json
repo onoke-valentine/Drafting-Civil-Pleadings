@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "plaint",
+  "title": "Ordinary plaint",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The initiating pleading in the ordinary civil suit example.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "parties",
+    "claim",
+    "facts",
+    "jurisdiction",
+    "relief",
+    "date",
+    "signature",
+    "filing address"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nORDINARY PLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties",
+      "text": "1. The plaintiff and defendant are described as follows: {{parties}}.",
+      "fields": [
+        "parties"
+      ],
+      "instruction": "State identity, capacity, addresses and any representation relevant to each party."
+    },
+    {
+      "id": "section-3",
+      "heading": "Claim",
+      "text": "2. The plaintiff claims {{claim}}.",
+      "fields": [
+        "claim"
+      ],
+      "instruction": "Identify the cause and claim, including amounts and their basis where applicable."
+    },
+    {
+      "id": "section-4",
+      "heading": "Material facts",
+      "text": "3. The material facts are: {{facts}}.",
+      "fields": [
+        "facts"
+      ],
+      "instruction": "Plead numbered chronological facts, breach, loss and annexures; add subparagraphs as needed."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurisdiction",
+      "text": "4. This court has jurisdiction because {{jurisdiction}}.",
+      "fields": [
+        "jurisdiction"
+      ],
+      "instruction": "State the facts supporting territorial and monetary jurisdiction."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer",
+      "text": "WHEREFORE the plaintiff seeks: {{relief}}.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Set out each remedy, particularised special damages, interest basis and costs as applicable."
+    },
+    {
+      "id": "section-7",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "fields": [
+        "date",
+        "signature",
+        "filing address"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

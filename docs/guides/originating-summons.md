@@ -27,6 +27,70 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Supporting affidavit.
 - [ ] Court seal.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/originating-summons.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+PLAINTIFF: {{plaintiff}}
+DEFENDANT: {{defendant}}
+ORIGINATING SUMMONS FOR MORTGAGE QUESTIONS
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`.
+
+### 2. Matter
+
+```text
+IN THE MATTER OF {{property}} AND {{interest}}.
+```
+
+→ **Fill / review:** Identify the property, title and claimed mortgage or other interest accurately.
+
+→ **Placeholders:** `{{property}}`, `{{interest}}`.
+
+### 3. Questions
+
+```text
+The questions for determination are: {{questions}}.
+```
+
+→ **Fill / review:** State each question separately, tied to the underlying facts and lawful procedure.
+
+→ **Placeholders:** `{{questions}}`.
+
+### 4. Relief
+
+```text
+The relief sought is {{relief}}.
+```
+
+→ **Fill / review:** Specify the relief requested, subject to current mortgage law and required notices.
+
+→ **Placeholders:** `{{relief}}`.
+
+### 5. Support and issue
+
+```text
+Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.
+```
+
+→ **Fill / review:** Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.
+
+→ **Placeholders:** `{{supporting affidavit}}`, `{{court seal}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "notice-intention-to-sue",
+  "title": "Notice of intention to sue",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "A pre-action letter setting out the grievance and a proposed opportunity to resolve it.",
+  "fields": [
+    "recipient",
+    "client",
+    "facts",
+    "complaint",
+    "demand",
+    "response details",
+    "date",
+    "signature"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Address and reference",
+      "text": "TO: {{recipient}}\nDATE: {{date}}",
+      "fields": [
+        "recipient",
+        "date"
+      ],
+      "instruction": "Insert the recipient’s correct name and address and the date of the notice."
+    },
+    {
+      "id": "section-2",
+      "heading": "Client and history",
+      "text": "We act for {{client}}. The relevant facts are: {{facts}}.",
+      "fields": [
+        "client",
+        "facts"
+      ],
+      "instruction": "Give the client’s name and the material events in chronological order."
+    },
+    {
+      "id": "section-3",
+      "heading": "Complaint and request",
+      "text": "Our client complains that {{complaint}}. The action requested is {{demand}}. Please respond to {{response details}}.",
+      "fields": [
+        "complaint",
+        "demand",
+        "response details"
+      ],
+      "instruction": "Describe the alleged wrong and the requested action, response channel and verified period."
+    },
+    {
+      "id": "section-4",
+      "heading": "Close",
+      "text": "Yours faithfully,\n{{signature}}",
+      "fields": [
+        "signature"
+      ],
+      "instruction": "Insert the sender’s name and capacity; do not fabricate a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

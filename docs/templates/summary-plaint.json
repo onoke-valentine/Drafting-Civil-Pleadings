@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "summary-plaint",
+  "title": "Plaint under summary procedure",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source example seeks a liquidated loan debt using summary procedure.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "parties",
+    "claim",
+    "facts",
+    "jurisdiction",
+    "relief",
+    "date",
+    "signature",
+    "filing address"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nPLAINT UNDER SUMMARY PROCEDURE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties",
+      "text": "1. The parties and their addresses are: {{parties}}.",
+      "fields": [
+        "parties"
+      ],
+      "instruction": "State names, capacity and service particulars."
+    },
+    {
+      "id": "section-3",
+      "heading": "Summary claim",
+      "text": "2. The plaintiff claims {{claim}} under summary procedure.",
+      "fields": [
+        "claim"
+      ],
+      "instruction": "Identify the liquidated claim and check that the summary route is available."
+    },
+    {
+      "id": "section-4",
+      "heading": "Facts",
+      "text": "3. The relevant agreement, advance, due date and alleged default are: {{facts}}.",
+      "fields": [
+        "facts"
+      ],
+      "instruction": "Give transaction chronology, calculations, payments and referenced documents."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurisdiction",
+      "text": "4. The jurisdictional facts are: {{jurisdiction}}.",
+      "fields": [
+        "jurisdiction"
+      ],
+      "instruction": "Identify the territorial and monetary basis."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer",
+      "text": "WHEREFORE the plaintiff seeks {{relief}}.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Specify the amount, basis for interest and costs as appropriate."
+    },
+    {
+      "id": "section-7",
+      "heading": "Execution and filing",
+      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "fields": [
+        "date",
+        "signature",
+        "filing address"
+      ],
+      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

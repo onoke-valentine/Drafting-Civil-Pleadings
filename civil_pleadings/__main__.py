@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from .catalog import TEMPLATES
+from .templates import get_template, render
 
 
 def check(template, data):
@@ -33,6 +34,11 @@ def main(argv=None):
     validate = sub.add_parser('check', help='Check a JSON object for missing fields')
     validate.add_argument('template', choices=TEMPLATES)
     validate.add_argument('file', type=Path)
+    template = sub.add_parser('template', help='Export a structured RAG-ready template as JSON')
+    template.add_argument('template', choices=TEMPLATES)
+    draft = sub.add_parser('render', help='Fill known fields; leave unknown placeholders in place')
+    draft.add_argument('template', choices=TEMPLATES)
+    draft.add_argument('file', type=Path)
     args = parser.parse_args(argv)
     if args.command == 'list':
         for slug, entry in TEMPLATES.items():
@@ -41,8 +47,14 @@ def main(argv=None):
     if args.command == 'show':
         print(json.dumps(TEMPLATES[args.template], indent=2, ensure_ascii=False))
         return 0
+    if args.command == 'template':
+        print(json.dumps(get_template(args.template), indent=2, ensure_ascii=False))
+        return 0
     try:
         data = json.loads(args.file.read_text(encoding='utf-8'))
+        if args.command == 'render':
+            print(render(args.template, data))
+            return 0
         missing = check(args.template, data)
     except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         print(f'Error: {exc}', file=sys.stderr)

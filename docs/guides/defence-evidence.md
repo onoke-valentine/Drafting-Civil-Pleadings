@@ -27,6 +27,85 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/defence-evidence.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+PLAINTIFF: {{plaintiff}}
+DEFENDANT: {{defendant}}
+DEFENDANT EVIDENCE AND LISTS
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`.
+
+### 2. Evidence
+
+```text
+SUMMARY OF EVIDENCE
+{{summary of evidence}}
+```
+
+→ **Fill / review:** Summarise evidence supporting each disputed issue and defence.
+
+→ **Placeholders:** `{{summary of evidence}}`.
+
+### 3. Documents
+
+```text
+LIST OF DOCUMENTS
+{{documents}}
+```
+
+→ **Fill / review:** Identify relevant defence records, dates and descriptions.
+
+→ **Placeholders:** `{{documents}}`.
+
+### 4. Witnesses
+
+```text
+LIST OF WITNESSES
+{{witnesses}}
+```
+
+→ **Fill / review:** List the witnesses and their expected evidence.
+
+→ **Placeholders:** `{{witnesses}}`.
+
+### 5. Authorities
+
+```text
+LIST OF AUTHORITIES
+{{authorities}}
+```
+
+→ **Fill / review:** List precise, verified current authorities.
+
+→ **Placeholders:** `{{authorities}}`.
+
+### 6. Execution and filing
+
+```text
+DATED: {{date}}
+SIGNED: {{signature}}
+```
+
+→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+
+→ **Placeholders:** `{{date}}`, `{{signature}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

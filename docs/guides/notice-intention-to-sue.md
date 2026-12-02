@@ -25,6 +25,57 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/notice-intention-to-sue.json) for retrieval-assisted drafting.
+
+### 1. Address and reference
+
+```text
+TO: {{recipient}}
+DATE: {{date}}
+```
+
+→ **Fill / review:** Insert the recipient’s correct name and address and the date of the notice.
+
+→ **Placeholders:** `{{recipient}}`, `{{date}}`.
+
+### 2. Client and history
+
+```text
+We act for {{client}}. The relevant facts are: {{facts}}.
+```
+
+→ **Fill / review:** Give the client’s name and the material events in chronological order.
+
+→ **Placeholders:** `{{client}}`, `{{facts}}`.
+
+### 3. Complaint and request
+
+```text
+Our client complains that {{complaint}}. The action requested is {{demand}}. Please respond to {{response details}}.
+```
+
+→ **Fill / review:** Describe the alleged wrong and the requested action, response channel and verified period.
+
+→ **Placeholders:** `{{complaint}}`, `{{demand}}`, `{{response details}}`.
+
+### 4. Close
+
+```text
+Yours faithfully,
+{{signature}}
+```
+
+→ **Fill / review:** Insert the sender’s name and capacity; do not fabricate a signature.
+
+→ **Placeholders:** `{{signature}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "failed-service-affidavit",
+  "title": "Affidavit supporting substituted service",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source labels this an affidavit of service but describes unsuccessful personal service.",
+  "fields": [
+    "court",
+    "case number",
+    "deponent",
+    "capacity",
+    "documents served",
+    "recipient",
+    "attempts",
+    "proposed method",
+    "jurat",
+    "commissioner"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT SUPPORTING SUBSTITUTED SERVICE",
+      "fields": [
+        "court",
+        "case number"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Identity",
+      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "fields": [
+        "deponent",
+        "capacity"
+      ],
+      "instruction": "Identify the process server and authority."
+    },
+    {
+      "id": "section-3",
+      "heading": "Process",
+      "text": "1. I was instructed to serve {{documents served}} on {{recipient}}.",
+      "fields": [
+        "documents served",
+        "recipient"
+      ],
+      "instruction": "Identify the documents and intended recipient."
+    },
+    {
+      "id": "section-4",
+      "heading": "Attempts",
+      "text": "2. My attempts to serve the recipient were: {{attempts}}.",
+      "fields": [
+        "attempts"
+      ],
+      "instruction": "Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not."
+    },
+    {
+      "id": "section-5",
+      "heading": "Alternative",
+      "text": "3. The factual basis for the proposed method is: {{proposed method}}.",
+      "fields": [
+        "proposed method"
+      ],
+      "instruction": "Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "fields": [
+        "jurat",
+        "commissioner"
+      ],
+      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}

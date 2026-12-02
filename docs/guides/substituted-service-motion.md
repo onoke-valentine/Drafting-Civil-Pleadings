@@ -26,6 +26,71 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Date.
 - [ ] Signature.
 
+<!-- illustration:start -->
+## Annotated document illustration
+
+This is a **schematic, unexecuted example**, not a prescribed form or a completed pleading. Replace each `{{field}}` only with supported case information; leave unknowns unresolved. Numbering and wording must be adapted to the actual case and current court requirements.
+
+[Download the structured template](../templates/substituted-service-motion.json) for retrieval-assisted drafting.
+
+### 1. Caption
+
+```text
+THE REPUBLIC OF UGANDA
+IN {{court}}
+CASE NO. {{case number}}
+APPLICANT: {{applicant}}
+RESPONDENT: {{respondent}}
+CHAMBER SUMMONS FOR SUBSTITUTED SERVICE
+```
+
+→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{applicant}}`, `{{respondent}}`.
+
+### 2. Orders
+
+```text
+LET the court hear the application for {{orders sought}}.
+```
+
+→ **Fill / review:** Specify the documents, respondent and proposed alternative method; verify ex parte procedure.
+
+→ **Placeholders:** `{{orders sought}}`.
+
+### 3. Grounds
+
+```text
+The grounds are {{grounds}}.
+```
+
+→ **Fill / review:** Summarise diligent attempts and why the proposed method is likely to give notice.
+
+→ **Placeholders:** `{{grounds}}`.
+
+### 4. Support
+
+```text
+This application is supported by {{supporting affidavit}}.
+```
+
+→ **Fill / review:** Identify the deponent and the supporting affidavit and exhibits.
+
+→ **Placeholders:** `{{supporting affidavit}}`.
+
+### 5. Execution and filing
+
+```text
+DATED: {{date}}
+SIGNED: {{signature}}
+```
+
+→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+
+→ **Placeholders:** `{{date}}`, `{{signature}}`.
+
+<!-- illustration:end -->
+
 ## Review before filing or service
 
 Check party names and case references against the record; verify chronology, amounts, annexures, signature and service requirements. Resolve missing facts with the client rather than inventing them. Court-issued forms must be issued by the court; an affidavit must be properly sworn or affirmed. The Python checker only checks whether supplied information is present, not whether it is accurate, legally sufficient or timely.

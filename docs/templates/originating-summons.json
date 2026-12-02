@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "id": "originating-summons",
+  "title": "Originating summons for mortgage questions",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil Proceedings, Uganda Judiciary",
+    "url": "https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf",
+    "scope": "Illustrative examples; verify current law and court requirements."
+  },
+  "purpose": "The source illustrates questions concerning an equitable mortgage and foreclosure or sale.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "property",
+    "interest",
+    "questions",
+    "relief",
+    "supporting affidavit",
+    "court seal"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nORIGINATING SUMMONS FOR MORTGAGE QUESTIONS",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+    },
+    {
+      "id": "section-2",
+      "heading": "Matter",
+      "text": "IN THE MATTER OF {{property}} AND {{interest}}.",
+      "fields": [
+        "property",
+        "interest"
+      ],
+      "instruction": "Identify the property, title and claimed mortgage or other interest accurately."
+    },
+    {
+      "id": "section-3",
+      "heading": "Questions",
+      "text": "The questions for determination are: {{questions}}.",
+      "fields": [
+        "questions"
+      ],
+      "instruction": "State each question separately, tied to the underlying facts and lawful procedure."
+    },
+    {
+      "id": "section-4",
+      "heading": "Relief",
+      "text": "The relief sought is {{relief}}.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Specify the relief requested, subject to current mortgage law and required notices."
+    },
+    {
+      "id": "section-5",
+      "heading": "Support and issue",
+      "text": "Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.",
+      "fields": [
+        "supporting affidavit",
+        "court seal"
+      ],
+      "instruction": "Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer."
+    }
+  ],
+  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+}
