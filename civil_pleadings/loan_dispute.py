@@ -55,3 +55,62 @@ PLAINTIFF / AUTHORISED REPRESENTATIVE
 
 DRAWN AND FILED BY:
 [filing details]''')]
+
+# Detailed source-informed example. The original prayer's wording is preserved;
+# its inconsistency is flagged outside the pleading.
+EXAMPLE = [
+ ('Caption', '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT [COURT STATION]
+(CIVIL DIVISION)
+CIVIL SUIT NO. [NUMBER] OF 2022
+
+XXXX LTD ................................ PLAINTIFF
+VERSUS
+YYYY BANK LTD ........................ DEFENDANT
+
+PLAINT'''),
+ ('Parties and claim', '''1. The Plaintiff is a duly incorporated body corporate with capacity to sue and be sued, whose address for service of court process is [address withheld].
+
+2. The Defendant is a registered financial institution with capacity to sue and be sued. The Plaintiff undertakes to effect service of court process against the Defendant.
+
+3. The Plaintiff's claim against the Defendant is for breach of contract, general damages and costs of this suit.'''),
+ ('Facts and particulars', '''4. The facts constituting the cause of action are as follows:
+
+(a) On 25 October 2018, the Plaintiff approached the Defendant's branch and entered into a loan agreement for advancement of UGX 300,000,000. A mortgage deed was executed between the Plaintiff and Defendant. A copy of the agreement is attached as Annexure A.
+(b) One of the Plaintiff's directors, ZZZZ, as personal guarantor pledged several parcels of land as security for the loan facility. Property identifiers are withheld.
+(c) Pursuant to the contract the Plaintiff covenanted to repay the loan within 60 months, paying UGX 8,457,141.33 each month.
+(d) The Plaintiff avers that it has been repaying the loan reasonably since 2018.
+(e) During 2020, the Plaintiff's business was affected by the COVID-19 pandemic, prompting a request to restructure the repayment schedule. A copy of the letter is attached as Annexure B.
+(f) The Defendant issued a demand notice for UGX 345,923,402. A copy is attached as Annexure C.
+(g) Upon receipt of the notice, the Plaintiff's director approached the Defendant requesting a financial statement showing the outstanding principal and interest, but the request was denied. The relevant document is attached as Annexure D.
+(h) The Plaintiff contests the demand as excessive and contrary to what it believes is owed.
+(i) The Plaintiff alleges breach of contractual obligations through excessive, harsh or unconscionable interest on the principal, without justifiable reason or conditions.
+
+PARTICULARS OF BREACH
+
+(i) Charging excessive, harsh and unconscionable interest by demanding UGX 345,923,402 contrary to the terms of the loan facility.
+(ii) Failure to disclose the true and final outstanding principal through a financial statement.
+(iii) Alleging that the Plaintiff defaulted in repaying the loan.
+
+5. The Plaintiff avers that the Defendant's alleged breach of fiduciary relationship inconvenienced its business, warranting general damages.
+
+6. Notice of intention to sue was served on the Defendant but was ignored.
+
+7. The cause of action arose in Kampala within the jurisdiction of this Honourable Court.'''),
+ ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
+
+(a) An order that the Defendant breached its contractual obligations in the loan facility.
+(b) An order that the Defendant owes the Plaintiff UGX 200,000,000 with interest inclusive and not UGX 345,923,402.
+(c) An order setting aside or cancelling the excessive interest on the principal amount.
+(d) An order that the Defendant furnish the Plaintiff with a true and final financial statement in respect of its loan.
+(e) An order restraining the Defendant from authorising any sale of the Plaintiff's security by auction or private treaty.
+(f) General damages.
+(g) Costs of the suit.
+
+DATED at [place] this [day] of [month], 2022.
+
+____________________________
+THE PLAINTIFF
+
+DRAWN AND FILED BY:
+THE PLAINTIFF''')]

@@ -11,4 +11,4 @@ class PropertyRatesTest(unittest.TestCase):
         text = ' '.join(part for _, part in EXAMPLE)
         self.assertIn('Annexure A', text)
         self.assertIn('Annexure AA', text)
-        self.assertIn('to be verified', text)
+        self.assertIn('UGX 58,064,294', text)

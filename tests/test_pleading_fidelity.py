@@ -36,3 +36,13 @@ class PleadingFidelityTests(unittest.TestCase):
             self.assertIn(phrase, cheque)
         for phrase in ('PARTICULARS OF FRAUD', 'PARTICULARS OF DURESS', 'USD 8,000', 'UGX 25,000,000', 'Annexure D'):
             self.assertIn(phrase, vehicle)
+
+    def test_loan_and_rates_remain_detailed(self):
+        from civil_pleadings.loan_dispute import EXAMPLE as loan
+        from civil_pleadings.property_rates import EXAMPLE as rates
+        l = '\n'.join(text for _, text in loan)
+        r = '\n'.join(text for _, text in rates)
+        for phrase in ('PARTICULARS OF BREACH', 'UGX 8,457,141.33', 'Annexure D', 'Defendant owes the Plaintiff'):
+            self.assertIn(phrase, l)
+        for phrase in ('UGX 13,188,188,600', 'UGX 58,064,294', 'Annexure AA', '60%'):
+            self.assertIn(phrase, r)
