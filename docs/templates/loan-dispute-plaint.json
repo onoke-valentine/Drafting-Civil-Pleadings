@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.1",
+  "id": "loan-dispute-plaint",
+  "title": "Plaint: disputed loan balance",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised disputed loan plaint",
+    "scope": "Private OCR source; check calculations and annexure labels against original."
+  },
+  "purpose": "A borrower’s claim concerning an alleged loan balance, interest and security.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details",
+    "plaintiff service address",
+    "defendant details",
+    "defendant service address",
+    "claim",
+    "loan agreement",
+    "security and guarantor",
+    "repayment terms",
+    "repayments",
+    "agreement annexure",
+    "restructuring request",
+    "reason for request",
+    "request annexure",
+    "demand",
+    "demand annexure",
+    "statement request",
+    "response to request",
+    "correspondence annexure",
+    "contested balance",
+    "interest allegation",
+    "statement allegation",
+    "default allegation",
+    "loss",
+    "notice details",
+    "jurisdiction",
+    "declaration or finding",
+    "balance relief",
+    "interest relief",
+    "statement relief",
+    "security relief",
+    "damages and costs",
+    "place and date",
+    "signature capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the court, case and parties. Verify their legal names and capacities before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}} and its address for service is {{plaintiff service address}}.\n\n2. The Defendant is {{defendant details}} and service is to be effected at {{defendant service address}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "plaintiff service address",
+        "defendant details",
+        "defendant service address",
+        "claim"
+      ],
+      "instruction": "Identify the corporate parties and capacity to sue. State the actual claim and service details."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facility and security",
+      "text": "4. The material facts giving rise to the claim are:\n\n(a) {{loan agreement}}.\n(b) {{security and guarantor}}.\n(c) {{repayment terms}}.\n(d) {{repayments}}.\n\n{{agreement annexure}}.",
+      "fields": [
+        "loan agreement",
+        "security and guarantor",
+        "repayment terms",
+        "repayments",
+        "agreement annexure"
+      ],
+      "instruction": "Set out the date, principal, term, repayment obligations and the security accurately. Attach and label authentic agreements as annexures if appropriate. Protect third-party and property identifiers."
+    },
+    {
+      "id": "section-4",
+      "heading": "Restructuring and demand",
+      "text": "5. The Plaintiff requested {{restructuring request}} because {{reason for request}}. {{request annexure}}.\n\n6. The Defendant demanded {{demand}}. {{demand annexure}}.\n\n7. The Plaintiff requested {{statement request}} and alleges {{response to request}}. {{correspondence annexure}}.",
+      "fields": [
+        "restructuring request",
+        "reason for request",
+        "request annexure",
+        "demand",
+        "demand annexure",
+        "statement request",
+        "response to request",
+        "correspondence annexure"
+      ],
+      "instruction": "State the chronology and the documents on which each allegation relies. A request to restructure does not itself establish an agreed variation."
+    },
+    {
+      "id": "section-5",
+      "heading": "Breach and loss",
+      "text": "8. The Plaintiff contests {{contested balance}} and alleges breach of contract as follows:\n\n(a) {{interest allegation}}.\n(b) {{statement allegation}}.\n(c) {{default allegation}}.\n\n9. The Plaintiff alleges {{loss}}.\n\n10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "contested balance",
+        "interest allegation",
+        "statement allegation",
+        "default allegation",
+        "loss",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Specify the contractual terms, alleged breach, calculations, loss and supporting records. Verify legal duties and the basis of any notice or cause of action."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declaration or finding}}.\n(b) {{balance relief}}.\n(c) {{interest relief}}.\n(d) {{statement relief}}.\n(e) {{security relief}}.\n(f) {{damages and costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\n{{signature capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declaration or finding",
+        "balance relief",
+        "interest relief",
+        "statement relief",
+        "security relief",
+        "damages and costs",
+        "place and date",
+        "signature capacity",
+        "filing details"
+      ],
+      "instruction": "Frame relief with a verified legal and factual basis. Check whether the requested restraint requires a separate application and whether a guarantor or other interested person must be joined."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, current law and applicable court procedure."
+}

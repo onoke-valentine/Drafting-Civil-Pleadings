@@ -33,6 +33,7 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 ## Vehicle purchase disputes
 
+- [Vehicle dispute summary of evidence](guides/vehicle-dispute-evidence.md)
 - [Vehicle dispute defence](guides/vehicle-dispute-defence.md)
 - [Vehicle dispute reply](guides/vehicle-dispute-reply.md)
 
@@ -46,6 +47,8 @@ Each guide contains an annotated document illustration and a downloadable struct
 - [Family investment summary of evidence](guides/family-investment-evidence.md)
 
 ## Banking and securities
+
+- [Disputed loan balance plaint](guides/loan-dispute-plaint.md)
 
 - [Originating summons: chattel mortgage](guides/chattel-originating-summons.md)
 - [Supporting affidavit: chattel mortgage](guides/chattel-supporting-affidavit.md)
