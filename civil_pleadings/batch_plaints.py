@@ -127,3 +127,8 @@ DATA['truck-hire-guarantee-plaint']['example'] = HIRE
 DATA['mistaken-transfer-plaint']['warning'] = ('The source alleges unjust enrichment and liability, not judicial findings. The annexed letter and plaint differ about contact with one signatory; verify the original, service and bank records. Retained details may identify the matter. Annexures are not reproduced.')
 DATA['title-processing-plaint']['warning'] = ('The source claim states UGX 9,340,000 in one place and UGX 9,740,000 in the facts and prayer. Its interest references also differ. Verify the original and instructions. Retained details may identify the matter. Annexures are not reproduced.')
 DATA['truck-hire-guarantee-plaint']['warning'] = ('The source has OCR numbering and wording gaps in the hire clause; verify the original agreement, guarantee, debt and interest. Retained details may identify the matter. Annexures are not reproduced.')
+from .fidelity_batch import CHEQUE, VEHICLE
+DATA['dishonoured-cheque-summary-plaint']['example'] = CHEQUE
+DATA['coerced-vehicle-transfer-plaint']['example'] = VEHICLE
+DATA['dishonoured-cheque-summary-plaint']['warning'] = ('The source gives conflicting loan amounts and cheque dates, and different interest requests. Verify the cheque, bank statement, source and current summary procedure. Dates and transaction details may identify the matter. Annexures are not reproduced.')
+DATA['coerced-vehicle-transfer-plaint']['warning'] = ('The source contains conflicting registration numbers and an apparent inconsistency in the complaint date. Subparagraph lettering here is normalised because extraction was damaged; verify the private original, court order and disputed allegations. Retained details may identify the matter. Annexures are not reproduced.')
