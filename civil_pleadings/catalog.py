@@ -1126,3 +1126,8 @@ TEMPLATES['conditional-offer-employment-defence'] = {
     'title': 'Defence: withdrawal of conditional employment offer',
     'description': 'A response to a claim following withdrawal of a conditional employment offer.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'general response', 'admissions and service address', 'preliminary objections', 'response to relief claimed', 'plaint paragraphs', 'offer and role', 'conditions and contract requirement', 'acceptance', 'reference and withdrawal', 'communications and records', 'paragraph specific responses', 'contract formation position', 'causation and loss response', 'notice response', 'jurisdiction response', 'relief and costs', 'place and date', 'filing details']}
+
+TEMPLATES['project-funds-mismanagement-defence'] = {
+    'title': 'Defence: alleged project-fund mismanagement',
+    'description': 'A project director responds to allegations of project losses and mismanagement.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'general response', 'admissions and service address', 'response to relief', 'plaint paragraphs', 'role and project history', 'grant and project phases', 'employment termination and related proceedings', 'response to mismanagement', 'procurement process and approvals', 'payments and oversight', 'audit objections and earlier audits', 'other participants and responsibility', 'response to special loss', 'remaining paragraph responses', 'relief and costs', 'place and date', 'filing details']}

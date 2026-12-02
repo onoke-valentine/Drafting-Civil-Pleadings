@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.1",
+  "id": "project-funds-mismanagement-defence",
+  "title": "Defence: alleged project-fund mismanagement",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Private project-fund defence",
+    "scope": "Source-informed structure; private source and project records not reproduced."
+  },
+  "purpose": "A project director responds to allegations of project losses and mismanagement.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "general response",
+    "admissions and service address",
+    "response to relief",
+    "plaint paragraphs",
+    "role and project history",
+    "grant and project phases",
+    "employment termination and related proceedings",
+    "response to mismanagement",
+    "procurement process and approvals",
+    "payments and oversight",
+    "audit objections and earlier audits",
+    "other participants and responsibility",
+    "response to special loss",
+    "remaining paragraph responses",
+    "relief and costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................. PLAINTIFF\nVERSUS\n{{defendant}} ................. DEFENDANT\n\nWRITTEN STATEMENT OF DEFENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the correct parties, court and suit consistently with the plaint."
+    },
+    {
+      "id": "section-2",
+      "heading": "Preliminary response",
+      "text": "1. {{general response}}.\n\n2. {{admissions and service address}}.\n\n3. {{response to relief}}.",
+      "fields": [
+        "general response",
+        "admissions and service address",
+        "response to relief"
+      ],
+      "instruction": "Answer allegations specifically, admit only what is supported and identify the defendant’s address for service."
+    },
+    {
+      "id": "section-3",
+      "heading": "Project and employment background",
+      "text": "4. In specific response to {{plaint paragraphs}}, the Defendant avers:\n\n(a) {{role and project history}}.\n(b) {{grant and project phases}}.\n(c) {{employment termination and related proceedings}}.",
+      "fields": [
+        "plaint paragraphs",
+        "role and project history",
+        "grant and project phases",
+        "employment termination and related proceedings"
+      ],
+      "instruction": "Identify the role, project, relevant periods and records. Describe any separate employment proceedings accurately without assuming their outcome."
+    },
+    {
+      "id": "section-4",
+      "heading": "Procurement and audit",
+      "text": "5. {{response to mismanagement}}.\n\n6. {{procurement process and approvals}}.\n\n7. {{payments and oversight}}.\n\n8. {{audit objections and earlier audits}}.\n\n9. {{other participants and responsibility}}.",
+      "fields": [
+        "response to mismanagement",
+        "procurement process and approvals",
+        "payments and oversight",
+        "audit objections and earlier audits",
+        "other participants and responsibility"
+      ],
+      "instruction": "Address each alleged transaction and loss. Identify the actual decision-makers, authority, approvals, records and audit issues; do not invent expert conclusions or documentary evidence."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss and prayer",
+      "text": "10. {{response to special loss}}.\n\n11. {{remaining paragraph responses}}.\n\nWHEREFORE the Defendant prays for {{relief and costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE DEFENDANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "response to special loss",
+        "remaining paragraph responses",
+        "relief and costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Match the defence to the particularised claim and proof, verify current law and procedure, and state the relief sought."
+    }
+  ],
+  "safety": "Illustrative only. Verify pleadings, evidence, current law and procedure."
+}
