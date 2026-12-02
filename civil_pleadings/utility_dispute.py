@@ -22,19 +22,21 @@ PLAINT'''),
 2. The first Defendant is an employee and manager of the second Defendant, a utility corporation. The Plaintiffs' advocates undertake to effect service.
 
 3. The Plaintiffs claim compensation for alleged wrongful arrest and false imprisonment, defamation, trespass and disputed billing, together with special, punitive and exemplary damages, declarations, restraining orders and costs.'''),
- ('Billing and alleged detention', '''4. The Plaintiffs allege the following facts:
+ ('Billing and alleged detention', '''4. The facts constituting the cause of action are as follows:
 
 (a) The first Plaintiff employed the second and third Plaintiffs as managers at business premises supplied by the second Defendant.
-(b) In 2018 the first Defendant allegedly demanded UGX 18,000,000 for a water bill from the second Plaintiff and threatened arrest. The Plaintiffs allege that the second Plaintiff was taken to an unknown location and that the first Plaintiff paid the amount into the second Defendant's account.
-(c) In 2022 the first Defendant allegedly came to the premises with other personnel and demanded UGX 10,000,000 from the third Plaintiff for a water bill. The Plaintiffs allege that the third Plaintiff was taken away without justification and that the first Plaintiff paid UGX 10,000,000 into the second Defendant's account.
-(d) The Plaintiffs characterise the demands, threats and alleged detention as fraudulent billing. The bills, authority, payments, circumstances and any allegation of fraud must be verified and supported; a disputed bill alone does not establish fraud.'''),
- ('Other allegations and loss', '''5. The first Plaintiff alleges that the first Defendant made disparaging statements about him in a local language in the presence of tenants, cleaners and other members of the public. The source includes both the alleged words and a translation. The words, translation, publication and meaning must be verified from the original; no quotation is reproduced here.
+(b) In 2018 the first Defendant demanded UGX 18,000,000 for a water bill from the second Plaintiff and threatened arrest. The first Defendant arrested the second Plaintiff and took him to an unknown location. The first Plaintiff paid the amount into the second Defendant's account.
+(c) In 2022 the first Defendant came to the premises with other personnel and demanded UGX 10,000,000 from the third Plaintiff for a water bill. The first Defendant arrested the third Plaintiff and took her away without justification. The first Plaintiff paid UGX 10,000,000 into the second Defendant's account.
+(d) The Defendants fraudulently billed the first Plaintiff by demanding payment without bills, threatening employees with arrest, arresting employees and demanding payment into the second Defendant's account, thereby causing fear among the employees.'''),
+ ('Other allegations and loss', '''5. On the same day, the first Defendant, in the presence of tenants, cleaners and members of the public, uttered words in a local language referring to the first Plaintiff. The words, in their natural meaning or by innuendo, portrayed him as dishonest, a thief and a fraudster who stole water, thereby damaging his standing and goodwill.
 
-6. The first Plaintiff also alleges that the first Defendant entered his office and attempted to arrest him. The Plaintiffs say the events caused embarrassment, anxiety and other loss, including alleged business losses.
+6. The first Defendant entered his office and attempted to arrest him. The Defendants' actions caused embarrassment, anxiety and other loss, including loss of business and income.
 
-7. The prayer particularises special damages of UGX 2,300,000 for a broken door and UGX 2,700,000 for damaged furniture. Each item and causation require proof.
+7. The first Plaintiff claims special damages as follows:
+(a) Cost of broken door: UGX 2,300,000.
+(b) Cost of destroyed furniture: UGX 2,700,000.
 
-8. The Plaintiffs say it was not practicable to serve notice of intention to sue and that the alleged causes of action arose within the court's jurisdiction. Check whether notice was legally required and whether the court has jurisdiction.'''),
+8. In the circumstances, it was not practicable to serve notice of intention to sue. The causes of action arose within the jurisdiction of this Honourable Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiffs pray for:
 (a) UGX 10,000,000 each for the second and third Plaintiffs for alleged wrongful arrest and false imprisonment.
 (b) UGX 20,000,000 for the first Plaintiff for alleged defamation.

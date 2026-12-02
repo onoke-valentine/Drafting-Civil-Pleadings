@@ -24,23 +24,34 @@ PLAINT'''),
 2. The first Defendant is a bank. The second Defendant is its managing director. The Plaintiff's advocates undertake to effect service.
 
 3. The Plaintiff claims that written statements communicated about her in an employment vetting process were defamatory, and seeks declarations, special and other damages, an injunction, an apology and recommendation, interest and costs.'''),
- ('Employment background', '''4. The Plaintiff alleges that:
+ ('Employment background', '''4. The facts constituting the cause of action arose as follows:
 
-(a) She was employed by the first Defendant as head of compliance from 2016 until her resignation in 2021, after accepting a position with another bank. The source refers to appointment, confirmation, resignation and new appointment documents as Annexures A, B, C and D.
-(b) She had an established banking career, had previously been vetted for her role and had no disciplinary issues or involvement in fraud or illegality. A prior vetting letter is referred to as Annexure E.
-(c) She received favourable appraisals and promotions and contributed to the bank's compliance systems and audit performance. Promotion documents are referred to as Annexures F and G.
-(d) She alleges that she gave notice and informed the second Defendant of the new offer. She says that he instead circulated an email indicating that she had agreed to a transfer, which she disputes. The source refers to email correspondence as Annexure H.
-(e) She says that senior banking appointments are subject to regulatory vetting and that the regulator relied on the former employer's report. The exact regulatory requirements and the basis for that allegation require independent verification.'''),
- ('Publication and alleged harm', '''5. The Plaintiff alleges that after she took up the new role, the Defendants gave the regulator an adverse report containing false statements about her departure and workplace relationships. Communications are referred to as Annexures I and J. The precise words, recipients and publication must be checked against the underlying records; this summary is not a quotation.
+(a) She was employed by the first Defendant as head of compliance from 2016 until her resignation in 2021, after accepting a position with another bank. Copies of the appointment, confirmation, resignation and new appointment letters are attached hereto and marked Annexures A, B, C and D respectively.
+(b) She had an established banking career, had previously been vetted for her role and had no disciplinary issues or involvement in fraud or illegality. A copy of the vetting letter is attached hereto and marked Annexure E.
+(c) She received favourable appraisals and promotions and contributed to the bank's compliance systems and audit performance. Copies of the promotion letter and memorandum are attached hereto and marked Annexures F and G respectively.
+(d) Upon receiving the new offer, the Plaintiff informed the second Defendant and handed in her resignation. The second Defendant sent an email stating that the Plaintiff had accepted a transfer, whereas she had not. Copies of the email trail are attached hereto and marked Annexure H.
+(e) Banking staff at head-of-department level and above must be vetted by the regulator as fit and proper for their positions, and the regulator relied on the information supplied by the former employer.'''),
+ ('Publication and alleged harm', '''5. After the Plaintiff took up her new role, the Defendants gave the regulator an adverse report containing false statements about her departure and workplace relationships. Copies of the relevant communications are attached hereto and collectively marked Annexures I and J.
 
-6. The Plaintiff alleges that the adverse report resulted in her not being vetted for the new role and losing that employment. The source refers to an email trail as Annexure K. It also alleges malice and reputational harm. These are allegations, not findings.
+6. As a result of the Defendants' malicious and false accusations, the Plaintiff was not vetted for the new role and lost her employment. The accusations caused embarrassment and damaged her reputation. A copy of the email trail is attached hereto and marked Annexure K.
 
-7. The Plaintiff claims loss of income from the new employment. The source calculates annual salary and allowances at UGX 136,260,000, multiplied by 18 years to give UGX 2,452,680,000. It includes assumptions about future salary, benefits and bonus; classification, causation, duration, mitigation and proof require legal and evidential review.
+7. The Plaintiff claims special damages for loss of income from the new employment, calculated as follows:
 
-8. The Plaintiff says notice of intention to sue was communicated; the source refers to Annexure L. The cause of action is said to have arisen within the jurisdiction of the court.'''),
+(a) Annual salary: UGX 90,000,000.
+(b) Annual leave allowance: UGX 10,800,000.
+(c) Annual thirteenth cheque: UGX 7,500,000.
+(d) Annual medical benefit: UGX 7,200,000.
+(e) Annual employer contribution to provident fund: UGX 4,500,000.
+(f) Annual bonus: UGX 4,500,000.
+(g) Annual airtime and data: UGX 2,760,000.
+
+TOTAL ANNUAL: UGX 136,260,000.
+TOTAL TO RETIREMENT, 18 YEARS: UGX 2,452,680,000.
+
+8. Notice of intention to sue was communicated to the Defendants. A copy is attached hereto and marked Annexure L. The cause of action arose within the jurisdiction of this Honourable Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiff prays for:
 (a) Declarations concerning the alleged defamatory communications and loss of employment.
-(b) Special damages of UGX 2,452,680,000 as pleaded, subject to proof and review.
+(b) Special damages of UGX 2,452,680,000.
 (c) An injunction against further publication and an order for an apology and recommendation.
 (d) General, aggravated, exemplary and punitive damages.
 (e) Interest, costs and any other appropriate relief.

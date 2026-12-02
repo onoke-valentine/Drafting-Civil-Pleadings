@@ -12,5 +12,5 @@ class ConditionalOfferDefenceTest(unittest.TestCase):
         from civil_pleadings.conditional_offer_defence import EXAMPLE
         text = ' '.join(value for _, value in EXAMPLE)
         self.assertIn('Annexure A', text)
-        self.assertIn('not findings', text)
-        self.assertIn('not reproduced', text)
+        self.assertIn('attached hereto and marked Annexure A', text)
+        self.assertIn('attached hereto and marked Annexure B', text)

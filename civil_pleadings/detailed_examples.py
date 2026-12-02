@@ -20,9 +20,9 @@ VEHICLE_SALE = [
 
 (a) In May 2021, the Defendant approached the Plaintiff and offered to sell a truck and its trailer for UGX 120,000,000. Registration and other identifying details are masked.
 
-(b) On 21 May 2021, the parties entered a sale agreement and the Plaintiff paid UGX 45,000,000 to the Defendant. A copy of the agreement is referred to as Annexure A.
+(b) On 21 May 2021, the parties entered a sale agreement and the Plaintiff paid UGX 45,000,000 to the Defendant. A copy of the agreement is attached hereto and marked Annexure A.
 
-(c) The Plaintiff made further payments and a further sale agreement was made recording total payments of UGX 80,000,000. A copy is referred to as Annexure B.
+(c) The Plaintiff made further payments and a further sale agreement was made recording total payments of UGX 80,000,000. A copy is attached hereto and marked Annexure B.
 
 (d) The Defendant provided bank account details and requested that the outstanding balance be deposited there. The Plaintiff says he complied. Account identifiers are withheld.
 
@@ -30,12 +30,12 @@ VEHICLE_SALE = [
 
 (f) The Plaintiff says the Defendant declined to provide the logbooks for verification before that final payment.
 
-(g) The Plaintiff conducted a search with the relevant revenue authority and alleges that the logbooks were encumbered by a bank mortgage. The search reports are referred to as Annexures C and D.
+(g) The Plaintiff conducted a search with the relevant revenue authority and alleges that the logbooks were encumbered by a bank mortgage. Copies of the search reports are attached hereto and marked Annexures C and D respectively.
 
 (h) The Plaintiff says he informed the Defendant of the mortgage but the Defendant ignored it.
 
-(i) The Plaintiff alleges that the Defendant misrepresented the truck's logbook by providing a record bearing a different registration number. A copy of the disputed logbook is referred to as Annexure E.'''),
- ('Loss and particulars of fraud', '''5. The Plaintiff avers that transportation contracts secured for the vehicle were terminated on grounds of forgery and the existing encumbrance, causing loss of business. Copies of the termination letters are referred to collectively as Annexure F.
+(i) The Plaintiff alleges that the Defendant misrepresented the truck's logbook by providing a record bearing a different registration number. A copy of the disputed logbook is attached hereto and marked Annexure E.'''),
+ ('Loss and particulars of fraud', '''5. The Plaintiff avers that transportation contracts secured for the vehicle were terminated on grounds of forgery and the existing encumbrance, causing loss of business. Copies of the termination letters are attached hereto and collectively marked Annexure F.
 
 6. The Plaintiff contends that the Defendant's acts and omissions were fraudulent.
 
@@ -70,19 +70,19 @@ CONSTRUCTION = [
 3. The Plaintiff claims declarations concerning breach, completion and the performance guarantee; an order for a completion certificate; an injunction against cashing the guarantee; payment of the balance of the contract sum; relief concerning the arbitration clause; interest, general damages and costs.'''),
  ('Contract, guarantee and works', '''4. The facts constituting the Plaintiff's cause of action arose as follows:
 
-5. The Plaintiff entered a contract with the Defendant for construction of a mock-up building under an award dated 28 May 2019. A copy of the contract is referred to as Annexure A. Project location and identifiers are masked.
+5. The Plaintiff entered a contract with the Defendant for construction of a mock-up building under an award dated 28 May 2019. A copy of the contract is attached hereto and marked Annexure A. Project location and identifiers are masked.
 
-6. Pursuant to the contract, the Plaintiff's bank issued a performance security of USD 88,637.90 in favour of the Defendant. A copy is referred to as Annexure B.
+6. Pursuant to the contract, the Plaintiff's bank issued a performance security of USD 88,637.90 in favour of the Defendant. A copy is attached hereto and marked Annexure B.
 
-7. The Plaintiff says the security was renewed on several occasions until 30 July 2022. Copies of renewals are referred to as Annexure C.
+7. The Plaintiff says the security was renewed on several occasions until 30 July 2022. Copies of the renewals are attached hereto and marked Annexure C.
 
-8. The Plaintiff says it performed the contract, save for delays attributed to the Defendant's failure to process approved plans and to COVID-19 restrictions. Correspondence concerning the plans and restrictions is referred to as Annexures D and E respectively.
+8. The Plaintiff says it performed the contract, save for delays attributed to the Defendant's failure to process approved plans and to COVID-19 restrictions. Copies of the correspondence concerning the plans and restrictions are attached hereto and marked Annexures D and E respectively.
 
-9. The Plaintiff says the Defendant extended the contract on several occasions and the Plaintiff performed it. Copies of extensions are referred to as Annexure F.
+9. The Plaintiff says the Defendant extended the contract on several occasions and the Plaintiff performed it. Copies of the extensions are attached hereto and marked Annexure F.
 
-10. The Plaintiff says it performed 100 per cent of the work and the building was due for handover, when a completion certificate was expected. A progress report is referred to as Annexure G.
+10. The Plaintiff says it performed 100 per cent of the work and the building was due for handover, when a completion certificate was expected. A copy of the progress report is attached hereto and marked Annexure G.
 
-11. The Plaintiff says that on 27 April 2022 it received an email from its bank stating that the Defendant had applied to cash the security and that processing had begun. The communication is referred to as Annexure H.'''),
+11. The Plaintiff says that on 27 April 2022 it received an email from its bank stating that the Defendant had applied to cash the security and that processing had begun. A copy of the communication is attached hereto and marked Annexure H.'''),
  ('Arbitration and particulars', '''12. The Plaintiff contends that the arbitration clause specifying London as the venue is unenforceable and alleges:
 
 (a) the venue imposes a procedural advantage on the Defendant because of the expenses involved;

@@ -31,26 +31,26 @@ PLAINT'''),
 (a) They retired from active service on medical grounds. Service and discharge records are relied upon.
 (b) The first Plaintiff sustained an injury during operations and continues to experience medical consequences. A medical report is relied upon.
 (c) The second Plaintiff sustained an injury in a military aircraft accident and continues to experience medical consequences. A medical report is relied upon.
-(d) The Plaintiffs were assessed for permanent disability. The assessment records are relied upon as Annexures C1 and C2 respectively.
+(d) The Plaintiffs were assessed for permanent disability. Copies of the assessment records are attached hereto and marked Annexures C1 and C2 respectively.
 
 5. Each Plaintiff received disability compensation and continues to receive a monthly disability allowance. The Plaintiffs allege the payments and allowances were inadequate. [Amounts and dates withheld.]
 
 6. The Plaintiffs seek review and reconsideration of their assessments, compensation and allowances, having regard to their present health and service. They allege that the assessments did not properly reflect their circumstances under the applicable provisions.
 
-7. The Plaintiffs say they made written and oral representations to the relevant authorities without obtaining the requested relief. Copies of relevant notices and letters are relied upon as Annexures D1 to D6, subject to verification of the original labels.
+7. The Plaintiffs say they made written and oral representations to the relevant authorities without obtaining the requested relief. Copies of the relevant notices and letters are attached hereto and marked Annexures D1 to D6.
 
 8. The Plaintiffs allege that the conduct complained of caused medical suffering, pain, inconvenience, embarrassment and loss of livelihood, for which they claim general damages.'''),
- ('Notice and jurisdiction', '''9. The Plaintiffs say their medical conditions affected the timing of their claim. The legal effect of that assertion must be verified.
+ ('Notice and jurisdiction', '''9. The Plaintiffs aver that their medical conditions affected the timing of their claim.
 
-10. The Plaintiffs say a notice of intention to sue was served and ignored. The applicable notice requirements and proof of service must be verified.
+10. Notice of intention to sue was served upon the Defendant but ignored.
 
 11. The Plaintiffs allege that the cause of action arose within the jurisdiction of this Honourable Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiffs pray for:
 (a) Declarations concerning the assessments and their entitlement.
-(b) Compensation in the amounts pleaded for each Plaintiff, subject to proof.
+(b) Compensation in the amounts pleaded for each Plaintiff.
 (c) Review of disability compensation and monthly allowances, and housing allowance as claimed.
 (d) General damages.
-(e) Interest as claimed, subject to clarification of the relief and applicable basis.
+(e) Interest as claimed.
 (f) Costs and any further or alternative relief the court considers appropriate.
 
 DATED at [place] this [day] of [month], [year].
