@@ -21,13 +21,22 @@
     "relief",
     "date",
     "signature",
-    "filing address"
+    "filing address",
+    "plaintiff description",
+    "plaintiff address",
+    "defendant description",
+    "defendant address",
+    "transaction or background",
+    "obligation or duty",
+    "breach or wrongful act",
+    "loss and damage",
+    "demand or notice"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nORDINARY PLAINT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nORDINARY PLAINT",
       "fields": [
         "court",
         "case number",
@@ -39,8 +48,12 @@
     {
       "id": "section-2",
       "heading": "Parties",
-      "text": "1. The plaintiff and defendant are described as follows: {{parties}}.",
+      "text": "1. The plaintiff is {{plaintiff description}}. The address for service is {{plaintiff address}}.\n\n2. The defendant is {{defendant description}}. The information relevant to service is {{defendant address}}.\n\nAdditional details concerning the parties: {{parties}}.",
       "fields": [
+        "plaintiff description",
+        "plaintiff address",
+        "defendant description",
+        "defendant address",
         "parties"
       ],
       "instruction": "State identity, capacity, addresses and any representation relevant to each party."
@@ -48,7 +61,7 @@
     {
       "id": "section-3",
       "heading": "Claim",
-      "text": "2. The plaintiff claims {{claim}}.",
+      "text": "3. The plaintiff claims {{claim}}.",
       "fields": [
         "claim"
       ],
@@ -57,8 +70,13 @@
     {
       "id": "section-4",
       "heading": "Material facts",
-      "text": "3. The material facts are: {{facts}}.",
+      "text": "4. The material facts giving rise to the claim are as follows:\n\n(a) {{transaction or background}}.\n(b) {{obligation or duty}}.\n(c) {{breach or wrongful act}}.\n(d) {{loss and damage}}.\n(e) {{demand or notice}}.\n\nFurther particulars and relevant annexures: {{facts}}.",
       "fields": [
+        "transaction or background",
+        "obligation or duty",
+        "breach or wrongful act",
+        "loss and damage",
+        "demand or notice",
         "facts"
       ],
       "instruction": "Plead numbered chronological facts, breach, loss and annexures; add subparagraphs as needed."
@@ -66,7 +84,7 @@
     {
       "id": "section-5",
       "heading": "Jurisdiction",
-      "text": "4. This court has jurisdiction because {{jurisdiction}}.",
+      "text": "5. The facts establishing the jurisdiction of this court are {{jurisdiction}}.",
       "fields": [
         "jurisdiction"
       ],
@@ -75,7 +93,7 @@
     {
       "id": "section-6",
       "heading": "Prayer",
-      "text": "WHEREFORE the plaintiff seeks: {{relief}}.",
+      "text": "WHEREFORE the plaintiff prays for judgment against the defendant for:\n\n{{relief}}.\n\n[Set out each remedy in a separate subparagraph, including a supported interest basis and costs where applicable.]",
       "fields": [
         "relief"
       ],
@@ -84,7 +102,7 @@
     {
       "id": "section-7",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}\nDRAWN AND FILED BY: {{filing address}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\nDRAWN AND FILED BY: {{filing address}}",
       "fields": [
         "date",
         "signature",

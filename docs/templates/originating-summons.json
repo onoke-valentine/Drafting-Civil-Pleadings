@@ -25,7 +25,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nORIGINATING SUMMONS FOR MORTGAGE QUESTIONS",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nORIGINATING SUMMONS FOR MORTGAGE QUESTIONS",
       "fields": [
         "court",
         "case number",
@@ -37,7 +37,7 @@
     {
       "id": "section-2",
       "heading": "Matter",
-      "text": "IN THE MATTER OF {{property}} AND {{interest}}.",
+      "text": "IN THE MATTER OF {{property}}\n\nAND IN THE MATTER OF {{interest}}",
       "fields": [
         "property",
         "interest"
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Questions",
-      "text": "The questions for determination are: {{questions}}.",
+      "text": "The applicant seeks determination of the following questions:\n\n{{questions}}.\n\n[Set out each question separately, including the particular debt and property if relevant.]",
       "fields": [
         "questions"
       ],
@@ -56,7 +56,7 @@
     {
       "id": "section-4",
       "heading": "Relief",
-      "text": "The relief sought is {{relief}}.",
+      "text": "The relief sought is {{relief}}.\n\n[Identify each order and costs sought. Verify that this procedure and remedy are available.]",
       "fields": [
         "relief"
       ],

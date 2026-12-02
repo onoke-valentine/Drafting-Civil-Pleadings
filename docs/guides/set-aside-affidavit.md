@@ -26,6 +26,8 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Exhibits.
 - [ ] Jurat.
 - [ ] Commissioner.
+- [ ] Discovery details.
+- [ ] Steps and delay.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,6 +42,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 AFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT
 ```
 
@@ -61,21 +64,25 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 ```text
 1. The judgment and execution details known to me are {{judgment details}}.
+
+2. I learned of these matters on {{discovery details}}.
 ```
 
 → **Fill / review:** Identify the order, when it was discovered and any execution, with sources.
 
-→ **Placeholders:** `{{judgment details}}`.
+→ **Placeholders:** `{{judgment details}}`, `{{discovery details}}`.
 
 ### 4. Service
 
 ```text
-2. The relevant service facts are {{service facts}}.
+3. The relevant service facts are {{service facts}}.
+
+4. The steps I took after learning of the judgment, and any explanation for delay, are {{steps and delay}}.
 ```
 
 → **Fill / review:** State the chronology and evidence of any service problem and explain delay.
 
-→ **Placeholders:** `{{service facts}}`.
+→ **Placeholders:** `{{service facts}}`, `{{steps and delay}}`.
 
 ### 5. Defence
 
@@ -100,8 +107,15 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 ### 7. Jurat
 
 ```text
-SWORN / AFFIRMED: {{jurat}}
-BEFORE: {{commissioner}}
+SWORN / AFFIRMED by the deponent
+At the place and on the date stated: {{jurat}}
+
+____________________________
+DEPONENT
+
+BEFORE ME:
+{{commissioner}}
+COMMISSIONER FOR OATHS
 ```
 
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.

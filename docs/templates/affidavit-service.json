@@ -20,13 +20,16 @@
     "service place",
     "method",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "date process received",
+    "service response and witnesses",
+    "service exhibits"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT OF SERVICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT OF SERVICE",
       "fields": [
         "court",
         "case number"
@@ -46,21 +49,24 @@
     {
       "id": "section-3",
       "heading": "Process",
-      "text": "1. I received {{documents served}} for service on {{recipient}}.",
+      "text": "1. I am the process server identified above and received {{documents served}} for service upon {{recipient}} on {{date process received}}.",
       "fields": [
         "documents served",
-        "recipient"
+        "recipient",
+        "date process received"
       ],
       "instruction": "Identify each document and person to be served."
     },
     {
       "id": "section-4",
       "heading": "Service",
-      "text": "2. On {{service date}}, at {{service place}}, I served the documents by {{method}}.",
+      "text": "2. On {{service date}}, I went to {{service place}} for the purpose of service.\n\n3. I identified the recipient and effected service as follows: {{method}}.\n\n4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.\n\n5. I refer to the following proof or exhibits: {{service exhibits}}.",
       "fields": [
         "service date",
         "service place",
-        "method"
+        "method",
+        "service response and witnesses",
+        "service exhibits"
       ],
       "instruction": "Give identification, exact method, acknowledgment or refusal, witnesses and supporting exhibits."
     },
@@ -74,7 +80,7 @@
     {
       "id": "section-6",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"

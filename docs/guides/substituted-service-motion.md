@@ -25,6 +25,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Supporting affidavit.
 - [ ] Date.
 - [ ] Signature.
+- [ ] Hearing details.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -41,6 +42,7 @@ IN {{court}}
 CASE NO. {{case number}}
 APPLICANT: {{applicant}}
 RESPONDENT: {{respondent}}
+
 CHAMBER SUMMONS FOR SUBSTITUTED SERVICE
 ```
 
@@ -51,17 +53,25 @@ CHAMBER SUMMONS FOR SUBSTITUTED SERVICE
 ### 2. Orders
 
 ```text
-LET the court hear the application for {{orders sought}}.
+TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:
+
+{{orders sought}}.
+
+[Number each order separately, including the order sought as to costs.]
 ```
 
 → **Fill / review:** Specify the documents, respondent and proposed alternative method; verify ex parte procedure.
 
-→ **Placeholders:** `{{orders sought}}`.
+→ **Placeholders:** `{{hearing details}}`, `{{orders sought}}`.
 
 ### 3. Grounds
 
 ```text
-The grounds are {{grounds}}.
+TAKE FURTHER NOTICE that the grounds of this application are briefly:
+
+{{grounds}}.
+
+[Number each supported ground separately.]
 ```
 
 → **Fill / review:** Summarise diligent attempts and why the proposed method is likely to give notice.
@@ -71,7 +81,7 @@ The grounds are {{grounds}}.
 ### 4. Support
 
 ```text
-This application is supported by {{supporting affidavit}}.
+The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.
 ```
 
 → **Fill / review:** Identify the deponent and the supporting affidavit and exhibits.
@@ -82,7 +92,9 @@ This application is supported by {{supporting affidavit}}.
 
 ```text
 DATED: {{date}}
-SIGNED: {{signature}}
+
+____________________________
+{{signature}}
 ```
 
 → **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.

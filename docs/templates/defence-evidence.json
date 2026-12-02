@@ -25,7 +25,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nDEFENDANT EVIDENCE AND LISTS",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nDEFENDANT EVIDENCE AND LISTS",
       "fields": [
         "court",
         "case number",
@@ -37,7 +37,7 @@
     {
       "id": "section-2",
       "heading": "Evidence",
-      "text": "SUMMARY OF EVIDENCE\n{{summary of evidence}}",
+      "text": "SUMMARY OF EVIDENCE\n\nThe party will adduce evidence to establish:\n\n{{summary of evidence}}.",
       "fields": [
         "summary of evidence"
       ],
@@ -46,7 +46,7 @@
     {
       "id": "section-3",
       "heading": "Documents",
-      "text": "LIST OF DOCUMENTS\n{{documents}}",
+      "text": "LIST OF DOCUMENTS\n\n{{documents}}\n\n[Number each document and identify its date and description.]",
       "fields": [
         "documents"
       ],
@@ -55,7 +55,7 @@
     {
       "id": "section-4",
       "heading": "Witnesses",
-      "text": "LIST OF WITNESSES\n{{witnesses}}",
+      "text": "LIST OF WITNESSES\n\n{{witnesses}}\n\n[Number each witness and identify the evidence they can give.]",
       "fields": [
         "witnesses"
       ],
@@ -64,7 +64,7 @@
     {
       "id": "section-5",
       "heading": "Authorities",
-      "text": "LIST OF AUTHORITIES\n{{authorities}}",
+      "text": "LIST OF AUTHORITIES\n\n{{authorities}}\n\n[List verified current authorities and their precise citations.]",
       "fields": [
         "authorities"
       ],
@@ -73,7 +73,7 @@
     {
       "id": "section-6",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
       "fields": [
         "date",
         "signature"

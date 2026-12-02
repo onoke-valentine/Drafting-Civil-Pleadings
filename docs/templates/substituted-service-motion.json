@@ -18,13 +18,14 @@
     "grounds",
     "supporting affidavit",
     "date",
-    "signature"
+    "signature",
+    "hearing details"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAPPLICANT: {{applicant}}\nRESPONDENT: {{respondent}}\nCHAMBER SUMMONS FOR SUBSTITUTED SERVICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAPPLICANT: {{applicant}}\nRESPONDENT: {{respondent}}\n\nCHAMBER SUMMONS FOR SUBSTITUTED SERVICE",
       "fields": [
         "court",
         "case number",
@@ -36,8 +37,9 @@
     {
       "id": "section-2",
       "heading": "Orders",
-      "text": "LET the court hear the application for {{orders sought}}.",
+      "text": "TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:\n\n{{orders sought}}.\n\n[Number each order separately, including the order sought as to costs.]",
       "fields": [
+        "hearing details",
         "orders sought"
       ],
       "instruction": "Specify the documents, respondent and proposed alternative method; verify ex parte procedure."
@@ -45,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "The grounds are {{grounds}}.",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are briefly:\n\n{{grounds}}.\n\n[Number each supported ground separately.]",
       "fields": [
         "grounds"
       ],
@@ -54,7 +56,7 @@
     {
       "id": "section-4",
       "heading": "Support",
-      "text": "This application is supported by {{supporting affidavit}}.",
+      "text": "The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.",
       "fields": [
         "supporting affidavit"
       ],
@@ -63,7 +65,7 @@
     {
       "id": "section-5",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\nSIGNED: {{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
       "fields": [
         "date",
         "signature"

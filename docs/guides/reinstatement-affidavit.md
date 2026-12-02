@@ -26,6 +26,8 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Timeline.
 - [ ] Jurat.
 - [ ] Commissioner.
+- [ ] Supporting sources.
+- [ ] Steps and delay.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,6 +42,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
+
 AFFIDAVIT SUPPORTING REINSTATEMENT
 ```
 
@@ -71,27 +74,38 @@ I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
 
 ```text
 2. The reason for non-appearance was {{reason for absence}}.
+
+3. The persons and records supporting this account are {{supporting sources}}.
 ```
 
 → **Fill / review:** Give a candid factual account and identify sources of information.
 
-→ **Placeholders:** `{{reason for absence}}`.
+→ **Placeholders:** `{{reason for absence}}`, `{{supporting sources}}`.
 
 ### 5. Subsequent steps
 
 ```text
-3. The subsequent chronology is {{timeline}}.
+4. The subsequent chronology is {{timeline}}.
+
+5. The steps taken to prosecute the suit and the explanation of any delay are {{steps and delay}}.
 ```
 
 → **Fill / review:** State when the dismissal was discovered and what was done thereafter; explain delay.
 
-→ **Placeholders:** `{{timeline}}`.
+→ **Placeholders:** `{{timeline}}`, `{{steps and delay}}`.
 
 ### 6. Jurat
 
 ```text
-SWORN / AFFIRMED: {{jurat}}
-BEFORE: {{commissioner}}
+SWORN / AFFIRMED by the deponent
+At the place and on the date stated: {{jurat}}
+
+____________________________
+DEPONENT
+
+BEFORE ME:
+{{commissioner}}
+COMMISSIONER FOR OATHS
 ```
 
 → **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.

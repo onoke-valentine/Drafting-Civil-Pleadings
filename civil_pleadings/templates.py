@@ -35,6 +35,89 @@ SPECS = {
 'originating-summons': [('Matter','IN THE MATTER OF {{property}} AND {{interest}}.','Identify the property, title and claimed mortgage or other interest accurately.'),('Questions','The questions for determination are: {{questions}}.','State each question separately, tied to the underlying facts and lawful procedure.'),('Relief','The relief sought is {{relief}}.','Specify the relief requested, subject to current mortgage law and required notices.'),('Support and issue','Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.','Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.')],
 }
 
+
+# More detailed fillable structures based on the corresponding source examples.
+# Every bracketed fact remains a placeholder until supported by case materials.
+DETAILS = {
+'notice-intention-to-sue': {
+ 'Address and reference': 'OUR REFERENCE: {{reference}}\nDATE: {{date}}\n\nTO: {{recipient}}\n\nDear Sir / Madam,\n\nRE: NOTICE OF INTENTION TO SUE',
+ 'Client and history': 'We act for and on behalf of {{client}}, who instructs us as follows:\n\n{{facts}}',
+ 'Complaint and request': 'Our client is aggrieved by {{complaint}}.\n\nTAKE NOTICE that our client requests {{demand}}. Please respond using {{response details}}.\n\nIf the matter is not resolved, our client may consider appropriate proceedings, subject to legal advice and applicable notice requirements.',
+},
+'plaint': {
+ 'Parties': '1. The plaintiff is {{plaintiff description}}. The address for service is {{plaintiff address}}.\n\n2. The defendant is {{defendant description}}. The information relevant to service is {{defendant address}}.\n\nAdditional details concerning the parties: {{parties}}.',
+ 'Claim': '3. The plaintiff claims {{claim}}.',
+ 'Material facts': '4. The material facts giving rise to the claim are as follows:\n\n(a) {{transaction or background}}.\n(b) {{obligation or duty}}.\n(c) {{breach or wrongful act}}.\n(d) {{loss and damage}}.\n(e) {{demand or notice}}.\n\nFurther particulars and relevant annexures: {{facts}}.',
+ 'Jurisdiction': '5. The facts establishing the jurisdiction of this court are {{jurisdiction}}.',
+ 'Prayer': 'WHEREFORE the plaintiff prays for judgment against the defendant for:\n\n{{relief}}.\n\n[Set out each remedy in a separate subparagraph, including a supported interest basis and costs where applicable.]',
+},
+'summary-plaint': {
+ 'Parties': '1. The parties, their capacities and addresses for service are: {{parties}}.',
+ 'Summary claim': '2. The plaintiff claims {{claim}} under summary procedure. The basis for using this procedure is {{summary procedure basis}}.',
+ 'Facts': '3. The facts giving rise to the claim are:\n\n(a) {{agreement details}}.\n(b) {{advance or performance}}.\n(c) {{repayment terms and due date}}.\n(d) {{default and demands}}.\n(e) {{payments and balance calculation}}.\n\nFurther particulars and annexures: {{facts}}.',
+ 'Jurisdiction': '4. The jurisdictional facts are {{jurisdiction}}.',
+ 'Prayer': 'WHEREFORE the plaintiff prays for judgment for:\n\n{{relief}}.\n\n[Set out the liquidated sum, interest basis and costs as applicable.]',
+},
+'defence': {
+ 'Responses': '1. In response to the plaint, the defendant states as follows:\n\n{{response to allegations}}.\n\n[Address each paragraph separately, stating what is admitted, denied or explained.]',
+ 'Defence facts': '2. The material facts on which the defendant relies are {{defence facts}}.\n\n3. The specific grounds of defence and supporting particulars are {{defence particulars}}.\n\n4. The relevant documents and annexures are {{defence documents}}.',
+ 'Prayer': 'WHEREFORE the defendant prays for {{relief}}.',
+},
+'summons-defence': {'Addressee and claim': 'TO: {{recipient}}\n\nWHEREAS the plaintiff has instituted this suit upon the claim {{claim}}, particulars of which appear in the attached plaint.', 'Response': 'YOU ARE HEREBY REQUIRED to file a defence as directed by the court: {{response deadline}}.\n\nSHOULD YOU FAIL to respond as required, {{consequence}}.'},
+'summary-summons': {'Addressee and claim': 'TO: {{recipient}}\n\nWHEREAS the plaintiff has instituted a summary suit upon the claim {{claim}}, particulars of which are set out in the attached plaint and annexures.', 'Leave to defend': 'YOU ARE HEREBY REQUIRED to apply for leave to appear and defend in the manner and by the date required: {{response deadline}}.\n\nSHOULD YOU FAIL to do so, {{consequence}}.'},
+'hearing-notice': {'Notice': 'TO: {{recipient}}\n\nTAKE NOTICE that this matter has been fixed for hearing on {{hearing date}}, at {{hearing time}}, at {{hearing place}}, or as otherwise directed by the court.', 'Attendance': 'If no appearance is made by you or a person authorised to act on your behalf: {{consequence}}.'},
+'originating-summons': {'Matter': 'IN THE MATTER OF {{property}}\n\nAND IN THE MATTER OF {{interest}}', 'Questions': 'The applicant seeks determination of the following questions:\n\n{{questions}}.\n\n[Set out each question separately, including the particular debt and property if relevant.]', 'Relief': 'The relief sought is {{relief}}.\n\n[Identify each order and costs sought. Verify that this procedure and remedy are available.]'},
+}
+
+DETAILS.update({
+    'affidavit-service': {
+        'Process': '1. I am the process server identified above and received {{documents served}} for service upon {{recipient}} on {{date process received}}.',
+        'Service': '2. On {{service date}}, I went to {{service place}} for the purpose of service.\n\n3. I identified the recipient and effected service as follows: {{method}}.\n\n4. The recipient’s response, acknowledgement or refusal, and any identifying witness were: {{service response and witnesses}}.\n\n5. I refer to the following proof or exhibits: {{service exhibits}}.',
+    },
+    'failed-service-affidavit': {
+        'Attempts': '2. My attempts to locate and personally serve the respondent were as follows:\n\n{{attempts}}.\n\n3. The enquiries made and persons who provided information were: {{service enquiries}}.',
+        'Alternative': '4. I believe the following proposed method may bring the process to the respondent’s attention because {{proposed method}}.\n\n5. I refer to the following records of my attempts: {{attempt records}}.',
+    },
+    'verifying-affidavit': {
+        'Claim': '1. I am familiar with the facts of the claim in my stated capacity.\n\n2. The facts and amount of the claim within my knowledge are {{claim}}.\n\n3. The documents supporting those facts are {{claim exhibits}}.',
+        'Verification': '4. I verify the relevant contents of the plaint as follows: {{verification}}.\n\n5. Facts stated on information and belief and their sources, if any, are: {{information sources}}.',
+    },
+    'leave-defend-affidavit': {
+        'Service': '1. The facts about service and how I learned of the suit are {{service facts}}.\n\n2. The relevant dates and sources of my information are {{information sources}}.',
+        'Defence': '3. My proposed defence is based on {{defence facts}}.\n\n4. The evidence supporting that defence is {{defence evidence}}.',
+    },
+    'set-aside-affidavit': {
+        'Judgment': '1. The judgment and execution details known to me are {{judgment details}}.\n\n2. I learned of these matters on {{discovery details}}.',
+        'Service': '3. The relevant service facts are {{service facts}}.\n\n4. The steps I took after learning of the judgment, and any explanation for delay, are {{steps and delay}}.',
+    },
+    'reinstatement-affidavit': {
+        'Absence': '2. The reason for non-appearance was {{reason for absence}}.\n\n3. The persons and records supporting this account are {{supporting sources}}.',
+        'Subsequent steps': '4. The subsequent chronology is {{timeline}}.\n\n5. The steps taken to prosecute the suit and the explanation of any delay are {{steps and delay}}.',
+    },
+    'default-judgment': {
+        'Service': 'The defendant was served with {{served process}} on {{service date}}. Proof of service on the court record is {{proof of service}}.',
+        'Default': 'The applicable response period and how it was calculated are {{deadline calculation}}. The alleged default, after checking the court record for an application or extension, is {{default}}.',
+        'Application': 'The plaintiff therefore applies for judgment for {{relief}}, on the verified procedural basis {{legal basis}}.\n\n[The entry of judgment is reserved for the authorised court officer.]',
+    },
+})
+
+# Affidavits and applications retain their own fact-specific paragraphs while
+# including the introductory and formal structure shown in the source.
+for _slug in ('substituted-service-motion', 'leave-defend-motion', 'set-aside-motion', 'reinstatement-motion'):
+    DETAILS.setdefault(_slug, {}).update({
+        'Orders': 'TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:\n\n{{orders sought}}.\n\n[Number each order separately, including the order sought as to costs.]',
+        'Grounds': 'TAKE FURTHER NOTICE that the grounds of this application are briefly:\n\n{{grounds}}.\n\n[Number each supported ground separately.]',
+        'Support': 'The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.',
+    })
+
+for _slug in ('plaint-evidence', 'summary-evidence', 'defence-evidence'):
+    DETAILS.setdefault(_slug, {}).update({
+        'Evidence': 'SUMMARY OF EVIDENCE\n\nThe party will adduce evidence to establish:\n\n{{summary of evidence}}.',
+        'Documents': 'LIST OF DOCUMENTS\n\n{{documents}}\n\n[Number each document and identify its date and description.]',
+        'Witnesses': 'LIST OF WITNESSES\n\n{{witnesses}}\n\n[Number each witness and identify the evidence they can give.]',
+        'Authorities': 'LIST OF AUTHORITIES\n\n{{authorities}}\n\n[List verified current authorities and their precise citations.]',
+    })
+
 AFFIDAVITS = {'verifying-affidavit','affidavit-service','failed-service-affidavit','leave-defend-affidavit','set-aside-affidavit','reinstatement-affidavit'}
 COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons'}
 EVIDENCE = {'plaint-evidence','summary-evidence','defence-evidence'}
@@ -51,13 +134,14 @@ def get_template(slug):
         for field in ('plaintiff', 'defendant', 'applicant', 'respondent'):
             if field in fields:
                 header += '\n' + field.upper() + ': {{' + field + '}}'
-        header += '\n' + entry['title'].upper()
+        header += '\n\n' + entry['title'].upper()
         sections.append(('Caption', header, 'Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.'))
-    sections.extend(SPECS[slug])
+    for heading, text, instruction in SPECS[slug]:
+        sections.append((heading, DETAILS.get(slug, {}).get(heading, text), instruction))
     if slug in AFFIDAVITS:
-        sections.append(('Jurat','SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}','Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.'))
+        sections.append(('Jurat','SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS','Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.'))
     elif slug not in COURT_ISSUED and slug != 'notice-intention-to-sue':
-        closing = 'DATED: {{date}}\nSIGNED: {{signature}}'
+        closing = 'DATED: {{date}}\n\n____________________________\n{{signature}}'
         if 'filing address' in fields:
             closing += '\nDRAWN AND FILED BY: {{filing address}}'
         sections.append(('Execution and filing', closing, 'Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.'))

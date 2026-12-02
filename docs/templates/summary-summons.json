@@ -24,7 +24,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\nSUMMONS IN SUMMARY SUIT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nSUMMONS IN SUMMARY SUIT",
       "fields": [
         "court",
         "case number",
@@ -36,7 +36,7 @@
     {
       "id": "section-2",
       "heading": "Addressee and claim",
-      "text": "TO: {{recipient}}\nThe summary claim is {{claim}}.",
+      "text": "TO: {{recipient}}\n\nWHEREAS the plaintiff has instituted a summary suit upon the claim {{claim}}, particulars of which are set out in the attached plaint and annexures.",
       "fields": [
         "recipient",
         "claim"
@@ -46,7 +46,7 @@
     {
       "id": "section-3",
       "heading": "Leave to defend",
-      "text": "Apply for leave to defend by {{response deadline}}. If no application is made, {{consequence}}.",
+      "text": "YOU ARE HEREBY REQUIRED to apply for leave to appear and defend in the manner and by the date required: {{response deadline}}.\n\nSHOULD YOU FAIL to do so, {{consequence}}.",
       "fields": [
         "response deadline",
         "consequence"

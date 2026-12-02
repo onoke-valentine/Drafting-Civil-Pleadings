@@ -17,13 +17,15 @@
     "claim",
     "verification",
     "jurat",
-    "commissioner"
+    "commissioner",
+    "claim exhibits",
+    "information sources"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAFFIDAVIT VERIFYING SUMMARY PLAINT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT VERIFYING SUMMARY PLAINT",
       "fields": [
         "court",
         "case number"
@@ -43,25 +45,27 @@
     {
       "id": "section-3",
       "heading": "Claim",
-      "text": "1. The facts and amount of the claim within my knowledge are {{claim}}.",
+      "text": "1. I am familiar with the facts of the claim in my stated capacity.\n\n2. The facts and amount of the claim within my knowledge are {{claim}}.\n\n3. The documents supporting those facts are {{claim exhibits}}.",
       "fields": [
-        "claim"
+        "claim",
+        "claim exhibits"
       ],
       "instruction": "State the amount and how the deponent knows it, with relevant records."
     },
     {
       "id": "section-4",
       "heading": "Verification",
-      "text": "2. I verify the relevant contents of the plaint as follows: {{verification}}.",
+      "text": "4. I verify the relevant contents of the plaint as follows: {{verification}}.\n\n5. Facts stated on information and belief and their sources, if any, are: {{information sources}}.",
       "fields": [
-        "verification"
+        "verification",
+        "information sources"
       ],
       "instruction": "Distinguish personal knowledge from information and identify its source."
     },
     {
       "id": "section-5",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED: {{jurat}}\nBEFORE: {{commissioner}}",
+      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"

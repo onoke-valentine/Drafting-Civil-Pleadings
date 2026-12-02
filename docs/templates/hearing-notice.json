@@ -23,7 +23,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nHEARING NOTICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nHEARING NOTICE",
       "fields": [
         "court",
         "case number"
@@ -33,7 +33,7 @@
     {
       "id": "section-2",
       "heading": "Notice",
-      "text": "TO: {{recipient}}\nTAKE NOTICE that this matter is fixed for {{hearing date}} at {{hearing time}}, at {{hearing place}}.",
+      "text": "TO: {{recipient}}\n\nTAKE NOTICE that this matter has been fixed for hearing on {{hearing date}}, at {{hearing time}}, at {{hearing place}}, or as otherwise directed by the court.",
       "fields": [
         "recipient",
         "hearing date",
@@ -45,7 +45,7 @@
     {
       "id": "section-3",
       "heading": "Attendance",
-      "text": "If no appearance is made: {{consequence}}.",
+      "text": "If no appearance is made by you or a person authorised to act on your behalf: {{consequence}}.",
       "fields": [
         "consequence"
       ],

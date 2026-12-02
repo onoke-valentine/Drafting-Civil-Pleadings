@@ -28,6 +28,15 @@ class TemplateTests(unittest.TestCase):
         self.assertIn('PLAINTIFF: A', result)
         self.assertIn('{{facts}}', result)
 
+    def test_expanded_plaint_and_motion_fields(self):
+        plaint = get_template('plaint')
+        self.assertIn('breach or wrongful act', plaint['fields'])
+        self.assertIn('loss and damage', plaint['fields'])
+        self.assertIn('hearing details', get_template('leave-defend-motion')['fields'])
+        text = render('plaint', {'breach or wrongful act': 'An alleged breach'})
+        self.assertIn('An alleged breach', text)
+        self.assertIn('{{loss and damage}}', text)
+
     def test_cli_export(self):
         result = subprocess.run([sys.executable, '-m', 'civil_pleadings', 'template', 'plaint'], capture_output=True, text=True, check=True)
         self.assertEqual(json.loads(result.stdout)['id'], 'plaint')

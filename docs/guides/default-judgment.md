@@ -26,6 +26,9 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Relief.
 - [ ] Date.
 - [ ] Signature.
+- [ ] Served process.
+- [ ] Deadline calculation.
+- [ ] Legal basis.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -42,6 +45,7 @@ IN {{court}}
 CASE NO. {{case number}}
 PLAINTIFF: {{plaintiff}}
 DEFENDANT: {{defendant}}
+
 APPLICATION FOR JUDGMENT IN SUMMARY SUIT
 ```
 
@@ -52,38 +56,42 @@ APPLICATION FOR JUDGMENT IN SUMMARY SUIT
 ### 2. Service
 
 ```text
-The defendant was served on {{service date}}; proof is {{proof of service}}.
+The defendant was served with {{served process}} on {{service date}}. Proof of service on the court record is {{proof of service}}.
 ```
 
 → **Fill / review:** Identify the actual service and the affidavit or other proof on record.
 
-→ **Placeholders:** `{{service date}}`, `{{proof of service}}`.
+→ **Placeholders:** `{{served process}}`, `{{service date}}`, `{{proof of service}}`.
 
 ### 3. Default
 
 ```text
-The alleged default is {{default}}.
+The applicable response period and how it was calculated are {{deadline calculation}}. The alleged default, after checking the court record for an application or extension, is {{default}}.
 ```
 
 → **Fill / review:** Verify the current response period, computation, record and any extension before asserting default.
 
-→ **Placeholders:** `{{default}}`.
+→ **Placeholders:** `{{deadline calculation}}`, `{{default}}`.
 
 ### 4. Application
 
 ```text
-The plaintiff applies for {{relief}}.
+The plaintiff therefore applies for judgment for {{relief}}, on the verified procedural basis {{legal basis}}.
+
+[The entry of judgment is reserved for the authorised court officer.]
 ```
 
 → **Fill / review:** Identify the exact judgment, amount, interest and costs sought, with verified legal basis.
 
-→ **Placeholders:** `{{relief}}`.
+→ **Placeholders:** `{{relief}}`, `{{legal basis}}`.
 
 ### 5. Execution and filing
 
 ```text
 DATED: {{date}}
-SIGNED: {{signature}}
+
+____________________________
+{{signature}}
 ```
 
 → **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
