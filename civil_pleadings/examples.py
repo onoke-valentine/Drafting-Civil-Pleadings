@@ -84,7 +84,7 @@ BASE = {
 
 
 def example_values(slug):
-    if slug == 'employment-reference-defamation-plaint':
+    if slug in {'employment-reference-defamation-plaint', 'utility-billing-detention-plaint'}:
         return {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
     if slug in BATCH_PLAINTS:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}

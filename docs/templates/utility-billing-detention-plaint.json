@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.1",
+  "id": "utility-billing-detention-plaint",
+  "title": "Plaint: utility billing and alleged detention",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Private utility dispute plaint",
+    "scope": "Source-informed structure; private source and attachments not reproduced."
+  },
+  "purpose": "A multiparty claim concerning disputed utility demands and alleged detention and related wrongs.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs",
+    "defendants",
+    "plaintiff descriptions",
+    "service address",
+    "defendant descriptions",
+    "defendant service",
+    "claim",
+    "utility and premises background",
+    "first demand and supporting bills",
+    "first alleged detention and payment",
+    "subsequent demand",
+    "subsequent alleged detention and payment",
+    "trespass particulars",
+    "defamation particulars",
+    "liability particulars",
+    "injury and loss",
+    "special damages particulars",
+    "notice details",
+    "jurisdiction",
+    "declarations",
+    "compensation and damages",
+    "injunction or other orders",
+    "interest and costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs}} ................ PLAINTIFFS\nVERSUS\n{{defendants}} ................ DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs",
+        "defendants"
+      ],
+      "instruction": "Identify each plaintiff and defendant and verify the appropriate court."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiff descriptions}}. Their address for service is {{service address}}.\n\n2. The Defendants are {{defendant descriptions}}. Service will be effected as follows: {{defendant service}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiff descriptions",
+        "service address",
+        "defendant descriptions",
+        "defendant service",
+        "claim"
+      ],
+      "instruction": "State each party’s capacity, relationship to the premises or utility, and service particulars. Identify who claims which remedy against whom."
+    },
+    {
+      "id": "section-3",
+      "heading": "Billing and payment",
+      "text": "4. The material facts are:\n\n(a) {{utility and premises background}}.\n(b) {{first demand and supporting bills}}.\n(c) {{first alleged detention and payment}}.\n(d) {{subsequent demand}}.\n(e) {{subsequent alleged detention and payment}}.",
+      "fields": [
+        "utility and premises background",
+        "first demand and supporting bills",
+        "first alleged detention and payment",
+        "subsequent demand",
+        "subsequent alleged detention and payment"
+      ],
+      "instruction": "Give the chronological facts, individual actors, payment and account records, and the basis for disputing each bill. Differentiate a disputed demand from established fraud; plead fraud with specific factual particulars only where supported."
+    },
+    {
+      "id": "section-4",
+      "heading": "Other alleged wrongs",
+      "text": "5. The Plaintiffs allege {{trespass particulars}}.\n\n6. The Plaintiff concerned alleges that {{defamation particulars}}.\n\n7. The basis upon which each Defendant is said to be liable is {{liability particulars}}.",
+      "fields": [
+        "trespass particulars",
+        "defamation particulars",
+        "liability particulars"
+      ],
+      "instruction": "If defamation is claimed, identify the actual words, language, translation if necessary, speaker, recipients, time, place and alleged meaning. For trespass and detention identify the conduct, persons, timing, duration and basis for each defendant’s liability. Do not invent details."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss, notice and jurisdiction",
+      "text": "8. The Plaintiffs allege {{injury and loss}}.\n\n9. Particulars of special damages are {{special damages particulars}}.\n\n10. The position regarding notice is {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "injury and loss",
+        "special damages particulars",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Link each alleged loss to the claimant and act. Itemise and substantiate special damages, check payments and avoid double recovery. Verify notice requirements, limitation, jurisdiction and current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiffs pray for:\n\n(a) {{declarations}}.\n(b) {{compensation and damages}}.\n(c) {{injunction or other orders}}.\n(d) {{interest and costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declarations",
+        "compensation and damages",
+        "injunction or other orders",
+        "interest and costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Match each order to the claimant, defendant, facts and applicable law. Check whether interim relief requires a separate application; verify the basis for damages and interest."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, individual liability, damages, current law and procedure."
+}
