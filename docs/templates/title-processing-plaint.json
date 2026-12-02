@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.1",
+  "id": "title-processing-plaint",
+  "title": "Plaint: delayed land title processing",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised private plaint",
+    "scope": "Private OCR source. Verify source, annexures and current law."
+  },
+  "purpose": "A landholder and lender seek title processing or a refund after an alleged delay.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff description",
+    "service address",
+    "defendant description",
+    "defendant service details",
+    "claim",
+    "landholder and lender arrangement",
+    "title processing request",
+    "request annexure",
+    "requirements and timeline",
+    "response annexure",
+    "payment for processing",
+    "delay and demands",
+    "demand annexures",
+    "loss and causation",
+    "alternative remedies",
+    "notice details",
+    "jurisdiction",
+    "declarations and orders",
+    "damages and interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFFS\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Verify the court, parties, capacity and service particulars."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiff description}} and the address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}} and service details are {{defendant service details}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "service address",
+        "defendant description",
+        "defendant service details",
+        "claim"
+      ],
+      "instruction": "State each party’s capacity, service details and the causes and remedies actually supported."
+    },
+    {
+      "id": "section-3",
+      "heading": "Title arrangements",
+      "text": "4. The Plaintiffs allege {{landholder and lender arrangement}}.\n\n5. The Plaintiffs requested {{title processing request}}. {{request annexure}}.\n\n6. The Defendant responded {{requirements and timeline}}. {{response annexure}}.",
+      "fields": [
+        "landholder and lender arrangement",
+        "title processing request",
+        "request annexure",
+        "requirements and timeline",
+        "response annexure"
+      ],
+      "instruction": "Establish the land interest, parties, authority and exact promise or obligation. Verify property particulars and the original correspondence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Payment and delay",
+      "text": "7. The Plaintiffs allege {{payment for processing}}.\n\n8. The Plaintiffs allege {{delay and demands}}. {{demand annexures}}.",
+      "fields": [
+        "payment for processing",
+        "delay and demands",
+        "demand annexures"
+      ],
+      "instruction": "Distinguish premium, rent and processing fees. Verify payment and the actual processing status and account for any refund or credit."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss and alternative remedies",
+      "text": "9. The Plaintiffs allege {{loss and causation}}. The requested performance and alternative refund are {{alternative remedies}}.",
+      "fields": [
+        "loss and causation",
+        "alternative remedies"
+      ],
+      "instruction": "Plead loss with particulars and explain the basis for specific performance or an alternative refund. Verify title and any necessary third parties."
+    },
+    {
+      "id": "section-6",
+      "heading": "Notice, jurisdiction and prayer",
+      "text": "10. Notice or demand was {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.\n\nWHEREFORE the Plaintiffs pray for:\n\n(a) {{declarations and orders}}.\n(b) {{damages and interest}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "notice details",
+        "jurisdiction",
+        "declarations and orders",
+        "damages and interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify notice, limitation, jurisdiction, legal basis and the precise form of each remedy."
+    }
+  ],
+  "safety": "The source contains inconsistent amounts in different passages. Verify payment, status of title, applicable law and alternative remedies before use."
+}

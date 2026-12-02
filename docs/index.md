@@ -43,6 +43,14 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
+## Further commercial and property disputes
+
+- [Plaint: mistaken transfer and restitution](guides/mistaken-transfer-plaint.md)
+- [Plaint: delayed land title processing](guides/title-processing-plaint.md)
+- [Plaint: truck hire arrears and guarantee](guides/truck-hire-guarantee-plaint.md)
+- [Summary plaint: loan and dishonoured cheque](guides/dishonoured-cheque-summary-plaint.md)
+- [Plaint: recovery of vehicle after alleged duress](guides/coerced-vehicle-transfer-plaint.md)
+
 ## Commercial and banking disputes
 
 - [Plaint: vehicle sale and alleged fraud](guides/vehicle-sale-fraud-plaint.md)
