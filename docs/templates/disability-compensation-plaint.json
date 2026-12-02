@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "disability-compensation-plaint",
+  "title": "Plaint: disability compensation",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised disability compensation plaint",
+    "scope": "Private OCR source. Individual medical details withheld; verify against original."
+  },
+  "purpose": "A compensation claim concerning service-related disability assessments and allowances.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs",
+    "defendant",
+    "plaintiff descriptions",
+    "service address",
+    "defendant description",
+    "defendant service address",
+    "claim",
+    "service and retirement",
+    "first plaintiff injury",
+    "second plaintiff injury",
+    "disability assessments",
+    "service and medical records",
+    "payments and allowances",
+    "complaint about assessment",
+    "correspondence",
+    "loss and consequences",
+    "timing facts",
+    "notice details",
+    "jurisdiction",
+    "declarations",
+    "compensation relief",
+    "review or allowance relief",
+    "general damages",
+    "interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs}} ........................ PLAINTIFFS\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs",
+        "defendant"
+      ],
+      "instruction": "Identify the proper court, parties and capacities. Verify the appropriate representative defendant."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiff descriptions}}. Their address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}}. Service is to be effected at {{defendant service address}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiff descriptions",
+        "service address",
+        "defendant description",
+        "defendant service address",
+        "claim"
+      ],
+      "instruction": "Identify the parties and the basis on which the defendant is sued. State the compensation claim and other relief in concise terms."
+    },
+    {
+      "id": "section-3",
+      "heading": "Service and injuries",
+      "text": "4. The material facts giving rise to the claim are:\n\n(a) {{service and retirement}}.\n(b) {{first plaintiff injury}}.\n(c) {{second plaintiff injury}}.\n(d) {{disability assessments}}.\n\nThe relevant service and medical records are {{service and medical records}}.",
+      "fields": [
+        "service and retirement",
+        "first plaintiff injury",
+        "second plaintiff injury",
+        "disability assessments",
+        "service and medical records"
+      ],
+      "instruction": "State the service, retirement, injury and assessment facts supported by evidence. Treat sensitive medical records carefully and attach only if procedurally appropriate."
+    },
+    {
+      "id": "section-4",
+      "heading": "Payments and complaint",
+      "text": "5. The compensation and allowances received are {{payments and allowances}}.\n\n6. The Plaintiffs allege that {{complaint about assessment}}.\n\n7. The steps taken to seek reconsideration are {{correspondence}}.\n\n8. The alleged consequences are {{loss and consequences}}.",
+      "fields": [
+        "payments and allowances",
+        "complaint about assessment",
+        "correspondence",
+        "loss and consequences"
+      ],
+      "instruction": "Separate each claimant’s assessment, payments, complaint and loss. Identify documentary support and use consistent annexure labels where attachments are appropriate."
+    },
+    {
+      "id": "section-5",
+      "heading": "Notice and jurisdiction",
+      "text": "9. The facts relevant to timing are {{timing facts}}.\n\n10. The notice and service details are {{notice details}}.\n\n11. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "timing facts",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Verify limitation and any notice requirements under current law. Do not assume that disability or notice automatically satisfies a legal requirement."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiffs pray for:\n\n(a) {{declarations}}.\n(b) {{compensation relief}}.\n(c) {{review or allowance relief}}.\n(d) {{general damages}}.\n(e) {{interest}}.\n(f) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declarations",
+        "compensation relief",
+        "review or allowance relief",
+        "general damages",
+        "interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Set out each remedy and its legal and factual basis. Verify that the court can grant each remedy and that the amounts and interest are supported."
+    }
+  ],
+  "safety": "Illustrative only. Verify current law, facts, notice, limitation and remedies."
+}
