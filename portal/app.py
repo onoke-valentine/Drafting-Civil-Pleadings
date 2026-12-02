@@ -6,6 +6,7 @@ from pathlib import Path
 from flask import Flask, abort, jsonify, render_template, request
 from werkzeug.exceptions import RequestEntityTooLarge
 from .engine import Engine
+from .drive import DriveScanner
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 25 * 1024 * 1024
@@ -20,6 +21,11 @@ def create_app(data_dir=None, workers=50, extractor=None):
     engine = Engine(data_dir or os.environ.get('PORTAL_DATA_DIR', ROOT / '.portal-data'), **opts)
     app.extensions['document_engine'] = engine
     token = os.environ.get('PORTAL_TOKEN', '')
+    folder = os.environ.get('DRIVE_FOLDER_ID', '')
+    if folder:
+        scanner = DriveScanner(engine, folder, interval=int(os.environ.get('DRIVE_SCAN_INTERVAL', '300')))
+        app.extensions['drive_scanner'] = scanner
+        scanner.start()
 
     @app.get('/')
     def index():
@@ -31,6 +37,8 @@ def create_app(data_dir=None, workers=50, extractor=None):
         guide_slugs = ('land-witness-statement', 'land-neighbour-witness', 'land-community-witness')
         guide_slugs += ('chattel-originating-summons', 'chattel-supporting-affidavit', 'family-investment-plaint', 'family-investment-evidence', 'disability-compensation-plaint', 'vehicle-dispute-defence', 'vehicle-dispute-reply', 'loan-dispute-plaint', 'vehicle-dispute-evidence')
         result['source_guides_prepared'] = sum((ROOT / 'docs' / 'guides' / (slug + '.md')).exists() for slug in guide_slugs)
+        scanner = app.extensions.get('drive_scanner')
+        result['drive'] = scanner.status() if scanner else {'state': 'not_configured'}
         result['writes_enabled'] = bool(token)
         return jsonify(result)
 
