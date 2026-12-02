@@ -6,6 +6,7 @@ from pathlib import Path
 
 from civil_pleadings.catalog import TEMPLATES
 from civil_pleadings.templates import get_template, render
+from civil_pleadings.examples import example_values
 
 
 class TemplateTests(unittest.TestCase):
@@ -25,8 +26,17 @@ class TemplateTests(unittest.TestCase):
     def test_render_preserves_unknown_and_does_not_recursively_substitute(self):
         result = render('plaint', {'court': 'Court {{plaintiff}}', 'plaintiff': 'A', 'facts': ''})
         self.assertIn('Court {{plaintiff}}', result)
-        self.assertIn('PLAINTIFF: A', result)
+        self.assertIn('A ........................ PLAINTIFF', result)
         self.assertIn('{{facts}}', result)
+
+    def test_every_example_populates_template_fields(self):
+        for slug in TEMPLATES:
+            with self.subTest(slug=slug):
+                values = example_values(slug)
+                for section in get_template(slug)['sections']:
+                    for field in section['fields']:
+                        self.assertTrue(values[field])
+                self.assertNotIn('{{', render(slug, values))
 
     def test_expanded_plaint_and_motion_fields(self):
         plaint = get_template('plaint')

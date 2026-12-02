@@ -32,7 +32,7 @@ SPECS = {
 'set-aside-motion': [('Judgment','The judgment and decree concerned are {{judgment details}}.','Identify the order, date, court and any execution.'),('Orders','TAKE NOTICE that the applicant seeks {{orders sought}}.','Specify setting aside, leave and any appropriate stay or other execution relief.'),('Grounds','The grounds are {{grounds}}.','Identify factual and procedural grounds; explain timing and urgency.'),('Support','The application is supported by {{supporting affidavit}}.','Identify the affidavit and relevant exhibits.')],
 'reinstatement-motion': [('Dismissal','The order dismissing the suit is {{dismissal details}}.','Identify the suit, date, court and order.'),('Orders','TAKE NOTICE that the applicant seeks {{orders sought}}.','Specify setting aside dismissal, reinstatement and any costs relief.'),('Grounds','The grounds are {{grounds}}.','Summarise the reason for absence, subsequent action and any delay.'),('Support','The application is supported by {{supporting affidavit}}.','Identify the factual affidavit and documentary support.')],
 'default-judgment': [('Service','The defendant was served on {{service date}}; proof is {{proof of service}}.','Identify the actual service and the affidavit or other proof on record.'),('Default','The alleged default is {{default}}.','Verify the current response period, computation, record and any extension before asserting default.'),('Application','The plaintiff applies for {{relief}}.','Identify the exact judgment, amount, interest and costs sought, with verified legal basis.')],
-'originating-summons': [('Matter','IN THE MATTER OF {{property}} AND {{interest}}.','Identify the property, title and claimed mortgage or other interest accurately.'),('Questions','The questions for determination are: {{questions}}.','State each question separately, tied to the underlying facts and lawful procedure.'),('Relief','The relief sought is {{relief}}.','Specify the relief requested, subject to current mortgage law and required notices.'),('Support and issue','Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.','Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.')],
+'originating-summons': [('Matter','IN THE MATTER OF {{property}} AND {{interest}}.','Identify the property, title and claimed mortgage or other interest accurately.'),('Questions','The questions for determination are: {{questions}}.','State each question separately, tied to the underlying facts and lawful procedure.'),('Relief','The relief sought is {{relief}}.','Specify the relief requested, subject to current mortgage law and required notices.'),('Support and issue','TO: {{defendant}}\n\nYOU ARE HEREBY REQUIRED, if you wish to be heard, to appear personally or through an advocate on {{hearing details}}, as directed by the court.\n\nThis originating summons is supported by {{supporting affidavit}}.\n\nGIVEN under the hand and seal of the court: {{court seal}}.','Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.')],
 }
 
 
@@ -133,17 +133,24 @@ def get_template(slug):
         header = 'THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}'
         for field in ('plaintiff', 'defendant', 'applicant', 'respondent'):
             if field in fields:
-                header += '\n' + field.upper() + ': {{' + field + '}}'
+                header += ('\n\nVERSUS\n' if field in ('defendant', 'respondent') else '\n\n') + '{{' + field + '}} ........................ ' + field.upper()
+        if slug in MOTIONS:
+            header += '\n(ARISING FROM {{related suit}})'
         header += '\n\n' + entry['title'].upper()
+        if slug in MOTIONS:
+            header += '\n(Brought under {{procedural basis}})'
+        if slug == 'substituted-service-motion':
+            header += '\n(EX PARTE, IF PERMITTED)'
+
         sections.append(('Caption', header, 'Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.'))
     for heading, text, instruction in SPECS[slug]:
         sections.append((heading, DETAILS.get(slug, {}).get(heading, text), instruction))
     if slug in AFFIDAVITS:
-        sections.append(('Jurat','SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS','Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.'))
+        sections.append(('Jurat','What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS','Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.'))
+        sections.append(('Drawn and filed by', 'DRAWN AND FILED BY:\n{{filing address}}', 'Identify the actual filing party or representative and their address.'))
     elif slug not in COURT_ISSUED and slug != 'notice-intention-to-sue':
         closing = 'DATED: {{date}}\n\n____________________________\n{{signature}}'
-        if 'filing address' in fields:
-            closing += '\nDRAWN AND FILED BY: {{filing address}}'
+        closing += '\n\nDRAWN AND FILED BY:\n{{filing address}}'
         sections.append(('Execution and filing', closing, 'Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.'))
     return {
         'schema_version': '1.0', 'id': slug, 'title': entry['title'],

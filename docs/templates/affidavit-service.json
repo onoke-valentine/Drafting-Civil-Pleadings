@@ -23,7 +23,8 @@
     "commissioner",
     "date process received",
     "service response and witnesses",
-    "service exhibits"
+    "service exhibits",
+    "filing address"
   ],
   "sections": [
     {
@@ -80,12 +81,21 @@
     {
       "id": "section-6",
       "heading": "Jurat",
-      "text": "SWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
+      "text": "What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
       "fields": [
         "jurat",
         "commissioner"
       ],
       "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
+    },
+    {
+      "id": "section-7",
+      "heading": "Drawn and filed by",
+      "text": "DRAWN AND FILED BY:\n{{filing address}}",
+      "fields": [
+        "filing address"
+      ],
+      "instruction": "Identify the actual filing party or representative and their address."
     }
   ],
   "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."

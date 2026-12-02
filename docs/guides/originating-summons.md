@@ -26,6 +26,7 @@ Use this as a starting checklist for the corresponding example in the source, no
 - [ ] Relief.
 - [ ] Supporting affidavit.
 - [ ] Court seal.
+- [ ] Hearing details.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -40,8 +41,11 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 THE REPUBLIC OF UGANDA
 IN {{court}}
 CASE NO. {{case number}}
-PLAINTIFF: {{plaintiff}}
-DEFENDANT: {{defendant}}
+
+{{plaintiff}} ........................ PLAINTIFF
+
+VERSUS
+{{defendant}} ........................ DEFENDANT
 
 ORIGINATING SUMMONS FOR MORTGAGE QUESTIONS
 ```
@@ -91,12 +95,18 @@ The relief sought is {{relief}}.
 ### 5. Support and issue
 
 ```text
-Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.
+TO: {{defendant}}
+
+YOU ARE HEREBY REQUIRED, if you wish to be heard, to appear personally or through an advocate on {{hearing details}}, as directed by the court.
+
+This originating summons is supported by {{supporting affidavit}}.
+
+GIVEN under the hand and seal of the court: {{court seal}}.
 ```
 
 → **Fill / review:** Identify an affidavit by a knowledgeable person and leave court issue and seal to the authorised officer.
 
-→ **Placeholders:** `{{supporting affidavit}}`, `{{court seal}}`.
+→ **Placeholders:** `{{defendant}}`, `{{hearing details}}`, `{{supporting affidavit}}`, `{{court seal}}`.
 
 <!-- illustration:end -->
 

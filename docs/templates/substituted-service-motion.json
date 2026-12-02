@@ -19,18 +19,23 @@
     "supporting affidavit",
     "date",
     "signature",
-    "hearing details"
+    "hearing details",
+    "related suit",
+    "procedural basis",
+    "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nAPPLICANT: {{applicant}}\nRESPONDENT: {{respondent}}\n\nCHAMBER SUMMONS FOR SUBSTITUTED SERVICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{applicant}} ........................ APPLICANT\n\nVERSUS\n{{respondent}} ........................ RESPONDENT\n(ARISING FROM {{related suit}})\n\nCHAMBER SUMMONS FOR SUBSTITUTED SERVICE\n(Brought under {{procedural basis}})\n(EX PARTE, IF PERMITTED)",
       "fields": [
         "court",
         "case number",
         "applicant",
-        "respondent"
+        "respondent",
+        "related suit",
+        "procedural basis"
       ],
       "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
     },
@@ -65,10 +70,11 @@
     {
       "id": "section-5",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}",
+      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
         "date",
-        "signature"
+        "signature",
+        "filing address"
       ],
       "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
     }

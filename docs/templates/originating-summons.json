@@ -19,13 +19,14 @@
     "questions",
     "relief",
     "supporting affidavit",
-    "court seal"
+    "court seal",
+    "hearing details"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\nPLAINTIFF: {{plaintiff}}\nDEFENDANT: {{defendant}}\n\nORIGINATING SUMMONS FOR MORTGAGE QUESTIONS",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\n\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\nORIGINATING SUMMONS FOR MORTGAGE QUESTIONS",
       "fields": [
         "court",
         "case number",
@@ -65,8 +66,10 @@
     {
       "id": "section-5",
       "heading": "Support and issue",
-      "text": "Supported by {{supporting affidavit}}. Court issuance: {{court seal}}.",
+      "text": "TO: {{defendant}}\n\nYOU ARE HEREBY REQUIRED, if you wish to be heard, to appear personally or through an advocate on {{hearing details}}, as directed by the court.\n\nThis originating summons is supported by {{supporting affidavit}}.\n\nGIVEN under the hand and seal of the court: {{court seal}}.",
       "fields": [
+        "defendant",
+        "hearing details",
         "supporting affidavit",
         "court seal"
       ],

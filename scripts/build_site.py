@@ -3,12 +3,22 @@ import json
 import hashlib
 import re
 import shutil
+import sys
 from html import escape
 from pathlib import Path
 
 import markdown
+from reportlab.lib import colors
+from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.units import mm
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root))
+from civil_pleadings.examples import example_values
+from civil_pleadings.templates import PATTERN
 source = root / 'docs'
 target = root / '_site'
 if target.exists():
@@ -60,16 +70,45 @@ def draft_text(text):
     return re.sub(r'\{\{([^{}]+)\}\}', lambda m: '<span class="placeholder">[' + escape(m.group(1)) + ']</span>', escape(text))
 
 
+def example_text(text, values):
+    # Only replace known fields once. Official execution remains uncompleted.
+    filled = PATTERN.sub(lambda match: values.get(match.group(1), match.group(0)), text)
+    filled = re.sub(r'\n\n\[(?:Set out|Address|Number|List|Identify).*?\]', '', filled)
+    return escape(filled)
+
+
+def make_pdf(slug, item):
+    """Build a real, printable blank template rather than an official form."""
+    output = target / 'pdf' / (slug + '.pdf')
+    doc = SimpleDocTemplate(str(output), pagesize=A4, rightMargin=24*mm,
+                            leftMargin=24*mm, topMargin=20*mm, bottomMargin=20*mm,
+                            title=item['title'] + ' - illustrative template')
+    style = ParagraphStyle('document', fontName='Times-Roman', fontSize=11, leading=16, spaceAfter=10)
+    centre = ParagraphStyle('caption', parent=style, alignment=TA_CENTER, fontName='Times-Bold')
+    warning = ParagraphStyle('warning', fontName='Helvetica', fontSize=8, leading=11, textColor=colors.HexColor('#444444'), spaceAfter=18)
+    story = [Paragraph('ILLUSTRATIVE TEMPLATE ONLY. NOT AN OFFICIAL COURT FORM OR A COMPLETED DOCUMENT. Verify current law, requirements and facts before use.', warning)]
+    for section in item['sections']:
+        text = PATTERN.sub(lambda m: '[' + m.group(1) + ']', section['text'])
+        # Paragraph provides wrapped, selectable text and respects deliberate line breaks.
+        story.append(Paragraph(escape(text).replace('\n', '<br/>'), centre if section['heading'] == 'Caption' else style))
+        story.append(Spacer(1, 2*mm))
+    doc.build(story)
+
+
 def guide(slug, item):
     text = (source / 'guides' / (slug + '.md')).read_text(encoding='utf-8')
-    paper, notes = [], []
+    paper, notes, example = [], [], []
+    values = example_values(slug)
     for idx, sec in enumerate(item['sections'], 1):
         paper.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}"><a class="marker" href="#note-{idx}" aria-label="Read note {idx}">{idx}</a>{draft_text(sec["text"])}</div>')
+        example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
-    return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../templates/{slug}.json">Structured JSON template ↗</a><a href="{SOURCE}">Judiciary source PDF ↗</a></div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../templates/{slug}.json">Download JSON template ↗</a></div></header><section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
+    return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#worked-example">Fictional worked example</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../pdf/{slug}.pdf" download>Download PDF template ↓</a><a href="../templates/{slug}.json">RAG JSON template ↗</a><a href="{SOURCE}">Judiciary source PDF ↗</a></div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></div></header><section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>Adapted from the Judiciary examples, not an exact or official form. Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><section id="worked-example"><div class="preview-intro"><div><span class="eyebrow">See it in context</span><h2 class="guide-section-title">Fictional worked example</h2><p>Invented facts show how the document may read. This is not a real case and must not be filed.</p></div><span class="preview-badge">Fictional · not for filing</span></div><div class="workspace example-workspace"><div class="paper" aria-label="Fictional worked document"><div class="paper-label">Fictional example · not for filing</div>{''.join(example)}</div><aside class="notes"><h3>About this example</h3><p>Names, dates, places and the scenario are invented for illustration. Applicable law, deadline calculations and procedural eligibility are intentionally left for legal review. No document has been signed, sworn, issued or sealed.</p><p>Compare each paragraph with the numbered drafting notes above, then return to the blank PDF template.</p><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></aside></div></section><div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
 
 (target / 'index.html').write_text(layout('Home', home()), encoding='utf-8')
 (target / 'guides').mkdir()
+(target / 'pdf').mkdir()
 for slug, item in records.items():
+    make_pdf(slug, item)
     (target / 'guides' / (slug + '.html')).write_text(layout(item['title'], guide(slug, item), '../'), encoding='utf-8')

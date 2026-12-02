@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 
-@unittest.skipUnless(importlib.util.find_spec('markdown'), 'site build requires Markdown')
+@unittest.skipUnless(importlib.util.find_spec('markdown') and importlib.util.find_spec('reportlab'), 'site build requires Markdown and ReportLab')
 class SiteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -25,6 +25,12 @@ class SiteTests(unittest.TestCase):
             page = Path('_site/guides', slug + '.html').read_text()
             self.assertIn('class="paper"', page)
             self.assertIn('Drafting notes', page)
+            self.assertIn('Fictional worked example', page)
+            self.assertIn('Download PDF template', page)
+            self.assertIn('../pdf/' + slug + '.pdf', page)
+            pdf = Path('_site/pdf', slug + '.pdf').read_bytes()
+            self.assertTrue(pdf.startswith(b'%PDF-'))
+            self.assertIn(b'%%EOF', pdf[-100:])
             self.assertIn('../templates/' + slug + '.json', page)
             self.assertNotIn('—', page)
         self.assertNotIn('—', home)
