@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.1",
+  "id": "estate-bank-account-plaint",
+  "title": "Plaint: estate bank account information",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised estate bank account plaint",
+    "scope": "Private OCR source; verify grant, chronology and annexure labels."
+  },
+  "purpose": "Administrators seek information about and access to a deceased person’s bank account.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs",
+    "deceased",
+    "defendant",
+    "plaintiffs description and capacity",
+    "service address",
+    "defendant description",
+    "defendant service details",
+    "claim",
+    "letters of administration",
+    "administration annexure",
+    "account details",
+    "initial request and verification",
+    "first response",
+    "subsequent request",
+    "request annexure",
+    "bank response",
+    "response annexure",
+    "follow-up",
+    "follow-up annexure",
+    "refusal or failure",
+    "inconvenience and loss",
+    "notice details",
+    "jurisdiction",
+    "account information or access order",
+    "general damages",
+    "punitive or exemplary damages",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs}}\n(SUING AS ADMINISTRATORS OF THE ESTATE OF {{deceased}}) .... PLAINTIFFS\nVERSUS\n{{defendant}} ................................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs",
+        "deceased",
+        "defendant"
+      ],
+      "instruction": "Insert the appropriate court, case number, parties and representative capacity. Verify standing, jurisdiction and the proper defendant."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiffs are {{plaintiffs description and capacity}}. Their address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}}. Service shall be effected at {{defendant service details}}.\n\n3. The Plaintiffs claim {{claim}}.",
+      "fields": [
+        "plaintiffs description and capacity",
+        "service address",
+        "defendant description",
+        "defendant service details",
+        "claim"
+      ],
+      "instruction": "Identify the administrators and bank accurately, state service particulars and specify the information or access sought."
+    },
+    {
+      "id": "section-3",
+      "heading": "Administration and account",
+      "text": "4. The material facts are:\n\n(a) {{letters of administration}}. {{administration annexure}}.\n(b) {{account details}}.\n(c) {{initial request and verification}}.",
+      "fields": [
+        "letters of administration",
+        "administration annexure",
+        "account details",
+        "initial request and verification"
+      ],
+      "instruction": "Establish authority from the actual grant and identify the relevant account securely. Avoid exposing account numbers in a public illustration."
+    },
+    {
+      "id": "section-4",
+      "heading": "Correspondence and response",
+      "text": "5. The Plaintiffs allege {{first response}}.\n\n6. The Plaintiffs subsequently requested {{subsequent request}}. {{request annexure}}.\n\n7. The Defendant responded {{bank response}}. {{response annexure}}.\n\n8. The Plaintiffs replied {{follow-up}}. {{follow-up annexure}}.\n\n9. The Plaintiffs allege {{refusal or failure}}.",
+      "fields": [
+        "first response",
+        "subsequent request",
+        "request annexure",
+        "bank response",
+        "response annexure",
+        "follow-up",
+        "follow-up annexure",
+        "refusal or failure"
+      ],
+      "instruction": "Set out the sequence and substance of communications accurately. Attach appropriate authentic correspondence as annexures and verify each label."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss, notice and jurisdiction",
+      "text": "10. The Plaintiffs allege {{inconvenience and loss}}.\n\n11. Notice or demand was {{notice details}}.\n\n12. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "inconvenience and loss",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Plead material facts and any actual loss. Verify notice requirements, limitation, jurisdiction and the legal basis for each remedy."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiffs pray for:\n\n(a) {{account information or access order}}.\n(b) {{general damages}}.\n(c) {{punitive or exemplary damages}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "account information or access order",
+        "general damages",
+        "punitive or exemplary damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Frame a precise and practicable order. Punitive or exemplary damages are not automatic: verify the facts and legal basis before claiming them."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, authority, current law and procedure."
+}
