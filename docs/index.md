@@ -43,6 +43,10 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 - [Disability compensation plaint](guides/disability-compensation-plaint.md)
 
+## Local authority rates disputes
+
+- [Property rates recovery plaint](guides/property-rates-recovery-plaint.md)
+
 ## Estate administration disputes
 
 - [Estate bank account information plaint](guides/estate-bank-account-plaint.md)

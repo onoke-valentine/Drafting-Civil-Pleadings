@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.1",
+  "id": "property-rates-recovery-plaint",
+  "title": "Plaint: recovery of property rates",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Anonymised property-rates plaint",
+    "scope": "Private OCR source; verify inconsistent figures, valuation and annexure labels."
+  },
+  "purpose": "A local authority seeks recovery of alleged unpaid property rates and interest.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "authority description",
+    "service address",
+    "defendant description",
+    "defendant service details",
+    "claimed debt and relief",
+    "authority to levy rates",
+    "property and ratepayer",
+    "valuation list entry",
+    "valuation annexure",
+    "annual assessments",
+    "arrears calculation",
+    "interest calculation and authority",
+    "demand and response",
+    "demand annexure",
+    "additional harm",
+    "notice details",
+    "jurisdiction",
+    "rates and interest relief",
+    "general or punitive damages",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................................ PLAINTIFF\nVERSUS\n{{defendant}} ................................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the competent court, case number, local authority and proper defendant. Verify jurisdiction and standing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{authority description}}. Its address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}}. Service shall be effected at {{defendant service details}}.\n\n3. The Plaintiff claims {{claimed debt and relief}}.",
+      "fields": [
+        "authority description",
+        "service address",
+        "defendant description",
+        "defendant service details",
+        "claimed debt and relief"
+      ],
+      "instruction": "Identify legal capacities and the specific relief sought. Confirm the correct ratepayer and capacity to sue."
+    },
+    {
+      "id": "section-3",
+      "heading": "Valuation and assessment",
+      "text": "4. The material facts are:\n\n(a) {{authority to levy rates}}.\n(b) {{property and ratepayer}}.\n(c) {{valuation list entry}}. {{valuation annexure}}.\n(d) {{annual assessments}}.",
+      "fields": [
+        "authority to levy rates",
+        "property and ratepayer",
+        "valuation list entry",
+        "valuation annexure",
+        "annual assessments"
+      ],
+      "instruction": "Identify the property, applicable valuation list, dates, value and rate. Check exemptions, objections and the authority to levy under current law."
+    },
+    {
+      "id": "section-4",
+      "heading": "Arrears and demand",
+      "text": "5. The Plaintiff alleges {{arrears calculation}}.\n\n6. Interest or other charges are claimed on the basis of {{interest calculation and authority}}.\n\n7. The Plaintiff alleges {{demand and response}}. {{demand annexure}}.",
+      "fields": [
+        "arrears calculation",
+        "interest calculation and authority",
+        "demand and response",
+        "demand annexure"
+      ],
+      "instruction": "Set out each period, principal, payments, adjustments, interest, dates and legal basis. Reconcile the statement with the claim and support it with genuine records."
+    },
+    {
+      "id": "section-5",
+      "heading": "Loss, notice and jurisdiction",
+      "text": "8. The Plaintiff alleges {{additional harm}}.\n\n9. Notice or demand was {{notice details}}.\n\n10. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "fields": [
+        "additional harm",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Plead any additional loss with particulars and its legal basis. Verify statutory notice, limitation, jurisdiction and available recovery procedures."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{rates and interest relief}}.\n(b) {{general or punitive damages}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "rates and interest relief",
+        "general or punitive damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "State a supported sum and the basis of interest. General or punitive damages are not automatic: verify their factual and legal basis."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, calculations, current law and procedure."
+}
