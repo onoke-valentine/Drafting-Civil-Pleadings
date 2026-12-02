@@ -1,0 +1,69 @@
+"""Anonymised illustrations adapted from private, OCR-extracted pleadings."""
+CAPTION = 'THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\n'
+DEFENCE = [
+ ('Caption', CAPTION+'WRITTEN STATEMENT OF DEFENCE', 'Match the court, case number and parties to the filed plaint.'),
+ ('Opening and service', '1. Except as expressly admitted, the Defendant responds to the allegations in the plaint as set out below.\n\n2. The Defendant’s address for service is {{defendant service address}}.', 'Identify service details and respond to each material allegation specifically. Avoid relying only on a blanket denial.'),
+ ('Preliminary matters', '3. The Defendant raises {{preliminary matters}}, based on {{preliminary particulars}}.\n\n4. In answer to the claim for relief, the Defendant states {{response to claim}}.', 'State any properly founded objection and supporting particulars. Verify the applicable rules and whether an objection should be raised by a separate application.'),
+ ('Transaction and possession', '5. In response to {{plaint paragraph references}}, the Defendant states:\n\n(a) {{vehicle transaction}}.\n(b) {{purchase terms and deposit}}.\n(c) {{payments and alleged default}}.\n(d) {{return and subsequent purchase}}.\n(e) {{payment and possession}}.\n\n{{supporting documents}}.', 'Set out the defence account paragraph by paragraph, including the transaction, payment, alleged default and possession. Attach genuine documents as annexures only where appropriate.'),
+ ('Further responses', '6. In response to {{remaining paragraphs}}, the Defendant states {{remaining responses}}.\n\n7. As to loss, the Defendant states {{loss response}}.\n\n8. As to jurisdiction, the Defendant states {{jurisdiction response}}.', 'Admit, deny or explain each relevant allegation, and state material facts supporting each defence.'),
+ ('Prayer and close', 'WHEREFORE the Defendant prays for {{relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE DEFENDANT\n\nDRAWN AND FILED BY:\n{{filing details}}', 'State the relief sought and complete filing and signature requirements without inventing any court endorsement.')]
+REPLY = [
+ ('Caption', CAPTION+'REPLY TO WRITTEN STATEMENT OF DEFENCE', 'Use the same case caption and party roles as the existing pleadings.'),
+ ('Opening', '1. The Plaintiff repeats the material allegations in the plaint to the extent necessary.\n\n2. In response to {{defence paragraph references}}, the Plaintiff states {{initial responses}}.', 'Check whether a reply is procedurally permitted or required. Address new matters, admissions and denials specifically rather than simply repeating the plaint.'),
+ ('Vehicle transaction', '3. In response to the Defendant’s account, the Plaintiff states:\n\n(a) {{guarantor response}}.\n(b) {{deposit and purchase terms}}.\n(c) {{response to alleged payments}}.\n(d) {{response to claimed authority}}.', 'Identify which defence paragraphs are answered and distinguish what is admitted, denied or explained. Verify dates, terms and payment evidence.'),
+ ('Possession and remaining allegations', '4. In response to {{possession paragraph}}, the Plaintiff states {{possession response}}.\n\n5. The Plaintiff’s response to the remaining new matters is {{remaining responses}}.', 'Respond only to relevant matters, including the alleged handover and possession. Do not imply disputed allegations are judicial findings.'),
+ ('Prayer and close', 'WHEREFORE the Plaintiff prays for {{relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Keep relief consistent with the plaint unless a permitted amendment is made. Verify execution and filing requirements.')]
+EXAMPLE_CAPTION = '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT [COURT STATION]
+(CIVIL DIVISION)
+CIVIL SUIT NO. [NUMBER] OF [YEAR]
+
+XXXX .................................... PLAINTIFF
+VERSUS
+YYYY .................................... DEFENDANT
+
+'''
+DEFENCE_EXAMPLE = [('Caption', EXAMPLE_CAPTION+'WRITTEN STATEMENT OF DEFENCE'), ('Initial response', '''1. Except as expressly admitted, the Defendant denies the allegations in the plaint.
+
+2. The Defendant’s address for service is c/o MMMM Advocates, [address withheld].
+
+3. The Defendant raises an objection to the competence of the suit and contends that it discloses no cause of action. The Plaintiff disputes this position.
+
+4. The Defendant denies that the Plaintiff is entitled to the relief sought.'''), ('Transaction', '''5. In response to the allegations concerning the vehicle, the Defendant states:
+
+(a) The Defendant introduced the Plaintiff to ZZZZ Ltd, a vehicle vendor, to purchase the vehicle on credit for UGX 70,000,000.
+(b) The vendor requested a deposit of UGX 16,000,000 and monthly instalments of UGX 4,500,000. The Defendant says he lent the Plaintiff UGX 5,000,000 to supplement the Plaintiff’s UGX 11,000,000.
+(c) The Plaintiff allegedly used the vehicle but failed to meet the monthly instalments, paying only UGX 3,000,000 over five months.
+(d) The Defendant alleges the Plaintiff returned the vehicle and authorised its subsequent sale to the Defendant, who offered to buy it from the vendor.
+(e) The Defendant says he undertook to reimburse the Plaintiff’s deposit and paid UGX 5,500,000 through a relative of the Plaintiff. He says he used the vehicle and paid the vendor by cash and mobile money. Copies of receipts are referred to as Annexure B. The receipts are not reproduced here.'''), ('Further response', '''6. The Defendant denies taking the vehicle unlawfully from the Plaintiff’s driver. He says the driver handed over the keys following negotiations and was later employed by the Defendant.
+
+7. The Defendant denies the remaining allegations concerning possession and loss, states that he holds the vehicle lawfully and submits to the court’s jurisdiction.'''), ('Close', '''WHEREFORE the Defendant prays that the suit be dismissed with costs.
+
+DATED at [place] this [day] of [month], [year].
+
+____________________________
+COUNSEL FOR THE DEFENDANT
+
+DRAWN AND FILED BY:
+MMMM Advocates, [address withheld]''')]
+REPLY_EXAMPLE = [('Caption', EXAMPLE_CAPTION+'REPLY TO WRITTEN STATEMENT OF DEFENCE'), ('Initial responses', '''1. The Plaintiff repeats the contents of the plaint.
+
+2. The Plaintiff disputes the Defendant’s objections and says he has a cause of action. The Plaintiff admits the contents of paragraph 2 of the defence and otherwise repeats the relevant paragraphs of the plaint in response to paragraphs 3 to 5 of the defence.'''), ('Transaction', '''3. In response to paragraph 6 of the defence, the Plaintiff states:
+
+(a) The Defendant did not introduce him to ZZZZ Ltd but helped as guarantor for the purchase of the vehicle.
+(b) The vendor requested a deposit of UGX 16,000,000 to release the vehicle, with the balance payable by instalments within one year.
+(c) The Plaintiff denies the allegations in the specified subparagraphs concerning the alleged default, return and transfer.
+(d) The Plaintiff denies receiving money from the Defendant and says no formal authority was given for payment to the Plaintiff’s wife.
+(e) The Plaintiff denies the remaining allegations in paragraph 6 identified in the reply.'''), ('Possession and close', '''4. In response to the allegations concerning negotiations and possession, the Plaintiff says he never instructed the driver to hand over the keys and was surprised when the vehicle was taken from the driver and given to another person on the Defendant’s orders.
+
+5. The Plaintiff says the Defendant is unlawfully holding the vehicle, denies the other identified allegations and repeats the relevant paragraphs of the plaint.
+
+WHEREFORE the Plaintiff prays for the relief sought in the plaint.
+
+DATED at [place] this [day] of [month], [year].
+
+____________________________
+COUNSEL FOR THE PLAINTIFF
+
+DRAWN AND FILED BY:
+NNNN Advocates, [address withheld]''')]
