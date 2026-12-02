@@ -195,15 +195,15 @@ def guide(slug, item):
     if slug == 'land-sale-specific-performance':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names and property identifiers are masked, but retained financial and transaction details may still identify the case. The example contains allegations, not findings. OCR and annexure labels require checking against the original.'
+        example_note = 'Names and property identifiers are masked, but retained financial and transaction details may still identify the case. The example contains allegations, not findings. The mortgage payment figure is unclear in the OCR. Verify the original, the title and mortgage status, and annexure labels. Annexures are not reproduced.'
     if slug == 'taxi-park-eviction-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers are masked and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names and locations are masked, but retained financial and factual details may still identify the matter. The account contains allegations, not findings. Check OCR ordering and annexure labels against the original.'
+        example_note = 'Names and locations are masked, but retained financial and factual details may still identify the matter. The account contains allegations, not findings. Special damages require particulars and proof; check the source ordering and annexure labels. Annexures are not reproduced.'
     if slug == 'estate-bank-account-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
-        example_note = 'Names and account identifiers are masked, but retained facts may still identify the matter. The example contains allegations, not findings. Check OCR and annexure references against the original.'
+        example_note = 'Names and account identifiers are masked, but retained facts may still identify the matter. The example contains allegations, not findings. The email date, grant, payment and annexure references must be verified against the original. Annexures are not reproduced.'
     if slug == 'property-rates-recovery-plaint':
         source_note = 'Adapted from a private OCR source. Identifiers and underlying records are not reproduced.'
         source_resource = '<span class="source-private">Private source not published</span>'
