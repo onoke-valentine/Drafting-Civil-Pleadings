@@ -1,6 +1,6 @@
 # Defence: withdrawal of conditional employment offer
 
-This illustration is adapted from a private OCR-extracted written statement of defence. Names and direct identifiers are masked, but retained facts may allow identification. Personal medical details and the underlying reference are not reproduced. The account presents the defendant’s allegations, not findings; the plaint was not reviewed.
+This illustration is adapted from a private OCR-extracted written statement of defence. Names and direct identifiers are masked, but retained facts may allow identification. Personal medical details and the underlying reference are not reproduced. Annexures are not included in this illustration despite references in the pleading. The account presents the defendant’s allegations, not findings; the plaint was not reviewed.
 
 ## When to use and limits
 

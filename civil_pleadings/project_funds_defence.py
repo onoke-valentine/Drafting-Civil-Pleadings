@@ -26,15 +26,15 @@ DEFENDANT'S WRITTEN STATEMENT OF DEFENCE'''),
 4. In specific response to the plaint, the Defendant avers:
 
 (a) The Defendant was a local promoter and signatory to the Plaintiff's original charter, participated in its registration and served as its initial country director from 2000.
-(b) The Defendant says he helped design a community cooperative development project funded through a grant. The first phase was said to be worth approximately USD 228,455 and a second phase worth over USD 431,293 was launched in 2018.
-(c) The Defendant denies mismanagement during his tenure and says the alleged problems were not brought to his attention. He also alleges that his employment was unlawfully terminated in 2019 when the office was sealed and its locks changed, and says he filed a separate labour claim. Its outcome is not established in this defence.'''),
- ('Procurement and audit', '''5. The Defendant denies responsibility for the alleged losses. He says supplier contracts followed a competitive bidding process approved and monitored by the Plaintiff's officials, its head office and the donor.
+(b) The Defendant helped design a community cooperative development project funded through a grant. The first phase was worth approximately USD 228,455 and a second phase worth over USD 431,293 was launched in 2018.
+(c) The Defendant denies mismanagement during his tenure and says the alleged problems were not brought to his attention. His employment was unlawfully terminated in 2019 when the office was sealed and its locks changed, and the Defendant filed a separate labour claim. '''),
+ ('Procurement and audit', '''5. The Defendant denies responsibility for the alleged losses. Supplier contracts followed a competitive bidding process approved and monitored by the Plaintiff's officials, its head office and the donor.
 
-6. The Defendant disputes the audit relied upon by the Plaintiff. He says he was not involved in the audit, the report lacked its author's seal, he did not have access to project records and the audit did not follow industry best practices. He says he will rely on an expert interpretation at trial; no expert conclusion is reproduced here.
+6. The Defendant disputes the audit relied upon by the Plaintiff. The Defendant was not involved in the audit, the report lacked its author's seal, he did not have access to project records and the audit did not follow industry best practices. The Defendant shall rely on an expert interpretation at trial.
 
-7. The Defendant says payments to contractors were made after verification and approval by the relevant head office and donor. He makes the same general assertion concerning building works and agricultural supplies, and says officials visited suppliers and approved the contract.
+7. Payments to contractors were made after verification and approval by the relevant head office and donor. Payments for building works and agricultural supplies were made after approval, and officials visited the suppliers and approved the contract.
 
-8. The Defendant disputes sole responsibility for the claimed losses, stating that other project implementation officers were appointed and worked on the project. He says earlier audits were conducted before the second phase and showed sound management, and seeks disclosure of those audits. Their contents have not been independently verified.'''),
+8. The Defendant disputes sole responsibility for the claimed losses, stating that other project implementation officers were appointed and worked on the project. Earlier audits were conducted before the second phase and showed sound management. The Defendant shall seek disclosure of those audits. '''),
  ('Loss and prayer', '''9. The Defendant denies the paragraphs alleging special loss and puts the Plaintiff to proof. He also denies the remaining identified paragraph of the plaint.
 
 WHEREFORE the Defendant prays that the Plaintiff's suit be dismissed with costs.

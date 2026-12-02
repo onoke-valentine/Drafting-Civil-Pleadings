@@ -35,7 +35,7 @@ DEFENCE_EXAMPLE = [('Caption', EXAMPLE_CAPTION+'WRITTEN STATEMENT OF DEFENCE'), 
 (b) The vendor requested a deposit of UGX 16,000,000 and monthly instalments of UGX 4,500,000. The Defendant says he lent the Plaintiff UGX 5,000,000 to supplement the Plaintiff’s UGX 11,000,000.
 (c) The Plaintiff allegedly used the vehicle but failed to meet the monthly instalments, paying only UGX 3,000,000 over five months.
 (d) The Defendant alleges the Plaintiff returned the vehicle and authorised its subsequent sale to the Defendant, who offered to buy it from the vendor.
-(e) The Defendant says he undertook to reimburse the Plaintiff’s deposit and paid UGX 5,500,000 through a relative of the Plaintiff. He says he used the vehicle and paid the vendor by cash and mobile money. Copies of receipts are referred to as Annexure B. The receipts are not reproduced here.'''), ('Further response', '''6. The Defendant denies taking the vehicle unlawfully from the Plaintiff’s driver. He says the driver handed over the keys following negotiations and was later employed by the Defendant.
+(e) The Defendant says he undertook to reimburse the Plaintiff’s deposit and paid UGX 5,500,000 through a relative of the Plaintiff. He says he used the vehicle and paid the vendor by cash and mobile money. Copies of receipts are attached hereto and marked Annexure B. The receipts are not reproduced here.'''), ('Further response', '''6. The Defendant denies taking the vehicle unlawfully from the Plaintiff’s driver. He says the driver handed over the keys following negotiations and was later employed by the Defendant.
 
 7. The Defendant denies the remaining allegations concerning possession and loss, states that he holds the vehicle lawfully and submits to the court’s jurisdiction.'''), ('Close', '''WHEREFORE the Defendant prays that the suit be dismissed with costs.
 
@@ -119,7 +119,7 @@ DEFENCE_EXAMPLE = [
 (f) The Defendant says the Plaintiff returned the vehicle to the vendor and that the Defendant offered to purchase it, which the vendor accepted.
 (g) The Defendant alleges that the Plaintiff relinquished his interest and authorised the vendor to sell and transfer the vehicle to the Defendant.
 (h) The Defendant undertook to pay the Plaintiff the initial UGX 11,000,000 deposit and says UGX 5,500,000 was remitted through the Plaintiff's wife.
-(i) The Defendant says he used the vehicle and made weekly payments to the vendor in cash and by mobile money. Copies of receipts are referred to as Annexure B.'''),
+(i) The Defendant says he used the vehicle and made weekly payments to the vendor in cash and by mobile money. Copies of receipts are attached hereto and marked Annexure B.'''),
  ('Further responses', '''7. The Defendant denies unlawfully taking the vehicle from the Plaintiff's driver and puts the Plaintiff to proof.
 
 8. The Defendant says that after negotiations the Plaintiff called his driver, who directed the Defendant to the vehicle and handed over its keys. The Defendant says he then hired the driver, who remained in charge of the vehicle for two months before dismissal.

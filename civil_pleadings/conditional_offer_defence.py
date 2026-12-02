@@ -21,24 +21,24 @@ WRITTEN STATEMENT OF DEFENCE'''),
 
 2. The Defendant admits the paragraphs identifying the parties and states its address for service as c/o MMMM Advocates, [address withheld].
 
-3. The Defendant says it will raise preliminary objections that the suit is frivolous and vexatious and that the Plaintiff has no cause of action. These are the Defendant's contentions, not findings.
+3. The Defendant shall before trial raise preliminary objections that the suit is frivolous and vexatious and that the Plaintiff has no cause of action against the Defendant.
 
 4. In the alternative, the Defendant denies that the Plaintiff is entitled to the relief claimed and puts the Plaintiff to proof. It denies the identified factual paragraphs, except as specifically addressed below.'''),
  ('Offer and withdrawal', '''5. In specific response to the plaint, the Defendant avers:
 
 (a) On 2 February 2022 it made the Plaintiff a conditional offer of employment for a coordinator position.
-(b) The offer specified pre-employment conditions, including satisfactory professional references and other checks. Individual medical details are withheld. It stated that confirmation of employment would follow signature of an employment contract by both parties.
-(c) On 3 February 2022 the Plaintiff signed acceptance of the offer and its conditions. The offer and acceptance are referred to as Annexure A.
-(d) Before onboarding and before an employment contract was signed, the Defendant says it received an adverse recommendation from the Plaintiff's former employer. The reference is referred to as Annexure B; its contents are not reproduced.
-(e) The Defendant says it halted onboarding, withdrew the offer and communicated this to the Plaintiff. It refers to the withdrawal document as Annexure J to the plaint.
-(f) The Defendant says the Plaintiff knew that the offer was conditional and could be withdrawn if its conditions were not fulfilled.'''),
- ('Specific responses', '''6. The Defendant says some allegations are unknown to it and puts the Plaintiff to proof; it admits only that it advertised the position in response to one paragraph, and admits certain other paragraphs as set out in the source. It denies further allegations and maintains that it received the adverse recommendation. These responses must be checked against the actual plaint; neither that pleading nor its paragraph contents are reproduced here.
+(b) The offer specified pre-employment conditions, including satisfactory professional references and other checks. It stated that confirmation of employment would follow signature of an employment contract by both parties.
+(c) On 3 February 2022 the Plaintiff signed acceptance of the offer and its conditions. A copy of the offer and acceptance is attached hereto and marked Annexure A.
+(d) Before onboarding and before an employment contract was signed, the Defendant received an adverse recommendation from the Plaintiff's former employer. A copy of the recommendation is attached hereto and marked Annexure B.
+(e) The Defendant halted onboarding, withdrew the offer and communicated the withdrawal to the Plaintiff. A copy is already attached to the plaint and marked Annexure J.
+(f) The Plaintiff was aware that the offer was conditional and could be withdrawn if its conditions were not fulfilled.'''),
+ ('Specific responses', '''6. The contents of paragraphs 4(a), (b), (c), (d), (f), (h), (n), (o), (p), (r), (u) and (x) of the plaint are unknown to the Defendant and the Plaintiff is put to strict proof. Paragraph 4(e) is admitted only to the extent that the Defendant advertised the position. Paragraphs 4(i), (j), (k), (l) and (q) are admitted. Paragraph 4(m) is admitted only to the extent that the Plaintiff accepted the offer and its conditions. Paragraphs 4(s), (t) and (w) are denied; the Defendant maintains that it received an adverse recommendation.
 
-7. The Defendant says it asked the Plaintiff through counsel to engage his then employer concerning disengagement. It disputes liability for the Plaintiff's decisions and the alleged loss.
+7. The Defendant requested the Plaintiff through counsel to engage his then employer concerning disengagement. It disputes liability for the Plaintiff's decisions and the alleged loss.
 
-8. The Defendant contends that the offer was not itself an employment contract, that the proposed employment relationship required execution of a contract by both parties, and that no employment contract was formed. It disputes the claim for future earnings and general damages. These are disputed legal positions, not findings; the effect of the documents and applicable law must be independently assessed.
+8. The Defendant contends that the offer was not itself an employment contract, that the proposed employment relationship required execution of a contract by both parties, and that no employment contract was formed. It disputes the claim for future earnings and general damages.
 
-9. The Defendant admits notice of intention to sue and says it responded. It submits to the jurisdiction of the court.'''),
+9. The Defendant admits notice of intention to sue and avers that it comprehensively responded. It submits to the jurisdiction of the court.'''),
  ('Prayer and close', '''WHEREFORE the Defendant prays that the suit be dismissed with costs.
 
 DATED at [place] this [day] of [month], [year].

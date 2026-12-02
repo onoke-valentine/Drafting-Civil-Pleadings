@@ -10,5 +10,5 @@ class DisabilitySourceTest(unittest.TestCase):
         self.assertNotIn('{{', render(slug, example_values(slug)))
         text = ' '.join(t for _, t in EXAMPLE)
         self.assertIn('Annexures C1 and C2', text)
-        self.assertIn('legal effect', text)
+        self.assertIn('attached hereto and marked Annexures C1 and C2', text)
         self.assertIn('Amounts and dates withheld', text)

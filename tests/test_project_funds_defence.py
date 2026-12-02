@@ -12,4 +12,4 @@ class ProjectFundsDefenceTest(unittest.TestCase):
         from civil_pleadings.project_funds_defence import EXAMPLE
         text = ' '.join(value for _, value in EXAMPLE)
         self.assertIn('USD 228,455', text)
-        self.assertIn('not been independently verified', text)
+        self.assertIn('seek disclosure', text)
