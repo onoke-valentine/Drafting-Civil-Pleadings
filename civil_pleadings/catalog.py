@@ -1288,3 +1288,9 @@ TEMPLATES['appeal-interim-stay-summons'] = {
     'title': 'Chamber summons: interim stay pending appeal',
     'description': 'Ex parte chamber summons, evidence summary and supporting affidavit seeking interim stay pending a substantive application for stay pending appeal.',
     'fields': list(dict.fromkeys(f for _, text, _ in APPEAL_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .amend_motion_application import SECTIONS as AMEND_MOTION_SECTIONS
+TEMPLATES['amend-motion-chamber-summons'] = {
+    'title': 'Chamber summons: amendment of motion and supporting affidavit',
+    'description': 'Chamber summons, supporting affidavit and evidence summary concerning proposed changes to an application.',
+    'fields': list(dict.fromkeys(f for _, text, _ in AMEND_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
