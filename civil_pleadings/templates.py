@@ -6,6 +6,7 @@ Each section is deliberately a separate retrieval and review unit.
 import re
 from .catalog import TEMPLATES
 from .performance_contract import SECTIONS as PERFORMANCE_SECTIONS
+from .series_loan import SECTIONS as SERIES_LOAN_SECTIONS
 from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
 from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
@@ -179,6 +180,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'series-loan-summary-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SERIES_LOAN_SECTIONS), 'safety': 'Verify the transactions, outstanding balance, summary procedure, interest and jurisdiction.'}
     if slug == 'performance-contract-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(PERFORMANCE_SECTIONS), 'safety': 'Verify the contract, performance, loss, causation, interest and jurisdiction.'}
     if slug == 'pledged-vehicle-loan-plaint':

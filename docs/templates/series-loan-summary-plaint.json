@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "id": "series-loan-summary-plaint",
+  "title": "Plaint: loans in a series",
+  "jurisdiction": "Uganda",
+  "purpose": "Summary endorsed plaint, supporting affidavit and evidence for a series of loans.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service undertaking",
+    "liquidated claim",
+    "transactions and repayment terms",
+    "contracts annexure",
+    "demands and response",
+    "unpaid balance",
+    "defence statement",
+    "notice of intention to sue",
+    "jurisdiction",
+    "principal",
+    "interest",
+    "costs",
+    "other relief",
+    "place and date",
+    "filing details",
+    "deponent",
+    "deponent address",
+    "capacity and knowledge",
+    "defence statement and belief",
+    "truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY ENDORSED PLAINT\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Verify current law and entitlement to summary procedure."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. Its address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{service undertaking}}.\n\n3. The Plaintiff claims {{liquidated claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service undertaking",
+        "liquidated claim"
+      ],
+      "instruction": "Identify parties, service and the liquidated debt."
+    },
+    {
+      "id": "section-3",
+      "heading": "Transactions and default",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{transactions and repayment terms}}. {{contracts annexure}}.\n(b) {{demands and response}}.\n(c) {{unpaid balance}}.\n\n5. {{defence statement}}.\n\n6. {{notice of intention to sue}}.\n\n7. {{jurisdiction}}.",
+      "fields": [
+        "transactions and repayment terms",
+        "contracts annexure",
+        "demands and response",
+        "unpaid balance",
+        "defence statement",
+        "notice of intention to sue",
+        "jurisdiction"
+      ],
+      "instruction": "Verify each transaction, repayment, due date, allocation, notice and balance against records. Identify actual annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{principal}}.\n(b) {{interest}}.\n(c) {{costs}}.\n(d) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal",
+        "interest",
+        "costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Reconcile the balance and verify the period and basis for interest and remedies."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nAFFIDAVIT IN SUPPORT OF SUMMARY ENDORSED PLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the court, parties and suit to the plaint."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. THAT {{capacity and knowledge}}.\n\n2. THAT {{transactions and repayment terms}}. {{contracts annexure}}.\n\n3. THAT {{demands and response}}.\n\n4. THAT {{unpaid balance}}.\n\n5. THAT {{defence statement and belief}}.\n\n6. THAT I swear this affidavit in support of the summary endorsed plaint.\n\n7. THAT {{truth statement}}.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "capacity and knowledge",
+        "transactions and repayment terms",
+        "contracts annexure",
+        "demands and response",
+        "unpaid balance",
+        "defence statement and belief",
+        "truth statement"
+      ],
+      "instruction": "Use the deponent’s knowledge and identify sources of information and belief; verify actual annexures and current procedural requirements."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the caption to the plaint."
+    },
+    {
+      "id": "section-9",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify actual witnesses and documents; verify the authorities and current citations."
+    }
+  ],
+  "safety": "Verify the transactions, outstanding balance, summary procedure, interest and jurisdiction.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
