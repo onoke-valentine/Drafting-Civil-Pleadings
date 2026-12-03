@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.1",
+  "id": "summary-suit-default-application",
+  "title": "Application for default judgment in a summary suit",
+  "jurisdiction": "Uganda",
+  "purpose": "An application following default in a summary suit, with service and deadline particulars.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "target defendants",
+    "service details",
+    "service affidavit reference",
+    "required step",
+    "deadline",
+    "default and record search",
+    "principal sum or other permitted relief",
+    "costs",
+    "other relief, if properly claimed",
+    "place and date",
+    "signature capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendants}} ................ DEFENDANT(S)\n\nAPPLICATION FOR DEFAULT JUDGMENT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Use the filed suit caption and identify each defendant against whom judgment is sought."
+    },
+    {
+      "id": "section-2",
+      "heading": "Service",
+      "text": "Your Worship,\n\nThe Plaintiff applies for default judgment against {{target defendants}}. The summons in the summary suit was served as follows: {{service details}}. {{service affidavit reference}}.",
+      "fields": [
+        "target defendants",
+        "service details",
+        "service affidavit reference"
+      ],
+      "instruction": "Verify the method and date of service on each defendant against the court record and the process server’s affidavit; attach authentic documents as required."
+    },
+    {
+      "id": "section-3",
+      "heading": "Default",
+      "text": "The time for {{required step}} expired on {{deadline}}. {{default and record search}}.",
+      "fields": [
+        "required step",
+        "deadline",
+        "default and record search"
+      ],
+      "instruction": "Verify the applicable rules and any court orders, calculate the deadline for each defendant, and check the record for applications, appearances and extensions before making the statement."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer and signature",
+      "text": "The Plaintiff prays for judgment against {{target defendants}} for:\n\n(a) {{principal sum or other permitted relief}}.\n(b) {{costs}}.\n(c) {{other relief, if properly claimed}}.\n\nDATED at {{place and date}}.\n\n____________________________\n{{signature capacity}}\n\n{{filing details}}",
+      "fields": [
+        "target defendants",
+        "principal sum or other permitted relief",
+        "costs",
+        "other relief, if properly claimed",
+        "place and date",
+        "signature capacity",
+        "filing details"
+      ],
+      "instruction": "Check the amount and relief against the plaint and the applicable rules. The court, not the applicant, decides whether to enter judgment."
+    }
+  ],
+  "safety": "Verify service, deadlines, relief and current procedure before applying.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
