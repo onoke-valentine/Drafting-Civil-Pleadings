@@ -1246,3 +1246,9 @@ TEMPLATES['garnishee-chamber-summons'] = {
     'title': 'Chamber summons: garnishee order nisi',
     'description': 'Ex parte chamber summons and supporting affidavit for garnishee proceedings.',
     'fields': list(dict.fromkeys(f for _, text, _ in GARNISHEE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .interdiction_injunction import SECTIONS as INTERDICTION_SECTIONS
+TEMPLATES['interdiction-injunction-summons'] = {
+    'title': 'Chamber summons: temporary injunction against interdiction',
+    'description': 'Chamber summons and supporting affidavit concerning threatened public-service interdiction.',
+    'fields': list(dict.fromkeys(f for _, text, _ in INTERDICTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
