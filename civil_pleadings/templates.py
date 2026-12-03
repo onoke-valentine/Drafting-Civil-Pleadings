@@ -255,6 +255,8 @@ def _get_template(slug):
 def get_template(slug):
     """Return the structured pleading template for retrieval and rendering."""
     template = _get_template(slug)
+    if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
+        template['related_documents'] = ['chattel-supporting-affidavit' if slug == 'chattel-originating-summons' else 'chattel-originating-summons']
     template['source'] = {'title': 'Civil pleading template'}
     if template['purpose'].lower().startswith('the source'):
         template['purpose'] = template['title'] + '.'
