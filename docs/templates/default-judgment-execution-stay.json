@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.1",
+  "id": "default-judgment-execution-stay",
+  "title": "Notice of motion: stay pending application to set aside judgment",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of motion and affirmation seeking a stay of execution pending an application to set aside an ex parte judgment.",
+  "fields": [
+    "court",
+    "application number",
+    "execution proceedings",
+    "underlying suit",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "stay and duration",
+    "costs",
+    "supporting affidavit",
+    "pending set-aside application",
+    "grounds and merits",
+    "execution and risk",
+    "interests of justice",
+    "place and date",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "address",
+    "capacity",
+    "underlying claim and judgment",
+    "service and taxation",
+    "execution notice and hearing",
+    "bailiff and threatened execution",
+    "payment and disputed balance",
+    "payment annexure",
+    "pending set-aside application and timing",
+    "application annexure",
+    "harm and relief sought",
+    "truth and sources",
+    "jurat place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{execution proceedings}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "execution proceedings",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the proper court, jurisdiction, statutory basis and case numbers."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and relief",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n1. {{stay and duration}}.\n2. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "stay and duration",
+        "costs"
+      ],
+      "instruction": "Identify the judgment, execution orders and pending set-aside application; specify duration and scope."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the application is supported by {{supporting affidavit}}, which shall be read and relied upon at the hearing, and briefly the grounds are:\n\n1. {{pending set-aside application}}.\n2. {{grounds and merits}}.\n3. {{execution and risk}}.\n4. {{interests of justice}}.",
+      "fields": [
+        "supporting affidavit",
+        "pending set-aside application",
+        "grounds and merits",
+        "execution and risk",
+        "interests of justice"
+      ],
+      "instruction": "State supported grounds, delay and the connection between the stay and set-aside applications."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{execution proceedings}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "execution proceedings",
+        "underlying suit",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion and related proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly affirm / swear and state:\n\n1. THAT {{capacity}}.\n\n2. THAT {{underlying claim and judgment}}.\n\n3. THAT {{service and taxation}}.\n\n4. THAT {{execution notice and hearing}}.\n\n5. THAT {{bailiff and threatened execution}}.\n\n6. THAT {{payment and disputed balance}}. {{payment annexure}}.\n\n7. THAT {{pending set-aside application and timing}}. {{application annexure}}.\n\n8. THAT {{harm and relief sought}}.\n\n9. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "underlying claim and judgment",
+        "service and taxation",
+        "execution notice and hearing",
+        "bailiff and threatened execution",
+        "payment and disputed balance",
+        "payment annexure",
+        "pending set-aside application and timing",
+        "application annexure",
+        "harm and relief sought",
+        "truth and sources"
+      ],
+      "instruction": "Verify chronology and court records, distinguish personal knowledge from information, and attach only genuine documents with accurate marks."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "AFFIRMED / SWORN by {{deponent}} at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual affirmation or oath before an authorised officer."
+    }
+  ],
+  "safety": "Verify jurisdiction, service, judgment and execution chronology, set-aside application, stay requirements and notice.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
