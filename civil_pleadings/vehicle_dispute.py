@@ -1,4 +1,4 @@
-"""Anonymised illustrations adapted from private, OCR-extracted pleadings."""
+"""Civil pleading and evidence illustrations for a vehicle dispute."""
 CAPTION = 'THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ........................ PLAINTIFF\nVERSUS\n{{defendant}} ........................ DEFENDANT\n\n'
 DEFENCE = [
  ('Caption', CAPTION+'WRITTEN STATEMENT OF DEFENCE', 'Match the court, case number and parties to the filed plaint.'),
@@ -114,21 +114,21 @@ DEFENCE_EXAMPLE = [
 (a) On or about 6 May 2021, the Defendant introduced the Plaintiff to ZZZZ Ltd, a dealer in new and used vehicles, to purchase a vehicle on credit for UGX 70,000,000. Registration and chassis identifiers are withheld.
 (b) The vendor's director requested a deposit of UGX 16,000,000 to release the vehicle and monthly instalments of UGX 4,500,000 towards the purchase price.
 (c) The Plaintiff had UGX 11,000,000 and requested that the Defendant lend him UGX 5,000,000 to complete the deposit.
-(d) The Plaintiff began using the vehicle but allegedly failed to remit the monthly instalments.
-(e) The Plaintiff allegedly paid only UGX 3,000,000 over five months and told the Defendant that the vehicle business had failed and he could not keep up payments.
-(f) The Defendant says the Plaintiff returned the vehicle to the vendor and that the Defendant offered to purchase it, which the vendor accepted.
-(g) The Defendant alleges that the Plaintiff relinquished his interest and authorised the vendor to sell and transfer the vehicle to the Defendant.
-(h) The Defendant undertook to pay the Plaintiff the initial UGX 11,000,000 deposit and says UGX 5,500,000 was remitted through the Plaintiff's wife.
-(i) The Defendant says he used the vehicle and made weekly payments to the vendor in cash and by mobile money. Copies of receipts are attached hereto and marked Annexure B.'''),
+(d) The Plaintiff began using the vehicle but failed to remit the monthly instalments.
+(e) The Plaintiff paid only UGX 3,000,000 over five months and told the Defendant that the vehicle business had failed and he could not keep up payments.
+(f) The Plaintiff returned the vehicle to the vendor and the Defendant offered to purchase it, which the vendor accepted.
+(g) The Plaintiff relinquished his interest and authorised the vendor to sell and transfer the vehicle to the Defendant.
+(h) The Defendant undertook to pay the Plaintiff the initial UGX 11,000,000 deposit and UGX 5,500,000 was remitted through the Plaintiff's wife.
+(i) The Defendant used the vehicle and made weekly payments to the vendor in cash and by mobile money. Copies of receipts are attached hereto and marked Annexure B.'''),
  ('Further responses', '''7. The Defendant denies unlawfully taking the vehicle from the Plaintiff's driver and puts the Plaintiff to proof.
 
-8. The Defendant says that after negotiations the Plaintiff called his driver, who directed the Defendant to the vehicle and handed over its keys. The Defendant says he then hired the driver, who remained in charge of the vehicle for two months before dismissal.
+8. After negotiations the Plaintiff called his driver, who directed the Defendant to the vehicle and handed over its keys. The Defendant then hired the driver, who remained in charge of the vehicle for two months before dismissal.
 
 9. The Defendant denies the identified allegations in paragraphs 4(e) to (i) and puts the Plaintiff to proof.
 
 10. The Defendant avers that he holds the vehicle lawfully and disputes the Plaintiff's allegations.
 
-11. In reply to paragraph 6 of the plaint, the Defendant alleges that the Plaintiff rescinded the contract with the vendor and relinquished his interest after failing to remit instalments.
+11. In reply to paragraph 6 of the plaint, the Defendant avers that the Plaintiff rescinded the contract with the vendor and relinquished his interest after failing to remit instalments.
 
 12. The Defendant denies causing financial loss, inconvenience or mental anguish to the Plaintiff.
 

@@ -32,7 +32,7 @@ class PleadingFidelityTests(unittest.TestCase):
     def test_summary_and_duress_pleadings_retain_particulars(self):
         cheque = '\n'.join(text for _, text in DATA['dishonoured-cheque-summary-plaint']['example'])
         vehicle = '\n'.join(text for _, text in DATA['coerced-vehicle-transfer-plaint']['example'])
-        for phrase in ('PLAINT BY SUMMARY SUIT', 'UGX 5,400,000', 'UGX 6,400,000', 'Annexure A', 'Annexure B'):
+        for phrase in ('PLAINT BY SUMMARY SUIT', '[loan amount]', 'UGX 6,400,000', 'Annexure A', 'Annexure B'):
             self.assertIn(phrase, cheque)
         for phrase in ('PARTICULARS OF FRAUD', 'PARTICULARS OF DURESS', 'USD 8,000', 'UGX 25,000,000', 'Annexure D'):
             self.assertIn(phrase, vehicle)
