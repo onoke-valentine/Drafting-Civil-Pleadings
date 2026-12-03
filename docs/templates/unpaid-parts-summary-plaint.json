@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.1",
+  "id": "unpaid-parts-summary-plaint",
+  "title": "Summary plaint: unpaid price of vehicle parts",
+  "jurisdiction": "Uganda",
+  "purpose": "A seller seeks the unpaid price of a vehicle part supplied to a buyer.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "defendant service",
+    "liquidated claim",
+    "sale and goods",
+    "agreed price and payment terms",
+    "delivery and invoice",
+    "invoice annexure",
+    "payments balance and reminders",
+    "principal calculation",
+    "defence and procedure statement",
+    "jurisdiction",
+    "notice and response",
+    "notice annexure",
+    "principal",
+    "interest",
+    "costs",
+    "other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSPECIALLY ENDORSED PLAINT\n{{procedural basis}}",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Identify the court and parties. Verify the availability of summary procedure and the current rule before using it."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. Its address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{defendant service}}.\n\n3. The Plaintiff claims {{liquidated claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "defendant service",
+        "liquidated claim"
+      ],
+      "instruction": "Check the parties, capacity, service and the basis and amount of the liquidated claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Sale and account",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{sale and goods}}.\n(b) {{agreed price and payment terms}}.\n(c) {{delivery and invoice}}. {{invoice annexure}}.\n(d) {{payments balance and reminders}}.\n\n5. The outstanding principal is {{principal calculation}}.",
+      "fields": [
+        "sale and goods",
+        "agreed price and payment terms",
+        "delivery and invoice",
+        "invoice annexure",
+        "payments balance and reminders",
+        "principal calculation"
+      ],
+      "instruction": "Verify the agreement, goods, delivery, invoice and payments. Reconcile the claimed principal and do not assume a disputed delivery or default is established."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notice and jurisdiction",
+      "text": "6. {{defence and procedure statement}}.\n\n7. {{jurisdiction}}.\n\n8. {{notice and response}}. {{notice annexure}}.",
+      "fields": [
+        "defence and procedure statement",
+        "jurisdiction",
+        "notice and response",
+        "notice annexure"
+      ],
+      "instruction": "Check the court record, the notice and service. Verify territorial and monetary jurisdiction and eligibility for the procedure."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{principal}}.\n(b) {{interest}}.\n(c) {{costs}}.\n(d) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal",
+        "interest",
+        "costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify each prayer against the agreement, claim and current law, including the rate and period of any interest."
+    }
+  ],
+  "safety": "Verify the contract, goods, account, interest and current summary procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
