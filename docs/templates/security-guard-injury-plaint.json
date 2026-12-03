@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.1",
+  "id": "security-guard-injury-plaint",
+  "title": "Plaint: injury caused by security guard",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint for bodily injury and loss arising from an allegedly negligent shooting by a security guard.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "first defendant",
+    "second defendant",
+    "plaintiff details",
+    "service address",
+    "first defendant details",
+    "second defendant details",
+    "defendant service",
+    "cause of action",
+    "principal claims",
+    "incident and deployment",
+    "injury photographs",
+    "report and medical treatment",
+    "medical documents",
+    "discharge and continuing treatment",
+    "business and income",
+    "hospital and transport expenses",
+    "particulars of negligence",
+    "injury and continuing effects",
+    "dependants and loss",
+    "employer liability",
+    "demand and notice",
+    "jurisdiction",
+    "declarations",
+    "general damages",
+    "special damages",
+    "interest and costs",
+    "other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ............................ PLAINTIFF\nVERSUS\n{{first defendant}}\n{{second defendant}} ..................... DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "first defendant",
+        "second defendant"
+      ],
+      "instruction": "Identify court, parties and capacities accurately."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The 1st Defendant is {{first defendant details}}.\n\n3. The 2nd Defendant is {{second defendant details}}. {{defendant service}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "first defendant details",
+        "second defendant details",
+        "defendant service"
+      ],
+      "instruction": "Identify each party and provide a proper address and service particulars."
+    },
+    {
+      "id": "section-3",
+      "heading": "Cause and claim",
+      "text": "4. The Plaintiff's cause of action against the Defendants jointly and severally is {{cause of action}}.\n\n5. The Plaintiff claims {{principal claims}}.",
+      "fields": [
+        "cause of action",
+        "principal claims"
+      ],
+      "instruction": "Separate allegations against the individual and employer and state the relief claimed."
+    },
+    {
+      "id": "section-4",
+      "heading": "Facts",
+      "text": "6. The facts constituting the cause of action are:\n\n(a) {{incident and deployment}}. {{injury photographs}}.\n\n(b) {{report and medical treatment}}. {{medical documents}}.\n\n(c) {{discharge and continuing treatment}}.\n\n(d) {{business and income}}.\n\n(e) {{hospital and transport expenses}}.",
+      "fields": [
+        "incident and deployment",
+        "injury photographs",
+        "report and medical treatment",
+        "medical documents",
+        "discharge and continuing treatment",
+        "business and income",
+        "hospital and transport expenses"
+      ],
+      "instruction": "Plead dates, deployment, injury, treatment, records and monetary particulars supported by available evidence."
+    },
+    {
+      "id": "section-5",
+      "heading": "Negligence",
+      "text": "PARTICULARS OF NEGLIGENCE OF THE 1ST DEFENDANT\n\n{{particulars of negligence}}\n\n7. {{injury and continuing effects}}.\n\n8. {{dependants and loss}}.\n\n9. {{employer liability}}.",
+      "fields": [
+        "particulars of negligence",
+        "injury and continuing effects",
+        "dependants and loss",
+        "employer liability"
+      ],
+      "instruction": "Plead specific acts, causation and the factual basis for vicarious liability without assuming negligence or liability is established."
+    },
+    {
+      "id": "section-6",
+      "heading": "Notice and relief",
+      "text": "10. {{demand and notice}}.\n\n11. {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declarations}}.\n(b) {{general damages}}.\n(c) {{special damages}}.\n(d) {{interest and costs}}.\n(e) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "demand and notice",
+        "jurisdiction",
+        "declarations",
+        "general damages",
+        "special damages",
+        "interest and costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Particularise and prove special damages, avoid double recovery, and verify claims, interest, jurisdiction and filing requirements."
+    }
+  ],
+  "safety": "Verify negligence, employment and vicarious liability, treatment, special damages, limitation and current procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

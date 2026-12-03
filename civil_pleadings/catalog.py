@@ -1306,3 +1306,9 @@ TEMPLATES['default-judgment-execution-stay'] = {
     'title': 'Notice of motion: stay pending application to set aside judgment',
     'description': 'Notice of motion and affirmation seeking a stay of execution pending an application to set aside an ex parte judgment.',
     'fields': list(dict.fromkeys(f for _, text, _ in DEFAULT_EXECUTION_STAY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
+TEMPLATES['security-guard-injury-plaint'] = {
+    'title': 'Plaint: injury caused by security guard',
+    'description': 'Plaint for bodily injury and loss arising from an allegedly negligent shooting by a security guard.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SECURITY_INJURY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
