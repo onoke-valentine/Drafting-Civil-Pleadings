@@ -85,6 +85,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'undelivered-vehicle-plaint':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'electronic-service-affidavit':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY T/A ZZZZ', 'deponent': 'NNNN', 'filing details': 'MMMM Advocates, [address withheld]'})

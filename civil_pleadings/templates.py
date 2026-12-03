@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
 from .two_loan_claim import PLAINT as TWO_LOAN_PLAINT, AFFIDAVIT as TWO_LOAN_AFFIDAVIT, EVIDENCE as TWO_LOAN_EVIDENCE
 from .salary_loan import PLAINT as SALARY_PLAINT, AFFIDAVIT as SALARY_AFFIDAVIT
@@ -176,6 +177,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'undelivered-vehicle-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(UNDELIVERED_VEHICLE_SECTIONS), 'safety': 'Verify the contract, delivery, market value, alternatives, interest and jurisdiction.'}
     if slug == 'electronic-service-affidavit':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ELECTRONIC_SERVICE_SECTIONS), 'safety': 'Verify the service method, court orders, evidence and execution requirements.'}
     if slug == 'two-loan-evidence':
