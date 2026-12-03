@@ -3,6 +3,8 @@ import unittest
 from civil_pleadings.fidelity_batch import CHEQUE, HIRE, TITLE, VEHICLE
 from civil_pleadings.loan_dispute import EXAMPLE as LOAN
 from civil_pleadings.vehicle_dispute import DEFENCE_EXAMPLE
+from civil_pleadings.detailed_examples import VEHICLE_SALE, CONSTRUCTION
+from civil_pleadings.estate_account import EXAMPLE as ESTATE
 
 
 def text(example):
@@ -29,3 +31,19 @@ class WorkedPleadingVoiceTest(unittest.TestCase):
         self.assertIn('attached hereto and marked Annexure C', text(HIRE))
         self.assertIn('UGX 345,923,402', text(LOAN))
         self.assertIn('UGX 70,000,000', text(DEFENCE_EXAMPLE))
+
+    def test_sale_construction_and_estate_keep_details_in_pleading_voice(self):
+        for example in (VEHICLE_SALE, CONSTRUCTION, ESTATE):
+            body = text(example).lower()
+            for phrase in ('plaintiff alleges', 'plaintiffs allege', 'allegedly', 'identifiers are masked', 'identifying details', 'account number is withheld'):
+                self.assertNotIn(phrase, body)
+        sale = text(VEHICLE_SALE)
+        self.assertEqual(sale.count('[business loss amount]'), 2)
+        for phrase in ('UGX 110,500,000', 'UGX 120,000,000', 'Annexures C and D', 'Annexure F'):
+            self.assertIn(phrase, sale)
+        construction = text(CONSTRUCTION)
+        for phrase in ('USD 88,637.90', 'USD 34,457.94', 'Annexure H', '[Declaration concerning breach of the construction contract.]'):
+            self.assertIn(phrase, construction)
+        self.assertNotIn('declaration that the Plaintiff is in breach', construction)
+        for phrase in ('December 2021', '29 March 2022', 'attached hereto and marked Annexure D'):
+            self.assertIn(phrase, text(ESTATE))
