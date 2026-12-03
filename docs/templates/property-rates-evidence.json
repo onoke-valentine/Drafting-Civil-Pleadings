@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.1",
+  "id": "property-rates-evidence",
+  "title": "Summary of evidence: property rates recovery",
+  "jurisdiction": "Uganda",
+  "purpose": "The evidence summary and lists accompanying a property rates recovery plaint.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "evidence summary",
+    "documents",
+    "witnesses",
+    "authorities",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the caption and parties to the plaint and court file."
+    },
+    {
+      "id": "section-2",
+      "heading": "Evidence",
+      "text": "The Plaintiff shall adduce evidence to prove {{evidence summary}}.",
+      "fields": [
+        "evidence summary"
+      ],
+      "instruction": "Summarise the facts the witnesses can prove and reconcile the assessment and account with the pleaded claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n\n{{documents}}",
+      "fields": [
+        "documents"
+      ],
+      "instruction": "List the actual documents, dates and descriptions and comply with disclosure requirements."
+    },
+    {
+      "id": "section-4",
+      "heading": "Witnesses",
+      "text": "LIST OF WITNESSES\n\n{{witnesses}}",
+      "fields": [
+        "witnesses"
+      ],
+      "instruction": "Identify available witnesses and the evidence each can give, subject to applicable court requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authorities",
+      "text": "LIST OF AUTHORITIES\n\n{{authorities}}",
+      "fields": [
+        "authorities"
+      ],
+      "instruction": "Verify the current legislation, citations, relevance and any directions concerning authorities."
+    },
+    {
+      "id": "section-6",
+      "heading": "Close",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Complete the actual date and filing details without inventing signatures."
+    }
+  ],
+  "safety": "Verify the evidence, accounting, current law and filing requirements.",
+  "related_documents": [
+    "property-rates-recovery-plaint"
+  ],
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

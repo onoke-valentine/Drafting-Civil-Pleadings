@@ -111,5 +111,8 @@
       "instruction": "State a supported sum and the basis of interest. General or punitive damages are not automatic: verify their factual and legal basis."
     }
   ],
-  "safety": "Illustrative only. Verify facts, calculations, current law and procedure."
+  "safety": "Illustrative only. Verify facts, calculations, current law and procedure.",
+  "related_documents": [
+    "property-rates-evidence"
+  ]
 }

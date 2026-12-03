@@ -5,6 +5,10 @@
 
 Verify the current law on valuation, assessment, exemptions, objections, rates, interest, notice and recovery, as well as the correct parties, jurisdiction and limitation. The example states allegations, not findings.
 
+## Companion document
+
+[Summary of evidence and lists](property-rates-evidence.md)
+
 ## Drafting directions
 
 - Identify the local authority, defendant and legal capacity to sue or be sued.

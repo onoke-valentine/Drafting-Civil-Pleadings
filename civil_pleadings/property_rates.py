@@ -56,3 +56,48 @@ COUNSEL FOR THE PLAINTIFF
 
 DRAWN AND FILED BY:
 MMMM Advocates, [address withheld]''')]
+
+EVIDENCE_SECTIONS = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE', 'Match the caption and parties to the plaint and court file.'),
+ ('Evidence', 'The Plaintiff shall adduce evidence to prove {{evidence summary}}.', 'Summarise the facts the witnesses can prove and reconcile the assessment and account with the pleaded claim.'),
+ ('Documents', 'LIST OF DOCUMENTS\n\n{{documents}}', 'List the actual documents, dates and descriptions and comply with disclosure requirements.'),
+ ('Witnesses', 'LIST OF WITNESSES\n\n{{witnesses}}', 'Identify available witnesses and the evidence each can give, subject to applicable court requirements.'),
+ ('Authorities', 'LIST OF AUTHORITIES\n\n{{authorities}}', 'Verify the current legislation, citations, relevance and any directions concerning authorities.'),
+ ('Close', 'DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Complete the actual date and filing details without inventing signatures.')]
+
+EVIDENCE_EXAMPLE = [
+ ('Caption', '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT [COURT STATION]
+(CIVIL DIVISION)
+CIVIL SUIT NO. [NUMBER] OF 2022
+
+XXXX TOWN COUNCIL ................ PLAINTIFF
+VERSUS
+YYYY LIMITED ............................. DEFENDANT
+
+SUMMARY OF EVIDENCE'''),
+ ('Evidence', '''The Plaintiff shall adduce evidence to prove that the Defendant is liable to pay property rates and interest amounting to UGX 58,064,294, which the Defendant has defaulted in paying.'''),
+ ('Documents', '''LIST OF DOCUMENTS
+
+1. Valuation extract.
+2. Notice of intention to sue.
+3. Any other document with leave of court.'''),
+ ('Witnesses', '''LIST OF WITNESSES
+
+1. The Plaintiff's officers.
+2. Any other witness with leave of court.'''),
+ ('Authorities', '''LIST OF AUTHORITIES
+
+1. The Constitution of the Republic of Uganda, 1995.
+2. The Local Governments (Rating) Act, 2005.
+3. The Local Governments (Rating) Regulations.
+4. The Evidence Act.
+5. The Local Governments Act.
+6. Any other authority with leave of court.'''),
+ ('Close', '''DATED at [place] this [day] of [month], 2022.
+
+____________________________
+COUNSEL FOR THE PLAINTIFF
+
+DRAWN AND FILED BY:
+MMMM Advocates, [address withheld]''')]
