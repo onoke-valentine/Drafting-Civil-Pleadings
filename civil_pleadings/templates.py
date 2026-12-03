@@ -12,6 +12,7 @@ from .interdiction_injunction import SECTIONS as INTERDICTION_SECTIONS
 from .import_clearance_injunction import SECTIONS as IMPORT_CLEARANCE_SECTIONS
 from .amend_plaint_application import SECTIONS as AMEND_PLAINT_SECTIONS
 from .import_interim_motion import SECTIONS as IMPORT_INTERIM_SECTIONS
+from .small_claim_stay import SECTIONS as SMALL_CLAIM_STAY_SECTIONS
 from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
 from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
@@ -185,6 +186,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'small-claim-stay-motion':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SMALL_CLAIM_STAY_SECTIONS), 'safety': 'Verify current law, jurisdiction, revision procedure, substantial loss, delay, security and service.'}
     if slug == 'import-clearance-interim-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(IMPORT_INTERIM_SECTIONS), 'safety': 'Verify urgency, ex parte procedure, facts and availability of relief against government.'}
     if slug == 'amend-plaint-chamber-summons':

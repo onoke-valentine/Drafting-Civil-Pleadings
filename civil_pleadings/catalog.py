@@ -1270,3 +1270,9 @@ TEMPLATES['import-clearance-interim-motion'] = {
     'title': 'Notice of motion: interim import clearance order',
     'description': 'Ex parte interim motion, supporting affidavit and evidence summary in a judicial review import dispute.',
     'fields': list(dict.fromkeys(f for _, text, _ in IMPORT_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .small_claim_stay import SECTIONS as SMALL_CLAIM_STAY_SECTIONS
+TEMPLATES['small-claim-stay-motion'] = {
+    'title': 'Notice of motion: stay of small claim execution pending revision',
+    'description': 'Notice of motion, affidavit and evidence summary seeking stay pending revision of a small claim.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SMALL_CLAIM_STAY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
