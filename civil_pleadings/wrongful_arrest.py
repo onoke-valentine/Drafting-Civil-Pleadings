@@ -8,8 +8,7 @@ SECTIONS = [
  ('Prayer and close', 'WHEREFORE the Plaintiff prays for:\n\n(a) {{aggravated or punitive damages}}.\n(b) {{general damages}}.\n(c) {{interest}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Specify relief with a verified factual and legal basis. Verify the distinction and availability of aggravated, exemplary and other damages.')]
 EXAMPLE = [
  ('Caption', '''THE REPUBLIC OF UGANDA
-IN THE HIGH COURT OF UGANDA AT [COURT STATION]
-(CIVIL DIVISION)
+IN THE CHIEF MAGISTRATE'S COURT AT [COURT STATION]
 CIVIL SUIT NO. [NUMBER] OF 2022
 
 XXXX ................................ PLAINTIFF
@@ -28,7 +27,7 @@ PLAINT'''),
 (b) The Plaintiff was appointed Customer Service Supervisor on 19 April 2017 at a service centre. The appointment letter is attached hereto and marked Annexure B.
 (c) During her employment the Defendant bank discovered some suppressed customer deposits arising from that service centre.
 (d) The Plaintiff tendered a resignation dated 22 January 2021, followed by a letter dated 1 February 2021 rescinding it. Copies are attached hereto and marked Annexures C and D respectively.
-(e) By a letter dated 4 February 2021 the Plaintiff resigned from the Defendant's service with immediate effect. A copy of the letter is attached.
+(e) By a letter dated 4 February 2021 the Plaintiff resigned from the Defendant's service with immediate effect. A copy of the letter is attached hereto and marked Annexure E.
 (f) The Defendant directed the Plaintiff to refund [amount to be verified] and she agreed to do so.
 (g) The Plaintiff made payments totalling over UGX 32,188,000 on 10 and 17 February 2021 at the bank's office. Copies of receipts are attached hereto and collectively marked Annexure F.
 (h) The Plaintiff also deposited UGX 7,572,000 on 19 February 2021 at the bank's office.
@@ -60,6 +59,54 @@ WHEREFORE the Plaintiff prays for:
 (d) Costs of the suit.
 
 DATED at [place] this [day] of [month], 2022.
+
+____________________________
+COUNSEL FOR THE PLAINTIFF
+
+DRAWN AND FILED BY:
+MMMM Advocates, [address withheld]''')]
+
+EVIDENCE_SECTIONS = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE', 'Match the court, suit and parties to the plaint.'),
+ ('Summary', 'The Plaintiff shall adduce evidence to show {{employment and arrest evidence}}.\n\nFurther evidence will be adduced to show {{payment and injury evidence}}.', 'Describe evidence for the material events, responsibility, payments and injury without presenting allegations as findings.'),
+ ('Witnesses', 'LIST OF WITNESSES\n\n{{witnesses}}', 'Identify witnesses, their availability and the facts within their knowledge.'),
+ ('Documents', 'LIST OF DOCUMENTS\n\n{{documents}}', 'List actual relevant records and verify their descriptions and disclosure requirements.'),
+ ('Authorities', 'LIST OF AUTHORITIES\n\n{{authorities}}', 'Verify the relevance, current citations and court directions for authorities.'),
+ ('Close', 'DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Complete the date and filing details only when authorised.')]
+
+EVIDENCE_EXAMPLE = [
+ ('Caption', '''THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT AT [COURT STATION]
+CIVIL SUIT NO. [NUMBER] OF 2022
+
+XXXX ................................ PLAINTIFF
+VERSUS
+YYYY BANK LTD ...................... DEFENDANT
+
+SUMMARY OF EVIDENCE'''),
+ ('Summary', '''The Plaintiff shall adduce evidence to show that she was a former employee of the Defendant who was wrongfully arrested and subjected to false imprisonment by its security officers.
+
+Further evidence will be adduced to show that the arrest was malicious and high-handed, that the Plaintiff had fully complied with her payment obligations to the Defendant, and that the Defendant's actions caused her anguish and mental suffering.'''),
+ ('Witnesses', '''LIST OF WITNESSES
+
+1. The Plaintiff.
+2. [Witness 1].
+3. [Witness 2].
+4. Any other witness with leave of Court.'''),
+ ('Documents', '''LIST OF DOCUMENTS
+
+1. Copy of the undertaking.
+2. Payment receipts.
+3. Police bond.
+4. Any other document with leave of Court.'''),
+ ('Authorities', '''LIST OF AUTHORITIES
+
+1. The Constitution of the Republic of Uganda, 1995.
+2. The Civil Procedure Act.
+3. The Civil Procedure Rules.
+4. Requisite case law.
+5. Other authorities with leave of Court.'''),
+ ('Close', '''DATED at [place] this [day] of [month], 2022.
 
 ____________________________
 COUNSEL FOR THE PLAINTIFF

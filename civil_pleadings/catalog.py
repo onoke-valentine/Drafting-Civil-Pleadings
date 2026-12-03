@@ -1199,3 +1199,8 @@ for _slug, _title, _description, _sections in (
     ('two-loan-summary-plaint', 'Summary plaint: two short-term loans', 'A lender claims two short-term loans from a company and its director.', TWO_LOAN_PLAINT),
     ('two-loan-verifying-affidavit', 'Affidavit verifying two-loan summary plaint', 'The lender verifies the facts of the accompanying summary plaint.', TWO_LOAN_AFFIDAVIT)):
     TEMPLATES[_slug] = {'title': _title, 'description': _description, 'fields': list(dict.fromkeys(f for _, text, _ in _sections for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+TEMPLATES['wrongful-arrest-evidence'] = {
+    'title': 'Summary of evidence: wrongful arrest and detention',
+    'description': 'The evidence summary and lists accompanying a wrongful arrest plaint.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'employment and arrest evidence', 'payment and injury evidence', 'witnesses', 'documents', 'authorities', 'place and date', 'filing details']}
