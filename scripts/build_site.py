@@ -20,6 +20,7 @@ sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
 from civil_pleadings.performance_contract import EXAMPLE as PERFORMANCE_EXAMPLE
 from civil_pleadings.series_loan import EXAMPLE as SERIES_LOAN_EXAMPLE
+from civil_pleadings.garnishee_application import EXAMPLE as GARNISHEE_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -67,7 +68,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -154,6 +155,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'garnishee-chamber-summons':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in GARNISHEE_EXAMPLE]
     if slug == 'series-loan-summary-plaint':
         example = [f'<div class="draft-section {"caption" if heading in {"Caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in SERIES_LOAN_EXAMPLE]
     if slug == 'performance-contract-plaint':
