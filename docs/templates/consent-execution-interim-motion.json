@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.1",
+  "id": "consent-execution-interim-motion",
+  "title": "Notice of motion: interim stay of consent judgment execution",
+  "jurisdiction": "Uganda",
+  "purpose": "Interim stay notice of motion and supporting affidavit concerning execution of a consent judgment.",
+  "fields": [
+    "court",
+    "application number",
+    "pending applications",
+    "execution proceedings",
+    "underlying suit",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "hearing date and time",
+    "interim stay and duration",
+    "costs",
+    "supporting affidavit",
+    "pending stay application",
+    "threatened execution",
+    "grounds and urgency",
+    "interests of justice",
+    "place and date",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "address",
+    "capacity and knowledge",
+    "plaint annexure",
+    "consent judgment chronology",
+    "consent judgment annexures",
+    "execution application and notice",
+    "execution annexures",
+    "bailiff return and change of mode",
+    "bailiff annexures",
+    "warrant and properties",
+    "warrant annexure",
+    "pending substantive stay application and threatened sale",
+    "advertisement annexure",
+    "urgency and prejudice",
+    "purpose and truth statement",
+    "jurat place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{pending applications}})\n(Arising from {{execution proceedings}})\n(Also arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "pending applications",
+        "execution proceedings",
+        "underlying suit",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, parties, proceeding numbers and applicable procedure."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and relief",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard for orders that:\n\n(a) {{interim stay and duration}}.\n(b) {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "interim stay and duration",
+        "costs"
+      ],
+      "instruction": "Identify the decree, execution steps and duration of the interim stay, including the pending substantive application."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are contained in {{supporting affidavit}}, which shall be read and relied upon at the hearing, but briefly they are:\n\n1. {{underlying suit}}.\n2. {{pending stay application}}.\n3. {{threatened execution}}.\n4. {{grounds and urgency}}.\n5. {{interests of justice}}.",
+      "fields": [
+        "supporting affidavit",
+        "underlying suit",
+        "pending stay application",
+        "threatened execution",
+        "grounds and urgency",
+        "interests of justice"
+      ],
+      "instruction": "State the supporting facts and the relationship between the interim and substantive applications."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of this Honourable Court this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Verify notice, issue and service."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{pending applications}})\n(Arising from {{execution proceedings}})\n(Also arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF THE NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "pending applications",
+        "execution proceedings",
+        "underlying suit",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the motion and underlying proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly swear and state:\n\n1. THAT {{capacity and knowledge}}.\n\n2. THAT {{underlying suit}}. {{plaint annexure}}.\n\n3. THAT {{consent judgment chronology}}. {{consent judgment annexures}}.\n\n4. THAT {{execution application and notice}}. {{execution annexures}}.\n\n5. THAT {{bailiff return and change of mode}}. {{bailiff annexures}}.\n\n6. THAT {{warrant and properties}}. {{warrant annexure}}.\n\n7. THAT {{pending substantive stay application and threatened sale}}. {{advertisement annexure}}.\n\n8. THAT {{urgency and prejudice}}.\n\n9. THAT {{purpose and truth statement}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity and knowledge",
+        "underlying suit",
+        "plaint annexure",
+        "consent judgment chronology",
+        "consent judgment annexures",
+        "execution application and notice",
+        "execution annexures",
+        "bailiff return and change of mode",
+        "bailiff annexures",
+        "warrant and properties",
+        "warrant annexure",
+        "pending substantive stay application and threatened sale",
+        "advertisement annexure",
+        "urgency and prejudice",
+        "purpose and truth statement"
+      ],
+      "instruction": "Verify dates and case numbers against the court record, distinguish personal knowledge and disclosed information, and use actual annexures and correct marks."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon actual execution before an authorised officer."
+    }
+  ],
+  "safety": "Verify current law, urgency, notice, execution and the pending substantive stay application.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

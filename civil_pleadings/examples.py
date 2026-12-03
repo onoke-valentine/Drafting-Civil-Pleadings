@@ -85,6 +85,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'consent-execution-interim-motion':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'XXXX', 'respondents': '1. YYYY ENTERPRISES LIMITED\n2. ZZZZ\n3. WWWW', 'deponent': 'XXXX', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'small-claim-stay-motion':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'XXXX', 'respondent': 'YYYY', 'deponent': 'XXXX', 'filing details': 'MMMM Advocates, [address withheld]'})
