@@ -85,6 +85,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug in {'two-loan-summary-plaint', 'two-loan-verifying-affidavit'}:
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'XXXX', 'defendants': '1. YYYY LIMITED\n2. ZZZZ', 'deponent': 'XXXX', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug in {'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit'}:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX BANK LTD', 'defendant': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})

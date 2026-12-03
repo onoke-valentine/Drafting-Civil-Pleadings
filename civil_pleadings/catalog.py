@@ -1193,3 +1193,9 @@ for _slug, _title, _description, _sections in (
     ('salary-loan-summary-plaint', 'Summary plaint: salary loan arrears', 'A lender claims a liquidated balance under a salary loan facility.', SALARY_PLAINT),
     ('salary-loan-verifying-affidavit', 'Affidavit: salary loan summary suit', 'A lender’s officer verifies the claim in the accompanying summary suit.', SALARY_AFFIDAVIT)):
     TEMPLATES[_slug] = {'title': _title, 'description': _description, 'fields': list(dict.fromkeys(f for _, text, _ in _sections for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .two_loan_claim import PLAINT as TWO_LOAN_PLAINT, AFFIDAVIT as TWO_LOAN_AFFIDAVIT
+for _slug, _title, _description, _sections in (
+    ('two-loan-summary-plaint', 'Summary plaint: two short-term loans', 'A lender claims two short-term loans from a company and its director.', TWO_LOAN_PLAINT),
+    ('two-loan-verifying-affidavit', 'Affidavit verifying two-loan summary plaint', 'The lender verifies the facts of the accompanying summary plaint.', TWO_LOAN_AFFIDAVIT)):
+    TEMPLATES[_slug] = {'title': _title, 'description': _description, 'fields': list(dict.fromkeys(f for _, text, _ in _sections for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
