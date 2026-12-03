@@ -28,6 +28,7 @@ from civil_pleadings.import_interim_motion import EXAMPLE as IMPORT_INTERIM_EXAM
 from civil_pleadings.small_claim_stay import EXAMPLE as SMALL_CLAIM_STAY_EXAMPLE
 from civil_pleadings.consent_execution_interim import EXAMPLE as CONSENT_INTERIM_EXAMPLE
 from civil_pleadings.appeal_interim_summons import EXAMPLE as APPEAL_INTERIM_EXAMPLE
+from civil_pleadings.amend_motion_application import EXAMPLE as AMEND_MOTION_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -83,7 +84,7 @@ GROUPS = [
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
-    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons']),
+    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons', 'amend-motion-chamber-summons']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
     ('Business premises disputes', ['taxi-park-eviction-plaint', 'performance-contract-plaint']),
@@ -162,6 +163,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'amend-motion-chamber-summons':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in AMEND_MOTION_EXAMPLE]
     if slug == 'appeal-interim-stay-summons':
         example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in APPEAL_INTERIM_EXAMPLE]
     if slug == 'consent-execution-interim-motion':

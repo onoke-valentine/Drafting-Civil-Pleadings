@@ -15,6 +15,7 @@ from .import_interim_motion import SECTIONS as IMPORT_INTERIM_SECTIONS
 from .small_claim_stay import SECTIONS as SMALL_CLAIM_STAY_SECTIONS
 from .consent_execution_interim import SECTIONS as CONSENT_INTERIM_SECTIONS
 from .appeal_interim_summons import SECTIONS as APPEAL_INTERIM_SECTIONS
+from .amend_motion_application import SECTIONS as AMEND_MOTION_SECTIONS
 from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
 from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
@@ -188,6 +189,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'amend-motion-chamber-summons':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(AMEND_MOTION_SECTIONS), 'safety': 'Verify procedure and whether relief concerning an already sworn affidavit is available; consider a fresh or supplementary affidavit if appropriate.'}
     if slug == 'appeal-interim-stay-summons':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(APPEAL_INTERIM_SECTIONS), 'safety': 'Verify appellate procedure, ex parte requirements, substantial loss, security and notice.'}
     if slug == 'consent-execution-interim-motion':
