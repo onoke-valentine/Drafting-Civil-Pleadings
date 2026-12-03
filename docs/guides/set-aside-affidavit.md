@@ -1,12 +1,14 @@
 # Affidavit supporting setting aside default judgment
 
-The source describes alleged non-service, discovery of execution and a proposed defence.
 
-[All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 
 ## When to use and limits
 
-Use this as a starting checklist for the corresponding example in the source, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+Use this as a drafting checklist, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+
+## Companion document
+
+[Open the accompanying application or affidavit](set-aside-motion.md). Confirm that the grounds, deponent, case details and supporting facts match across both documents.
 
 ## Drafting directions
 
@@ -42,76 +44,61 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}}
-CASE NO. {{case number}}
+MISCELLANEOUS APPLICATION NO. {{case number}}
+(ARISING FROM {{related suit}})
 
-AFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT
+{{applicant}} ................ APPLICANT
+VERSUS
+{{respondent}} ................ RESPONDENT
+
+AFFIDAVIT IN SUPPORT OF APPLICATION
 ```
 
-→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+→ **Fill / review:** Match the court file, application and suit numbers and party roles.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{related suit}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Identity
+### 2. Introduction
 
 ```text
-I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:
+
+1. That I am {{capacity}} and swear this affidavit in that capacity.
 ```
 
-→ **Fill / review:** Identify the deponent and role.
+→ **Fill / review:** Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source.
 
-→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+→ **Placeholders:** `{{deponent}}`, `{{deponent address}}`, `{{capacity}}`.
 
-### 3. Judgment
+### 3. Facts
 
 ```text
-1. The judgment and execution details known to me are {{judgment details}}.
+2. That the Respondent instituted {{related suit}} against me and {{judgment details}}.
 
-2. I learned of these matters on {{discovery details}}.
+3. That {{service facts}}.
+
+4. That I learned of the proceedings and execution as follows: {{discovery details}}.
+
+5. That {{defence facts}}.
+
+6. That {{annexures}}.
+
+7. That the subsequent steps taken and the time elapsed are as follows: {{steps and delay}}.
+
+8. That I seek to defend the suit on its merits and the prejudice I face is {{prejudice}}.
 ```
 
-→ **Fill / review:** Identify the order, when it was discovered and any execution, with sources.
+→ **Fill / review:** Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures.
 
-→ **Placeholders:** `{{judgment details}}`, `{{discovery details}}`.
+→ **Placeholders:** `{{related suit}}`, `{{judgment details}}`, `{{service facts}}`, `{{discovery details}}`, `{{defence facts}}`, `{{annexures}}`, `{{steps and delay}}`, `{{prejudice}}`.
 
-### 4. Service
-
-```text
-3. The relevant service facts are {{service facts}}.
-
-4. The steps I took after learning of the judgment, and any explanation for delay, are {{steps and delay}}.
-```
-
-→ **Fill / review:** State the chronology and evidence of any service problem and explain delay.
-
-→ **Placeholders:** `{{service facts}}`, `{{steps and delay}}`.
-
-### 5. Defence
+### 4. Verification and jurat
 
 ```text
-3. The facts supporting my proposed defence are {{defence facts}}.
-```
+That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.
 
-→ **Fill / review:** Explain a concrete proposed defence and identify supporting evidence.
-
-→ **Placeholders:** `{{defence facts}}`.
-
-### 6. Annexures
-
-```text
-4. The relevant documents are attached and marked as follows: {{annexures}}.
-```
-
-→ **Fill / review:** Attach and label actual records and draft defence as appropriate.
-
-→ **Placeholders:** `{{annexures}}`.
-
-### 7. Jurat
-
-```text
-What is stated above is true to the best of my knowledge, except where a source is identified.
-
-SWORN / AFFIRMED by the deponent
-At the place and on the date stated: {{jurat}}
+SWORN / AFFIRMED by the said {{deponent}}
+at {{jurat}}
 
 ____________________________
 DEPONENT
@@ -119,22 +106,14 @@ DEPONENT
 BEFORE ME:
 {{commissioner}}
 COMMISSIONER FOR OATHS
-```
 
-→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
-
-→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
-
-### 8. Drawn and filed by
-
-```text
 DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Identify the actual filing party or representative and their address.
+→ **Fill / review:** Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature.
 
-→ **Placeholders:** `{{filing address}}`.
+→ **Placeholders:** `{{deponent}}`, `{{jurat}}`, `{{commissioner}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

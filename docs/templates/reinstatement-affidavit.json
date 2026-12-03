@@ -3,95 +3,88 @@
   "id": "reinstatement-affidavit",
   "title": "Affidavit supporting reinstatement",
   "jurisdiction": "Uganda",
-  "source": {
-    "title": "Civil pleading template"
-  },
   "purpose": "Affidavit supporting reinstatement.",
   "fields": [
     "court",
     "case number",
+    "related suit",
+    "applicant",
+    "respondent",
     "deponent",
+    "deponent address",
     "capacity",
-    "dismissal details",
+    "claim",
     "hearing date",
+    "fixing history",
     "reason for absence",
+    "dismissal details",
     "timeline",
+    "steps and delay",
+    "supporting sources",
     "jurat",
     "commissioner",
-    "supporting sources",
-    "steps and delay",
     "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING REINSTATEMENT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{case number}}\n(ARISING FROM {{related suit}})\n\n{{applicant}} ................ APPLICANT\nVERSUS\n{{respondent}} ................ RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
       "fields": [
         "court",
-        "case number"
+        "case number",
+        "related suit",
+        "applicant",
+        "respondent"
       ],
-      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+      "instruction": "Match the court file, application and suit numbers and party roles."
     },
     {
       "id": "section-2",
-      "heading": "Identity",
-      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "heading": "Introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. That I am {{capacity}} and swear this affidavit in that capacity.",
       "fields": [
         "deponent",
+        "deponent address",
         "capacity"
       ],
-      "instruction": "Identify deponent and how the deponent knows the facts."
+      "instruction": "Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source."
     },
     {
       "id": "section-3",
-      "heading": "Dismissal",
-      "text": "1. The suit was fixed for {{hearing date}} and the dismissal details are {{dismissal details}}.",
+      "heading": "Facts",
+      "text": "2. That the Applicant filed {{related suit}} against the Respondent for {{claim}}.\n\n3. That the suit was fixed for hearing on {{hearing date}}.\n\n4. That I am counsel in personal conduct of the matter and {{fixing history}}.\n\n5. That {{reason for absence}}.\n\n6. That I did not attend the hearing and {{dismissal details}}.\n\n7. That I learned of the dismissal and took the following steps: {{timeline}}.\n\n8. That {{steps and delay}}.\n\n9. That the Applicant remains interested in pursuing the suit and seeks its reinstatement. {{supporting sources}}.",
       "fields": [
+        "related suit",
+        "claim",
         "hearing date",
-        "dismissal details"
+        "fixing history",
+        "reason for absence",
+        "dismissal details",
+        "timeline",
+        "steps and delay",
+        "supporting sources"
       ],
-      "instruction": "State the hearing and order accurately and identify supporting records."
+      "instruction": "Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures."
     },
     {
       "id": "section-4",
-      "heading": "Absence",
-      "text": "2. The reason for non-appearance was {{reason for absence}}.\n\n3. The persons and records supporting this account are {{supporting sources}}.",
+      "heading": "Verification and jurat",
+      "text": "That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.\n\nSWORN / AFFIRMED by the said {{deponent}}\nat {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
-        "reason for absence",
-        "supporting sources"
-      ],
-      "instruction": "Give a candid factual account and identify sources of information."
-    },
-    {
-      "id": "section-5",
-      "heading": "Subsequent steps",
-      "text": "4. The subsequent chronology is {{timeline}}.\n\n5. The steps taken to prosecute the suit and the explanation of any delay are {{steps and delay}}.",
-      "fields": [
-        "timeline",
-        "steps and delay"
-      ],
-      "instruction": "State when the dismissal was discovered and what was done thereafter; explain delay."
-    },
-    {
-      "id": "section-6",
-      "heading": "Jurat",
-      "text": "What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
-      "fields": [
+        "deponent",
         "jurat",
-        "commissioner"
-      ],
-      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
-    },
-    {
-      "id": "section-7",
-      "heading": "Drawn and filed by",
-      "text": "DRAWN AND FILED BY:\n{{filing address}}",
-      "fields": [
+        "commissioner",
         "filing address"
       ],
-      "instruction": "Identify the actual filing party or representative and their address."
+      "instruction": "Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature."
     }
   ],
-  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+  "related_documents": [
+    "reinstatement-motion"
+  ],
+  "safety": "Verify the appropriate form, factual grounds, current law, service and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
 }

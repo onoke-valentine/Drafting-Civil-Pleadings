@@ -1,6 +1,7 @@
 """Fictional, deterministic worked illustrations; not evidence or court records."""
 from .templates import get_template
 from .batch_plaints import DATA as BATCH_PLAINTS
+from .motions import DOCUMENTS as PAIRED_APPLICATION_DOCUMENTS, example_values as application_example_values
 
 # One invented scenario, adapted to each document's procedural position.
 BASE = {
@@ -84,6 +85,8 @@ BASE = {
 
 
 def example_values(slug):
+    if slug in PAIRED_APPLICATION_DOCUMENTS:
+        return application_example_values(slug)
     if slug in {'employment-reference-defamation-plaint', 'utility-billing-detention-plaint', 'conditional-offer-employment-defence', 'project-funds-mismanagement-defence', 'fatal-road-accident-dependency-plaint', 'insurance-premium-summary-plaint', 'summary-suit-default-application', 'unpaid-vehicle-sale-price-plaint', 'mortgage-sale-notice-plaint', 'unpaid-parts-summary-plaint', 'execution-service-refund-plaint'}:
         return {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
     if slug in BATCH_PLAINTS:

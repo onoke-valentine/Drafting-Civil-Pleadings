@@ -1,12 +1,14 @@
 # Motion to set aside default judgment
 
-The source seeks to set aside summary judgment, permit a defence and address execution.
 
-[All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 
 ## When to use and limits
 
-Use this as a starting checklist for the corresponding example in the source, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+Use this as a drafting checklist, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+
+## Companion document
+
+[Open the accompanying application or affidavit](set-aside-affidavit.md). Confirm that the grounds, deponent, case details and supporting facts match across both documents.
 
 ## Drafting directions
 
@@ -43,85 +45,71 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}}
-CASE NO. {{case number}}
-
-{{applicant}} ........................ APPLICANT
-
-VERSUS
-{{respondent}} ........................ RESPONDENT
+MISCELLANEOUS APPLICATION NO. {{case number}}
 (ARISING FROM {{related suit}})
 
-MOTION TO SET ASIDE DEFAULT JUDGMENT
+{{applicant}} ................ APPLICANT
+VERSUS
+{{respondent}} ................ RESPONDENT
+
+NOTICE OF MOTION
 (Brought under {{procedural basis}})
 ```
 
-→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+→ **Fill / review:** Match the court file, application and suit numbers and party roles. Verify the proper form, legal basis and whether ex parte procedure is available.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{applicant}}`, `{{respondent}}`, `{{related suit}}`, `{{procedural basis}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{related suit}}`, `{{applicant}}`, `{{respondent}}`, `{{procedural basis}}`.
 
-### 2. Judgment
+### 2. Orders sought
 
 ```text
-The judgment and decree concerned are {{judgment details}}.
+TAKE NOTICE that this Honourable Court shall be moved on {{hearing details}}, or as soon thereafter as counsel for the Applicant may be heard, for orders that:
+
+1. {{judgment details}} be set aside.
+2. The Applicant be granted {{orders sought}}.
+3. {{execution relief}}.
+4. Costs of the application be provided for.
 ```
 
-→ **Fill / review:** Identify the order, date, court and any execution.
+→ **Fill / review:** Frame each order separately on its supported factual and legal basis, including costs where appropriate.
 
-→ **Placeholders:** `{{judgment details}}`.
+→ **Placeholders:** `{{hearing details}}`, `{{judgment details}}`, `{{orders sought}}`, `{{execution relief}}`.
 
-### 3. Orders
+### 3. Grounds and supporting affidavit
 
 ```text
-TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:
+TAKE FURTHER NOTICE that the grounds of this application are contained in the affidavit of {{supporting affidavit}}, attached hereto, which shall be read and relied upon at the hearing, but briefly are:
 
-{{orders sought}}.
-
-[Number each order separately, including the order sought as to costs.]
+1. {{service grounds}}.
+2. {{defence grounds}}.
+3. {{execution grounds}}.
+4. It is in the interests of justice that the application be granted.
 ```
 
-→ **Fill / review:** Specify setting aside, leave and any appropriate stay or other execution relief.
+→ **Fill / review:** State concise grounds supported by the accompanying affidavit. Identify the actual deponent and attach only the affidavit actually filed.
 
-→ **Placeholders:** `{{hearing details}}`, `{{orders sought}}`.
+→ **Placeholders:** `{{supporting affidavit}}`, `{{service grounds}}`, `{{defence grounds}}`, `{{execution grounds}}`.
 
-### 4. Grounds
-
-```text
-TAKE FURTHER NOTICE that the grounds of this application are briefly:
-
-{{grounds}}.
-
-[Number each supported ground separately.]
-```
-
-→ **Fill / review:** Identify factual and procedural grounds; explain timing and urgency.
-
-→ **Placeholders:** `{{grounds}}`.
-
-### 5. Support
+### 4. Execution and filing
 
 ```text
-The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.
-```
-
-→ **Fill / review:** Identify the affidavit and relevant annexures.
-
-→ **Placeholders:** `{{supporting affidavit}}`.
-
-### 6. Execution and filing
-
-```text
-DATED: {{date}}
+DATED at {{place}} this {{date}}.
 
 ____________________________
 {{signature}}
+
+GIVEN under the hand and seal of this Honourable Court this {{court issue date}}.
+
+____________________________
+DEPUTY REGISTRAR
 
 DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+→ **Fill / review:** Counsel or applicant signs as appropriate; court signature, issue date and seal are reserved for the authorised court officer.
 
-→ **Placeholders:** `{{date}}`, `{{signature}}`, `{{filing address}}`.
+→ **Placeholders:** `{{place}}`, `{{date}}`, `{{signature}}`, `{{court issue date}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 
