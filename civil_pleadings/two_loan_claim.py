@@ -106,3 +106,31 @@ COMMISSIONER FOR OATHS
 
 DRAWN AND FILED BY:
 MMMM Advocates, [address withheld]''')]
+
+EVIDENCE = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendants}} ................ DEFENDANTS\n\nSUMMARY OF EVIDENCE', 'Match the court, parties and case number to the plaint and verifying affidavit.'),
+ ('Summary', 'The Plaintiff shall adduce evidence at the trial to prove {{evidence of loans and outstanding debt}}.', 'Identify evidence of each advance, any repayments, the balance and the grounds for liability of each defendant.'),
+ ('Witnesses', 'LIST OF WITNESSES\n\n{{witnesses}}', 'List the actual witnesses and the material facts they can address; check the court’s directions.'),
+ ('Documents', 'LIST OF DOCUMENTS\n\n{{documents}}', 'Identify genuine records and annexures by accurate descriptions and labels; verify disclosure requirements.'),
+ ('Authorities', 'LIST OF AUTHORITIES\n\n{{authorities}}', 'List relevant authorities and verify their current citations and applicable court directions.'),
+ ('Close', 'DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Complete date and filing details when authorised.')]
+
+EVIDENCE_EXAMPLE = [
+ ('Caption', CAPTION + 'SUMMARY OF EVIDENCE'),
+ ('Summary', '''The Plaintiff shall adduce evidence at the trial to prove that the Defendants are indebted to him in the liquidated sum of UGX 30,000,000 which the Defendant company has failed to pay to date.'''),
+ ('Witnesses', '''LIST OF WITNESSES
+
+1. The Plaintiff.
+2. Any other witness with leave of Court.'''),
+ ('Documents', '''LIST OF DOCUMENTS
+
+1. All annexures to the affidavit verifying the specially endorsed plaint.
+2. Any other document with leave of Court.'''),
+ ('Authorities', '''LIST OF AUTHORITIES
+
+1. The Civil Procedure Act.
+2. The Contracts Act, 2010.
+3. The Civil Procedure Rules, as amended.
+4. Case law.
+5. Other authorities with leave of Court.'''),
+ ('Close', CLOSE)]

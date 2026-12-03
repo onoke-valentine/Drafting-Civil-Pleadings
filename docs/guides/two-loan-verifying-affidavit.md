@@ -4,6 +4,8 @@
 
 [Open the companion document](two-loan-summary-plaint.md).
 
+[Summary of evidence: two short-term loans](two-loan-evidence.md)
+
 ## Drafting directions
 
 - Match captions, parties and sums across both documents.

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.1",
+  "id": "two-loan-evidence",
+  "title": "Summary of evidence: two short-term loans",
+  "jurisdiction": "Uganda",
+  "purpose": "The evidence summary and lists accompanying a two-loan summary plaint.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "evidence of loans and outstanding debt",
+    "witnesses",
+    "documents",
+    "authorities",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendants}} ................ DEFENDANTS\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Match the court, parties and case number to the plaint and verifying affidavit."
+    },
+    {
+      "id": "section-2",
+      "heading": "Summary",
+      "text": "The Plaintiff shall adduce evidence at the trial to prove {{evidence of loans and outstanding debt}}.",
+      "fields": [
+        "evidence of loans and outstanding debt"
+      ],
+      "instruction": "Identify evidence of each advance, any repayments, the balance and the grounds for liability of each defendant."
+    },
+    {
+      "id": "section-3",
+      "heading": "Witnesses",
+      "text": "LIST OF WITNESSES\n\n{{witnesses}}",
+      "fields": [
+        "witnesses"
+      ],
+      "instruction": "List the actual witnesses and the material facts they can address; check the court’s directions."
+    },
+    {
+      "id": "section-4",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n\n{{documents}}",
+      "fields": [
+        "documents"
+      ],
+      "instruction": "Identify genuine records and annexures by accurate descriptions and labels; verify disclosure requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authorities",
+      "text": "LIST OF AUTHORITIES\n\n{{authorities}}",
+      "fields": [
+        "authorities"
+      ],
+      "instruction": "List relevant authorities and verify their current citations and applicable court directions."
+    },
+    {
+      "id": "section-6",
+      "heading": "Close",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Complete date and filing details when authorised."
+    }
+  ],
+  "safety": "Verify the account, liability, witnesses, records and current filing requirements.",
+  "related_documents": [
+    "two-loan-summary-plaint",
+    "two-loan-verifying-affidavit"
+  ],
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
