@@ -121,7 +121,7 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})
         return values
-    if slug == 'wrongful-arrest-plaint':
+    if slug in {'wrongful-arrest-plaint', 'wrongful-arrest-evidence'}:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'defendant': 'YYYY BANK LTD', 'filing details': 'MMMM Advocates, [address withheld]'})
         return values

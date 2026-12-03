@@ -1,6 +1,10 @@
 # Plaint: alleged wrongful arrest and detention
 
 
+## Companion document
+
+[Summary of evidence: wrongful arrest and detention](wrongful-arrest-evidence.md)
+
 ## When to use and limits
 
 Verify the proper parties, limitation, jurisdiction, notice requirements, evidence and remedies under current Ugandan law with a qualified lawyer. The allegations are not court findings.

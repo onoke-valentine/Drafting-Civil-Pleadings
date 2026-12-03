@@ -24,7 +24,7 @@ from .family_source import PLAINT as FAMILY_PLAINT, EVIDENCE as FAMILY_EVIDENCE
 from .disability_source import SECTIONS as DISABILITY_SECTIONS
 from .vehicle_dispute import DEFENCE as VEHICLE_DEFENCE, REPLY as VEHICLE_REPLY, EVIDENCE as VEHICLE_EVIDENCE
 from .loan_dispute import SECTIONS as LOAN_SECTIONS
-from .wrongful_arrest import SECTIONS as ARREST_SECTIONS
+from .wrongful_arrest import SECTIONS as ARREST_SECTIONS, EVIDENCE_SECTIONS as ARREST_EVIDENCE_SECTIONS
 from .land_sale import SECTIONS as LAND_SALE_SECTIONS
 from .park_eviction import SECTIONS as PARK_SECTIONS
 from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
@@ -183,6 +183,8 @@ def _get_template(slug):
         sections = SALARY_PLAINT if slug == 'salary-loan-summary-plaint' else SALARY_AFFIDAVIT
         companion = 'salary-loan-verifying-affidavit' if slug == 'salary-loan-summary-plaint' else 'salary-loan-summary-plaint'
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(sections), 'related_documents': [companion], 'safety': 'Verify facility terms, calculations, current procedure, jurisdiction and execution requirements.'}
+    if slug == 'wrongful-arrest-evidence':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ARREST_EVIDENCE_SECTIONS), 'safety': 'Verify evidence, witnesses, current law and court requirements.'}
     if slug == 'vehicle-sale-fraud-evidence':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(VEHICLE_SALE_EVIDENCE_SECTIONS), 'safety': 'Verify the evidence, sale records, current law and filing requirements.'}
     if slug == 'execution-service-refund-plaint':
@@ -272,6 +274,8 @@ def get_template(slug):
     template = _get_template(slug)
     if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
         template['related_documents'] = ['chattel-supporting-affidavit' if slug == 'chattel-originating-summons' else 'chattel-originating-summons']
+    if slug in {'wrongful-arrest-plaint', 'wrongful-arrest-evidence'}:
+        template['related_documents'] = ['wrongful-arrest-evidence' if slug == 'wrongful-arrest-plaint' else 'wrongful-arrest-plaint']
     if slug in {'property-rates-recovery-plaint', 'property-rates-evidence'}:
         template['related_documents'] = ['property-rates-evidence' if slug == 'property-rates-recovery-plaint' else 'property-rates-recovery-plaint']
     if slug in {'vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence'}:

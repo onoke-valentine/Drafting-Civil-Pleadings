@@ -117,5 +117,8 @@
       "instruction": "Specify relief with a verified factual and legal basis. Verify the distinction and availability of aggravated, exemplary and other damages."
     }
   ],
-  "safety": "Illustrative only. Verify facts, current law, proper parties and procedure."
+  "safety": "Illustrative only. Verify facts, current law, proper parties and procedure.",
+  "related_documents": [
+    "wrongful-arrest-evidence"
+  ]
 }
