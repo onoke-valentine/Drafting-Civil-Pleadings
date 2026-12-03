@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.1",
+  "id": "appeal-interim-stay-summons",
+  "title": "Chamber summons: interim stay pending appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Ex parte chamber summons, evidence summary and supporting affidavit seeking interim stay pending a substantive application for stay pending appeal.",
+  "fields": [
+    "court",
+    "application number",
+    "substantive stay application",
+    "underlying suit",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "judicial officer",
+    "hearing date and time",
+    "interim stay and duration",
+    "costs",
+    "supporting affidavit",
+    "judgment and awards",
+    "notice of appeal and service",
+    "request for proceedings and service",
+    "execution threat and substantial loss",
+    "pending substantive stay and urgency",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "address",
+    "capacity and authority",
+    "judgment and appeal steps",
+    "appeal notice and proceedings request annexures",
+    "demand and decree",
+    "demand and decree annexures",
+    "threat and substantial loss",
+    "timing and security",
+    "legal advice and source",
+    "pending substantive application and purpose",
+    "truth and sources",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities",
+    "place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{substantive stay application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT / JUDGMENT DEBTOR\nVERSUS\n{{respondent}} ........................... RESPONDENT / JUDGMENT CREDITOR\n\nCHAMBER SUMMONS (EX PARTE)\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "substantive stay application",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify jurisdiction, current procedure and whether an ex parte application is justified."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and orders",
+      "text": "LET ALL PARTIES concerned attend {{judicial officer}} in chambers on {{hearing date and time}} or soon thereafter as counsel for the Applicant may be heard on an application for orders that:\n\n1. {{interim stay and duration}}.\n2. {{costs}}.",
+      "fields": [
+        "judicial officer",
+        "hearing date and time",
+        "interim stay and duration",
+        "costs"
+      ],
+      "instruction": "Identify the decree, substantive stay application and the duration of interim relief; verify notice and service requirements."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds and issue",
+      "text": "TAKE NOTICE that the grounds are set out in {{supporting affidavit}}, which shall be read and relied on at the hearing, but briefly are:\n\n1. {{judgment and awards}}.\n2. {{notice of appeal and service}}.\n3. {{request for proceedings and service}}.\n4. {{execution threat and substantial loss}}.\n5. {{pending substantive stay and urgency}}.\n\nGIVEN under my hand and seal this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "supporting affidavit",
+        "judgment and awards",
+        "notice of appeal and service",
+        "request for proceedings and service",
+        "execution threat and substantial loss",
+        "pending substantive stay and urgency",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Set out the chronology and supported urgency, including material facts relevant to any ex parte hearing."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{substantive stay application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT / JUDGMENT DEBTOR\nVERSUS\n{{respondent}} ........................... RESPONDENT / JUDGMENT CREDITOR\n\nAFFIDAVIT IN SUPPORT OF CHAMBER SUMMONS",
+      "fields": [
+        "court",
+        "application number",
+        "substantive stay application",
+        "underlying suit",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the summons and the related proceedings."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly make oath and state:\n\n1. THAT {{capacity and authority}}.\n\n2. THAT {{judgment and appeal steps}}. {{appeal notice and proceedings request annexures}}.\n\n3. THAT {{demand and decree}}. {{demand and decree annexures}}.\n\n4. THAT {{threat and substantial loss}}.\n\n5. THAT {{timing and security}}.\n\n6. THAT {{legal advice and source}}.\n\n7. THAT {{pending substantive application and purpose}}.\n\n8. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity and authority",
+        "judgment and appeal steps",
+        "appeal notice and proceedings request annexures",
+        "demand and decree",
+        "demand and decree annexures",
+        "threat and substantial loss",
+        "timing and security",
+        "legal advice and source",
+        "pending substantive application and purpose",
+        "truth and sources"
+      ],
+      "instruction": "Verify dates, service, amounts, security, threatened execution, sources of information and genuine annexure marks."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only when actually sworn or affirmed before an authorised officer."
+    },
+    {
+      "id": "section-7",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{substantive stay application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT / JUDGMENT DEBTOR\nVERSUS\n{{respondent}} ........................... RESPONDENT / JUDGMENT CREDITOR\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "application number",
+        "substantive stay application",
+        "underlying suit",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the application caption."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify actual witnesses and documents and verify authorities."
+    }
+  ],
+  "safety": "Verify appellate procedure, ex parte requirements, substantial loss, security and notice.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
