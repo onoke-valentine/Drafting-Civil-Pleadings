@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.1",
+  "id": "execution-substituted-service-summons",
+  "title": "Chamber summons: substituted service of execution notices",
+  "jurisdiction": "Uganda",
+  "purpose": "Ex parte chamber summons, process server affidavit and evidence summary concerning service of notices to show cause in execution.",
+  "fields": [
+    "court",
+    "application number",
+    "execution application",
+    "underlying suit",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "judicial officer",
+    "hearing date and time",
+    "fresh execution notice",
+    "extension of time",
+    "proposed substituted service",
+    "costs",
+    "supporting affidavit",
+    "service attempts and addresses",
+    "steps to locate respondents",
+    "prior representation",
+    "proposed service and justification",
+    "interest of justice",
+    "filing counsel",
+    "place and date",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "address",
+    "capacity and authority",
+    "notice issued",
+    "prior representation and disclosed source",
+    "service attempt chronology",
+    "inquiries and disclosed sources",
+    "telephone and further efforts",
+    "unserved documents",
+    "notice annexure",
+    "reasons for substituted service",
+    "purpose and truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{execution application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nCHAMBER SUMMONS (EX PARTE)\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "execution application",
+        "underlying suit",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify jurisdiction, procedural basis and whether an ex parte application is permitted."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and orders",
+      "text": "LET ALL PARTIES concerned appear before {{judicial officer}} in chambers on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n(a) {{fresh execution notice}}.\n(b) {{extension of time}}.\n(c) {{proposed substituted service}}.\n(d) {{costs}}.",
+      "fields": [
+        "judicial officer",
+        "hearing date and time",
+        "fresh execution notice",
+        "extension of time",
+        "proposed substituted service",
+        "costs"
+      ],
+      "instruction": "Identify the exact process, each respondent, proposed mode and time for service. Verify the applicable execution procedure."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds and issue",
+      "text": "TAKE FURTHER NOTICE that the grounds are contained in {{supporting affidavit}}, which shall be read and relied upon at the hearing, but briefly are:\n\n1. {{service attempts and addresses}}.\n2. {{steps to locate respondents}}.\n3. {{prior representation}}.\n4. {{proposed service and justification}}.\n5. {{interest of justice}}.\n\nThis summons was taken out by {{filing counsel}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "supporting affidavit",
+        "service attempts and addresses",
+        "steps to locate respondents",
+        "prior representation",
+        "proposed service and justification",
+        "interest of justice",
+        "filing counsel",
+        "place and date",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Explain reasonable efforts for each person, disclose information sources and justify each proposed service method."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{execution application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF THE APPLICATION",
+      "fields": [
+        "court",
+        "application number",
+        "execution application",
+        "underlying suit",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the summons and execution proceedings."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly swear and state:\n\n1. THAT {{capacity and authority}}.\n\n2. THAT {{notice issued}}.\n\n3. THAT {{prior representation and disclosed source}}.\n\n4. THAT {{service attempt chronology}}.\n\n5. THAT {{inquiries and disclosed sources}}.\n\n6. THAT {{telephone and further efforts}}.\n\n7. THAT {{unserved documents}}. {{notice annexure}}.\n\n8. THAT {{reasons for substituted service}}.\n\n9. THAT {{purpose and truth statement}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity and authority",
+        "notice issued",
+        "prior representation and disclosed source",
+        "service attempt chronology",
+        "inquiries and disclosed sources",
+        "telephone and further efforts",
+        "unserved documents",
+        "notice annexure",
+        "reasons for substituted service",
+        "purpose and truth statement"
+      ],
+      "instruction": "Distinguish personal observations from statements by others and disclose their sources; attach only genuine and correctly marked documents."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon actual execution before an authorised officer."
+    },
+    {
+      "id": "section-7",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{execution application}})\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "application number",
+        "execution application",
+        "underlying suit",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the summons caption and execution case."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify actual witnesses, notices, evidence of inquiries and verified current authorities."
+    }
+  ],
+  "safety": "Verify current execution and service procedure, ex parte entitlement, diligence, notice and service directions.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
