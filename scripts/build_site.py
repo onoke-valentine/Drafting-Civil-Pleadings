@@ -22,6 +22,7 @@ from civil_pleadings.insurance_premium_plaint import EXAMPLE as INSURANCE_PREMIU
 from civil_pleadings.summary_default_application import EXAMPLE as SUMMARY_DEFAULT_EXAMPLE
 from civil_pleadings.vehicle_price_plaint import EXAMPLE as VEHICLE_PRICE_EXAMPLE
 from civil_pleadings.mortgage_sale_plaint import EXAMPLE as MORTGAGE_SALE_EXAMPLE
+from civil_pleadings.unpaid_parts_plaint import EXAMPLE as UNPAID_PARTS_EXAMPLE
 from civil_pleadings.fatal_accident_plaint import EXAMPLE as FATAL_ACCIDENT_EXAMPLE
 from civil_pleadings.project_funds_defence import EXAMPLE as PROJECT_DEFENCE_EXAMPLE
 from civil_pleadings.conditional_offer_defence import EXAMPLE as OFFER_DEFENCE_EXAMPLE
@@ -55,7 +56,7 @@ REPO = 'https://github.com/onoke-valentine/Drafting-Civil-Pleadings'
 GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
-    ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint']),
+    ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'unpaid-parts-summary-plaint']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -142,6 +143,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'unpaid-parts-summary-plaint':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in UNPAID_PARTS_EXAMPLE]
     if slug == 'mortgage-sale-notice-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in MORTGAGE_SALE_EXAMPLE]
     if slug == 'unpaid-vehicle-sale-price-plaint':
