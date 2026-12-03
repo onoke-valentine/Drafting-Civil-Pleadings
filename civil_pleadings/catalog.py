@@ -1222,3 +1222,9 @@ TEMPLATES['undelivered-vehicle-plaint'] = {
     'title': 'Plaint: undelivered motor vehicle',
     'description': 'A purchaser seeks delivery or alternative relief after a vehicle sale.',
     'fields': list(dict.fromkeys(f for _, text, _ in UNDELIVERED_VEHICLE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
+TEMPLATES['pledged-vehicle-loan-plaint'] = {
+    'title': 'Plaint: friendly loan secured by a vehicle',
+    'description': 'A lender seeks repayment of a friendly loan and pleads disposal of pledged vehicle security.',
+    'fields': list(dict.fromkeys(f for _, text, _ in PLEDGED_LOAN_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

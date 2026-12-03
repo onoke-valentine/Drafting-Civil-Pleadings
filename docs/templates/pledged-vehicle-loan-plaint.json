@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.1",
+  "id": "pledged-vehicle-loan-plaint",
+  "title": "Plaint: friendly loan secured by a vehicle",
+  "jurisdiction": "Uganda",
+  "purpose": "A lender seeks repayment of a friendly loan and pleads disposal of pledged vehicle security.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service undertaking",
+    "claim",
+    "loan agreement, advance and due date",
+    "agreement annexure",
+    "security pledge",
+    "possession and relationship",
+    "default and reminders",
+    "disposal of security",
+    "demands and response",
+    "breach",
+    "defence statement",
+    "notice and response",
+    "jurisdiction",
+    "principal",
+    "interest",
+    "costs",
+    "other relief",
+    "place and date",
+    "filing details",
+    "deponent",
+    "deponent address",
+    "capacity and knowledge",
+    "security pledge and possession",
+    "disposal and knowledge",
+    "settlement attempts and response",
+    "defence statement and belief",
+    "other relevant facts",
+    "truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY PLAINT\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, case, parties and current summary procedure."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{service undertaking}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service undertaking",
+        "claim"
+      ],
+      "instruction": "Identify the parties, service, loan balance, interest and costs."
+    },
+    {
+      "id": "section-3",
+      "heading": "Loan, security and default",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{loan agreement, advance and due date}}. {{agreement annexure}}.\n(b) {{security pledge}}.\n(c) {{possession and relationship}}.\n(d) {{default and reminders}}.\n(e) {{disposal of security}}.\n(f) {{demands and response}}.",
+      "fields": [
+        "loan agreement, advance and due date",
+        "agreement annexure",
+        "security pledge",
+        "possession and relationship",
+        "default and reminders",
+        "disposal of security",
+        "demands and response"
+      ],
+      "instruction": "Verify the agreement, loan advance, repayment date, pledge, possession, disposal, payments and genuine annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Breach, notice and jurisdiction",
+      "text": "5. {{breach}}.\n\n6. {{defence statement}}.\n\n7. {{notice and response}}.\n\n8. {{jurisdiction}}.",
+      "fields": [
+        "breach",
+        "defence statement",
+        "notice and response",
+        "jurisdiction"
+      ],
+      "instruction": "Verify notice, jurisdiction, current law and whether summary procedure applies."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{principal}}.\n(b) {{interest}}.\n(c) {{costs}}.\n(d) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal",
+        "interest",
+        "costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Reconcile the balance and check the legal and factual basis for interest and each remedy."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the affidavit caption and parties to the plaint."
+    },
+    {
+      "id": "section-7",
+      "heading": "Affidavit introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. THAT {{capacity and knowledge}}.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "capacity and knowledge"
+      ],
+      "instruction": "Identify the actual deponent and basis of knowledge; do not simulate an oath."
+    },
+    {
+      "id": "section-8",
+      "heading": "Affidavit facts",
+      "text": "2. THAT {{loan agreement, advance and due date}}. {{agreement annexure}}.\n\n3. THAT {{security pledge and possession}}.\n\n4. THAT {{default and reminders}}.\n\n5. THAT {{disposal and knowledge}}.\n\n6. THAT {{settlement attempts and response}}.\n\n7. THAT {{defence statement and belief}}.\n\n8. THAT {{other relevant facts}}.\n\n9. THAT {{truth statement}}.",
+      "fields": [
+        "loan agreement, advance and due date",
+        "agreement annexure",
+        "security pledge and possession",
+        "default and reminders",
+        "disposal and knowledge",
+        "settlement attempts and response",
+        "defence statement and belief",
+        "other relevant facts",
+        "truth statement"
+      ],
+      "instruction": "Use the deponent’s personal knowledge and identify the source of information and belief; verify all records and actual annexures."
+    },
+    {
+      "id": "section-9",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-10",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Use the same caption as the plaint."
+    },
+    {
+      "id": "section-11",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "List genuine evidence, actual witnesses and documents and verified current authorities."
+    }
+  ],
+  "safety": "Verify the agreement, account, security, interest, current procedure and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
