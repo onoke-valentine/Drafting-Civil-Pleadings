@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.1",
+  "id": "amend-plaint-chamber-summons",
+  "title": "Chamber summons: leave to amend a plaint",
+  "jurisdiction": "Uganda",
+  "purpose": "Chamber summons, affidavit and evidence summary seeking leave to amend an academic dispute plaint.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "judicial officer",
+    "hearing date and time",
+    "leave to amend sought",
+    "costs",
+    "supporting affidavit",
+    "underlying claim",
+    "omitted material facts and importance",
+    "reason for omission and amendment",
+    "filing counsel",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "deponent address",
+    "reason for omission",
+    "advice on amendment and sources",
+    "prejudice and good faith",
+    "proposed amended plaint annexure",
+    "request",
+    "truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities",
+    "place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nCHAMBER SUMMONS\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, parties and current procedural basis for leave to amend."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and orders",
+      "text": "LET ALL PARTIES to this suit attend {{judicial officer}} in chambers on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard for orders that:\n\n(i) {{leave to amend sought}}.\n(ii) {{costs}}.\n\nThis application is supported by {{supporting affidavit}}, which shall be read and relied upon at the hearing.",
+      "fields": [
+        "judicial officer",
+        "hearing date and time",
+        "leave to amend sought",
+        "costs",
+        "supporting affidavit"
+      ],
+      "instruction": "Identify the pleading, amendments and relief. Verify notice, timing, service and court directions."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds and issue",
+      "text": "The grounds briefly are:\n\n1. {{underlying claim}}.\n2. {{omitted material facts and importance}}.\n3. {{reason for omission and amendment}}.\n\nThis summons was taken out by {{filing counsel}}.\n\nGIVEN under my hand and seal of this Honourable Court this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nEXTRACTED BY:\n{{filing details}}",
+      "fields": [
+        "underlying claim",
+        "omitted material facts and importance",
+        "reason for omission and amendment",
+        "filing counsel",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "State the material grounds without treating leave as already granted. Verify genuine documents and the proposed amendments."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF CHAMBER SUMMONS",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the caption to the summons and suit."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly make oath and state as follows:\n\n1. THAT {{underlying claim}}.\n\n2. THAT {{omitted material facts and importance}}.\n\n3. THAT {{reason for omission}}.\n\n4. THAT {{advice on amendment and sources}}.\n\n5. THAT {{prejudice and good faith}}. {{proposed amended plaint annexure}}.\n\n6. THAT {{request}}.\n\n7. THAT {{truth statement}}.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "underlying claim",
+        "omitted material facts and importance",
+        "reason for omission",
+        "advice on amendment and sources",
+        "prejudice and good faith",
+        "proposed amended plaint annexure",
+        "request",
+        "truth statement"
+      ],
+      "instruction": "Identify facts within the deponent’s knowledge, the source of advice and belief, prejudice, and the actual proposed amended plaint and annexure mark."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-7",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{underlying suit}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the summons caption."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "List the actual pleading, proposed amendments, witnesses and verified current authorities."
+    }
+  ],
+  "safety": "Verify the pleading, proposed amendments, timing, prejudice and current procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

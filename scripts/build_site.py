@@ -23,6 +23,7 @@ from civil_pleadings.series_loan import EXAMPLE as SERIES_LOAN_EXAMPLE
 from civil_pleadings.garnishee_application import EXAMPLE as GARNISHEE_EXAMPLE
 from civil_pleadings.interdiction_injunction import EXAMPLE as INTERDICTION_EXAMPLE
 from civil_pleadings.import_clearance_injunction import EXAMPLE as IMPORT_CLEARANCE_EXAMPLE
+from civil_pleadings.amend_plaint_application import EXAMPLE as AMEND_PLAINT_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -85,7 +86,7 @@ GROUPS = [
     ('Land sale disputes', ['land-sale-specific-performance']),
     ('Property investment disputes', ['family-investment-plaint', 'family-investment-evidence']),
     ('Banking and securities', ['chattel-originating-summons', 'chattel-supporting-affidavit', 'loan-dispute-plaint', 'mortgage-sale-notice-plaint', 'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit', 'two-loan-summary-plaint', 'two-loan-verifying-affidavit', 'two-loan-evidence', 'pledged-vehicle-loan-plaint', 'series-loan-summary-plaint']),
-    ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice']),
+    ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice', 'amend-plaint-chamber-summons']),
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
     ('Service of court process', ['electronic-service-affidavit', 'affidavit-service', 'substituted-service-motion', 'failed-service-affidavit']),
     ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
@@ -157,6 +158,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'amend-plaint-chamber-summons':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in AMEND_PLAINT_EXAMPLE]
     if slug == 'import-clearance-injunction':
         example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in IMPORT_CLEARANCE_EXAMPLE]
     if slug == 'interdiction-injunction-summons':
