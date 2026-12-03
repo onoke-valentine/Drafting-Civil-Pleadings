@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.1",
+  "id": "salary-loan-verifying-affidavit",
+  "title": "Affidavit: salary loan summary suit",
+  "jurisdiction": "Uganda",
+  "purpose": "A lender’s officer verifies the claim in the accompanying summary suit.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "deponent",
+    "deponent address",
+    "deponent capacity",
+    "knowledge and authority",
+    "plaintiff capacity",
+    "indebtedness and agreement",
+    "defence statement",
+    "summary suit",
+    "truth statement",
+    "jurat",
+    "commissioner",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nAFFIDAVIT\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Use the same court, case and parties as the plaint; verify the applicable current procedural provisions."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do hereby make oath and state as follows:",
+      "fields": [
+        "deponent",
+        "deponent address"
+      ],
+      "instruction": "Identify the actual deponent and address; do not create an executed oath."
+    },
+    {
+      "id": "section-3",
+      "heading": "Capacity and knowledge",
+      "text": "1. THAT I am {{deponent capacity}}.\n\n2. THAT {{knowledge and authority}}.\n\n3. THAT {{plaintiff capacity}}.",
+      "fields": [
+        "deponent capacity",
+        "knowledge and authority",
+        "plaintiff capacity"
+      ],
+      "instruction": "Identify the deponent’s role and factual basis for knowledge; disclose any information sources."
+    },
+    {
+      "id": "section-4",
+      "heading": "Debt and defence",
+      "text": "4. THAT {{indebtedness and agreement}}.\n\n5. THAT {{defence statement}}.\n\n6. THAT I depone this affidavit in support of {{summary suit}}.",
+      "fields": [
+        "indebtedness and agreement",
+        "defence statement",
+        "summary suit"
+      ],
+      "instruction": "State the debt and basis of knowledge accurately; verify the agreement and account and do not assert unsupported conclusions."
+    },
+    {
+      "id": "section-5",
+      "heading": "Verification and jurat",
+      "text": "7. THAT {{truth statement}}.\n\nSWORN / AFFIRMED by {{deponent}}\nat {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "truth statement",
+        "deponent",
+        "jurat",
+        "commissioner",
+        "filing details"
+      ],
+      "instruction": "Complete the jurat only at an actual oath or affirmation before an authorised officer."
+    }
+  ],
+  "related_documents": [
+    "salary-loan-summary-plaint"
+  ],
+  "safety": "Verify facility terms, calculations, current procedure, jurisdiction and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

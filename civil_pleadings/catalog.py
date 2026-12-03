@@ -1185,3 +1185,11 @@ TEMPLATES['vehicle-sale-fraud-evidence'] = {
     'title': 'Summary of evidence: vehicle sale and disputed logbooks',
     'description': 'The evidence summary and lists accompanying a vehicle sale fraud plaint.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'evidence summary', 'documents', 'witnesses', 'authorities', 'place and date', 'filing details']}
+
+# Salary loan summary suit documents use independent captions and field lists.
+from .salary_loan import PLAINT as SALARY_PLAINT, AFFIDAVIT as SALARY_AFFIDAVIT
+import re as _re
+for _slug, _title, _description, _sections in (
+    ('salary-loan-summary-plaint', 'Summary plaint: salary loan arrears', 'A lender claims a liquidated balance under a salary loan facility.', SALARY_PLAINT),
+    ('salary-loan-verifying-affidavit', 'Affidavit: salary loan summary suit', 'A lender’s officer verifies the claim in the accompanying summary suit.', SALARY_AFFIDAVIT)):
+    TEMPLATES[_slug] = {'title': _title, 'description': _description, 'fields': list(dict.fromkeys(f for _, text, _ in _sections for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
