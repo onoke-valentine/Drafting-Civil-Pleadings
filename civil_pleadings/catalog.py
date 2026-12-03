@@ -1136,3 +1136,8 @@ TEMPLATES['fatal-road-accident-dependency-plaint'] = {
     'title': 'Plaint: fatal road accident and dependency',
     'description': 'A claim for negligence, dependency and funeral expenses following a fatal road accident.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff description and capacity', 'service address', 'defendant description', 'defendant service', 'claim', 'deceased background', 'journey and collision', 'driver and employment', 'injury and death', 'accident records and annexures', 'vicarious liability', 'negligence particulars', 'income and contributions', 'dependants and relationships', 'dependency and other loss', 'special damages particulars', 'notice details', 'jurisdiction', 'declarations', 'special damages', 'general damages', 'interest and costs', 'other relief', 'place and date', 'filing details']}
+
+TEMPLATES['insurance-premium-summary-plaint'] = {
+    'title': 'Summary plaint: unpaid insurance premium',
+    'description': 'A claim for an outstanding insurance premium and associated charges.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'procedural basis', 'plaintiff description', 'service address', 'defendant description', 'defendant service', 'claim', 'policy and period', 'policy annexure', 'premium and charges', 'debit note annexure', 'payments and balance', 'statement annexure', 'demand and response', 'notice details', 'jurisdiction', 'outstanding sum', 'interest', 'costs', 'place and date', 'filing details']}

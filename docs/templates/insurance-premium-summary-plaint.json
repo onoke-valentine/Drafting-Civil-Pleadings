@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.1",
+  "id": "insurance-premium-summary-plaint",
+  "title": "Summary plaint: unpaid insurance premium",
+  "jurisdiction": "Uganda",
+  "purpose": "A claim for an outstanding insurance premium and associated charges.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff description",
+    "service address",
+    "defendant description",
+    "defendant service",
+    "claim",
+    "policy and period",
+    "policy annexure",
+    "premium and charges",
+    "debit note annexure",
+    "payments and balance",
+    "statement annexure",
+    "demand and response",
+    "notice details",
+    "jurisdiction",
+    "outstanding sum",
+    "interest",
+    "costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY SUIT\n{{procedural basis}}",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Identify the court and parties and verify that summary procedure is available for the claim."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff description}}. Its address for service is {{service address}}.\n\n2. The Defendant is {{defendant description}}. Service shall be effected as follows: {{defendant service}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff description",
+        "service address",
+        "defendant description",
+        "defendant service",
+        "claim"
+      ],
+      "instruction": "Verify the identities, capacities, service and the liquidated sum claimed."
+    },
+    {
+      "id": "section-3",
+      "heading": "Policy and account",
+      "text": "4. The Plaintiff’s cause of action arose as follows:\n\n(a) {{policy and period}}. {{policy annexure}}.\n(b) {{premium and charges}}. {{debit note annexure}}.\n(c) {{payments and balance}}. {{statement annexure}}.",
+      "fields": [
+        "policy and period",
+        "policy annexure",
+        "premium and charges",
+        "debit note annexure",
+        "payments and balance",
+        "statement annexure"
+      ],
+      "instruction": "State the policy, period, premiums and charges, payments and balance chronologically. Verify each amount and attach authentic records only."
+    },
+    {
+      "id": "section-4",
+      "heading": "Demand and jurisdiction",
+      "text": "5. {{demand and response}}.\n\n6. {{notice details}}.\n\n7. The cause of action arose {{jurisdiction}}.",
+      "fields": [
+        "demand and response",
+        "notice details",
+        "jurisdiction"
+      ],
+      "instruction": "Verify the demands, any notice, territorial and monetary jurisdiction and applicable procedure."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{outstanding sum}}.\n(b) {{interest}}.\n(c) {{costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "outstanding sum",
+        "interest",
+        "costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Plead the debt, interest and costs on their verified factual and legal basis."
+    }
+  ],
+  "safety": "Illustrative only. Verify facts, law and procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
