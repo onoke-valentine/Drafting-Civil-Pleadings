@@ -1282,3 +1282,9 @@ TEMPLATES['consent-execution-interim-motion'] = {
     'title': 'Notice of motion: interim stay of consent judgment execution',
     'description': 'Interim stay notice of motion and supporting affidavit concerning execution of a consent judgment.',
     'fields': list(dict.fromkeys(f for _, text, _ in CONSENT_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .appeal_interim_summons import SECTIONS as APPEAL_INTERIM_SECTIONS
+TEMPLATES['appeal-interim-stay-summons'] = {
+    'title': 'Chamber summons: interim stay pending appeal',
+    'description': 'Ex parte chamber summons, evidence summary and supporting affidavit seeking interim stay pending a substantive application for stay pending appeal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in APPEAL_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
