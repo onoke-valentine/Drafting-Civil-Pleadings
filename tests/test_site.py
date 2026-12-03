@@ -51,6 +51,8 @@ class SiteTests(unittest.TestCase):
         employment = Path('_site/guides/employment-reference-defamation-plaint.html').read_text()
         self.assertIn('UGX 2,452,680,000', employment)
         self.assertIn('Annexure K', employment)
+        self.assertIn('PARTICULARS OF MALICE AND DEFAMATION / LIBEL', employment)
+        self.assertIn('TOTAL ANNUAL: [amount to be verified]', employment)
         rates = Path('_site/guides/property-rates-recovery-plaint.html').read_text()
         self.assertIn('[assessment amount to be verified]', rates)
         self.assertIn('UGX 58,064,294', rates)
