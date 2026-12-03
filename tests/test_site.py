@@ -59,6 +59,11 @@ class SiteTests(unittest.TestCase):
         self.assertIn('attached hereto and marked Annexures A and B', land)
         park = Path('_site/guides/taxi-park-eviction-plaint.html').read_text()
         self.assertIn('UGX 200,000,000', park)
+        arrest = Path('_site/guides/wrongful-arrest-plaint.html').read_text()
+        for phrase in ('UGX 32,188,000', '7 April 2021', '8 April 2021', 'attached hereto and marked Annexure J', '[amount to be verified]'):
+            self.assertIn(phrase, arrest)
+        self.assertIn('../templates/wrongful-arrest-plaint.json', arrest)
+        self.assertIn('../pdf/wrongful-arrest-plaint.pdf', arrest)
         utility = Path('_site/guides/utility-billing-detention-plaint.html').read_text()
         self.assertIn('UGX 18,000,000', utility)
         self.assertIn('UGX 2,700,000', utility)

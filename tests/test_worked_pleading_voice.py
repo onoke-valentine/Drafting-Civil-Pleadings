@@ -60,3 +60,12 @@ class WorkedPleadingVoiceTest(unittest.TestCase):
         self.assertIn('UGX 200,000,000', text(park))
         self.assertIn('[assessment amount to be verified]', text(rates))
         self.assertNotIn('UGX 13,188,188,600 as 12%', text(rates))
+
+    def test_wrongful_arrest_example_preserves_chronology_and_annexures(self):
+        from civil_pleadings.wrongful_arrest import EXAMPLE as arrest
+        body = text(arrest)
+        for phrase in ('14 December 2010', '19 April 2017', 'UGX 32,188,000', 'UGX 7,572,000', 'UGX 2,000,000', '7 April 2021', '8 April 2021', 'attached hereto and marked Annexure J'):
+            self.assertIn(phrase, body)
+        self.assertEqual(body.count('[amount to be verified]'), 2)
+        for phrase in ('Plaintiff says', 'Plaintiff alleges', 'but alleges', 'account identifier is withheld'):
+            self.assertNotIn(phrase, body)
