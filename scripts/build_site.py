@@ -29,6 +29,7 @@ from civil_pleadings.small_claim_stay import EXAMPLE as SMALL_CLAIM_STAY_EXAMPLE
 from civil_pleadings.consent_execution_interim import EXAMPLE as CONSENT_INTERIM_EXAMPLE
 from civil_pleadings.appeal_interim_summons import EXAMPLE as APPEAL_INTERIM_EXAMPLE
 from civil_pleadings.amend_motion_application import EXAMPLE as AMEND_MOTION_EXAMPLE
+from civil_pleadings.execution_service_summons import EXAMPLE as EXECUTION_NOTICE_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -93,7 +94,7 @@ GROUPS = [
     ('Banking and securities', ['chattel-originating-summons', 'chattel-supporting-affidavit', 'loan-dispute-plaint', 'mortgage-sale-notice-plaint', 'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit', 'two-loan-summary-plaint', 'two-loan-verifying-affidavit', 'two-loan-evidence', 'pledged-vehicle-loan-plaint', 'series-loan-summary-plaint']),
     ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice', 'amend-plaint-chamber-summons']),
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
-    ('Service of court process', ['electronic-service-affidavit', 'affidavit-service', 'substituted-service-motion', 'failed-service-affidavit']),
+    ('Service of court process', ['electronic-service-affidavit', 'affidavit-service', 'substituted-service-motion', 'failed-service-affidavit', 'execution-substituted-service-summons']),
     ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
@@ -163,6 +164,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'execution-substituted-service-summons':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in EXECUTION_NOTICE_EXAMPLE]
     if slug == 'amend-motion-chamber-summons':
         example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in AMEND_MOTION_EXAMPLE]
     if slug == 'appeal-interim-stay-summons':

@@ -1294,3 +1294,9 @@ TEMPLATES['amend-motion-chamber-summons'] = {
     'title': 'Chamber summons: amendment of motion and supporting affidavit',
     'description': 'Chamber summons, supporting affidavit and evidence summary concerning proposed changes to an application.',
     'fields': list(dict.fromkeys(f for _, text, _ in AMEND_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .execution_service_summons import SECTIONS as EXECUTION_SERVICE_SECTIONS
+TEMPLATES['execution-substituted-service-summons'] = {
+    'title': 'Chamber summons: substituted service of execution notices',
+    'description': 'Ex parte chamber summons, process server affidavit and evidence summary concerning service of notices to show cause in execution.',
+    'fields': list(dict.fromkeys(f for _, text, _ in EXECUTION_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
