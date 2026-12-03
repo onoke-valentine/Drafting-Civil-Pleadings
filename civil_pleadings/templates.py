@@ -7,6 +7,7 @@ import re
 from .catalog import TEMPLATES
 from .insurance_premium_plaint import SECTIONS as INSURANCE_PREMIUM_SECTIONS
 from .summary_default_application import SECTIONS as SUMMARY_DEFAULT_SECTIONS
+from .vehicle_price_plaint import SECTIONS as VEHICLE_PRICE_SECTIONS
 from .fatal_accident_plaint import SECTIONS as FATAL_ACCIDENT_SECTIONS
 from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .utility_dispute import SECTIONS as UTILITY_DISPUTE_SECTIONS
@@ -165,6 +166,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'unpaid-vehicle-sale-price-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(VEHICLE_PRICE_SECTIONS), 'safety': 'Verify the agreement, payments, legal basis for relief and current procedure.'}
     if slug == 'summary-suit-default-application':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUMMARY_DEFAULT_SECTIONS), 'safety': 'Verify service, deadlines, relief and current procedure before applying.'}
     if slug == 'insurance-premium-summary-plaint':
