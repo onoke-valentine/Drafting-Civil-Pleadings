@@ -1146,3 +1146,8 @@ TEMPLATES['summary-suit-default-application'] = {
     'title': 'Application for default judgment in a summary suit',
     'description': 'An application following default in a summary suit, with service and deadline particulars.',
     'fields': ['court', 'case number', 'plaintiff', 'defendants', 'target defendants', 'service details', 'service affidavit reference', 'required step', 'deadline', 'default and record search', 'principal sum or other permitted relief', 'costs', 'other relief, if properly claimed', 'place and date', 'signature capacity', 'filing details']}
+
+TEMPLATES['unpaid-vehicle-sale-price-plaint'] = {
+    'title': 'Plaint: unpaid motor vehicle sale price',
+    'description': 'A seller claims an unpaid vehicle sale balance and alternative relief.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff details', 'plaintiff service', 'defendant details', 'defendant service', 'claim', 'sale agreement and vehicle', 'price and initial payment', 'payment deadline', 'later payments and balance', 'demands and notice', 'notice annexure', 'breach and interest', 'loss', 'alternative remedy basis', 'jurisdiction', 'balance and interest', 'alternative relief', 'damages', 'costs', 'other relief', 'place and date', 'signature capacity', 'filing details']}
