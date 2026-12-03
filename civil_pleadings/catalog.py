@@ -1228,3 +1228,9 @@ TEMPLATES['pledged-vehicle-loan-plaint'] = {
     'title': 'Plaint: friendly loan secured by a vehicle',
     'description': 'A lender seeks repayment of a friendly loan and pleads disposal of pledged vehicle security.',
     'fields': list(dict.fromkeys(f for _, text, _ in PLEDGED_LOAN_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .performance_contract import SECTIONS as PERFORMANCE_SECTIONS
+TEMPLATES['performance-contract-plaint'] = {
+    'title': 'Plaint: missed music performance',
+    'description': 'A club claims damages for an alleged breach of a performance agreement.',
+    'fields': list(dict.fromkeys(f for _, text, _ in PERFORMANCE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

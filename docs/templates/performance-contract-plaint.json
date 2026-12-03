@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.1",
+  "id": "performance-contract-plaint",
+  "title": "Plaint: missed music performance",
+  "jurisdiction": "Uganda",
+  "purpose": "A club claims damages for an alleged breach of a performance agreement.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service undertaking",
+    "claim",
+    "performer and contact",
+    "performance agreement and date",
+    "payment and date",
+    "payment receipt annexure",
+    "publicity and advertising",
+    "advertising annexure",
+    "alleged failure to perform",
+    "performance of plaintiff obligations",
+    "breach allegation",
+    "breach particulars",
+    "other material allegations",
+    "loss and special damages",
+    "special damages particulars",
+    "general loss",
+    "notice and response",
+    "jurisdiction",
+    "declaration",
+    "special damages",
+    "general damages",
+    "interest",
+    "punitive damages",
+    "costs and other relief",
+    "place and date",
+    "filing details",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Use the filed court caption, parties and suit number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. Its address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{service undertaking}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service undertaking",
+        "claim"
+      ],
+      "instruction": "Identify capacity, service and the legal and factual basis of each claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Engagement and payment",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{performer and contact}}.\n(b) {{performance agreement and date}}.\n(c) {{payment and date}}. {{payment receipt annexure}}.\n(d) {{publicity and advertising}}. {{advertising annexure}}.\n(e) {{alleged failure to perform}}.",
+      "fields": [
+        "performer and contact",
+        "performance agreement and date",
+        "payment and date",
+        "payment receipt annexure",
+        "publicity and advertising",
+        "advertising annexure",
+        "alleged failure to perform"
+      ],
+      "instruction": "Verify the contract, performance, payment and publicity records; identify actual annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Breach and damages",
+      "text": "5. {{performance of plaintiff obligations}}.\n\n6. {{breach allegation}}.\n\nPARTICULARS OF BREACH\n\n{{breach particulars}}\n\n7. {{other material allegations}}.\n\n8. {{loss and special damages}}.\n\nPARTICULARS OF SPECIAL DAMAGES\n\n{{special damages particulars}}\n\n9. {{general loss}}.",
+      "fields": [
+        "performance of plaintiff obligations",
+        "breach allegation",
+        "breach particulars",
+        "other material allegations",
+        "loss and special damages",
+        "special damages particulars",
+        "general loss"
+      ],
+      "instruction": "Plead each material act and itemise supported special damages. Reconcile the figures, avoid duplicates and verify causation and evidence."
+    },
+    {
+      "id": "section-5",
+      "heading": "Notice and jurisdiction",
+      "text": "10. {{notice and response}}.\n\n11. {{jurisdiction}}.",
+      "fields": [
+        "notice and response",
+        "jurisdiction"
+      ],
+      "instruction": "Verify notice, territorial and monetary jurisdiction and limitation."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declaration}}.\n(b) {{special damages}}.\n(c) {{general damages}}.\n(d) {{interest}}.\n(e) {{punitive damages}}.\n(f) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declaration",
+        "special damages",
+        "general damages",
+        "interest",
+        "punitive damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify entitlement to each remedy, the calculation and interest basis and rate."
+    },
+    {
+      "id": "section-7",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the court caption and parties to the plaint."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify available evidence, witnesses and records; verify current citations and court requirements."
+    }
+  ],
+  "safety": "Verify the contract, performance, loss, causation, interest and jurisdiction.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

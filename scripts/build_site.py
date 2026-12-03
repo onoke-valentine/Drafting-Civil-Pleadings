@@ -18,6 +18,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
+from civil_pleadings.performance_contract import EXAMPLE as PERFORMANCE_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -76,7 +77,7 @@ GROUPS = [
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
-    ('Business premises disputes', ['taxi-park-eviction-plaint']),
+    ('Business premises disputes', ['taxi-park-eviction-plaint', 'performance-contract-plaint']),
     ('Land sale disputes', ['land-sale-specific-performance']),
     ('Property investment disputes', ['family-investment-plaint', 'family-investment-evidence']),
     ('Banking and securities', ['chattel-originating-summons', 'chattel-supporting-affidavit', 'loan-dispute-plaint', 'mortgage-sale-notice-plaint', 'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit', 'two-loan-summary-plaint', 'two-loan-verifying-affidavit', 'two-loan-evidence', 'pledged-vehicle-loan-plaint']),
@@ -152,6 +153,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'performance-contract-plaint':
+        example = [f'<div class="draft-section {"caption" if heading in {"Caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in PERFORMANCE_EXAMPLE]
     if slug == 'pledged-vehicle-loan-plaint':
         example = [f'<div class="draft-section {"caption" if heading in {"Caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in PLEDGED_LOAN_EXAMPLE]
     if slug == 'undelivered-vehicle-plaint':
