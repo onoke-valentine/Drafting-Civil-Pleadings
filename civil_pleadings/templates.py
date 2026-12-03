@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .insurance_premium_plaint import SECTIONS as INSURANCE_PREMIUM_SECTIONS
 from .fatal_accident_plaint import SECTIONS as FATAL_ACCIDENT_SECTIONS
 from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .utility_dispute import SECTIONS as UTILITY_DISPUTE_SECTIONS
@@ -163,6 +164,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'insurance-premium-summary-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(INSURANCE_PREMIUM_SECTIONS), 'safety': 'Illustrative only. Verify facts, law and procedure.'}
     if slug == 'fatal-road-accident-dependency-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(FATAL_ACCIDENT_SECTIONS), 'safety': 'Illustrative only. Verify standing, facts, law and procedure.'}
     if slug == 'project-funds-mismanagement-defence':
