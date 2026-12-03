@@ -1312,3 +1312,9 @@ TEMPLATES['security-guard-injury-plaint'] = {
     'title': 'Plaint: injury caused by security guard',
     'description': 'Plaint for bodily injury and loss arising from an allegedly negligent shooting by a security guard.',
     'fields': list(dict.fromkeys(f for _, text, _ in SECURITY_INJURY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
+TEMPLATES['hospital-treatment-debt-plaint'] = {
+    'title': 'Plaint: recovery of hospital treatment charges',
+    'description': 'Plaint for recovery of medical treatment charges claimed from an employer.',
+    'fields': list(dict.fromkeys(f for _, text, _ in HOSPITAL_DEBT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
