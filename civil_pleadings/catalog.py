@@ -1151,3 +1151,8 @@ TEMPLATES['unpaid-vehicle-sale-price-plaint'] = {
     'title': 'Plaint: unpaid motor vehicle sale price',
     'description': 'A seller claims an unpaid vehicle sale balance and alternative relief.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff details', 'plaintiff service', 'defendant details', 'defendant service', 'claim', 'sale agreement and vehicle', 'price and initial payment', 'payment deadline', 'later payments and balance', 'demands and notice', 'notice annexure', 'breach and interest', 'loss', 'alternative remedy basis', 'jurisdiction', 'balance and interest', 'alternative relief', 'damages', 'costs', 'other relief', 'place and date', 'signature capacity', 'filing details']}
+
+TEMPLATES['mortgage-sale-notice-plaint'] = {
+    'title': 'Plaint: challenge to a proposed mortgage sale',
+    'description': 'A borrower challenges a proposed sale of mortgaged property and disputes the account.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff details', 'plaintiff service', 'defendant details', 'defendant service', 'claim', 'loan offer and terms', 'loan annexure', 'security description and interest', 'payments and account', 'payment annexures', 'proposed sale and advertisement', 'advertisement annexure', 'notice and service allegations', 'disputed balance and redemption', 'anticipated loss', 'jurisdiction', 'notice before action', 'declaration', 'injunction or other relief', 'damages', 'costs and interest', 'further relief', 'place and date', 'filing details']}
