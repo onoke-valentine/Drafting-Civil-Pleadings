@@ -1252,3 +1252,9 @@ TEMPLATES['interdiction-injunction-summons'] = {
     'title': 'Chamber summons: temporary injunction against interdiction',
     'description': 'Chamber summons and supporting affidavit concerning threatened public-service interdiction.',
     'fields': list(dict.fromkeys(f for _, text, _ in INTERDICTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .import_clearance_injunction import SECTIONS as IMPORT_CLEARANCE_SECTIONS
+TEMPLATES['import-clearance-injunction'] = {
+    'title': 'Chamber summons: import clearance injunction',
+    'description': 'Chamber summons, affidavit and evidence summary concerning import clearance in judicial review.',
+    'fields': list(dict.fromkeys(f for _, text, _ in IMPORT_CLEARANCE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
