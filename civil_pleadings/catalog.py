@@ -1204,3 +1204,9 @@ TEMPLATES['wrongful-arrest-evidence'] = {
     'title': 'Summary of evidence: wrongful arrest and detention',
     'description': 'The evidence summary and lists accompanying a wrongful arrest plaint.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'employment and arrest evidence', 'payment and injury evidence', 'witnesses', 'documents', 'authorities', 'place and date', 'filing details']}
+
+from .two_loan_claim import EVIDENCE as TWO_LOAN_EVIDENCE
+TEMPLATES['two-loan-evidence'] = {
+    'title': 'Summary of evidence: two short-term loans',
+    'description': 'The evidence summary and lists accompanying a two-loan summary plaint.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TWO_LOAN_EVIDENCE for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
