@@ -41,6 +41,7 @@ from civil_pleadings.wrongful_arrest import EXAMPLE as ARREST_EXAMPLE
 from civil_pleadings.land_sale import EXAMPLE as LAND_SALE_EXAMPLE
 from civil_pleadings.park_eviction import EXAMPLE as PARK_EXAMPLE
 from civil_pleadings.estate_account import EXAMPLE as ESTATE_ACCOUNT_EXAMPLE
+from civil_pleadings.two_loan_claim import PLAINT_EXAMPLE as TWO_LOAN_PLAINT_EXAMPLE, AFFIDAVIT_EXAMPLE as TWO_LOAN_AFFIDAVIT_EXAMPLE
 from civil_pleadings.salary_loan import PLAINT_EXAMPLE as SALARY_PLAINT_EXAMPLE, AFFIDAVIT_EXAMPLE as SALARY_AFFIDAVIT_EXAMPLE
 from civil_pleadings.vehicle_sale_evidence import EXAMPLE as VEHICLE_SALE_EVIDENCE_EXAMPLE
 from civil_pleadings.property_rates import EXAMPLE as RATES_EXAMPLE, EVIDENCE_EXAMPLE as RATES_EVIDENCE_EXAMPLE
@@ -75,7 +76,7 @@ GROUPS = [
     ('Business premises disputes', ['taxi-park-eviction-plaint']),
     ('Land sale disputes', ['land-sale-specific-performance']),
     ('Property investment disputes', ['family-investment-plaint', 'family-investment-evidence']),
-    ('Banking and securities', ['chattel-originating-summons', 'chattel-supporting-affidavit', 'loan-dispute-plaint', 'mortgage-sale-notice-plaint', 'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit']),
+    ('Banking and securities', ['chattel-originating-summons', 'chattel-supporting-affidavit', 'loan-dispute-plaint', 'mortgage-sale-notice-plaint', 'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit', 'two-loan-summary-plaint', 'two-loan-verifying-affidavit']),
     ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice']),
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
     ('Service of court process', ['affidavit-service', 'substituted-service-motion', 'failed-service-affidavit']),
@@ -206,10 +207,13 @@ def guide(slug, item):
     if slug in {'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit'}:
         variant = SALARY_PLAINT_EXAMPLE if slug == 'salary-loan-summary-plaint' else SALARY_AFFIDAVIT_EXAMPLE
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
+    if slug in {'two-loan-summary-plaint', 'two-loan-verifying-affidavit'}:
+        variant = TWO_LOAN_PLAINT_EXAMPLE if slug == 'two-loan-summary-plaint' else TWO_LOAN_AFFIDAVIT_EXAMPLE
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
     if slug in BATCH_PLAINTS:
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in BATCH_PLAINTS[slug]['example']]
     paired = ''
-    companion_pairs = {**APPLICATION_PAIRS, 'chattel-originating-summons': 'chattel-supporting-affidavit', 'chattel-supporting-affidavit': 'chattel-originating-summons', 'property-rates-recovery-plaint': 'property-rates-evidence', 'property-rates-evidence': 'property-rates-recovery-plaint', 'vehicle-sale-fraud-plaint': 'vehicle-sale-fraud-evidence', 'vehicle-sale-fraud-evidence': 'vehicle-sale-fraud-plaint', 'salary-loan-summary-plaint': 'salary-loan-verifying-affidavit', 'salary-loan-verifying-affidavit': 'salary-loan-summary-plaint'}
+    companion_pairs = {**APPLICATION_PAIRS, 'chattel-originating-summons': 'chattel-supporting-affidavit', 'chattel-supporting-affidavit': 'chattel-originating-summons', 'property-rates-recovery-plaint': 'property-rates-evidence', 'property-rates-evidence': 'property-rates-recovery-plaint', 'vehicle-sale-fraud-plaint': 'vehicle-sale-fraud-evidence', 'vehicle-sale-fraud-evidence': 'vehicle-sale-fraud-plaint', 'salary-loan-summary-plaint': 'salary-loan-verifying-affidavit', 'salary-loan-verifying-affidavit': 'salary-loan-summary-plaint', 'two-loan-summary-plaint': 'two-loan-verifying-affidavit', 'two-loan-verifying-affidavit': 'two-loan-summary-plaint'}
     if slug in companion_pairs:
         other_slug = companion_pairs[slug]
         other = records[other_slug]
@@ -224,6 +228,9 @@ def guide(slug, item):
             paired_sections = ''.join(f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant)
         elif other_slug in {'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit'}:
             variant = SALARY_PLAINT_EXAMPLE if other_slug == 'salary-loan-summary-plaint' else SALARY_AFFIDAVIT_EXAMPLE
+            paired_sections = ''.join(f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant)
+        elif other_slug in {'two-loan-summary-plaint', 'two-loan-verifying-affidavit'}:
+            variant = TWO_LOAN_PLAINT_EXAMPLE if other_slug == 'two-loan-summary-plaint' else TWO_LOAN_AFFIDAVIT_EXAMPLE
             paired_sections = ''.join(f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant)
         else:
             other_values = example_values(other_slug)

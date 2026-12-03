@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.1",
+  "id": "two-loan-summary-plaint",
+  "title": "Summary plaint: two short-term loans",
+  "jurisdiction": "Uganda",
+  "purpose": "A lender claims two short-term loans from a company and its director.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "procedural basis",
+    "plaintiff details",
+    "service address",
+    "first defendant details",
+    "first defendant service",
+    "second defendant details",
+    "second defendant service",
+    "claim",
+    "first loan",
+    "first receipt annexure",
+    "second loan",
+    "second receipt annexure",
+    "cheque and purpose",
+    "cheque annexure",
+    "demands and response",
+    "indebtedness",
+    "prejudice",
+    "defence and procedure",
+    "notice",
+    "notice annexure",
+    "jurisdiction",
+    "principal",
+    "costs and relief",
+    "summons request",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendants}} ................ DEFENDANTS\n\nPLAINT\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants",
+        "procedural basis"
+      ],
+      "instruction": "Match the court, case and parties to the affidavit and verify the current procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The first Defendant is {{first defendant details}}. {{first defendant service}}.\n\n3. The second Defendant is {{second defendant details}}. {{second defendant service}}.\n\n4. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "first defendant details",
+        "first defendant service",
+        "second defendant details",
+        "second defendant service",
+        "claim"
+      ],
+      "instruction": "Identify each party, service particulars and the basis of liability against each defendant."
+    },
+    {
+      "id": "section-3",
+      "heading": "Loans and cheque",
+      "text": "5. The cause of action arose as follows:\n\n(a) {{first loan}}. {{first receipt annexure}}.\n(b) {{second loan}}. {{second receipt annexure}}.\n(c) {{cheque and purpose}}. {{cheque annexure}}.\n(d) {{demands and response}}.",
+      "fields": [
+        "first loan",
+        "first receipt annexure",
+        "second loan",
+        "second receipt annexure",
+        "cheque and purpose",
+        "cheque annexure",
+        "demands and response"
+      ],
+      "instruction": "Verify the loan dates, sums, terms, receipt records, cheque and each defendant’s role. Do not assume a cheque was presented or paid."
+    },
+    {
+      "id": "section-4",
+      "heading": "Debt and notice",
+      "text": "6. {{indebtedness}}.\n\n7. {{prejudice}}.\n\n8. {{defence and procedure}}.\n\n9. {{notice}}. {{notice annexure}}.\n\n10. {{jurisdiction}}.",
+      "fields": [
+        "indebtedness",
+        "prejudice",
+        "defence and procedure",
+        "notice",
+        "notice annexure",
+        "jurisdiction"
+      ],
+      "instruction": "Reconcile amounts paid and outstanding, and verify the date due, notice, jurisdiction and eligibility for summary procedure."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for judgment against the Defendants for:\n\n(a) {{principal}}.\n(b) {{costs and relief}}.\n\n{{summons request}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal",
+        "costs and relief",
+        "summons request",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Claim only supported relief and check the correct procedure for issue of summons."
+    }
+  ],
+  "related_documents": [
+    "two-loan-verifying-affidavit"
+  ],
+  "safety": "Verify each party’s liability, loan terms, balance, current procedure and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

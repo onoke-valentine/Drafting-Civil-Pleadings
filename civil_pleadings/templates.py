@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .two_loan_claim import PLAINT as TWO_LOAN_PLAINT, AFFIDAVIT as TWO_LOAN_AFFIDAVIT
 from .salary_loan import PLAINT as SALARY_PLAINT, AFFIDAVIT as SALARY_AFFIDAVIT
 from .motions import DOCUMENTS as PAIRED_APPLICATION_DOCUMENTS, PAIRS as APPLICATION_PAIRS
 from .insurance_premium_plaint import SECTIONS as INSURANCE_PREMIUM_SECTIONS
@@ -174,6 +175,10 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug in {'two-loan-summary-plaint', 'two-loan-verifying-affidavit'}:
+        sections = TWO_LOAN_PLAINT if slug == 'two-loan-summary-plaint' else TWO_LOAN_AFFIDAVIT
+        companion = 'two-loan-verifying-affidavit' if slug == 'two-loan-summary-plaint' else 'two-loan-summary-plaint'
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(sections), 'related_documents': [companion], 'safety': 'Verify each party’s liability, loan terms, balance, current procedure and execution requirements.'}
     if slug in {'salary-loan-summary-plaint', 'salary-loan-verifying-affidavit'}:
         sections = SALARY_PLAINT if slug == 'salary-loan-summary-plaint' else SALARY_AFFIDAVIT
         companion = 'salary-loan-verifying-affidavit' if slug == 'salary-loan-summary-plaint' else 'salary-loan-summary-plaint'
