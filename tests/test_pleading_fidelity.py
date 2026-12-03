@@ -44,5 +44,5 @@ class PleadingFidelityTests(unittest.TestCase):
         r = '\n'.join(text for _, text in rates)
         for phrase in ('PARTICULARS OF BREACH', 'UGX 8,457,141.33', 'Annexure D', 'Defendant owes the Plaintiff'):
             self.assertIn(phrase, l)
-        for phrase in ('UGX 13,188,188,600', 'UGX 58,064,294', 'Annexure AA', '60%'):
+        for phrase in ('[assessment amount to be verified]', 'UGX 76,933,500', 'UGX 58,064,294', 'Annexure AA', '60%'):
             self.assertIn(phrase, r)

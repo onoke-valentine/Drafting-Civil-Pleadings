@@ -10,45 +10,6 @@ EXAMPLE = [
  ('Caption', '''THE REPUBLIC OF UGANDA
 IN THE HIGH COURT OF UGANDA AT [COURT STATION]
 (CIVIL DIVISION)
-CIVIL SUIT NO. [NUMBER] OF [YEAR]
-
-XXXX TOWN COUNCIL ................ PLAINTIFF
-VERSUS
-YYYY LIMITED ............................. DEFENDANT
-
-PLAINT'''),
- ('Parties and claim', '''1. The Plaintiff is a local authority with capacity to sue and be sued. Its address for service is c/o MMMM Advocates, [address withheld].
-
-2. The Defendant is a company registered under the laws of Uganda. The Plaintiff’s advocates undertake to effect service of court process.
-
-3. The Plaintiff claims recovery of alleged unpaid property rates and interest, general and punitive damages, and costs.'''),
- ('Assessment', '''4. The Plaintiff alleges that:
-
-(a) It is empowered to value, assess, levy and collect property rates within its jurisdiction.
-(b) The Defendant owns rateable premises identified in the Plaintiff’s valuation register. Property and location identifiers are withheld. A certified valuation extract is referred to as Annexure A.
-(c) The premises were valued and assessed for rates over successive financial years. The Plaintiff claims arrears and interest for those periods.'''),
- ('Demand and alleged loss', '''5. The Plaintiff says it served a demand notice requiring payment, referred to as Annexure AA, and made further demands without payment.
-
-6. The Plaintiff alleges that the unpaid rates affected its ability to provide and maintain local services and that it suffered loss. These allegations and the basis of any damages require proof.
-
-7. The Plaintiff says notice of intention to sue was issued but ignored, and that the cause of action arose within the jurisdiction of this court.'''),
- ('Prayer', '''WHEREFORE the Plaintiff prays for:
-(a) Recovery of the unpaid property rates and interest, in an amount to be verified against the valuation, demand and account records.
-(b) General and punitive damages, subject to their factual and legal basis.
-(c) Costs.
-
-DATED at [place] this [day] of [month], [year].
-
-____________________________
-COUNSEL FOR THE PLAINTIFF
-
-DRAWN AND FILED BY:
-MMMM Advocates, [address withheld]''')]
-
-EXAMPLE = [
- ('Caption', '''THE REPUBLIC OF UGANDA
-IN THE HIGH COURT OF UGANDA AT [COURT STATION]
-(CIVIL DIVISION)
 CIVIL SUIT NO. [NUMBER] OF 2022
 
 XXXX TOWN COUNCIL ................ PLAINTIFF
@@ -68,20 +29,20 @@ PLAINT'''),
  ('Cause of action', '''4. The cause of action arose as follows:
 
 (a) The Plaintiff is a local government with powers to value, assess, levy and collect property rates under the Local Governments (Rating) Act, 2005.
-(b) The Defendant owns the rateable premises described in the Plaintiff's 2015 valuation register as its district office. A certified extract is attached as Annexure A. Specific property and location identifiers are withheld.
+(b) The Defendant owns the rateable premises described in the Plaintiff's 2015 valuation register as its district office. A certified extract is attached hereto and marked Annexure A.
 (c) The premises were valued at UGX 109,905,000 as the gross rate and UGX 76,933,500 as the rateable value.
-(d) The Plaintiff states that it is mandated to charge not more than 12% of the rateable value and charged UGX 13,188,188,600 as 12% for financial years 2019/2020, 2020/2021 and 2021/2022, including 2% interest for every defaulted month, making the alleged outstanding sum UGX 58,064,294.
-(e) The Plaintiff served a demand notice requiring payment, but says the Defendant ignored it. A copy is attached as Annexure AA.
-(f) The Plaintiff alleges that the Defendant, as owner of the rateable premises, is liable to pay the property rates.
+(d) The Plaintiff is mandated to charge not more than 12% of the rateable value and charged [assessment amount to be verified] for financial years 2019/2020, 2020/2021 and 2021/2022, including 2% interest for every defaulted month, making the outstanding sum UGX 58,064,294.
+(e) The Plaintiff served a demand notice requiring payment, but the Defendant ignored it. A copy is attached hereto and marked Annexure AA.
+(f) The Defendant, as owner of the rateable premises, is liable to pay the property rates.
 (g) The Plaintiff made several demands for payment without success.
 
-5. The Plaintiff alleges that the Defendant's refusal to pay prevents it from providing services including road construction and maintenance, street lighting, anti-malaria drains, garbage collection and physical planning.
+5. The Defendant's refusal to pay prevents it from providing services including road construction and maintenance, street lighting, anti-malaria drains, garbage collection and physical planning.
 
-7. The Plaintiff avers that rates are key to development and contribute 60% of its revenue, and that non-payment affected its operations. It claims general and punitive damages.
+6. The Plaintiff avers that rates are key to development and contribute 60% of its revenue, and that non-payment affected its operations. It claims general and punitive damages.
 
-8. The Plaintiff issued a notice of intention to sue, which it says the Defendant ignored.
+7. The Plaintiff issued a notice of intention to sue, which the Defendant ignored.
 
-9. The cause of action arose within the jurisdiction of this Honourable Court.'''),
+8. The cause of action arose within the jurisdiction of this Honourable Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
 
 (a) Recovery of UGX 58,064,294 as property rates and interest for the Defendant's rateable property.

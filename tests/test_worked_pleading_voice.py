@@ -47,3 +47,16 @@ class WorkedPleadingVoiceTest(unittest.TestCase):
         self.assertNotIn('declaration that the Plaintiff is in breach', construction)
         for phrase in ('December 2021', '29 March 2022', 'attached hereto and marked Annexure D'):
             self.assertIn(phrase, text(ESTATE))
+
+    def test_land_park_and_rates_published_examples(self):
+        from civil_pleadings.land_sale import EXAMPLE as land
+        from civil_pleadings.park_eviction import EXAMPLE as park
+        from civil_pleadings.property_rates import EXAMPLE as rates
+        for example in (land, park, rates):
+            body = text(example).lower()
+            for phrase in ('plaintiff alleges', 'plaintiff says', 'identifiers are withheld'):
+                self.assertNotIn(phrase, body)
+        self.assertIn('attached hereto and marked Annexures A and B', text(land))
+        self.assertIn('UGX 200,000,000', text(park))
+        self.assertIn('[assessment amount to be verified]', text(rates))
+        self.assertNotIn('UGX 13,188,188,600 as 12%', text(rates))
