@@ -1,4 +1,4 @@
-"""Masked source-informed illustrations, retaining pleading numbering and particulars."""
+"""Detailed civil pleading illustrations."""
 
 COURT = "THE REPUBLIC OF UGANDA\nIN THE CHIEF MAGISTRATES' COURT OF KAMPALA AT [COURT STATION]\nCIVIL SUIT NO. [NUMBER] OF 2022\n\n"
 CLOSE = "DATED at [place] this [day] of [month], 2022.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\nMMMM Advocates, [address withheld]"
@@ -20,7 +20,7 @@ TRANSFER = [
 
 (b) The Plaintiff wrote to its bankers to reverse the transaction, but received no official response from them.
 
-(c) The Plaintiff also wrote to the first Defendant's bankers bringing the error to their attention. A copy of the letter is attached as Annexure A.
+(c) The Plaintiff also wrote to the first Defendant's bankers bringing the error to their attention. A copy of the letter is attached hereto and marked Annexure A.
 
 (d) The Plaintiff was advised by the bank to engage the account signatories, being the second and third Defendants, to obtain consent to reverse the transaction.
 
@@ -63,17 +63,17 @@ TITLE = [
 
 (a) The second Plaintiff is the owner of land measuring 0.12 acres in Kampala, the suit land, and is a customer of the first Plaintiff. Specific land identifiers are withheld.
 (b) In 2018 the Plaintiffs agreed that the first Plaintiff would facilitate the second Plaintiff's acquisition of a certificate of title, after which the title would be handed over to the first Plaintiff.
-(c) The first Plaintiff wrote to the Defendant seeking the requirements for the second Plaintiff's acquisition of title. A copy is attached as Annexure A.
-(d) The Defendant informed the first Plaintiff of the requirements and gave a timeline of three months to complete the process and deliver the title. A copy is attached as Annexure B.
+(c) The first Plaintiff wrote to the Defendant seeking the requirements for the second Plaintiff's acquisition of title. A copy is attached hereto and marked Annexure A.
+(d) The Defendant informed the first Plaintiff of the requirements and gave a timeline of three months to complete the process and deliver the title. A copy is attached hereto and marked Annexure B.
 (e) Pursuant to that communication, the first Plaintiff paid UGX 9,740,000 to the Defendant for premium, ground rent and title processing.
 (f) The Plaintiffs waited for delivery, but after months without result the Defendant continued to delay, to their inconvenience and disappointment.
-(g) The Plaintiffs demanded the title and wrote several demands to the Defendant without success. Copies are collectively attached as Annexure C.
+(g) The Plaintiffs demanded the title and wrote several demands to the Defendant without success. Copies are collectively attached hereto and marked Annexure C.
 
-5. Since the payments in 2018, the Defendant has never processed the certificate of title despite reminders. The Plaintiffs allege recklessness, indifference and high-handedness and claim punitive damages.
+5. Since the payments in 2018, the Defendant has never processed the certificate of title despite reminders. The Defendant acted with recklessness, indifference and high-handedness and claim punitive damages.
 
-6. The Plaintiffs allege loss of business from the failure to process the title. The second Plaintiff alleges stress and anguish from the delay, for which the Plaintiffs claim general damages.
+6. The Plaintiffs have suffered loss of business from the failure to process the title. The second Plaintiff has suffered stress and anguish from the delay, for which the Plaintiffs claim general damages.
 
-7. The first Plaintiff served a notice of intention to sue in December 2021, but alleges that the Defendant did nothing and gave no response. The Plaintiffs also seek punitive and aggravated damages. A copy is attached as Annexure D.
+7. The first Plaintiff served a notice of intention to sue in December 2021, but the Defendant did nothing and gave no response. The Plaintiffs also seek punitive and aggravated damages. A copy is attached hereto and marked Annexure D.
 
 8. The cause of action arose in Kampala within the jurisdiction of this Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiffs pray for:
@@ -104,21 +104,21 @@ HIRE = [
 (e) Costs of the suit.'''),
  ('Facts and particulars', '''5. The facts constituting the Plaintiff's cause of action arose as follows:
 
-(a) By a memorandum of understanding entered into by the parties on 23 May 2021, the Plaintiff hired out his truck to the first Defendant for use in the garbage collection business. A copy is attached as Annexure A. The registration number is withheld.
+(a) By a memorandum of understanding entered into by the parties on 23 May 2021, the Plaintiff hired out his truck to the first Defendant for use in the garbage collection business. A copy is attached hereto and marked Annexure A. The registration number is withheld.
 (b) The memorandum between the Plaintiff and first Defendant commenced on 25 May 2021, when the Defendant immediately began using the truck.
 (c) Under the memorandum the first Defendant was to pay the Plaintiff UGX 1,300,000 every two weeks.
 (d) The money was to be deposited in the Plaintiff's bank account. Account identifiers are withheld.
 (e) Under the contract, failure to pay on time and to keep the truck in good form would amount to a fundamental breach and could lead to cancellation.
 
-6. The first Defendant took and used the truck and allegedly refused or ignored payment totalling UGX 3,080,000, claimed as special damages.
+6. The first Defendant took and used the truck and refused or ignored payment totalling UGX 3,080,000, claimed as special damages.
 
 PARTICULARS OF SPECIAL DAMAGES
 
 UGX 3,080,000 being the amount due to the Plaintiff. Annexure B is a notice acknowledging the debt.
 
-7. The Plaintiff contends that the second Defendant guaranteed the debt of the first Defendant, a company in which he has shares, and is equally liable to pay it.
+7. The second Defendant guaranteed the debt of the first Defendant, a company in which he has shares, and is equally liable to pay it.
 
-8. The Plaintiff alleges psychological torture and economic loss because the truck was returned in bad shape and unable to carry out any activity. The Plaintiff claims general damages. Photographs of the truck on its return are attached as Annexure C.
+8. The Plaintiff suffered psychological torture and economic loss because the truck was returned in bad shape and unable to carry out any activity. The Plaintiff claims general damages. Photographs of the truck on its return are attached hereto and marked Annexure C.
 
 9. The Plaintiff also prays for interest on the above sums.
 
@@ -144,21 +144,21 @@ CHEQUE = [
 3. The Plaintiff brings this suit against the Defendant for recovery of UGX 6,400,000 as money outstanding from a friendly loan advance, interest and costs of the suit.'''),
  ('Facts', '''4. The facts giving rise to the cause of action are as follows:
 
-(a) On or about July 2021 the Defendant approached the Plaintiff and requested a friendly loan of UGX 5,400,000 (Six Million Four Hundred Thousand Shillings). The Plaintiff gave the Defendant the money and she issued him a bank cheque dated 3 August 2021, payable after one month, and dated it 3 August 2027.
+(a) On or about July 2021 the Defendant approached the Plaintiff and requested a friendly loan of UGX [loan amount]. The Plaintiff gave the Defendant the money and she issued him a bank cheque dated [date], payable after one month.
 
-(b) The Defendant did not pay as promised. When the Plaintiff banked the cheque it was dishonoured due to insufficient funds in the Defendant's account. A statement of dishonour and photocopy of the cheque are attached as Annexure A. The Defendant was notified of the dishonour.
+(b) The Defendant did not pay as promised. When the Plaintiff banked the cheque it was dishonoured due to insufficient funds in the Defendant's account. A statement of dishonour and photocopy of the cheque are attached hereto and marked Annexure A. The Defendant was notified of the dishonour.
 
-(c) The Defendant also gave the Plaintiff a photocopy of the logbook for her motor vehicle. A photocopy is attached as Annexure B. The registration number is withheld.
+(c) The Defendant also gave the Plaintiff a photocopy of the logbook for her motor vehicle. A photocopy is attached hereto and marked Annexure B. The registration number is withheld.
 
-(d) The whole sum advanced to the Defendant is said to remain due and outstanding.
+(d) The whole sum advanced to the Defendant remains due and outstanding.
 
-5. The Plaintiff contends that money meant to be repaid in one month has not been paid as agreed and remains outstanding at filing.
+5. Money meant to be repaid in one month has not been paid as agreed and remains outstanding at filing.
 
-6. The Plaintiff alleges inconvenience, breach of trust and breach of agreement due to non-payment and prays for interest.
+6. The Plaintiff has suffered inconvenience, breach of trust and breach of agreement due to non-payment and prays for interest.
 
-7. The Plaintiff alleges that non-payment prevented him from using his money and claims interest at a commercial rate from default until payment in full.
+7. Non-payment prevented the Plaintiff from using his money, and he claims interest at a commercial rate from default until payment in full.
 
-8. The Plaintiff alleges that the Defendant is indebted in the suit claim and has no valid defence.
+8. The Defendant is indebted in the suit claim and has no valid defence.
 
 9. The cause of action arose in Kampala within this Court's jurisdiction.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
@@ -175,7 +175,7 @@ VEHICLE = [
 
 2. The Defendant is a male adult Ugandan presumed to be of sound mind. The Plaintiff's advocates undertake to serve court process on him.
 
-3. The Plaintiff claims recovery of his car from the Defendant, alleging that the Defendant obtained physical possession illegally through coercion and duress. Vehicle registration details are withheld.
+3. The Plaintiff claims recovery of his car from the Defendant, the Defendant having obtained physical possession illegally through coercion and duress. Vehicle registration details are withheld.
 
 4. The Plaintiff seeks orders that the Defendant relinquish physical possession of the car, declarations that the Plaintiff lawfully owns it and that the Defendant fraudulently acquired it, general damages and costs.'''),
  ('Facts', '''5. The facts constituting the cause of action are as follows:
@@ -184,22 +184,22 @@ VEHICLE = [
 (b) The Plaintiff agreed and gave them his US dollar account details at PPPP Bank on a promise of commission. Account identifiers are withheld.
 (c) Shortly thereafter USD 8,000 was wired to the account. The Plaintiff withdrew it and handed it to ZZZZ and NNNN.
 (d) In October 2021, the Plaintiff received a call from persons requesting a business meeting. He agreed and met them at a shopping centre, where plain-clothed persons arrested him and detained him at a police station.
-(e) Those persons, whom the Plaintiff says he later learned were police officers, told him to pay the USD 8,000 received in his account in July 2021.
-(f) The Plaintiff says he remained in police custody for six days and was released on an order from investigative officers, who told him that the State Attorney was unwilling to prosecute the matter.
-(g) On 12 November 2021, the Plaintiff alleges that plain-clothed persons identifying themselves as military intelligence officers kidnapped him from a fuel station.
+(e) Those persons, whom the Plaintiff later learned were police officers, told him to pay the USD 8,000 received in his account in July 2021.
+(f) He remained in police custody for six days and was released on an order from investigative officers, who told him that the State Attorney was unwilling to prosecute the matter.
+(g) On 12 November 2021, plain-clothed persons identifying themselves as military intelligence officers kidnapped him from a fuel station.
 (h) One of those persons, QQQQ, identified himself as the complainant in the earlier matter.
-(i) The Plaintiff alleges he was taken to an ungazetted detention facility, commonly known as a safe house, and detained for almost 14 days.
+(i) He was taken to an ungazetted detention facility, commonly known as a safe house, and detained for almost 14 days.
 (j) At the facility, the Plaintiff was told to call his wife to bring his car as security for the USD 8,000 received in his account.
-(k) The Plaintiff alleges that he was tortured and denied access to his relatives and lawyers.
+(k) He was tortured and denied access to his relatives and lawyers.
 (l) The Plaintiff called his wife, who brought the car together with his brother-in-law.
-(m) The Plaintiff alleges that QQQQ and others ordered him at gunpoint to sign a transfer form bearing the Defendant's name, saying that the Defendant had already paid QQQQ UGX 25,000,000 directly.
-(n) The Plaintiff says that because of the torture and treatment in custody, and to secure his freedom, he agreed and executed the transfer forms naming the Defendant as transferee.
-(o) The Plaintiff says he was released after executing the forms and left the car at the facility against his will.'''),
- ('Subsequent events and particulars', '''(p) After release, the Plaintiff asked the Chief Licensing Officer to cancel the application to transfer the vehicle's registration from his name to the Defendant's, but received no response. A copy of the request is attached as Annexure A.
-(q) The Plaintiff says that on 22 November 2022, through his lawyers, he complained to the Resident State Attorney of kidnap, torture and inhuman crimes. The complaint is attached as Annexure B.
-(r) The Plaintiff obtained an order on 16 December 2021 from a Chief Magistrates Court for reinstatement of his name on the vehicle registration book. A copy is attached as Annexure C.
-(s) The Plaintiff notified the Uganda Revenue Authority of the order and paid the required fees. His name was reinstated on the registration book, a copy of which is attached as Annexure D.
-(t) The Plaintiff says he has sought physical possession of the car from the Defendant since reinstatement, but without success.
+(m) QQQQ and others ordered him at gunpoint to sign a transfer form bearing the Defendant's name, saying that the Defendant had already paid QQQQ UGX 25,000,000 directly.
+(n) Because of the torture and treatment in custody, and to secure his freedom, he agreed and executed the transfer forms naming the Defendant as transferee.
+(o) He was released after executing the forms and left the car at the facility against his will.'''),
+ ('Subsequent events and particulars', '''(p) After release, the Plaintiff asked the Chief Licensing Officer to cancel the application to transfer the vehicle's registration from his name to the Defendant's, but received no response. A copy of the request is attached hereto and marked Annexure A.
+(q) On [date], through his lawyers, he complained to the Resident State Attorney of kidnap, torture and inhuman crimes. The complaint is attached hereto and marked Annexure B.
+(r) The Plaintiff obtained an order on 16 December 2021 from a Chief Magistrates Court for reinstatement of his name on the vehicle registration book. A copy is attached hereto and marked Annexure C.
+(s) The Plaintiff notified the Uganda Revenue Authority of the order and paid the required fees. His name was reinstated on the registration book, a copy of which is attached hereto and marked Annexure D.
+(t) The Plaintiff has sought physical possession of the car from the Defendant since reinstatement, but without success.
 
 PARTICULARS OF FRAUD
 
@@ -212,7 +212,7 @@ PARTICULARS OF DURESS
 (b) Beatings, intimidation and threats of the Plaintiff by security operatives during ungazetted custody to effect the transfer.
 (c) Forced surrender of physical possession of the chattel as a precondition for release from detention.
 
-6. The car is valued at UGX 20,000,000, which the Plaintiff says is within the jurisdiction of this Court.
+6. The car is valued at UGX 20,000,000, which is within the jurisdiction of this Court.
 
 7. The cause of action arose within the jurisdiction of this Honourable Court.'''),
  ('Prayer and close', '''WHEREFORE the Plaintiff prays for judgment against the Defendant for:
