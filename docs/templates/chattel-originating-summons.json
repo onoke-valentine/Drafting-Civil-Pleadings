@@ -44,7 +44,7 @@
         "transaction",
         "procedural basis"
       ],
-      "instruction": "Identify the court, parties, transaction and current applicable procedure. Verify applicable law and procedure."
+      "instruction": "Identify the court, parties, transaction and current applicable procedure. Verify the current procedural provisions before relying on them."
     },
     {
       "id": "section-2",
@@ -97,5 +97,8 @@
       "instruction": "Use the actual drafter and address only in a real filing."
     }
   ],
-  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures."
+  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures.",
+  "related_documents": [
+    "chattel-supporting-affidavit"
+  ]
 }

@@ -126,5 +126,8 @@
       "instruction": "Complete the jurat before an authorised commissioner and insert the actual filing details. No signature or oath is supplied."
     }
   ],
-  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures."
+  "safety": "Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures.",
+  "related_documents": [
+    "chattel-originating-summons"
+  ]
 }

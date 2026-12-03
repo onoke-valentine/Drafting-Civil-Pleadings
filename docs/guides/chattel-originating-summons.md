@@ -5,14 +5,18 @@
 
 ## When to use and limits
 
-This is a drafting aid, not an approved form or legal advice. Verify the current law, procedure, court jurisdiction, notices, calculation and remedies with a qualified lawyer. The source references historical procedural provisions that must not be treated as current without verification.
+This is a drafting aid, not an approved form or legal advice. Verify the current law, procedure, court jurisdiction, notices, calculation and remedies with a qualified lawyer.
+
+## Companion document
+
+[Open the companion document](chattel-supporting-affidavit.md). Match the parties, facility details, balances, requested orders and annexure labels across both documents.
 
 ## Drafting directions
 
 - Match the court, parties, case number and requested relief across the summons and supporting affidavit.
 - State loan and insurance terms, the security, repayments, arrears and supporting facts in a clear chronology. Check the amounts and dates against the actual records.
 - Distinguish fact, belief and legal advice; identify the source of information and legal advice actually received.
-- Attach relevant authentic documents and identify them in the body by their annexure labels. Do not include private attachment pages in a public illustration.
+- Attach relevant authentic documents and identify them in the body by their annexure labels. Attach only documents that are actually available.
 - Verify all service, registry, signing, oath and court-issued process requirements.
 
 ## Working checklist
@@ -63,7 +67,7 @@ ORIGINATING SUMMONS
 (Arising out of {{transaction}}; brought under {{procedural basis}})
 ```
 
-→ **Fill / review:** Identify the court, parties, transaction and current applicable procedure. Verify applicable law and procedure.
+→ **Fill / review:** Identify the court, parties, transaction and current applicable procedure. Verify the current procedural provisions before relying on them.
 
 → **Placeholders:** `{{court}}`, `{{case number}}`, `{{plaintiff}}`, `{{defendant}}`, `{{transaction}}`, `{{procedural basis}}`.
 
