@@ -10,6 +10,7 @@ from .summary_default_application import SECTIONS as SUMMARY_DEFAULT_SECTIONS
 from .vehicle_price_plaint import SECTIONS as VEHICLE_PRICE_SECTIONS
 from .mortgage_sale_plaint import SECTIONS as MORTGAGE_SALE_SECTIONS
 from .unpaid_parts_plaint import SECTIONS as UNPAID_PARTS_SECTIONS
+from .execution_service_plaint import SECTIONS as EXECUTION_SERVICE_SECTIONS
 from .fatal_accident_plaint import SECTIONS as FATAL_ACCIDENT_SECTIONS
 from .employment_defamation import SECTIONS as EMPLOYMENT_DEFAMATION_SECTIONS
 from .utility_dispute import SECTIONS as UTILITY_DISPUTE_SECTIONS
@@ -168,6 +169,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug == 'execution-service-refund-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_SERVICE_SECTIONS), 'safety': 'Verify party capacity, service terms, court records, loss and applicable law.'}
     if slug == 'unpaid-parts-summary-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(UNPAID_PARTS_SECTIONS), 'safety': 'Verify the contract, goods, account, interest and current summary procedure.'}
     if slug == 'mortgage-sale-notice-plaint':
