@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.1",
+  "id": "small-claim-stay-motion",
+  "title": "Notice of motion: stay of small claim execution pending revision",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of motion, affidavit and evidence summary seeking stay pending revision of a small claim.",
+  "fields": [
+    "court",
+    "application number",
+    "revision cause",
+    "lower court and claim",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "stay order and duration",
+    "costs",
+    "supporting affidavit",
+    "claim and judgment",
+    "revision and risk",
+    "execution steps",
+    "substantial loss",
+    "delay",
+    "prejudice and security",
+    "interests of justice",
+    "place and date",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "address",
+    "capacity and personal knowledge",
+    "claim, judgment and availability of judgment",
+    "revision grounds and status",
+    "revision annexure",
+    "judgment date and execution notice",
+    "notice annexure",
+    "evidence of substantial loss",
+    "delay and disclosed advice",
+    "further advice and source",
+    "purpose and truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{revision cause}})\n(Arising from {{lower court and claim}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "revision cause",
+        "lower court and claim",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify jurisdiction, procedural basis and all case numbers."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and relief",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard for orders that:\n\n1. {{stay order and duration}}.\n2. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "stay order and duration",
+        "costs"
+      ],
+      "instruction": "Identify the judgment or orders and the proceedings pending whose determination the stay is sought."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds are contained in {{supporting affidavit}}, which shall be read and relied upon at the hearing, but briefly are:\n\n(a) {{claim and judgment}}.\n(b) {{revision and risk}}.\n(c) {{execution steps}}.\n(d) {{substantial loss}}.\n(e) {{delay}}.\n(f) {{prejudice and security}}.\n(g) {{interests of justice}}.",
+      "fields": [
+        "supporting affidavit",
+        "claim and judgment",
+        "revision and risk",
+        "execution steps",
+        "substantial loss",
+        "delay",
+        "prejudice and security",
+        "interests of justice"
+      ],
+      "instruction": "Plead supported grounds and verify whether security is required or proposed under current law."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Verify notice, issue and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{revision cause}})\n(Arising from {{lower court and claim}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "revision cause",
+        "lower court and claim",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Ensure the application and underlying proceedings match the motion."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly make oath and state:\n\n1. THAT {{capacity and personal knowledge}}.\n\n2. THAT {{claim, judgment and availability of judgment}}.\n\n3. THAT {{revision grounds and status}}. {{revision annexure}}.\n\n4. THAT {{judgment date and execution notice}}. {{notice annexure}}.\n\n5. THAT {{evidence of substantial loss}}.\n\n6. THAT {{delay and disclosed advice}}.\n\n7. THAT {{prejudice and security}}.\n\n8. THAT {{further advice and source}}.\n\n9. THAT {{purpose and truth statement}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity and personal knowledge",
+        "claim, judgment and availability of judgment",
+        "revision grounds and status",
+        "revision annexure",
+        "judgment date and execution notice",
+        "notice annexure",
+        "evidence of substantial loss",
+        "delay and disclosed advice",
+        "prejudice and security",
+        "further advice and source",
+        "purpose and truth statement"
+      ],
+      "instruction": "Set out material facts and evidence, distinguish legal advice from personal knowledge, and attach only genuine, correctly marked annexures."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only on actual execution before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{revision cause}})\n(Arising from {{lower court and claim}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nAPPLICANT'S SUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "application number",
+        "revision cause",
+        "lower court and claim",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the captions and the proceedings."
+    },
+    {
+      "id": "section-9",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify actual witnesses and documents and verify relevant current law and authorities."
+    }
+  ],
+  "safety": "Verify current law, jurisdiction, revision procedure, substantial loss, delay, security and service.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
