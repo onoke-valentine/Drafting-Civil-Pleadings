@@ -1210,3 +1210,9 @@ TEMPLATES['two-loan-evidence'] = {
     'title': 'Summary of evidence: two short-term loans',
     'description': 'The evidence summary and lists accompanying a two-loan summary plaint.',
     'fields': list(dict.fromkeys(f for _, text, _ in TWO_LOAN_EVIDENCE for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
+TEMPLATES['electronic-service-affidavit'] = {
+    'title': 'Affidavit of service: electronic delivery of suit papers',
+    'description': 'A process server describes identification and delivery of suit papers by electronic message.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ELECTRONIC_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

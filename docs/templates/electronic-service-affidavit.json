@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "id": "electronic-service-affidavit",
+  "title": "Affidavit of service: electronic delivery of suit papers",
+  "jurisdiction": "Uganda",
+  "purpose": "A process server describes identification and delivery of suit papers by electronic message.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "deponent",
+    "address and occupation",
+    "oath or affirmation",
+    "capacity and authority",
+    "process server certificate annexure",
+    "instructions, time and documents",
+    "contact details and source",
+    "information received, informant and belief",
+    "contact record annexure",
+    "steps to identify recipient",
+    "method, date, time, address and documents sent",
+    "service evidence annexure",
+    "delivery and opening evidence",
+    "purpose",
+    "truth statement",
+    "sworn or affirmed",
+    "jurat place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nAFFIDAVIT OF SERVICE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the caption to the filed case and identify the person served."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction and capacity",
+      "text": "I, {{deponent}}, of {{address and occupation}}, do hereby {{oath or affirmation}} and state as follows:\n\n1. THAT {{capacity and authority}}. {{process server certificate annexure}}.",
+      "fields": [
+        "deponent",
+        "address and occupation",
+        "oath or affirmation",
+        "capacity and authority",
+        "process server certificate annexure"
+      ],
+      "instruction": "Identify the server, capacity, relevant authority and any genuine certificate. Complete an oath or affirmation only when actually administered."
+    },
+    {
+      "id": "section-3",
+      "heading": "Instructions and contact",
+      "text": "2. THAT {{instructions, time and documents}}.\n\n3. THAT {{contact details and source}}.\n\n4. THAT {{information received, informant and belief}}. {{contact record annexure}}.",
+      "fields": [
+        "instructions, time and documents",
+        "contact details and source",
+        "information received, informant and belief",
+        "contact record annexure"
+      ],
+      "instruction": "Identify the documents, instruction, source of the contact and what is personal knowledge or information and belief. Protect personal contact details."
+    },
+    {
+      "id": "section-4",
+      "heading": "Identification and service",
+      "text": "5. THAT {{steps to identify recipient}}.\n\n6. THAT {{method, date, time, address and documents sent}}. {{service evidence annexure}}.\n\n7. THAT {{delivery and opening evidence}}.",
+      "fields": [
+        "steps to identify recipient",
+        "method, date, time, address and documents sent",
+        "service evidence annexure",
+        "delivery and opening evidence"
+      ],
+      "instruction": "Describe precisely what was done and observed. Preserve contemporaneous records and verify the legal basis and any court order for this method; delivery or opening does not automatically prove valid service."
+    },
+    {
+      "id": "section-5",
+      "heading": "Purpose and truth",
+      "text": "8. THAT {{purpose}}.\n\n9. THAT {{truth statement}}.",
+      "fields": [
+        "purpose",
+        "truth statement"
+      ],
+      "instruction": "State the purpose of the affidavit and the deponent’s true knowledge and belief without making a judicial finding."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat and filing",
+      "text": "{{sworn or affirmed}} by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "sworn or affirmed",
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Do not fabricate a signature, jurat, date or oath; verify filing and execution requirements."
+    }
+  ],
+  "safety": "Verify the service method, court orders, evidence and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
