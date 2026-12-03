@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.1",
+  "id": "hospital-treatment-debt-plaint",
+  "title": "Plaint: recovery of hospital treatment charges",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint for recovery of medical treatment charges claimed from an employer.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service on defendant",
+    "claim",
+    "admission and treatment",
+    "authorization",
+    "authorization annexure",
+    "payment dispute",
+    "correspondence annexure",
+    "transfer discussion",
+    "transfer annexure",
+    "outstanding bill",
+    "account annexure",
+    "demands and default",
+    "loss",
+    "notice",
+    "jurisdiction",
+    "principal relief",
+    "interest",
+    "damages",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendant}} .................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the court, parties and proceeding."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{service on defendant}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service on defendant",
+        "claim"
+      ],
+      "instruction": "State the parties, service particulars and relief sought."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{admission and treatment}}.\n\n(b) {{authorization}}. {{authorization annexure}}.\n\n(c) {{payment dispute}}. {{correspondence annexure}}.\n\n(d) {{transfer discussion}}. {{transfer annexure}}.\n\n(e) {{outstanding bill}}. {{account annexure}}.\n\n(f) {{demands and default}}.",
+      "fields": [
+        "admission and treatment",
+        "authorization",
+        "authorization annexure",
+        "payment dispute",
+        "correspondence annexure",
+        "transfer discussion",
+        "transfer annexure",
+        "outstanding bill",
+        "account annexure",
+        "demands and default"
+      ],
+      "instruction": "Set out the basis on which the defendant is said to be liable, treatment, charges, correspondence and payment history."
+    },
+    {
+      "id": "section-4",
+      "heading": "Loss and jurisdiction",
+      "text": "5. {{loss}}.\n\n6. {{notice}}.\n\n7. {{jurisdiction}}.",
+      "fields": [
+        "loss",
+        "notice",
+        "jurisdiction"
+      ],
+      "instruction": "Plead loss, notice and jurisdiction with evidential support."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{principal relief}}.\n(b) {{interest}}.\n(c) {{damages}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal relief",
+        "interest",
+        "damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Check the bill, credits, appropriate damages, interest, jurisdiction and current procedure before filing."
+    }
+  ],
+  "safety": "Verify the defendant’s obligation, authorisation, charges, payments, confidentiality, limitation and current procedure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

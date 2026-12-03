@@ -32,6 +32,7 @@ from civil_pleadings.amend_motion_application import EXAMPLE as AMEND_MOTION_EXA
 from civil_pleadings.execution_service_summons import EXAMPLE as EXECUTION_NOTICE_EXAMPLE
 from civil_pleadings.default_execution_stay import EXAMPLE as DEFAULT_EXECUTION_STAY_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
+from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -85,7 +86,7 @@ GROUPS = [
     ('Project management disputes', ['project-funds-mismanagement-defence']),
     ('Employment offer disputes', ['conditional-offer-employment-defence', 'interdiction-injunction-summons']),
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
-    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint', 'security-guard-injury-plaint']),
+    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint', 'security-guard-injury-plaint', 'hospital-treatment-debt-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons', 'amend-motion-chamber-summons']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
@@ -166,6 +167,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'hospital-treatment-debt-plaint':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in HOSPITAL_DEBT_EXAMPLE]
     if slug == 'security-guard-injury-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SECURITY_INJURY_EXAMPLE]
     if slug == 'default-judgment-execution-stay':

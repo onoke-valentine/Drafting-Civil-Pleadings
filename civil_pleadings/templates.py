@@ -19,6 +19,7 @@ from .amend_motion_application import SECTIONS as AMEND_MOTION_SECTIONS
 from .execution_service_summons import SECTIONS as EXECUTION_NOTICE_SECTIONS
 from .default_execution_stay import SECTIONS as DEFAULT_EXECUTION_STAY_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
+from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
 from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
@@ -192,6 +193,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'hospital-treatment-debt-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(HOSPITAL_DEBT_SECTIONS), 'safety': 'Verify the defendant’s obligation, authorisation, charges, payments, confidentiality, limitation and current procedure.'}
     if slug == 'security-guard-injury-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SECURITY_INJURY_SECTIONS), 'safety': 'Verify negligence, employment and vicarious liability, treatment, special damages, limitation and current procedure.'}
     if slug == 'default-judgment-execution-stay':
