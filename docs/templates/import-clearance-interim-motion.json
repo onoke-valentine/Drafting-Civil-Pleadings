@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.1",
+  "id": "import-clearance-interim-motion",
+  "title": "Notice of motion: interim import clearance order",
+  "jurisdiction": "Uganda",
+  "purpose": "Ex parte interim motion, supporting affidavit and evidence summary in a judicial review import dispute.",
+  "fields": [
+    "court",
+    "judicial review matter",
+    "application number",
+    "temporary injunction application",
+    "main cause",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "hearing date and time",
+    "interim relief sought",
+    "costs",
+    "supporting affidavit",
+    "pending temporary injunction application",
+    "special circumstances and urgency",
+    "risk of being unheard",
+    "effect on pending proceedings",
+    "interest of justice",
+    "place and date",
+    "issue date",
+    "court officer",
+    "filing details",
+    "deponent",
+    "deponent address",
+    "capacity and knowledge",
+    "company and permit",
+    "permit annexure",
+    "respondents and roles",
+    "pending application and hearing",
+    "directive and challenge",
+    "risk and urgency",
+    "advice and disclosed source",
+    "purpose and truth statement",
+    "jurat place and date",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nIN THE MATTER OF {{judicial review matter}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{temporary injunction application}})\n(Arising from {{main cause}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nNOTICE OF MOTION (EX PARTE)\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "judicial review matter",
+        "application number",
+        "temporary injunction application",
+        "main cause",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, parties, nested proceedings, procedural form and ex parte entitlement."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and relief",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant may be heard for orders that:\n\n(a) {{interim relief sought}}.\n(b) {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "interim relief sought",
+        "costs"
+      ],
+      "instruction": "Identify the decision, prohibited conduct, persons bound and duration; verify that relief is available against each respondent."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the application is supported by {{supporting affidavit}}, which shall be read and relied on, and briefly the grounds are:\n\n1. {{pending temporary injunction application}}.\n2. {{special circumstances and urgency}}.\n3. {{risk of being unheard}}.\n4. {{effect on pending proceedings}}.\n5. {{interest of justice}}.",
+      "fields": [
+        "supporting affidavit",
+        "pending temporary injunction application",
+        "special circumstances and urgency",
+        "risk of being unheard",
+        "effect on pending proceedings",
+        "interest of justice"
+      ],
+      "instruction": "State supported grounds and explain why interim relief and any ex parte hearing are sought."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of this Honourable Court this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Verify the court’s issue, notice and service procedure."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nIN THE MATTER OF {{judicial review matter}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{temporary injunction application}})\n(Arising from {{main cause}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "judicial review matter",
+        "application number",
+        "temporary injunction application",
+        "main cause",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match parties, court and related proceedings to the motion."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. THAT {{capacity and knowledge}}.\n\n2. THAT {{company and permit}}. {{permit annexure}}.\n\n3. THAT {{respondents and roles}}.\n\n4. THAT {{pending application and hearing}}.\n\n5. THAT {{directive and challenge}}.\n\n6. THAT {{risk and urgency}}.\n\n7. THAT {{effect on pending proceedings}}.\n\n8. THAT {{advice and disclosed source}}.\n\n9. THAT {{purpose and truth statement}}.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "capacity and knowledge",
+        "company and permit",
+        "permit annexure",
+        "respondents and roles",
+        "pending application and hearing",
+        "directive and challenge",
+        "risk and urgency",
+        "effect on pending proceedings",
+        "advice and disclosed source",
+        "purpose and truth statement"
+      ],
+      "instruction": "Use facts within knowledge and identify information, advice and belief by source. Verify the permit, directive, actual annexures and pending proceedings."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Evidence caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nIN THE MATTER OF {{judicial review matter}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{temporary injunction application}})\n(Arising from {{main cause}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} .......................... RESPONDENTS\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "judicial review matter",
+        "application number",
+        "temporary injunction application",
+        "main cause",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the motion caption."
+    },
+    {
+      "id": "section-9",
+      "heading": "Evidence and lists",
+      "text": "{{summary of evidence}}\n\nLIST OF WITNESSES\n\n{{witnesses}}\n\nLIST OF DOCUMENTS\n\n{{documents}}\n\nLIST OF AUTHORITIES\n\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Identify the actual witnesses and available documents and verify current authorities."
+    }
+  ],
+  "safety": "Verify urgency, ex parte procedure, facts and availability of relief against government.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

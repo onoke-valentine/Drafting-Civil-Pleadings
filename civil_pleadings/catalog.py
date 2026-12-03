@@ -1264,3 +1264,9 @@ TEMPLATES['amend-plaint-chamber-summons'] = {
     'title': 'Chamber summons: leave to amend a plaint',
     'description': 'Chamber summons, affidavit and evidence summary seeking leave to amend an academic dispute plaint.',
     'fields': list(dict.fromkeys(f for _, text, _ in AMEND_PLAINT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .import_interim_motion import SECTIONS as IMPORT_INTERIM_SECTIONS
+TEMPLATES['import-clearance-interim-motion'] = {
+    'title': 'Notice of motion: interim import clearance order',
+    'description': 'Ex parte interim motion, supporting affidavit and evidence summary in a judicial review import dispute.',
+    'fields': list(dict.fromkeys(f for _, text, _ in IMPORT_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
