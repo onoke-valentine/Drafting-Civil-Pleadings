@@ -30,6 +30,7 @@ from civil_pleadings.consent_execution_interim import EXAMPLE as CONSENT_INTERIM
 from civil_pleadings.appeal_interim_summons import EXAMPLE as APPEAL_INTERIM_EXAMPLE
 from civil_pleadings.amend_motion_application import EXAMPLE as AMEND_MOTION_EXAMPLE
 from civil_pleadings.execution_service_summons import EXAMPLE as EXECUTION_NOTICE_EXAMPLE
+from civil_pleadings.default_execution_stay import EXAMPLE as DEFAULT_EXECUTION_STAY_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -77,7 +78,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -164,6 +165,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'default-judgment-execution-stay':
+        example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in DEFAULT_EXECUTION_STAY_EXAMPLE]
     if slug == 'execution-substituted-service-summons':
         example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in EXECUTION_NOTICE_EXAMPLE]
     if slug == 'amend-motion-chamber-summons':

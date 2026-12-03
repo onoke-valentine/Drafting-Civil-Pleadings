@@ -1300,3 +1300,9 @@ TEMPLATES['execution-substituted-service-summons'] = {
     'title': 'Chamber summons: substituted service of execution notices',
     'description': 'Ex parte chamber summons, process server affidavit and evidence summary concerning service of notices to show cause in execution.',
     'fields': list(dict.fromkeys(f for _, text, _ in EXECUTION_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .default_execution_stay import SECTIONS as DEFAULT_EXECUTION_STAY_SECTIONS
+TEMPLATES['default-judgment-execution-stay'] = {
+    'title': 'Notice of motion: stay pending application to set aside judgment',
+    'description': 'Notice of motion and affirmation seeking a stay of execution pending an application to set aside an ex parte judgment.',
+    'fields': list(dict.fromkeys(f for _, text, _ in DEFAULT_EXECUTION_STAY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
