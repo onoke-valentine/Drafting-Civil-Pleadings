@@ -1141,3 +1141,8 @@ TEMPLATES['insurance-premium-summary-plaint'] = {
     'title': 'Summary plaint: unpaid insurance premium',
     'description': 'A claim for an outstanding insurance premium and associated charges.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'procedural basis', 'plaintiff description', 'service address', 'defendant description', 'defendant service', 'claim', 'policy and period', 'policy annexure', 'premium and charges', 'debit note annexure', 'payments and balance', 'statement annexure', 'demand and response', 'notice details', 'jurisdiction', 'outstanding sum', 'interest', 'costs', 'place and date', 'filing details']}
+
+TEMPLATES['summary-suit-default-application'] = {
+    'title': 'Application for default judgment in a summary suit',
+    'description': 'An application following default in a summary suit, with service and deadline particulars.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendants', 'target defendants', 'service details', 'service affidavit reference', 'required step', 'deadline', 'default and record search', 'principal sum or other permitted relief', 'costs', 'other relief, if properly claimed', 'place and date', 'signature capacity', 'filing details']}

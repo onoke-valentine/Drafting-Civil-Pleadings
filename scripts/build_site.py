@@ -19,6 +19,7 @@ root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
 from civil_pleadings.insurance_premium_plaint import EXAMPLE as INSURANCE_PREMIUM_EXAMPLE
+from civil_pleadings.summary_default_application import EXAMPLE as SUMMARY_DEFAULT_EXAMPLE
 from civil_pleadings.fatal_accident_plaint import EXAMPLE as FATAL_ACCIDENT_EXAMPLE
 from civil_pleadings.project_funds_defence import EXAMPLE as PROJECT_DEFENCE_EXAMPLE
 from civil_pleadings.conditional_offer_defence import EXAMPLE as OFFER_DEFENCE_EXAMPLE
@@ -70,7 +71,7 @@ GROUPS = [
     ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice']),
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
     ('Service of court process', ['affidavit-service', 'substituted-service-motion', 'failed-service-affidavit']),
-    ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
+    ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 
@@ -139,6 +140,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'summary-suit-default-application':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SUMMARY_DEFAULT_EXAMPLE]
     if slug == 'insurance-premium-summary-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in INSURANCE_PREMIUM_EXAMPLE]
     if slug == 'fatal-road-accident-dependency-plaint':
