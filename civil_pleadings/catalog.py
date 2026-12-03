@@ -1276,3 +1276,9 @@ TEMPLATES['small-claim-stay-motion'] = {
     'title': 'Notice of motion: stay of small claim execution pending revision',
     'description': 'Notice of motion, affidavit and evidence summary seeking stay pending revision of a small claim.',
     'fields': list(dict.fromkeys(f for _, text, _ in SMALL_CLAIM_STAY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .consent_execution_interim import SECTIONS as CONSENT_INTERIM_SECTIONS
+TEMPLATES['consent-execution-interim-motion'] = {
+    'title': 'Notice of motion: interim stay of consent judgment execution',
+    'description': 'Interim stay notice of motion and supporting affidavit concerning execution of a consent judgment.',
+    'fields': list(dict.fromkeys(f for _, text, _ in CONSENT_INTERIM_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
