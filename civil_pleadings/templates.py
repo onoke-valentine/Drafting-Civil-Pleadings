@@ -26,6 +26,7 @@ from .wrongful_arrest import SECTIONS as ARREST_SECTIONS
 from .land_sale import SECTIONS as LAND_SALE_SECTIONS
 from .park_eviction import SECTIONS as PARK_SECTIONS
 from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
+from .vehicle_sale_evidence import SECTIONS as VEHICLE_SALE_EVIDENCE_SECTIONS
 from .property_rates import SECTIONS as RATES_SECTIONS, EVIDENCE_SECTIONS as RATES_EVIDENCE_SECTIONS
 from .batch_plaints import DATA as BATCH_PLAINTS
 
@@ -172,6 +173,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'vehicle-sale-fraud-evidence':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(VEHICLE_SALE_EVIDENCE_SECTIONS), 'safety': 'Verify the evidence, sale records, current law and filing requirements.'}
     if slug == 'execution-service-refund-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_SERVICE_SECTIONS), 'safety': 'Verify party capacity, service terms, court records, loss and applicable law.'}
     if slug == 'unpaid-parts-summary-plaint':
@@ -261,6 +264,8 @@ def get_template(slug):
         template['related_documents'] = ['chattel-supporting-affidavit' if slug == 'chattel-originating-summons' else 'chattel-originating-summons']
     if slug in {'property-rates-recovery-plaint', 'property-rates-evidence'}:
         template['related_documents'] = ['property-rates-evidence' if slug == 'property-rates-recovery-plaint' else 'property-rates-recovery-plaint']
+    if slug in {'vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence'}:
+        template['related_documents'] = ['vehicle-sale-fraud-evidence' if slug == 'vehicle-sale-fraud-plaint' else 'vehicle-sale-fraud-plaint']
     template['source'] = {'title': 'Civil pleading template'}
     if template['purpose'].lower().startswith('the source'):
         template['purpose'] = template['title'] + '.'

@@ -145,5 +145,8 @@
       "instruction": "Particularise the sums, reconcile the figures and verify the basis for each remedy."
     }
   ],
-  "safety": "The source gives UGX 27,000,000 in figures but a different amount in words for business loss. Verify this, payments, dates, fraud particulars and annexure labels against the original. Retained dates and financial details may identify the matter."
+  "safety": "The source gives UGX 27,000,000 in figures but a different amount in words for business loss. Verify this, payments, dates, fraud particulars and annexure labels against the original. Retained dates and financial details may identify the matter.",
+  "related_documents": [
+    "vehicle-sale-fraud-evidence"
+  ]
 }

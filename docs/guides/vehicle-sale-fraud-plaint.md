@@ -1,6 +1,10 @@
 # Plaint: vehicle sale and alleged fraud
 
 
+## Companion document
+
+[Summary of evidence and lists](vehicle-sale-fraud-evidence.md)
+
 ## Drafting directions
 
 - Verify the court, parties, capacity and service particulars.

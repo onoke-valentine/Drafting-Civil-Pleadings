@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.1",
+  "id": "vehicle-sale-fraud-evidence",
+  "title": "Summary of evidence: vehicle sale and disputed logbooks",
+  "jurisdiction": "Uganda",
+  "purpose": "The evidence summary and lists accompanying a vehicle sale fraud plaint.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "evidence summary",
+    "documents",
+    "witnesses",
+    "authorities",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n(CIVIL DIVISION)\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY OF EVIDENCE",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Match the caption, parties and case number to the plaint."
+    },
+    {
+      "id": "section-2",
+      "heading": "Summary",
+      "text": "The Plaintiff shall at trial lead evidence to show {{evidence summary}}.",
+      "fields": [
+        "evidence summary"
+      ],
+      "instruction": "Identify the material facts that witnesses and documents can support; distinguish allegations from findings."
+    },
+    {
+      "id": "section-3",
+      "heading": "Documents",
+      "text": "LIST OF DOCUMENTS\n\n{{documents}}",
+      "fields": [
+        "documents"
+      ],
+      "instruction": "List the actual documents and provide accurate descriptions. Verify disclosure and filing requirements."
+    },
+    {
+      "id": "section-4",
+      "heading": "Witnesses",
+      "text": "LIST OF WITNESSES\n\n{{witnesses}}",
+      "fields": [
+        "witnesses"
+      ],
+      "instruction": "Identify each available witness and the evidence they can give."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authorities",
+      "text": "LIST OF AUTHORITIES\n\n{{authorities}}",
+      "fields": [
+        "authorities"
+      ],
+      "instruction": "Check the current law, complete citations and directions concerning authorities."
+    },
+    {
+      "id": "section-6",
+      "heading": "Close",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Complete the date and filing particulars; do not create a signature."
+    }
+  ],
+  "safety": "Verify the evidence, sale records, current law and filing requirements.",
+  "related_documents": [
+    "vehicle-sale-fraud-plaint"
+  ],
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
