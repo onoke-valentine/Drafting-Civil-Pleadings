@@ -1161,3 +1161,8 @@ TEMPLATES['unpaid-parts-summary-plaint'] = {
     'title': 'Summary plaint: unpaid price of vehicle parts',
     'description': 'A seller seeks the unpaid price of a vehicle part supplied to a buyer.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'procedural basis', 'plaintiff details', 'service address', 'defendant details', 'defendant service', 'liquidated claim', 'sale and goods', 'agreed price and payment terms', 'delivery and invoice', 'invoice annexure', 'payments balance and reminders', 'principal calculation', 'defence and procedure statement', 'jurisdiction', 'notice and response', 'notice annexure', 'principal', 'interest', 'costs', 'other relief', 'place and date', 'filing details']}
+
+TEMPLATES['execution-service-refund-plaint'] = {
+    'title': 'Plaint: refund of execution service payment',
+    'description': 'A claim for repayment and damages arising from disputed execution services.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff details', 'service address', 'defendant details', 'defendant service', 'claim', 'instructions and existing judgment', 'payment and receipt', 'agreement and refund terms', 'warrant and initial steps', 'renewal and subsequent steps', 'demands and response', 'loss and breach', 'notice and jurisdiction', 'principal relief', 'damages', 'interest and costs', 'other relief', 'place and date', 'filing details']}
