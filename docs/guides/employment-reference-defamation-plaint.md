@@ -9,7 +9,7 @@ Use only as a starting point for review by a qualified Ugandan lawyer. Verify cu
 
 - Identify each alleged publisher, the actual words, their meaning and the recipients and dates. Do not invent a quotation if the words are not known.
 - Distinguish the alleged publication from a regulator’s or employer’s independent decision; investigate causation and evidence.
-- Particularise any special damages and substantiate each loss, assumptions, duration and mitigation. Future income is not automatically recoverable as special damages.
+- Particularise any special damages, reconcile each component with the annual and total amounts, and substantiate each loss, assumptions, duration and mitigation. Future income is not automatically recoverable as special damages.
 - Check whether injunction, apology or other orders are available and appropriate. Verify annexure labels and keep sensitive employment records private.
 
 <!-- illustration:start -->
@@ -68,13 +68,13 @@ PLAINT
 ### 4. Publication and meaning
 
 ```text
-5. The Plaintiff alleges that {{publication circumstances}}.
+5. {{publication circumstances}}.
 
-6. The words complained of are {{words complained of}}. The Plaintiff says they refer to the Plaintiff and mean {{alleged meaning}}.
+6. The words complained of are {{words complained of}}. The words refer to the Plaintiff and mean {{alleged meaning}}.
 
 7. The recipients and manner of publication were {{recipients and manner}}.
 
-8. The Plaintiff alleges that the words were false and defamatory because {{falsity and defamatory basis}}. The particulars relied on are {{particulars}}.
+8. The words were false and defamatory because {{falsity and defamatory basis}}. The particulars relied on are {{particulars}}.
 ```
 
 → **Fill / review:** Plead the actual words where ascertainable, who published them, to whom, when and how; explain identification and meaning. Investigate the source and avoid inventing quotations or malice. Consider applicable privilege and other defences.
@@ -84,7 +84,7 @@ PLAINT
 ### 5. Causation, loss and notice
 
 ```text
-9. The Plaintiff alleges {{causation and reputational harm}}.
+9. {{causation and reputational harm}}.
 
 10. The Plaintiff claims special damages of {{special damages and calculation}}.
 

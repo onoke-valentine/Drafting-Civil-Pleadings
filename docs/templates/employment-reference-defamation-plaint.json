@@ -78,7 +78,7 @@
     {
       "id": "section-4",
       "heading": "Publication and meaning",
-      "text": "5. The Plaintiff alleges that {{publication circumstances}}.\n\n6. The words complained of are {{words complained of}}. The Plaintiff says they refer to the Plaintiff and mean {{alleged meaning}}.\n\n7. The recipients and manner of publication were {{recipients and manner}}.\n\n8. The Plaintiff alleges that the words were false and defamatory because {{falsity and defamatory basis}}. The particulars relied on are {{particulars}}.",
+      "text": "5. {{publication circumstances}}.\n\n6. The words complained of are {{words complained of}}. The words refer to the Plaintiff and mean {{alleged meaning}}.\n\n7. The recipients and manner of publication were {{recipients and manner}}.\n\n8. The words were false and defamatory because {{falsity and defamatory basis}}. The particulars relied on are {{particulars}}.",
       "fields": [
         "publication circumstances",
         "words complained of",
@@ -92,7 +92,7 @@
     {
       "id": "section-5",
       "heading": "Causation, loss and notice",
-      "text": "9. The Plaintiff alleges {{causation and reputational harm}}.\n\n10. The Plaintiff claims special damages of {{special damages and calculation}}.\n\n11. Relevant notice or demand is {{notice details}}.\n\n12. The facts establishing jurisdiction are {{jurisdiction}}.",
+      "text": "9. {{causation and reputational harm}}.\n\n10. The Plaintiff claims special damages of {{special damages and calculation}}.\n\n11. Relevant notice or demand is {{notice details}}.\n\n12. The facts establishing jurisdiction are {{jurisdiction}}.",
       "fields": [
         "causation and reputational harm",
         "special damages and calculation",
