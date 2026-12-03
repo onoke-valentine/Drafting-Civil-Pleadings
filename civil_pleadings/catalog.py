@@ -1180,3 +1180,8 @@ TEMPLATES['property-rates-evidence'] = {
     'title': 'Summary of evidence: property rates recovery',
     'description': 'The evidence summary and lists accompanying a property rates recovery plaint.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'evidence summary', 'documents', 'witnesses', 'authorities', 'place and date', 'filing details']}
+
+TEMPLATES['vehicle-sale-fraud-evidence'] = {
+    'title': 'Summary of evidence: vehicle sale and disputed logbooks',
+    'description': 'The evidence summary and lists accompanying a vehicle sale fraud plaint.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'evidence summary', 'documents', 'witnesses', 'authorities', 'place and date', 'filing details']}

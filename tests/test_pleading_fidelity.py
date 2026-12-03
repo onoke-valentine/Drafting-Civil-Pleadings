@@ -46,3 +46,24 @@ class PleadingFidelityTests(unittest.TestCase):
             self.assertIn(phrase, l)
         for phrase in ('[assessment amount to be verified]', 'UGX 76,933,500', 'UGX 58,064,294', 'Annexure AA', '60%'):
             self.assertIn(phrase, r)
+
+    def test_vehicle_sale_evidence_companion_and_publication(self):
+        from civil_pleadings.templates import get_template
+        from civil_pleadings.vehicle_sale_evidence import EXAMPLE
+        from pathlib import Path
+        import subprocess
+        import sys
+        self.assertEqual(get_template('vehicle-sale-fraud-plaint')['related_documents'], ['vehicle-sale-fraud-evidence'])
+        self.assertEqual(get_template('vehicle-sale-fraud-evidence')['related_documents'], ['vehicle-sale-fraud-plaint'])
+        body = '\n'.join(section for _, section in EXAMPLE)
+        for phrase in ('SUMMARY OF EVIDENCE', 'sale agreement', 'LIST OF DOCUMENTS', 'search reports', 'LIST OF WITNESSES', 'LIST OF AUTHORITIES'):
+            self.assertIn(phrase, body)
+        subprocess.run([sys.executable, 'scripts/build_site.py'], check=True)
+        for slug, other in [('vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence'), ('vehicle-sale-fraud-evidence', 'vehicle-sale-fraud-plaint')]:
+            page = Path('_site/guides', slug + '.html').read_text()
+            self.assertIn(other + '.html', page)
+            self.assertIn('../templates/' + other + '.json', page)
+            self.assertIn('../pdf/' + other + '.pdf', page)
+            self.assertIn('SUMMARY OF EVIDENCE', page)
+            self.assertIn('UGX 110,500,000', page)
+            self.assertIn('Annexure F', page)
