@@ -85,6 +85,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'garnishee-chamber-summons':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'XXXX', 'respondent': 'YYYY LIMITED', 'garnishee': 'ZZZZ BANK', 'deponent': 'XXXX', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'series-loan-summary-plaint':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX COMPANY LIMITED', 'defendant': 'YYYY', 'deponent': 'ZZZZ', 'filing details': 'MMMM Advocates, [address withheld]'})

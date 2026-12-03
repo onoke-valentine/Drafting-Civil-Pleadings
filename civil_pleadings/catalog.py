@@ -1240,3 +1240,9 @@ TEMPLATES['series-loan-summary-plaint'] = {
     'title': 'Plaint: loans in a series',
     'description': 'Summary endorsed plaint, supporting affidavit and evidence for a series of loans.',
     'fields': list(dict.fromkeys(f for _, text, _ in SERIES_LOAN_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .garnishee_application import SECTIONS as GARNISHEE_SECTIONS
+TEMPLATES['garnishee-chamber-summons'] = {
+    'title': 'Chamber summons: garnishee order nisi',
+    'description': 'Ex parte chamber summons and supporting affidavit for garnishee proceedings.',
+    'fields': list(dict.fromkeys(f for _, text, _ in GARNISHEE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

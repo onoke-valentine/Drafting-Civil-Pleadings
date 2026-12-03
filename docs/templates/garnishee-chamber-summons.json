@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.1",
+  "id": "garnishee-chamber-summons",
+  "title": "Chamber summons: garnishee order nisi",
+  "jurisdiction": "Uganda",
+  "purpose": "Ex parte chamber summons and supporting affidavit for garnishee proceedings.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit",
+    "applicant",
+    "respondent",
+    "garnishee",
+    "procedural basis",
+    "judicial officer",
+    "hearing date and time",
+    "garnishee nisi order sought",
+    "costs order sought",
+    "decree and amount",
+    "amount unsatisfied",
+    "garnishee and debt information",
+    "supporting affidavit and annexures",
+    "filing counsel",
+    "date of issue",
+    "court officer",
+    "filing details",
+    "deponent",
+    "deponent address",
+    "capacity and knowledge",
+    "taxation certificate annexure",
+    "amount unsatisfied and source of information",
+    "purpose of application",
+    "truth statement",
+    "jurat place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{underlying suit}})\n\n{{applicant}} ............ APPLICANT / JUDGMENT CREDITOR\nVERSUS\n{{respondent}} ........... RESPONDENT / JUDGMENT DEBTOR\nAND\n{{garnishee}} ............ GARNISHEE\n\nCHAMBER SUMMONS (EX PARTE)\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "garnishee",
+        "procedural basis"
+      ],
+      "instruction": "Verify the proper court, parties, case numbers, procedure and current legal basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and orders",
+      "text": "LET ALL THE PARTIES ATTEND {{judicial officer}} in chambers on {{hearing date and time}} or so thereafter as counsel may be heard on the Applicant’s behalf for orders that:\n\n1. {{garnishee nisi order sought}}.\n2. {{costs order sought}}.",
+      "fields": [
+        "judicial officer",
+        "hearing date and time",
+        "garnishee nisi order sought",
+        "costs order sought"
+      ],
+      "instruction": "Adapt the hearing and service wording to the actual procedure and court directions; identify the debt and proposed order precisely."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE NOTICE that the grounds of the application are:\n\n(i) {{decree and amount}}.\n(ii) {{amount unsatisfied}}.\n(iii) {{garnishee and debt information}}.\n\nAND TAKE FURTHER NOTICE that the Applicant will rely on {{supporting affidavit and annexures}}.",
+      "fields": [
+        "decree and amount",
+        "amount unsatisfied",
+        "garnishee and debt information",
+        "supporting affidavit and annexures"
+      ],
+      "instruction": "Identify the judgment, outstanding amount and basis for believing a debt is owed by the garnishee; do not assume an order has issued."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue and filing",
+      "text": "THIS SUMMONS has been extracted by {{filing counsel}}.\n\nGIVEN under my hand and seal of this Court this {{date of issue}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "filing counsel",
+        "date of issue",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "The court officer completes the issue block; verify filing, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(Arising from {{underlying suit}})\n\n{{applicant}} ............ APPLICANT / JUDGMENT CREDITOR\nVERSUS\n{{respondent}} ........... RESPONDENT / JUDGMENT DEBTOR\nAND\n{{garnishee}} ............ GARNISHEE\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "garnishee"
+      ],
+      "instruction": "Match the application and parties to the summons."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly make oath and state as follows:\n\n1. THAT {{capacity and knowledge}}.\n\n2. THAT {{decree and amount}}. {{taxation certificate annexure}}.\n\n3. THAT {{amount unsatisfied and source of information}}.\n\n4. THAT {{garnishee and debt information}}.\n\n5. THAT {{purpose of application}}.\n\n6. THAT {{truth statement}}.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "capacity and knowledge",
+        "decree and amount",
+        "taxation certificate annexure",
+        "amount unsatisfied and source of information",
+        "garnishee and debt information",
+        "purpose of application",
+        "truth statement"
+      ],
+      "instruction": "State personal knowledge and the source of information and belief, and identify genuine attachments and their marks."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}}\nat {{jurat place and date}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place and date",
+        "filing details"
+      ],
+      "instruction": "Complete only on actual oath or affirmation before an authorised officer."
+    }
+  ],
+  "safety": "Verify the decree, debt, amounts, current procedure and requirements for service.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
