@@ -1216,3 +1216,9 @@ TEMPLATES['electronic-service-affidavit'] = {
     'title': 'Affidavit of service: electronic delivery of suit papers',
     'description': 'A process server describes identification and delivery of suit papers by electronic message.',
     'fields': list(dict.fromkeys(f for _, text, _ in ELECTRONIC_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
+TEMPLATES['undelivered-vehicle-plaint'] = {
+    'title': 'Plaint: undelivered motor vehicle',
+    'description': 'A purchaser seeks delivery or alternative relief after a vehicle sale.',
+    'fields': list(dict.fromkeys(f for _, text, _ in UNDELIVERED_VEHICLE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

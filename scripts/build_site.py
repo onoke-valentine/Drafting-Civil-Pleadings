@@ -18,6 +18,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
 from civil_pleadings.examples import example_values
+from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
 from civil_pleadings.motions import PAIRS as APPLICATION_PAIRS
 from civil_pleadings.insurance_premium_plaint import EXAMPLE as INSURANCE_PREMIUM_EXAMPLE
@@ -62,7 +63,7 @@ REPO = 'https://github.com/onoke-valentine/Drafting-Civil-Pleadings'
 GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
-    ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'unpaid-parts-summary-plaint']),
+    ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
     ('Execution service disputes', ['execution-service-refund-plaint']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
@@ -150,6 +151,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'undelivered-vehicle-plaint':
+        example = [f'<div class="draft-section {"caption" if heading in {"Caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in UNDELIVERED_VEHICLE_EXAMPLE]
     if slug == 'electronic-service-affidavit':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ELECTRONIC_SERVICE_EXAMPLE]
     if slug == 'execution-service-refund-plaint':
