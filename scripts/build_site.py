@@ -41,7 +41,7 @@ from civil_pleadings.wrongful_arrest import EXAMPLE as ARREST_EXAMPLE
 from civil_pleadings.land_sale import EXAMPLE as LAND_SALE_EXAMPLE
 from civil_pleadings.park_eviction import EXAMPLE as PARK_EXAMPLE
 from civil_pleadings.estate_account import EXAMPLE as ESTATE_ACCOUNT_EXAMPLE
-from civil_pleadings.property_rates import EXAMPLE as RATES_EXAMPLE
+from civil_pleadings.property_rates import EXAMPLE as RATES_EXAMPLE, EVIDENCE_EXAMPLE as RATES_EVIDENCE_EXAMPLE
 from civil_pleadings.batch_plaints import DATA as BATCH_PLAINTS
 from civil_pleadings.templates import PATTERN
 source = root / 'docs'
@@ -68,7 +68,7 @@ GROUPS = [
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'fatal-road-accident-dependency-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
-    ('Local authority rates disputes', ['property-rates-recovery-plaint']),
+    ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
     ('Business premises disputes', ['taxi-park-eviction-plaint']),
     ('Land sale disputes', ['land-sale-specific-performance']),
@@ -197,15 +197,20 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ESTATE_ACCOUNT_EXAMPLE]
     if slug == 'property-rates-recovery-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in RATES_EXAMPLE]
+    if slug == 'property-rates-evidence':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in RATES_EVIDENCE_EXAMPLE]
     if slug in BATCH_PLAINTS:
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in BATCH_PLAINTS[slug]['example']]
     paired = ''
-    companion_pairs = {**APPLICATION_PAIRS, 'chattel-originating-summons': 'chattel-supporting-affidavit', 'chattel-supporting-affidavit': 'chattel-originating-summons'}
+    companion_pairs = {**APPLICATION_PAIRS, 'chattel-originating-summons': 'chattel-supporting-affidavit', 'chattel-supporting-affidavit': 'chattel-originating-summons', 'property-rates-recovery-plaint': 'property-rates-evidence', 'property-rates-evidence': 'property-rates-recovery-plaint'}
     if slug in companion_pairs:
         other_slug = companion_pairs[slug]
         other = records[other_slug]
         if other_slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
             variant = SUMMONS_EXAMPLE if other_slug == 'chattel-originating-summons' else AFFIDAVIT_EXAMPLE
+            paired_sections = ''.join(f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant)
+        elif other_slug in {'property-rates-recovery-plaint', 'property-rates-evidence'}:
+            variant = RATES_EXAMPLE if other_slug == 'property-rates-recovery-plaint' else RATES_EVIDENCE_EXAMPLE
             paired_sections = ''.join(f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant)
         else:
             other_values = example_values(other_slug)

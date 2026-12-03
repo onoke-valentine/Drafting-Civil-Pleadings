@@ -1175,3 +1175,8 @@ for _application_slug in PAIRED_APPLICATION_DOCUMENTS:
 TEMPLATES['leave-defend-motion']['title'] = 'Notice of motion: leave to appear and defend'
 TEMPLATES['set-aside-motion']['title'] = 'Notice of motion: set aside default judgment'
 TEMPLATES['reinstatement-motion']['title'] = 'Notice of motion: reinstatement of a suit'
+
+TEMPLATES['property-rates-evidence'] = {
+    'title': 'Summary of evidence: property rates recovery',
+    'description': 'The evidence summary and lists accompanying a property rates recovery plaint.',
+    'fields': ['court', 'case number', 'plaintiff', 'defendant', 'evidence summary', 'documents', 'witnesses', 'authorities', 'place and date', 'filing details']}

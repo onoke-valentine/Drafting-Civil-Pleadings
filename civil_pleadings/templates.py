@@ -26,7 +26,7 @@ from .wrongful_arrest import SECTIONS as ARREST_SECTIONS
 from .land_sale import SECTIONS as LAND_SALE_SECTIONS
 from .park_eviction import SECTIONS as PARK_SECTIONS
 from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
-from .property_rates import SECTIONS as RATES_SECTIONS
+from .property_rates import SECTIONS as RATES_SECTIONS, EVIDENCE_SECTIONS as RATES_EVIDENCE_SECTIONS
 from .batch_plaints import DATA as BATCH_PLAINTS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
@@ -196,6 +196,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Private employment-related defamation plaint', 'scope': 'Source-informed structure; private source and attachments not reproduced.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EMPLOYMENT_DEFAMATION_SECTIONS), 'safety': 'Illustrative only. Verify the exact words, publication, losses, current law and defences.'}
     if slug in BATCH_PLAINTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised private plaint', 'scope': 'Private OCR source. Verify source, annexures and current law.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(BATCH_PLAINTS[slug]['sections']), 'safety': BATCH_PLAINTS[slug]['warning']}
+    if slug == 'property-rates-evidence':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(RATES_EVIDENCE_SECTIONS), 'safety': 'Verify the evidence, accounting, current law and filing requirements.'}
     if slug == 'property-rates-recovery-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised property-rates plaint', 'scope': 'Private OCR source; verify inconsistent figures, valuation and annexure labels.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(RATES_SECTIONS), 'safety': 'Illustrative only. Verify facts, calculations, current law and procedure.'}
     if slug == 'estate-bank-account-plaint':
@@ -257,6 +259,8 @@ def get_template(slug):
     template = _get_template(slug)
     if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
         template['related_documents'] = ['chattel-supporting-affidavit' if slug == 'chattel-originating-summons' else 'chattel-originating-summons']
+    if slug in {'property-rates-recovery-plaint', 'property-rates-evidence'}:
+        template['related_documents'] = ['property-rates-evidence' if slug == 'property-rates-recovery-plaint' else 'property-rates-recovery-plaint']
     template['source'] = {'title': 'Civil pleading template'}
     if template['purpose'].lower().startswith('the source'):
         template['purpose'] = template['title'] + '.'
