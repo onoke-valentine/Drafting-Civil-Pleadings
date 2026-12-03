@@ -22,6 +22,7 @@ from civil_pleadings.performance_contract import EXAMPLE as PERFORMANCE_EXAMPLE
 from civil_pleadings.series_loan import EXAMPLE as SERIES_LOAN_EXAMPLE
 from civil_pleadings.garnishee_application import EXAMPLE as GARNISHEE_EXAMPLE
 from civil_pleadings.interdiction_injunction import EXAMPLE as INTERDICTION_EXAMPLE
+from civil_pleadings.import_clearance_injunction import EXAMPLE as IMPORT_CLEARANCE_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -77,7 +78,7 @@ GROUPS = [
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
-    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint']),
+    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
     ('Business premises disputes', ['taxi-park-eviction-plaint', 'performance-contract-plaint']),
@@ -156,6 +157,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'import-clearance-injunction':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption", "Evidence caption"} else ""}">{escape(text)}</div>' for heading, text in IMPORT_CLEARANCE_EXAMPLE]
     if slug == 'interdiction-injunction-summons':
         example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in INTERDICTION_EXAMPLE]
     if slug == 'garnishee-chamber-summons':
