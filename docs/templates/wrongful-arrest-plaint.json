@@ -81,7 +81,7 @@
     {
       "id": "section-4",
       "heading": "Arrest and detention",
-      "text": "5. The Plaintiff alleges that {{invitation and attendance}}.\n\n6. The Plaintiff alleges that {{arrest and detention}}.\n\n7. The Plaintiff says {{release circumstances}}. The supporting records are {{detention records}}.\n\n8. The Plaintiff contends {{liability and responsibility}}.",
+      "text": "5. {{invitation and attendance}}.\n\n6. {{arrest and detention}}.\n\n7. {{release circumstances}}. The supporting records are {{detention records}}.\n\n8. {{liability and responsibility}}.",
       "fields": [
         "invitation and attendance",
         "arrest and detention",
@@ -94,7 +94,7 @@
     {
       "id": "section-5",
       "heading": "Loss, notice and jurisdiction",
-      "text": "9. The Plaintiff alleges {{loss and damages}}.\n\n10. The relevant notice or demand is {{notice details}}.\n\n11. The facts establishing this court’s jurisdiction are {{jurisdiction}}.",
+      "text": "9. {{loss and damages}}.\n\n10. The relevant notice or demand is {{notice details}}.\n\n11. The facts establishing this court’s jurisdiction are {{jurisdiction}}.",
       "fields": [
         "loss and damages",
         "notice details",

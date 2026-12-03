@@ -10,5 +10,5 @@ class WrongfulArrestTest(unittest.TestCase):
         self.assertNotIn('{{', render(slug, example_values(slug)))
         illustration = ' '.join(text for _, text in EXAMPLE)
         self.assertIn('Annexure J', illustration)
-        self.assertIn('UGX 41,472,200', illustration)
-        self.assertIn('UGX 41,472,000', illustration)
+        self.assertEqual(illustration.count('[amount to be verified]'), 2)
+        self.assertIn('UGX 7,572,000', illustration)

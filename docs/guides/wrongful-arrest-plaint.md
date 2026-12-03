@@ -8,7 +8,7 @@ Verify the proper parties, limitation, jurisdiction, notice requirements, eviden
 ## Drafting directions
 
 - Identify parties, capacity and service particulars accurately.
-- State relevant background and material facts chronologically, with genuine supporting records.
+- State relevant background and material facts chronologically, with genuine supporting records. Reconcile the requested repayment, individual payments and claimed balance against receipts and account records.
 - Specify the alleged arrest, detention, release and the basis for each defendant’s responsibility.
 - Plead loss, notice and the relief sought. Verify the legal basis for each category of damages and interest.
 - Protect sensitive personal information. Attach genuine records as annexures where appropriate and verify labels against the originals.
@@ -106,13 +106,13 @@ The supporting records are {{employment and payment records}}.
 ### 4. Arrest and detention
 
 ```text
-5. The Plaintiff alleges that {{invitation and attendance}}.
+5. {{invitation and attendance}}.
 
-6. The Plaintiff alleges that {{arrest and detention}}.
+6. {{arrest and detention}}.
 
-7. The Plaintiff says {{release circumstances}}. The supporting records are {{detention records}}.
+7. {{release circumstances}}. The supporting records are {{detention records}}.
 
-8. The Plaintiff contends {{liability and responsibility}}.
+8. {{liability and responsibility}}.
 ```
 
 → **Fill / review:** Identify who did what, when, where, how long detention lasted and the factual basis for alleged liability. Distinguish allegations from findings and verify the proper parties.
@@ -122,7 +122,7 @@ The supporting records are {{employment and payment records}}.
 ### 5. Loss, notice and jurisdiction
 
 ```text
-9. The Plaintiff alleges {{loss and damages}}.
+9. {{loss and damages}}.
 
 10. The relevant notice or demand is {{notice details}}.
 
