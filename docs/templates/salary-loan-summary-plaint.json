@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "salary-loan-summary-plaint",
+  "title": "Summary plaint: salary loan arrears",
+  "jurisdiction": "Uganda",
+  "purpose": "A lender claims a liquidated balance under a salary loan facility.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "defendant service",
+    "claim",
+    "facility agreement and terms",
+    "agreement annexure",
+    "disbursement",
+    "repayment schedule",
+    "schedule annexure",
+    "default",
+    "demands and recall",
+    "recall annexure",
+    "account and balance",
+    "defence and procedure",
+    "interest basis",
+    "notice",
+    "jurisdiction",
+    "principal and balance",
+    "interest",
+    "costs",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} ................ PLAINTIFF\nVERSUS\n{{defendant}} ................ DEFENDANT\n\nSUMMARY PLAINT\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Match both captions and verify the current procedure and court jurisdiction."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{defendant service}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "defendant service",
+        "claim"
+      ],
+      "instruction": "Identify the parties, capacity, service particulars and specific liquidated claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facility and disbursement",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{facility agreement and terms}}. {{agreement annexure}}.\n(b) {{disbursement}}.\n(c) {{repayment schedule}}. {{schedule annexure}}.",
+      "fields": [
+        "facility agreement and terms",
+        "agreement annexure",
+        "disbursement",
+        "repayment schedule",
+        "schedule annexure"
+      ],
+      "instruction": "Verify the agreement, disbursement, term, interest, instalments and authentic annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Default and recall",
+      "text": "(d) {{default}}.\n(e) {{demands and recall}}. {{recall annexure}}.\n(f) {{account and balance}}.",
+      "fields": [
+        "default",
+        "demands and recall",
+        "recall annexure",
+        "account and balance"
+      ],
+      "instruction": "Identify the dates, payments, charges, notices and the calculation of the claimed balance. Reconcile the account with supporting records."
+    },
+    {
+      "id": "section-5",
+      "heading": "Procedure and jurisdiction",
+      "text": "5. {{defence and procedure}}.\n\n6. {{interest basis}}.\n\n7. {{notice}}.\n\n8. {{jurisdiction}}.",
+      "fields": [
+        "defence and procedure",
+        "interest basis",
+        "notice",
+        "jurisdiction"
+      ],
+      "instruction": "Verify eligibility for summary procedure, the evidence, interest basis, notice and jurisdiction under current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer and close",
+      "text": "WHEREFORE the Plaintiff prays for judgment against the Defendant for:\n\n(a) {{principal and balance}}.\n(b) {{interest}}.\n(c) {{costs}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "principal and balance",
+        "interest",
+        "costs",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify the amounts, interest, dates and entitlement to each remedy."
+    }
+  ],
+  "related_documents": [
+    "salary-loan-verifying-affidavit"
+  ],
+  "safety": "Verify facility terms, calculations, current procedure, jurisdiction and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
