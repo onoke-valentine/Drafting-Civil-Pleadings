@@ -1,91 +1,83 @@
 {
   "schema_version": "1.1",
   "id": "reinstatement-motion",
-  "title": "Motion to reinstate a dismissed suit",
+  "title": "Notice of motion: reinstatement of a suit",
   "jurisdiction": "Uganda",
-  "source": {
-    "title": "Civil pleading template"
-  },
-  "purpose": "The example seeks to set aside dismissal for non-appearance and restore the suit.",
+  "purpose": "Notice of motion: reinstatement of a suit.",
   "fields": [
     "court",
     "case number",
+    "related suit",
     "applicant",
     "respondent",
+    "procedural basis",
+    "hearing details",
     "dismissal details",
-    "orders sought",
-    "grounds",
     "supporting affidavit",
+    "reason for absence",
+    "steps and delay",
+    "place",
     "date",
     "signature",
-    "hearing details",
-    "related suit",
-    "procedural basis",
+    "court issue date",
     "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\n{{applicant}} ........................ APPLICANT\n\nVERSUS\n{{respondent}} ........................ RESPONDENT\n(ARISING FROM {{related suit}})\n\nMOTION TO REINSTATE A DISMISSED SUIT\n(Brought under {{procedural basis}})",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{case number}}\n(ARISING FROM {{related suit}})\n\n{{applicant}} ................ APPLICANT\nVERSUS\n{{respondent}} ................ RESPONDENT\n\nNOTICE OF MOTION\n(Brought under {{procedural basis}})",
       "fields": [
         "court",
         "case number",
+        "related suit",
         "applicant",
         "respondent",
-        "related suit",
         "procedural basis"
       ],
-      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+      "instruction": "Match the court file, application and suit numbers and party roles. Verify the proper form, legal basis and whether ex parte procedure is available."
     },
     {
       "id": "section-2",
-      "heading": "Dismissal",
-      "text": "The order dismissing the suit is {{dismissal details}}.",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing details}}, or as soon thereafter as counsel for the Applicant may be heard, for orders that:\n\n1. {{dismissal details}} be set aside.\n2. {{related suit}} be reinstated and fixed for hearing on its merits.\n3. Costs of the application be provided for.",
       "fields": [
-        "dismissal details"
+        "hearing details",
+        "dismissal details",
+        "related suit"
       ],
-      "instruction": "Identify the suit, date, court and order."
+      "instruction": "Frame each order separately on its supported factual and legal basis, including costs where appropriate."
     },
     {
       "id": "section-3",
-      "heading": "Orders",
-      "text": "TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:\n\n{{orders sought}}.\n\n[Number each order separately, including the order sought as to costs.]",
+      "heading": "Grounds and supporting affidavit",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are contained in the affidavit of {{supporting affidavit}}, attached hereto, which shall be read and relied upon at the hearing, but briefly are:\n\n1. {{reason for absence}}.\n2. The Applicant remains interested in pursuing the suit.\n3. {{steps and delay}}.\n4. It is in the interests of justice and equity that the suit be reinstated.",
       "fields": [
-        "hearing details",
-        "orders sought"
+        "supporting affidavit",
+        "reason for absence",
+        "steps and delay"
       ],
-      "instruction": "Specify setting aside dismissal, reinstatement and any costs relief."
+      "instruction": "State concise grounds supported by the accompanying affidavit. Identify the actual deponent and attach only the affidavit actually filed."
     },
     {
       "id": "section-4",
-      "heading": "Grounds",
-      "text": "TAKE FURTHER NOTICE that the grounds of this application are briefly:\n\n{{grounds}}.\n\n[Number each supported ground separately.]",
-      "fields": [
-        "grounds"
-      ],
-      "instruction": "Summarise the reason for absence, subsequent action and any delay."
-    },
-    {
-      "id": "section-5",
-      "heading": "Support",
-      "text": "The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.",
-      "fields": [
-        "supporting affidavit"
-      ],
-      "instruction": "Identify the factual affidavit and documentary support."
-    },
-    {
-      "id": "section-6",
       "heading": "Execution and filing",
-      "text": "DATED: {{date}}\n\n____________________________\n{{signature}}\n\nDRAWN AND FILED BY:\n{{filing address}}",
+      "text": "DATED at {{place}} this {{date}}.\n\n____________________________\n{{signature}}\n\nGIVEN under the hand and seal of this Honourable Court this {{court issue date}}.\n\n____________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
+        "place",
         "date",
         "signature",
+        "court issue date",
         "filing address"
       ],
-      "instruction": "Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature."
+      "instruction": "Counsel or applicant signs as appropriate; court signature, issue date and seal are reserved for the authorised court officer."
     }
   ],
-  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+  "related_documents": [
+    "reinstatement-affidavit"
+  ],
+  "safety": "Verify the appropriate form, factual grounds, current law, service and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
 }

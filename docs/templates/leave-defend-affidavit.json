@@ -3,93 +3,80 @@
   "id": "leave-defend-affidavit",
   "title": "Affidavit supporting leave to defend",
   "jurisdiction": "Uganda",
-  "source": {
-    "title": "Civil pleading template"
-  },
   "purpose": "Affidavit supporting leave to defend.",
   "fields": [
     "court",
     "case number",
+    "related suit",
+    "applicant",
+    "respondent",
     "deponent",
+    "deponent address",
     "capacity",
     "service facts",
     "defence facts",
+    "defence evidence",
     "annexures",
     "jurat",
     "commissioner",
-    "information sources",
-    "defence evidence",
     "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING LEAVE TO DEFEND",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{case number}}\n(ARISING FROM {{related suit}})\n\n{{applicant}} ................ APPLICANT\nVERSUS\n{{respondent}} ................ RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
       "fields": [
         "court",
-        "case number"
+        "case number",
+        "related suit",
+        "applicant",
+        "respondent"
       ],
-      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+      "instruction": "Match the court file, application and suit numbers and party roles."
     },
     {
       "id": "section-2",
-      "heading": "Identity",
-      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "heading": "Introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. That I am {{capacity}} and swear this affidavit in that capacity.",
       "fields": [
         "deponent",
+        "deponent address",
         "capacity"
       ],
-      "instruction": "Identify deponent and relationship to the application."
+      "instruction": "Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source."
     },
     {
       "id": "section-3",
-      "heading": "Service",
-      "text": "1. The facts about service and how I learned of the suit are {{service facts}}.\n\n2. The relevant dates and sources of my information are {{information sources}}.",
+      "heading": "Facts",
+      "text": "2. That the Respondent instituted {{related suit}} against the Applicant.\n\n3. That {{service facts}}.\n\n4. That {{defence facts}}.\n\n5. That {{defence evidence}}.\n\n6. That {{annexures}}.\n\n7. That I seek leave to appear and defend the suit so that it may be determined on its merits.",
       "fields": [
+        "related suit",
         "service facts",
-        "information sources"
+        "defence facts",
+        "defence evidence",
+        "annexures"
       ],
-      "instruction": "State dates, personal knowledge and the source of any information."
+      "instruction": "Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures."
     },
     {
       "id": "section-4",
-      "heading": "Defence",
-      "text": "3. My proposed defence is based on {{defence facts}}.\n\n4. The evidence supporting that defence is {{defence evidence}}.",
+      "heading": "Verification and jurat",
+      "text": "That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.\n\nSWORN / AFFIRMED by the said {{deponent}}\nat {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
-        "defence facts",
-        "defence evidence"
-      ],
-      "instruction": "Explain the factual defence, not merely a conclusion that it is good."
-    },
-    {
-      "id": "section-5",
-      "heading": "Annexures",
-      "text": "3. The relevant documents are attached and marked as follows: {{annexures}}.",
-      "fields": [
-        "annexures"
-      ],
-      "instruction": "Identify and label actual records and any draft defence consistently."
-    },
-    {
-      "id": "section-6",
-      "heading": "Jurat",
-      "text": "What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
-      "fields": [
+        "deponent",
         "jurat",
-        "commissioner"
-      ],
-      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
-    },
-    {
-      "id": "section-7",
-      "heading": "Drawn and filed by",
-      "text": "DRAWN AND FILED BY:\n{{filing address}}",
-      "fields": [
+        "commissioner",
         "filing address"
       ],
-      "instruction": "Identify the actual filing party or representative and their address."
+      "instruction": "Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature."
     }
   ],
-  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+  "related_documents": [
+    "leave-defend-motion"
+  ],
+  "safety": "Verify the appropriate form, factual grounds, current law, service and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
 }

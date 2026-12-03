@@ -1,12 +1,14 @@
 # Affidavit supporting reinstatement
 
-The source illustrates counsel explaining a missed hearing and the resulting dismissal.
 
-[All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 
 ## When to use and limits
 
-Use this as a starting checklist for the corresponding example in the source, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+Use this as a drafting checklist, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+
+## Companion document
+
+[Open the accompanying application or affidavit](reinstatement-motion.md). Confirm that the grounds, deponent, case details and supporting facts match across both documents.
 
 ## Drafting directions
 
@@ -42,66 +44,63 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}}
-CASE NO. {{case number}}
+MISCELLANEOUS APPLICATION NO. {{case number}}
+(ARISING FROM {{related suit}})
 
-AFFIDAVIT SUPPORTING REINSTATEMENT
+{{applicant}} ................ APPLICANT
+VERSUS
+{{respondent}} ................ RESPONDENT
+
+AFFIDAVIT IN SUPPORT OF APPLICATION
 ```
 
-→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+→ **Fill / review:** Match the court file, application and suit numbers and party roles.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{related suit}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Identity
+### 2. Introduction
 
 ```text
-I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:
+
+1. That I am {{capacity}} and swear this affidavit in that capacity.
 ```
 
-→ **Fill / review:** Identify deponent and how the deponent knows the facts.
+→ **Fill / review:** Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source.
 
-→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+→ **Placeholders:** `{{deponent}}`, `{{deponent address}}`, `{{capacity}}`.
 
-### 3. Dismissal
+### 3. Facts
 
 ```text
-1. The suit was fixed for {{hearing date}} and the dismissal details are {{dismissal details}}.
+2. That the Applicant filed {{related suit}} against the Respondent for {{claim}}.
+
+3. That the suit was fixed for hearing on {{hearing date}}.
+
+4. That I am counsel in personal conduct of the matter and {{fixing history}}.
+
+5. That {{reason for absence}}.
+
+6. That I did not attend the hearing and {{dismissal details}}.
+
+7. That I learned of the dismissal and took the following steps: {{timeline}}.
+
+8. That {{steps and delay}}.
+
+9. That the Applicant remains interested in pursuing the suit and seeks its reinstatement. {{supporting sources}}.
 ```
 
-→ **Fill / review:** State the hearing and order accurately and identify supporting records.
+→ **Fill / review:** Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures.
 
-→ **Placeholders:** `{{hearing date}}`, `{{dismissal details}}`.
+→ **Placeholders:** `{{related suit}}`, `{{claim}}`, `{{hearing date}}`, `{{fixing history}}`, `{{reason for absence}}`, `{{dismissal details}}`, `{{timeline}}`, `{{steps and delay}}`, `{{supporting sources}}`.
 
-### 4. Absence
-
-```text
-2. The reason for non-appearance was {{reason for absence}}.
-
-3. The persons and records supporting this account are {{supporting sources}}.
-```
-
-→ **Fill / review:** Give a candid factual account and identify sources of information.
-
-→ **Placeholders:** `{{reason for absence}}`, `{{supporting sources}}`.
-
-### 5. Subsequent steps
+### 4. Verification and jurat
 
 ```text
-4. The subsequent chronology is {{timeline}}.
+That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.
 
-5. The steps taken to prosecute the suit and the explanation of any delay are {{steps and delay}}.
-```
-
-→ **Fill / review:** State when the dismissal was discovered and what was done thereafter; explain delay.
-
-→ **Placeholders:** `{{timeline}}`, `{{steps and delay}}`.
-
-### 6. Jurat
-
-```text
-What is stated above is true to the best of my knowledge, except where a source is identified.
-
-SWORN / AFFIRMED by the deponent
-At the place and on the date stated: {{jurat}}
+SWORN / AFFIRMED by the said {{deponent}}
+at {{jurat}}
 
 ____________________________
 DEPONENT
@@ -109,22 +108,14 @@ DEPONENT
 BEFORE ME:
 {{commissioner}}
 COMMISSIONER FOR OATHS
-```
 
-→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
-
-→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
-
-### 7. Drawn and filed by
-
-```text
 DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Identify the actual filing party or representative and their address.
+→ **Fill / review:** Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature.
 
-→ **Placeholders:** `{{filing address}}`.
+→ **Placeholders:** `{{deponent}}`, `{{jurat}}`, `{{commissioner}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

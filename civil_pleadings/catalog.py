@@ -1166,3 +1166,12 @@ TEMPLATES['execution-service-refund-plaint'] = {
     'title': 'Plaint: refund of execution service payment',
     'description': 'A claim for repayment and damages arising from disputed execution services.',
     'fields': ['court', 'case number', 'plaintiff', 'defendant', 'plaintiff details', 'service address', 'defendant details', 'defendant service', 'claim', 'instructions and existing judgment', 'payment and receipt', 'agreement and refund terms', 'warrant and initial steps', 'renewal and subsequent steps', 'demands and response', 'loss and breach', 'notice and jurisdiction', 'principal relief', 'damages', 'interest and costs', 'other relief', 'place and date', 'filing details']}
+
+# Paired application and affidavit field lists follow their document sections.
+from .motions import DOCUMENTS as PAIRED_APPLICATION_DOCUMENTS, fields as application_fields
+for _application_slug in PAIRED_APPLICATION_DOCUMENTS:
+    TEMPLATES[_application_slug]['fields'] = application_fields(_application_slug)
+
+TEMPLATES['leave-defend-motion']['title'] = 'Notice of motion: leave to appear and defend'
+TEMPLATES['set-aside-motion']['title'] = 'Notice of motion: set aside default judgment'
+TEMPLATES['reinstatement-motion']['title'] = 'Notice of motion: reinstatement of a suit'

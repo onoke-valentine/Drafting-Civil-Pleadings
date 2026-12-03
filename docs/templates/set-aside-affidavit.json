@@ -3,103 +3,86 @@
   "id": "set-aside-affidavit",
   "title": "Affidavit supporting setting aside default judgment",
   "jurisdiction": "Uganda",
-  "source": {
-    "title": "Civil pleading template"
-  },
   "purpose": "Affidavit supporting setting aside default judgment.",
   "fields": [
     "court",
     "case number",
+    "related suit",
+    "applicant",
+    "respondent",
     "deponent",
+    "deponent address",
     "capacity",
     "judgment details",
     "service facts",
+    "discovery details",
     "defence facts",
     "annexures",
+    "steps and delay",
+    "prejudice",
     "jurat",
     "commissioner",
-    "discovery details",
-    "steps and delay",
     "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING SETTING ASIDE DEFAULT JUDGMENT",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{case number}}\n(ARISING FROM {{related suit}})\n\n{{applicant}} ................ APPLICANT\nVERSUS\n{{respondent}} ................ RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
       "fields": [
         "court",
-        "case number"
+        "case number",
+        "related suit",
+        "applicant",
+        "respondent"
       ],
-      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+      "instruction": "Match the court file, application and suit numbers and party roles."
     },
     {
       "id": "section-2",
-      "heading": "Identity",
-      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "heading": "Introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. That I am {{capacity}} and swear this affidavit in that capacity.",
       "fields": [
         "deponent",
+        "deponent address",
         "capacity"
       ],
-      "instruction": "Identify the deponent and role."
+      "instruction": "Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source."
     },
     {
       "id": "section-3",
-      "heading": "Judgment",
-      "text": "1. The judgment and execution details known to me are {{judgment details}}.\n\n2. I learned of these matters on {{discovery details}}.",
+      "heading": "Facts",
+      "text": "2. That the Respondent instituted {{related suit}} against me and {{judgment details}}.\n\n3. That {{service facts}}.\n\n4. That I learned of the proceedings and execution as follows: {{discovery details}}.\n\n5. That {{defence facts}}.\n\n6. That {{annexures}}.\n\n7. That the subsequent steps taken and the time elapsed are as follows: {{steps and delay}}.\n\n8. That I seek to defend the suit on its merits and the prejudice I face is {{prejudice}}.",
       "fields": [
+        "related suit",
         "judgment details",
-        "discovery details"
+        "service facts",
+        "discovery details",
+        "defence facts",
+        "annexures",
+        "steps and delay",
+        "prejudice"
       ],
-      "instruction": "Identify the order, when it was discovered and any execution, with sources."
+      "instruction": "Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures."
     },
     {
       "id": "section-4",
-      "heading": "Service",
-      "text": "3. The relevant service facts are {{service facts}}.\n\n4. The steps I took after learning of the judgment, and any explanation for delay, are {{steps and delay}}.",
+      "heading": "Verification and jurat",
+      "text": "That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.\n\nSWORN / AFFIRMED by the said {{deponent}}\nat {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
-        "service facts",
-        "steps and delay"
-      ],
-      "instruction": "State the chronology and evidence of any service problem and explain delay."
-    },
-    {
-      "id": "section-5",
-      "heading": "Defence",
-      "text": "3. The facts supporting my proposed defence are {{defence facts}}.",
-      "fields": [
-        "defence facts"
-      ],
-      "instruction": "Explain a concrete proposed defence and identify supporting evidence."
-    },
-    {
-      "id": "section-6",
-      "heading": "Annexures",
-      "text": "4. The relevant documents are attached and marked as follows: {{annexures}}.",
-      "fields": [
-        "annexures"
-      ],
-      "instruction": "Attach and label actual records and draft defence as appropriate."
-    },
-    {
-      "id": "section-7",
-      "heading": "Jurat",
-      "text": "What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
-      "fields": [
+        "deponent",
         "jurat",
-        "commissioner"
-      ],
-      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
-    },
-    {
-      "id": "section-8",
-      "heading": "Drawn and filed by",
-      "text": "DRAWN AND FILED BY:\n{{filing address}}",
-      "fields": [
+        "commissioner",
         "filing address"
       ],
-      "instruction": "Identify the actual filing party or representative and their address."
+      "instruction": "Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature."
     }
   ],
-  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+  "related_documents": [
+    "set-aside-motion"
+  ],
+  "safety": "Verify the appropriate form, factual grounds, current law, service and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
 }

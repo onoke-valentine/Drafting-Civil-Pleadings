@@ -1,12 +1,14 @@
 # Affidavit supporting substituted service
 
-The source labels this an affidavit of service but describes unsuccessful personal service.
 
-[All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 
 ## When to use and limits
 
-Use this as a starting checklist for the corresponding example in the source, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+Use this as a drafting checklist, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+
+## Companion document
+
+[Open the accompanying application or affidavit](substituted-service-motion.md). Confirm that the grounds, deponent, case details and supporting facts match across both documents.
 
 ## Drafting directions
 
@@ -42,68 +44,59 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}}
-CASE NO. {{case number}}
+MISCELLANEOUS APPLICATION NO. {{case number}}
+(ARISING FROM {{related suit}})
 
-AFFIDAVIT SUPPORTING SUBSTITUTED SERVICE
+{{applicant}} ................ APPLICANT
+VERSUS
+{{respondent}} ................ RESPONDENT
+
+AFFIDAVIT IN SUPPORT OF APPLICATION
 ```
 
-→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+→ **Fill / review:** Match the court file, application and suit numbers and party roles.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{related suit}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Identity
+### 2. Introduction
 
 ```text
-I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.
+I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:
+
+1. That I am {{capacity}} and swear this affidavit in that capacity.
 ```
 
-→ **Fill / review:** Identify the process server and authority.
+→ **Fill / review:** Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source.
 
-→ **Placeholders:** `{{deponent}}`, `{{capacity}}`.
+→ **Placeholders:** `{{deponent}}`, `{{deponent address}}`, `{{capacity}}`.
 
-### 3. Process
+### 3. Facts
 
 ```text
-1. I was instructed to serve {{documents served}} on {{recipient}}.
+2. That I was instructed to serve {{documents served}} on {{recipient}}.
+
+3. That the attempts I made to effect personal service were as follows: {{attempts}}.
+
+4. That my enquiries were {{service enquiries}}.
+
+5. That despite those efforts I have not been able to serve the Respondent personally. {{attempt records}}.
+
+6. That I believe {{proposed method}} is likely to bring the proceedings to the Respondent’s knowledge.
+
+7. That I swear this affidavit in support of the application for substituted service.
 ```
 
-→ **Fill / review:** Identify the documents and intended recipient.
+→ **Fill / review:** Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures.
 
-→ **Placeholders:** `{{documents served}}`, `{{recipient}}`.
+→ **Placeholders:** `{{documents served}}`, `{{recipient}}`, `{{attempts}}`, `{{service enquiries}}`, `{{attempt records}}`, `{{proposed method}}`.
 
-### 4. Attempts
-
-```text
-2. My attempts to locate and personally serve the respondent were as follows:
-
-{{attempts}}.
-
-3. The enquiries made and persons who provided information were: {{service enquiries}}.
-```
-
-→ **Fill / review:** Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not.
-
-→ **Placeholders:** `{{attempts}}`, `{{service enquiries}}`.
-
-### 5. Alternative
+### 4. Verification and jurat
 
 ```text
-4. I believe the following proposed method may bring the process to the respondent’s attention because {{proposed method}}.
+That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.
 
-5. I refer to the following records of my attempts: {{attempt records}}.
-```
-
-→ **Fill / review:** Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence.
-
-→ **Placeholders:** `{{proposed method}}`, `{{attempt records}}`.
-
-### 6. Jurat
-
-```text
-What is stated above is true to the best of my knowledge, except where a source is identified.
-
-SWORN / AFFIRMED by the deponent
-At the place and on the date stated: {{jurat}}
+SWORN / AFFIRMED by the said {{deponent}}
+at {{jurat}}
 
 ____________________________
 DEPONENT
@@ -111,22 +104,14 @@ DEPONENT
 BEFORE ME:
 {{commissioner}}
 COMMISSIONER FOR OATHS
-```
 
-→ **Fill / review:** Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath.
-
-→ **Placeholders:** `{{jurat}}`, `{{commissioner}}`.
-
-### 7. Drawn and filed by
-
-```text
 DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Identify the actual filing party or representative and their address.
+→ **Fill / review:** Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature.
 
-→ **Placeholders:** `{{filing address}}`.
+→ **Placeholders:** `{{deponent}}`, `{{jurat}}`, `{{commissioner}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

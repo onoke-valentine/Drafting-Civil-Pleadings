@@ -3,95 +3,83 @@
   "id": "failed-service-affidavit",
   "title": "Affidavit supporting substituted service",
   "jurisdiction": "Uganda",
-  "source": {
-    "title": "Civil pleading template"
-  },
   "purpose": "Affidavit supporting substituted service.",
   "fields": [
     "court",
     "case number",
+    "related suit",
+    "applicant",
+    "respondent",
     "deponent",
+    "deponent address",
     "capacity",
     "documents served",
     "recipient",
     "attempts",
+    "service enquiries",
+    "attempt records",
     "proposed method",
     "jurat",
     "commissioner",
-    "service enquiries",
-    "attempt records",
     "filing address"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCASE NO. {{case number}}\n\nAFFIDAVIT SUPPORTING SUBSTITUTED SERVICE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{case number}}\n(ARISING FROM {{related suit}})\n\n{{applicant}} ................ APPLICANT\nVERSUS\n{{respondent}} ................ RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
       "fields": [
         "court",
-        "case number"
+        "case number",
+        "related suit",
+        "applicant",
+        "respondent"
       ],
-      "instruction": "Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned."
+      "instruction": "Match the court file, application and suit numbers and party roles."
     },
     {
       "id": "section-2",
-      "heading": "Identity",
-      "text": "I, {{deponent}}, state on oath or affirmation that my capacity is {{capacity}}.",
+      "heading": "Introduction",
+      "text": "I, {{deponent}} of {{deponent address}}, do solemnly swear and state as follows:\n\n1. That I am {{capacity}} and swear this affidavit in that capacity.",
       "fields": [
         "deponent",
+        "deponent address",
         "capacity"
       ],
-      "instruction": "Identify the process server and authority."
+      "instruction": "Identify the deponent, capacity and basis of knowledge. Distinguish personal knowledge from information and state its source."
     },
     {
       "id": "section-3",
-      "heading": "Process",
-      "text": "1. I was instructed to serve {{documents served}} on {{recipient}}.",
+      "heading": "Facts",
+      "text": "2. That I was instructed to serve {{documents served}} on {{recipient}}.\n\n3. That the attempts I made to effect personal service were as follows: {{attempts}}.\n\n4. That my enquiries were {{service enquiries}}.\n\n5. That despite those efforts I have not been able to serve the Respondent personally. {{attempt records}}.\n\n6. That I believe {{proposed method}} is likely to bring the proceedings to the Respondent’s knowledge.\n\n7. That I swear this affidavit in support of the application for substituted service.",
       "fields": [
         "documents served",
-        "recipient"
+        "recipient",
+        "attempts",
+        "service enquiries",
+        "attempt records",
+        "proposed method"
       ],
-      "instruction": "Identify the documents and intended recipient."
+      "instruction": "Set out material facts in numbered paragraphs and chronological order. Attach only genuine, properly marked annexures."
     },
     {
       "id": "section-4",
-      "heading": "Attempts",
-      "text": "2. My attempts to locate and personally serve the respondent were as follows:\n\n{{attempts}}.\n\n3. The enquiries made and persons who provided information were: {{service enquiries}}.",
+      "heading": "Verification and jurat",
+      "text": "That what is stated above is true to the best of my knowledge and belief, except where the source of information is stated.\n\nSWORN / AFFIRMED by the said {{deponent}}\nat {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing address}}",
       "fields": [
-        "attempts",
-        "service enquiries"
-      ],
-      "instruction": "Chronologically detail each date, place, inquiry and result; do not say service succeeded if it did not."
-    },
-    {
-      "id": "section-5",
-      "heading": "Alternative",
-      "text": "4. I believe the following proposed method may bring the process to the respondent’s attention because {{proposed method}}.\n\n5. I refer to the following records of my attempts: {{attempt records}}.",
-      "fields": [
-        "proposed method",
-        "attempt records"
-      ],
-      "instruction": "Explain why the method is likely to bring the matter to the recipient’s attention; identify supporting evidence."
-    },
-    {
-      "id": "section-6",
-      "heading": "Jurat",
-      "text": "What is stated above is true to the best of my knowledge, except where a source is identified.\n\nSWORN / AFFIRMED by the deponent\nAt the place and on the date stated: {{jurat}}\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n{{commissioner}}\nCOMMISSIONER FOR OATHS",
-      "fields": [
+        "deponent",
         "jurat",
-        "commissioner"
-      ],
-      "instruction": "Insert the actual place and date and complete the jurat only before an authorised commissioner; do not generate an executed oath."
-    },
-    {
-      "id": "section-7",
-      "heading": "Drawn and filed by",
-      "text": "DRAWN AND FILED BY:\n{{filing address}}",
-      "fields": [
+        "commissioner",
         "filing address"
       ],
-      "instruction": "Identify the actual filing party or representative and their address."
+      "instruction": "Complete the jurat at the actual swearing or affirmation before an authorised commissioner; do not create an executed oath or signature."
     }
   ],
-  "safety": "Illustrative only; no legal advice. Verify current law and facts. Do not invent facts, citations, signatures, seals or sworn statements."
+  "related_documents": [
+    "substituted-service-motion"
+  ],
+  "safety": "Verify the appropriate form, factual grounds, current law, service and execution requirements.",
+  "source": {
+    "title": "Civil pleading template"
+  }
 }

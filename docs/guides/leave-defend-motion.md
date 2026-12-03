@@ -2,11 +2,14 @@
 
 The summary-suit defendant seeks leave to defend.
 
-[All guides](../index.md) · [Judiciary source PDF](https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf)
 
 ## When to use and limits
 
-Use this as a starting checklist for the corresponding example in the source, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+Use this as a drafting checklist, not as a filing-ready form. Confirm the correct procedure, jurisdiction, applicable law, court practice, deadlines and required accompanying documents with a Ugandan lawyer and the registry. Facts and relief depend on the case. Do not copy sample names, amounts, addresses or conclusions as facts.
+
+## Companion document
+
+[Open the accompanying application or affidavit](leave-defend-affidavit.md). Confirm that the grounds, deponent, case details and supporting facts match across both documents.
 
 ## Drafting directions
 
@@ -42,75 +45,68 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}}
-CASE NO. {{case number}}
-
-{{applicant}} ........................ APPLICANT
-
-VERSUS
-{{respondent}} ........................ RESPONDENT
+MISCELLANEOUS APPLICATION NO. {{case number}}
 (ARISING FROM {{related suit}})
 
-MOTION FOR LEAVE TO APPEAR AND DEFEND
+{{applicant}} ................ APPLICANT
+VERSUS
+{{respondent}} ................ RESPONDENT
+
+NOTICE OF MOTION
 (Brought under {{procedural basis}})
 ```
 
-→ **Fill / review:** Insert the court, case reference and party names and roles exactly as in the court record. Leave the case number unresolved if not assigned.
+→ **Fill / review:** Match the court file, application and suit numbers and party roles. Verify the proper form, legal basis and whether ex parte procedure is available.
 
-→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{applicant}}`, `{{respondent}}`, `{{related suit}}`, `{{procedural basis}}`.
+→ **Placeholders:** `{{court}}`, `{{case number}}`, `{{related suit}}`, `{{applicant}}`, `{{respondent}}`, `{{procedural basis}}`.
 
-### 2. Orders
+### 2. Orders sought
 
 ```text
-TAKE NOTICE that the court will be moved on {{hearing details}} for the following orders:
+TAKE NOTICE that this Honourable Court shall be moved on {{hearing details}}, or as soon thereafter as counsel for the Applicant may be heard, for orders that:
 
-{{orders sought}}.
-
-[Number each order separately, including the order sought as to costs.]
+1. The Applicant be granted {{orders sought}}.
+2. Costs of the application be provided for.
 ```
 
-→ **Fill / review:** Specify leave to defend and any costs order sought.
+→ **Fill / review:** Frame each order separately on its supported factual and legal basis, including costs where appropriate.
 
 → **Placeholders:** `{{hearing details}}`, `{{orders sought}}`.
 
-### 3. Grounds
+### 3. Grounds and supporting affidavit
 
 ```text
-TAKE FURTHER NOTICE that the grounds of this application are briefly:
+TAKE FURTHER NOTICE that the grounds of this application are contained in the affidavit of {{supporting affidavit}}, attached hereto, which shall be read and relied upon at the hearing, but briefly are:
 
-{{grounds}}.
-
-[Number each supported ground separately.]
+1. {{service grounds}}.
+2. {{defence grounds}}.
+3. It is just and equitable that the Applicant be allowed to defend the suit on its merits.
 ```
 
-→ **Fill / review:** Summarise the genuine proposed defence and any substantiated service issue.
+→ **Fill / review:** State concise grounds supported by the accompanying affidavit. Identify the actual deponent and attach only the affidavit actually filed.
 
-→ **Placeholders:** `{{grounds}}`.
+→ **Placeholders:** `{{supporting affidavit}}`, `{{service grounds}}`, `{{defence grounds}}`.
 
-### 4. Support
-
-```text
-The application is supported by {{supporting affidavit}}, which will be read and relied upon at the hearing.
-```
-
-→ **Fill / review:** Identify the affidavit and proposed defence where appropriate.
-
-→ **Placeholders:** `{{supporting affidavit}}`.
-
-### 5. Execution and filing
+### 4. Execution and filing
 
 ```text
-DATED: {{date}}
+DATED at {{place}} this {{date}}.
 
 ____________________________
 {{signature}}
+
+GIVEN under the hand and seal of this Honourable Court this {{court issue date}}.
+
+____________________________
+DEPUTY REGISTRAR
 
 DRAWN AND FILED BY:
 {{filing address}}
 ```
 
-→ **Fill / review:** Insert the actual date, signer and capacity and, where required, filing and service address. A placeholder is not a signature.
+→ **Fill / review:** Counsel or applicant signs as appropriate; court signature, issue date and seal are reserved for the authorised court officer.
 
-→ **Placeholders:** `{{date}}`, `{{signature}}`, `{{filing address}}`.
+→ **Placeholders:** `{{place}}`, `{{date}}`, `{{signature}}`, `{{court issue date}}`, `{{filing address}}`.
 
 <!-- illustration:end -->
 

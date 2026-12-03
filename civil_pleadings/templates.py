@@ -5,6 +5,7 @@ Each section is deliberately a separate retrieval and review unit.
 """
 import re
 from .catalog import TEMPLATES
+from .motions import DOCUMENTS as PAIRED_APPLICATION_DOCUMENTS, PAIRS as APPLICATION_PAIRS
 from .insurance_premium_plaint import SECTIONS as INSURANCE_PREMIUM_SECTIONS
 from .summary_default_application import SECTIONS as SUMMARY_DEFAULT_SECTIONS
 from .vehicle_price_plaint import SECTIONS as VEHICLE_PRICE_SECTIONS
@@ -169,6 +170,8 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    if slug in PAIRED_APPLICATION_DOCUMENTS:
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
     if slug == 'execution-service-refund-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_SERVICE_SECTIONS), 'safety': 'Verify party capacity, service terms, court records, loss and applicable law.'}
     if slug == 'unpaid-parts-summary-plaint':
