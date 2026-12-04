@@ -1318,3 +1318,9 @@ TEMPLATES['hospital-treatment-debt-plaint'] = {
     'title': 'Plaint: recovery of hospital treatment charges',
     'description': 'Plaint for recovery of medical treatment charges claimed from an employer.',
     'fields': list(dict.fromkeys(f for _, text, _ in HOSPITAL_DEBT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
+TEMPLATES['registrar-appointment-plaint'] = {
+    'title': 'Plaint: staff tribunal appointment and salary arrears',
+    'description': 'Plaint and evidence summary concerning an unimplemented staff tribunal appointment ruling.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REGISTRAR_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
