@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.1",
+  "id": "stay-execution-submissions",
+  "title": "Written submissions: stay of execution pending appeal in the Court of Appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Written submissions in support of an application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal.",
+  "fields": [
+    "court",
+    "application number",
+    "prior application number",
+    "underlying suit number",
+    "applicants",
+    "respondent",
+    "procedural basis",
+    "applicants counsel",
+    "respondent counsel",
+    "filing basis and service",
+    "names and capacity of the applicants",
+    "appeal number",
+    "deponent",
+    "date of affidavit",
+    "background chronology: suit, judgment, appeal steps, prior stay application, notice of sale",
+    "issue for determination",
+    "pending appeal satisfied",
+    "prior application and its dismissal",
+    "prior dismissal reason and why it does not bar this application",
+    "subject matter is capable of permanent alienation",
+    "serious and imminent threat of execution",
+    "appeal rendered nugatory if granted or refused",
+    "substantial loss and the balance of convenience",
+    "prospects of success of the appeal",
+    "interests of justice and length of delay",
+    "costs prayer",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{prior application number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicants}} .................................. APPLICANTS\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nWRITTEN SUBMISSIONS IN SUPPORT OF THE APPLICATION FOR STAY OF EXECUTION\nPENDING DETERMINATION OF THE APPEAL\n({{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "prior application number",
+        "underlying suit number",
+        "applicants",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the application, the prior application and the underlying suit."
+    },
+    {
+      "id": "section-2",
+      "heading": "Representation",
+      "text": "For the Applicants: {{applicants counsel}}\nFor the Respondent: {{respondent counsel}}\nFiled under: {{filing basis and service}}\n\nTHE APPLICANTS SUBMIT AS FOLLOWS:",
+      "fields": [
+        "applicants counsel",
+        "respondent counsel",
+        "filing basis and service"
+      ],
+      "instruction": "State who appeared for which party and the basis of filing and service."
+    },
+    {
+      "id": "section-3",
+      "heading": "Introduction",
+      "text": "1. {{names and capacity of the applicants}} bring this application to stay execution of the orders and judgment in {{underlying suit number}} pending determination of {{appeal number}} before this Honourable Court.\n\n2. The application is supported by the affidavit of {{deponent}}, sworn on {{date of affidavit}}, a copy of which is on record.\n\n3. Briefly, the background is as follows. {{background chronology: suit, judgment, appeal steps, prior stay application, notice of sale}}.",
+      "fields": [
+        "names and capacity of the applicants",
+        "underlying suit number",
+        "appeal number",
+        "deponent",
+        "date of affidavit",
+        "background chronology: suit, judgment, appeal steps, prior stay application, notice of sale"
+      ],
+      "instruction": "Reproduce only the chronology actually on record; keep dates, file numbers and annexure references accurate."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue for determination",
+      "text": "4. The single issue for determination by this Honourable Court is whether {{issue for determination}}.",
+      "fields": [
+        "issue for determination"
+      ],
+      "instruction": "State one clear issue mirroring the order sought."
+    },
+    {
+      "id": "section-5",
+      "heading": "Order and procedural requirement for a pending appeal",
+      "text": "5. Order 43 rule 4(3) of the Civil Procedure Rules, and rule 2(2) of the Judicature (Court of Appeal) Rules, presuppose that an application for stay of execution pending appeal is made after the appeal has been filed. {{pending appeal satisfied}}\n\n6. In the matter of {{prior application and its dismissal}}, {{prior dismissal reason and why it does not bar this application}}.",
+      "fields": [
+        "pending appeal satisfied",
+        "prior application and its dismissal",
+        "prior dismissal reason and why it does not bar this application"
+      ],
+      "instruction": "Show the appeal is properly on foot before this Court and address any prior dismissal on procedural grounds."
+    },
+    {
+      "id": "section-6",
+      "heading": "Grounds for the grant of stay of execution",
+      "text": "7. In P.K. Sengendo v Busulwa Lawrence & Another, Court of Appeal Civil Application No. 207 of 2014, the Court held that, generally, the courts will deny stay where what was sought to be executed is payment of a sum of money, reason being that money can always be returned; but where the subject matter is property capable of permanent alienation and therefore capable of rendering the appeal nugatory, for example transfer, the court will exercise its discretion in favour of the applicant so as to give benefit to the appeal to be attended to on its merits.\n\n8. {{subject matter is capable of permanent alienation}}.\n\n9. {{serious and imminent threat of execution}}.\n\n10. {{appeal rendered nugatory if granted or refused}}.\n\n11. {{substantial loss and the balance of convenience}}.\n\n12. {{prospects of success of the appeal}}.",
+      "fields": [
+        "subject matter is capable of permanent alienation",
+        "serious and imminent threat of execution",
+        "appeal rendered nugatory if granted or refused",
+        "substantial loss and the balance of convenience",
+        "prospects of success of the appeal"
+      ],
+      "instruction": "Apply the Sengendo principles to the facts; stay discretion is exceptional and must be strictly shown, not merely asserted."
+    },
+    {
+      "id": "section-7",
+      "heading": "Interests of justice",
+      "text": "13. {{interests of justice and length of delay}}.",
+      "fields": [
+        "interests of justice and length of delay"
+      ],
+      "instruction": "Address the absence of unreasonable delay and any equitable considerations arising from the prior proceedings."
+    },
+    {
+      "id": "section-8",
+      "heading": "Conclusion and prayer",
+      "text": "14. For the reasons given above, the Applicants submit that they have made out a case for the grant of an order staying execution of the orders and judgment in {{underlying suit number}} pending the determination of {{appeal number}}.\n\nWHEREFORE, the Applicants pray that this Honourable Court be pleased to grant the application staying execution of the orders and judgment in {{underlying suit number}} pending determination of the appeal, and that {{costs prayer}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "underlying suit number",
+        "appeal number",
+        "underlying suit number",
+        "costs prayer",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Ensure the prayer mirrors the orders in the notice of motion."
+    }
+  ],
+  "safety": "Verify the judgment and decree, the appeal and its record, the acts of execution complained of, the citations and current law, the prospects of the appeal and procedural practice for filing submissions.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
