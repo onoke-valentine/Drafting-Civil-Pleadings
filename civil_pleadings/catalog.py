@@ -1522,3 +1522,9 @@ TEMPLATES['stay-leave-appeal-motion'] = {
     'title': 'Notice of motion: stay of execution pending leave to appeal',
     'description': 'Notice of motion and supporting affidavit (with schematic written submissions) seeking a stay of execution pending a leave-to-appeal application, with a mandatory injunction preserving the status quo over land undergoing subdivision and alienation, and readiness to provide security.',
     'fields': list(dict.fromkeys(f for _, text, _ in STAY_LEAVE_APPEAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .administrator_ad_litem_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS
+TEMPLATES['administrator-ad-litem-motion'] = {
+    'title': 'Notice of motion: appointment of an administrator ad litem (pending appeal / mediation settlement)',
+    'description': 'Notice of motion and supporting affidavit (with schematic written submissions and summary of evidence) seeking appointment of an administrator ad litem for the limited purpose of representing the estate of a deceased appellant in a pending appeal and giving effect to a mediated settlement, with substitution of the deceased party and adoption of the settlement.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
