@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.1",
+  "id": "substituted-party-submissions",
+  "title": "Written submissions: substitution of a deceased party in a pending appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Written submissions in support of an application to substitute a deceased party in a pending appeal or application in the Court of Appeal, including appointment as legal representative and a limited grant to a nominee.",
+  "fields": [
+    "court",
+    "application number",
+    "prior application number",
+    "appeal number",
+    "applicants",
+    "respondents",
+    "constitutional basis",
+    "statutory basis",
+    "rule basis",
+    "orders sought",
+    "deponent",
+    "date of affidavit",
+    "deceased party",
+    "date of death",
+    "background chronology: the deceased party instituting the appeal or application, the death before hearing, the grant of letters of administration to the applicants, their attendance at court and the filing of this application",
+    "non-abatement provision for appeals and applications",
+    "definition of legal representative",
+    "grant of letters of administration and interest shown",
+    "the nominee or legal representative sought to be substituted for the deceased respondent",
+    "succession provision permitting a limited grant to a nominee where the representative is unable or unwilling to act",
+    "the four conditions for a limited grant under the succession provision",
+    "application of the conditions to the facts",
+    "prayer for substitution and consequential orders",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{prior application number}})\n(ARISING FROM {{appeal number}})\n\n{{applicants}} .................................. APPLICANTS\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nAPPLICANTS’ WRITTEN SUBMISSIONS",
+      "fields": [
+        "court",
+        "application number",
+        "prior application number",
+        "appeal number",
+        "applicants",
+        "respondents"
+      ],
+      "instruction": "Verify the court, the application, the prior application and the appeal numbers."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "This application is brought by notice of motion under {{constitutional basis}}, {{statutory basis}} and {{rule basis}}, seeking orders that {{orders sought}}.\n\nThe application is supported by the affidavit of {{deponent}}, sworn on {{date of affidavit}}, and is accompanied by a summary of evidence. The Applicants are the legal representatives of the estate of {{deceased party}}, who died on {{date of death}}.",
+      "fields": [
+        "constitutional basis",
+        "statutory basis",
+        "rule basis",
+        "orders sought",
+        "deponent",
+        "date of affidavit",
+        "deceased party",
+        "date of death"
+      ],
+      "instruction": "State the provisions invoked and mirror the notice of motion exactly; identify who the deceased party was and the pending proceedings."
+    },
+    {
+      "id": "section-3",
+      "heading": "Background",
+      "text": "{{background chronology: the deceased party instituting the appeal or application, the death before hearing, the grant of letters of administration to the applicants, their attendance at court and the filing of this application}}.",
+      "fields": [
+        "background chronology: the deceased party instituting the appeal or application, the death before hearing, the grant of letters of administration to the applicants, their attendance at court and the filing of this application"
+      ],
+      "instruction": "Reproduce only the chronology deponed; annex the grant of letters of administration and the death certificate."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue 1",
+      "text": "Whether the Applicants can be substituted as parties in place of the deceased.\n\n{{non-abatement provision for appeals and applications}}.\n\n{{definition of legal representative}}.\n\n{{grant of letters of administration and interest shown}}.",
+      "fields": [
+        "non-abatement provision for appeals and applications",
+        "definition of legal representative",
+        "grant of letters of administration and interest shown"
+      ],
+      "instruction": "Apply the non-abatement provisions to both appeals and applications; show the grant and the demonstrated willingness to prosecute."
+    },
+    {
+      "id": "section-5",
+      "heading": "Issue 2",
+      "text": "Whether {{the nominee or legal representative sought to be substituted for the deceased respondent}} can be made a party in place of the deceased.\n\n{{succession provision permitting a limited grant to a nominee where the representative is unable or unwilling to act}}.\n\n{{the four conditions for a limited grant under the succession provision}}.\n\n{{application of the conditions to the facts}}.",
+      "fields": [
+        "the nominee or legal representative sought to be substituted for the deceased respondent",
+        "succession provision permitting a limited grant to a nominee where the representative is unable or unwilling to act",
+        "the four conditions for a limited grant under the succession provision",
+        "application of the conditions to the facts"
+      ],
+      "instruction": "Apply the limited-grant conditions to the facts; explain necessity, inability or unwillingness, and why the appointment serves the interest of justice."
+    },
+    {
+      "id": "section-6",
+      "heading": "Conclusion and prayer",
+      "text": "For the reasons set out above, the Applicants pray that {{prayer for substitution and consequential orders}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "prayer for substitution and consequential orders",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Pray for substitution in each of the pending proceedings and for costs."
+    }
+  ],
+  "safety": "Verify the grant of letters of administration, the pending proceedings, the non-abatement rules, the succession provision for limited grants and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

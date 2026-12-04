@@ -1462,3 +1462,9 @@ TEMPLATES['appeal-strike-out-motion'] = {
     'title': 'Notice of motion: strike out notice of appeal for failure to institute the appeal',
     'description': 'Application to the Court of Appeal to strike out a notice of appeal (treated as withdrawn) where the intended appellant has failed to take the essential steps to institute the appeal within the prescribed time, with affidavit and summary of evidence.',
     'fields': list(dict.fromkeys(f for _, text, _ in APPEAL_STRIKE_OUT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
+TEMPLATES['substituted-party-submissions'] = {
+    'title': 'Written submissions: substitution of a deceased party in a pending appeal',
+    'description': 'Written submissions in support of an application to substitute a deceased party in a pending appeal or application in the Court of Appeal, including appointment as legal representative and a limited grant to a nominee.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
