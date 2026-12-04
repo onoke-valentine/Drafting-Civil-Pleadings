@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.1",
+  "id": "stay-execution-appeal-motion",
+  "title": "Notice of motion: stay of execution pending appeal in the Court of Appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal, with affidavit and summary of evidence.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "underlying suit number",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "hearing date and time",
+    "stay of execution pending appeal",
+    "costs",
+    "deponent",
+    "failure in the high court",
+    "appeal steps taken",
+    "imminent threat of execution",
+    "made without unreasonable delay",
+    "appeal rendered nugatory",
+    "serious questions and likelihood of success",
+    "status quo and justice",
+    "place and date",
+    "issue date",
+    "filing details",
+    "service address",
+    "capacity",
+    "unsuccessful party",
+    "judgment annexure",
+    "notice of appeal and request",
+    "notice of appeal annexures",
+    "appeal pending",
+    "record of appeal annexures",
+    "threat of execution",
+    "report of sale",
+    "visit and photographs",
+    "photographs annexures",
+    "further visit and construction",
+    "construction annexures",
+    "notice to persons carrying out works",
+    "response of persons carrying out works",
+    "application without unreasonable delay",
+    "appeal raises serious questions",
+    "advice to stay execution",
+    "advice that grounds warrant stay",
+    "substantial loss",
+    "interests of justice",
+    "swears for stay",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the appeal, the underlying suit and the procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n(a) {{stay of execution pending appeal}}.\n(b) {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "stay of execution pending appeal",
+        "costs"
+      ],
+      "instruction": "Identify the judgment and decree to be stayed and the appeal pending; tie the stay to that appeal."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are set out in the affidavit of {{deponent}}, the Applicant herein, which shall be read and relied upon at the hearing, but briefly the grounds are that:\n\n(a) {{failure in the high court}}.\n(b) {{appeal steps taken}}.\n(c) {{imminent threat of execution}}.\n(d) {{made without unreasonable delay}}.\n(e) {{appeal rendered nugatory}}.\n(f) {{serious questions and likelihood of success}}.\n(g) {{status quo and justice}}.",
+      "fields": [
+        "deponent",
+        "failure in the high court",
+        "appeal steps taken",
+        "imminent threat of execution",
+        "made without unreasonable delay",
+        "appeal rendered nugatory",
+        "serious questions and likelihood of success",
+        "status quo and justice"
+      ],
+      "instruction": "State the procedural history, the threat of execution with particulars, the timing, the prospects of the appeal and the balance of convenience."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nLODGED in the Registry of this Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the motion, the appeal and the underlying suit."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} care of {{service address}} do solemnly swear and state as follows:\n\n1. THAT {{capacity}}.\n\n2. THAT {{unsuccessful party}}. {{judgment annexure}}\n\n3. THAT {{notice of appeal and request}}. {{notice of appeal annexures}}\n\n4. THAT {{appeal pending}}. {{record of appeal annexures}}\n\n5. THAT {{threat of execution}}.\n\n6. THAT {{report of sale}}.\n\n7. THAT {{visit and photographs}}. {{photographs annexures}}\n\n8. THAT {{further visit and construction}}. {{construction annexures}}\n\n9. THAT {{notice to persons carrying out works}}.\n\n10. THAT {{response of persons carrying out works}}.\n\n11. THAT {{application without unreasonable delay}}.\n\n12. THAT {{appeal rendered nugatory}}.\n\n13. THAT {{appeal raises serious questions}}.\n\n14. THAT {{advice to stay execution}}.\n\n15. THAT {{advice that grounds warrant stay}}.\n\n16. THAT {{substantial loss}}.\n\n17. THAT {{interests of justice}}.\n\n18. THAT {{swears for stay}}.\n\n19. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "service address",
+        "capacity",
+        "unsuccessful party",
+        "judgment annexure",
+        "notice of appeal and request",
+        "notice of appeal annexures",
+        "appeal pending",
+        "record of appeal annexures",
+        "threat of execution",
+        "report of sale",
+        "visit and photographs",
+        "photographs annexures",
+        "further visit and construction",
+        "construction annexures",
+        "notice to persons carrying out works",
+        "response of persons carrying out works",
+        "application without unreasonable delay",
+        "appeal rendered nugatory",
+        "appeal raises serious questions",
+        "advice to stay execution",
+        "advice that grounds warrant stay",
+        "substantial loss",
+        "interests of justice",
+        "swears for stay",
+        "truth and sources"
+      ],
+      "instruction": "Verify the judgment, the appeal, the acts of execution complained of and the photographs; attach the judgment, the notice of appeal, the request for the record, the index to the record of appeal, the memorandum of appeal and the photographs."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN by me the said {{deponent}} at {{jurat place}} this {{jurat date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place",
+        "jurat date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nSUMMARY OF EVIDENCE\n\nThe Applicant shall adduce evidence to show that there is a serious and imminent threat of execution of the judgment and decree, that the appeal raises serious questions of law and fact with a high likelihood of success, and that the appeal would be rendered nugatory unless execution is stayed.\n\nWITNESSES\nEvidence by affidavit.\n\nLIST OF DOCUMENTS\nAs annexed to the affidavit, and any other documents with the leave of Court.\n\nLIST OF AUTHORITIES\n1. The Constitution of the Republic of Uganda, 1995.\n2. The Civil Procedure Act.\n3. The Civil Procedure Rules.\n4. The Judicature (Court of Appeal) Rules.\n5. Any other authorities as may be relied upon by leave of Court.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondents",
+        "place and date"
+      ],
+      "instruction": "State the evidence, witnesses, documents and authorities relied upon."
+    }
+  ],
+  "safety": "Verify the judgment and decree, the appeal and its record, the acts of execution complained of, the photographs and annexures, the timing, the prospects of the appeal, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

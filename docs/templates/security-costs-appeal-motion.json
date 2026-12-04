@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.1",
+  "id": "security-costs-appeal-motion",
+  "title": "Notice of motion: security for costs in the Court of Appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to the Court of Appeal for an order that the appellant furnish security for the decreed sums, the costs of the suit and further security for the costs of opposing the appeal, with affidavit and summary of evidence.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "underlying suit number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "security for decreed sum",
+    "security for suit costs",
+    "further security for appeal costs",
+    "costs",
+    "deponent",
+    "no assets",
+    "unsatisfied decree",
+    "recovery attempts failed",
+    "appeal unlikely to succeed",
+    "no prejudice",
+    "justice",
+    "place and date",
+    "issue date",
+    "filing details",
+    "service address",
+    "capacity",
+    "involvement in suit",
+    "underlying claim",
+    "caveat annexures",
+    "judgment in applicant's favour",
+    "judgment annexure",
+    "estate background",
+    "taxed costs",
+    "bill of costs annexures",
+    "respondent's means",
+    "recovery attempts",
+    "advice on appeal",
+    "advice annexures",
+    "further security",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the appeal, the underlying suit and the procedural basis, including any express security-for-costs rule."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard for declarations and orders that:\n\n(a) The Respondent furnish security for:\n(i) {{security for decreed sum}}.\n(ii) {{security for suit costs}}.\n(b) The Respondent furnish further security for {{further security for appeal costs}}.\n(c) {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "security for decreed sum",
+        "security for suit costs",
+        "further security for appeal costs",
+        "costs"
+      ],
+      "instruction": "Identify the decree, the taxed or assessed costs, the further security sought for the appeal and the costs of the application."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that this application is supported by the affidavit of {{deponent}}, the Applicant herein, which shall be read and relied upon at the hearing, but briefly the grounds are that:\n\n(a) {{no assets}}.\n(b) {{unsatisfied decree}}.\n(c) {{recovery attempts failed}}.\n(d) {{appeal unlikely to succeed}}.\n(e) {{no prejudice}}.\n(f) {{justice}}.",
+      "fields": [
+        "deponent",
+        "no assets",
+        "unsatisfied decree",
+        "recovery attempts failed",
+        "appeal unlikely to succeed",
+        "no prejudice",
+        "justice"
+      ],
+      "instruction": "State the decree and taxation history, the respondent's means, the prospects of the appeal and the absence of prejudice."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and the seal of this Honourable Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF APPLICATION",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion, the appeal and the underlying suit."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} care of {{service address}} do hereby solemnly make oath and state as hereunder:\n\n1. THAT I am {{capacity}}.\n\n2. THAT {{involvement in suit}}.\n\n3. THAT {{underlying claim}}. {{caveat annexures}}\n\n4. THAT {{judgment in applicant's favour}}. {{judgment annexure}}\n\n5. THAT {{estate background}}.\n\n6. THAT {{taxed costs}}. {{bill of costs annexures}}\n\n7. THAT {{respondent's means}}.\n\n8. THAT {{recovery attempts}}.\n\n9. THAT {{advice on appeal}}. {{advice annexures}}\n\n10. THAT {{further security}}.\n\n11. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "service address",
+        "capacity",
+        "involvement in suit",
+        "underlying claim",
+        "caveat annexures",
+        "judgment in applicant's favour",
+        "judgment annexure",
+        "estate background",
+        "taxed costs",
+        "bill of costs annexures",
+        "respondent's means",
+        "recovery attempts",
+        "advice on appeal",
+        "advice annexures",
+        "further security",
+        "truth and sources"
+      ],
+      "instruction": "Verify the decree, the taxation certificate, the appeal record and the respondent's means; attach the caveat, the judgment, the bill of costs, the certificate of taxation and the relevant pages of the record of appeal."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by me the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL APPEAL NO. {{appeal number}})\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nSUMMARY OF EVIDENCE\n\nThe Applicant was granted a decree in the underlying suit. The costs awarded by the Court were taxed and remain unsatisfied. The Respondent has commenced an appeal.\n\nThe Applicant seeks security for the decreed sums and the costs of the suit, and further security for the costs of opposing the appeal.\n\nWITNESSES\nEvidence by affidavit.\n\nLIST OF DOCUMENTS\nAs annexed to the affidavit, and any other documents with the leave of Court.\n\nLIST OF AUTHORITIES\n1. The Civil Procedure Act.\n2. The Civil Procedure Rules.\n3. The Judicature (Court of Appeal) Rules.\n4. Any other authorities as may be relied upon by leave of Court.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "place and date"
+      ],
+      "instruction": "State the evidence, witnesses, documents and authorities relied upon."
+    }
+  ],
+  "safety": "Verify the decree and taxation, the appeal and its record, the appellant's means, the request for security for the decreed sums, suit costs and further appeal costs, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
