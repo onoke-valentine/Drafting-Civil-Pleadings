@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.1",
+  "id": "execution-stay-reply-affidavit",
+  "title": "Affidavit in reply: judgment creditor opposing an application to stay execution",
+  "jurisdiction": "Uganda",
+  "purpose": "Judgment creditor affidavit in reply in an execution-stage application to stay execution, opposing paragraph by paragraph, raising a preliminary objection, relying on effective service as the basis of the decree and on the applicant guarantor position, and exhibiting the facility and guarantee documents.",
+  "fields": [
+    "court",
+    "application number",
+    "execution application",
+    "underlying suit",
+    "applicant",
+    "respondent",
+    "deponent",
+    "respondent advocates",
+    "deponent capacity",
+    "legal officer title",
+    "legal officer",
+    "replied paragraphs 1",
+    "replied paragraph 2",
+    "replied paragraphs 3",
+    "replied paragraph 4",
+    "replied paragraphs 5",
+    "replied paragraph 6",
+    "principal debtor",
+    "facility description",
+    "facility documents",
+    "witness 1",
+    "document 1",
+    "document 3",
+    "place",
+    "day",
+    "month",
+    "year",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL MISC. APPLICATION NO. {{application number}}\n(ARISING FROM {{execution application}})\n(ALL ARISING FROM {{underlying suit}})\n\n{{applicant}} .......................... APPLICANT\nVERSUS\n{{respondent}} .......................... RESPONDENT\n\nAFFIDAVIT IN REPLY",
+      "fields": [
+        "court",
+        "application number",
+        "execution application",
+        "underlying suit",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, the application number, the execution application and the underlying suit from which all arise; confirm how the Respondent (judgment creditor) is named and described."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "I, {{deponent}}, of c/o {{respondent advocates}}, do solemnly swear and state as follows:\n\n1. That I am {{deponent capacity}} of the Respondent, and I swear this affidavit in that capacity.\n\n2. That with the help of the Respondent's {{legal officer title}}, {{legal officer}}, I have read and understood the Applicant's Application with its affidavit in support, and I reply as follows.",
+      "fields": [
+        "deponent",
+        "respondent advocates",
+        "deponent capacity",
+        "legal officer title",
+        "legal officer"
+      ],
+      "instruction": "Identify the deponent and capacity; name the legal officer whose assistance was used; confirm the application and supporting affidavit were read before replying."
+    },
+    {
+      "id": "section-3",
+      "heading": "Preliminary objection and general denial",
+      "text": "3. That I have been informed by the said Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that the Applicant's application is frivolous and vexatious, it lacks merit, and at the hearing the Respondent shall raise a preliminary objection to that effect.\n\n4. That the contents of Paragraph 1 of the affidavit supporting the application are noted.\n\n5. That in specific reply to Paragraphs {{replied paragraphs 1}} of the Applicant's affidavit in support of the Application, I have been informed by the Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that the said application is meritless.\n\n6. That in specific reply to Paragraph {{replied paragraph 2}} of the Applicant's affidavit in support of his application, I have been informed by the Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that there is no likelihood of success on the part of the Applicant in the said application whatsoever.",
+      "fields": [
+        "legal officer title",
+        "legal officer",
+        "replied paragraphs 1",
+        "legal officer title",
+        "legal officer",
+        "replied paragraph 2",
+        "legal officer title",
+        "legal officer"
+      ],
+      "instruction": "State the preliminary objection expressly; answer every paragraph of the supporting affidavit paragraph by paragraph; attribute information from others to its source and state the deponent's belief."
+    },
+    {
+      "id": "section-4",
+      "heading": "Service and the decree under execution",
+      "text": "7. That the contents of Paragraphs {{replied paragraphs 3}} of the affidavit supporting the application are noted and the Respondent is entitled to recover its moneys.\n\n8. That in specific reply to Paragraph {{replied paragraph 4}} of the affidavit supporting the application, I have been informed by the Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that the Applicant was duly and effectively served with summons, the basis upon which Court entered a decree against him.\n\n9. That contents of Paragraphs {{replied paragraphs 5}} of the affidavit supporting the application are noted.",
+      "fields": [
+        "replied paragraphs 3",
+        "replied paragraph 4",
+        "legal officer title",
+        "legal officer",
+        "replied paragraphs 5"
+      ],
+      "instruction": "Attack the premise of the application: show service, the decree entered on that basis and the entitlement to execute; attach proof of service and the decree where available."
+    },
+    {
+      "id": "section-5",
+      "heading": "Guarantee and the underlying credit",
+      "text": "10. That in specific answer to Paragraph {{replied paragraph 6}} of the affidavit supporting the application, the Applicant guaranteed {{principal debtor}} (the 1st Defendant in {{underlying suit}}) while he was acquiring the {{facility description}} from the Respondent. Hereto attached is a copy of the {{facility documents}} marked \"A\".",
+      "fields": [
+        "replied paragraph 6",
+        "principal debtor",
+        "underlying suit",
+        "facility description",
+        "facility documents"
+      ],
+      "instruction": "Identify the principal debtor and the underlying facility; attach the guarantee and the loan documents; show the applicant's liability as guarantor."
+    },
+    {
+      "id": "section-6",
+      "heading": "Abuse of process and motive",
+      "text": "11. That I have been informed by the Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that the instant application is a gross abuse of Court process instituted in bad faith to waste Court's time.\n\n12. That I have further been informed by the Respondent's {{legal officer title}}, {{legal officer}}, whose information I verily believe to be true, that the instant application was instituted in bad faith to prevent the Respondent from recovering its {{facility description}} from the Applicant, which adversely affects the Respondent's business and disrupts its service to the larger community.",
+      "fields": [
+        "legal officer title",
+        "legal officer",
+        "legal officer title",
+        "legal officer",
+        "facility description"
+      ],
+      "instruction": "State the bad-faith and abuse-of-process grounds with particulars (timing, conduct, effect on the judgment creditor); avoid bare conclusions."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prayers",
+      "text": "13. That it is in the interest of justice and fairness that this Honourable Court dismisses the instant application.\n\n14. That I pray this Honourable Court awards costs of the application to the Respondent.\n\n15. That it is in the interest of justice and fairness that this Honourable Court allows execution to proceed against the Applicant.\n\n16. That whatever I have stated herein is true and correct to the best of my knowledge and belief save for those paragraphs whose source of information has been disclosed herein.",
+      "fields": [],
+      "instruction": "Prayers must mirror the relief the judgment creditor needs: dismissal, costs and leave to execute; include the source-of-information saving clause."
+    },
+    {
+      "id": "section-8",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL MISC. APPLICATION NO. {{application number}}\n(ARISING FROM {{execution application}})\n(ALL ARISING FROM {{underlying suit}})\n\n{{applicant}} .......................... APPLICANT\nVERSUS\n{{respondent}} .......................... RESPONDENT\n\nSUMMARY OF EVIDENCE\n\nAt the hearing, the Respondent shall lead evidence to prove that the instant application is frivolous and vexatious and that there are no grounds to warrant a stay of execution; that Court should dismiss the application and allow execution against the Applicant.\n\nLIST OF WITNESSES\n1. {{witness 1}}.\n2. Any other witness with leave of Court.\n\nLIST OF DOCUMENTS\n1. {{document 1}} (loan/facility documents).\n2. The decree.\n3. {{document 3}} (applicant's account statement).\n4. Any other document with leave of Court.\n\nLIST OF AUTHORITIES\n1. The Constitution of the Republic of Uganda.\n2. The Civil Procedure Act.\n3. The Evidence Act.\n4. The Contracts Act.\n5. The Civil Procedure Rules.\n6. The Mortgage Act.\n7. The Micro Finance Deposit-Taking Institutions (Registered Societies) Regulations.\n8. Case law.\n9. Any other authorities with leave of Court.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE RESPONDENT\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "court",
+        "application number",
+        "execution application",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "witness 1",
+        "document 1",
+        "document 3",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Keep the witness, document and authority lists accurate; verify the current editions, rule numbering and the instruments applicable to the creditor (e.g. deposit-taking institutions) before filing."
+    },
+    {
+      "id": "section-9",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\nBy the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDrawn & filed by:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-10",
+      "heading": "Annexures",
+      "text": "A. The {{facility documents}} (facility agreement, guarantee and security documents), certified as true copies.\nB. The decree in {{underlying suit}}.\nC. The Applicant's loan account statement.\n\nEach annexure must be marked and referred to in the affidavit by letter.",
+      "fields": [
+        "facility documents",
+        "underlying suit"
+      ],
+      "instruction": "Mark annexures consecutively; certify true copies where required; ensure the annexed decree matches the relief recited."
+    }
+  ],
+  "safety": "Verify the application, the execution application and the underlying suit chain, the decree and the proof of effective service, the guarantee and facility annexures, the paragraph-by-paragraph replies and the source attribution and belief for information-based paragraphs, and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

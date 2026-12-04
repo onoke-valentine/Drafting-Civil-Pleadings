@@ -1461,6 +1461,7 @@ from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
 from .election_petition_appeal_strike_out_motion import SECTIONS as ELECTION_PETITION_APPEAL_STRIKE_OUT_SECTIONS
 from .attachment_before_judgment_summons import SECTIONS as ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_SECTIONS
 from .administrator_ad_litem_execution_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_EXECUTION_SECTIONS
+from .execution_stay_reply_affidavit import SECTIONS as EXECUTION_STAY_REPLY_AFFIDAVIT_SECTIONS
 TEMPLATES['appeal-strike-out-motion'] = {
     'title': 'Notice of motion: strike out notice of appeal for failure to institute the appeal',
     'description': 'Application to the Court of Appeal to strike out a notice of appeal (treated as withdrawn) where the intended appellant has failed to take the essential steps to institute the appeal within the prescribed time, with affidavit and summary of evidence.',
@@ -1477,6 +1478,10 @@ TEMPLATES['administrator-ad-litem-execution-motion'] = {
     'title': 'Notice of motion: appointment of an administrator ad litem for execution of an outstanding judgment',
     'description': "Notice of motion and supporting affidavit seeking limited letters of administration ad litem in favour of a deceased judgment debtor's survivors so that an outstanding judgment can be executed, with substitution of the administrators for the deceased and amendment of the pleadings in the head suit.",
     'fields': list(dict.fromkeys(f for _, text, _ in ADMINISTRATOR_AD_LITEM_EXECUTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['execution-stay-reply-affidavit'] = {
+    'title': 'Affidavit in reply: judgment creditor opposing an application to stay execution',
+    'description': 'Judgment creditor affidavit in reply in an execution-stage application to stay execution, opposing paragraph by paragraph, raising a preliminary objection, relying on effective service as the basis of the decree and on the applicant guarantor position, and exhibiting the facility and guarantee documents.',
+    'fields': list(dict.fromkeys(f for _, text, _ in EXECUTION_STAY_REPLY_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
 
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 TEMPLATES['substituted-party-submissions'] = {

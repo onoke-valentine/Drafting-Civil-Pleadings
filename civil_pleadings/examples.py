@@ -169,6 +169,10 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'CCCC', 'respondent 1': 'DDDD', 'respondent 2': 'EEEE', 'deceased': 'FFFF', 'deponent': 'CCCC'})
         return values
+    if slug == 'execution-stay-reply-affidavit':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB SACCO LTD', 'deponent': 'DDDD', 'legal officer': 'CCCC', 'filing details': 'M/S BBBB SACCO - Legal Department, [address withheld]'})
+        return values
     if slug == 'substituted-party-submissions':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicants': '1. AAAA\n2. BBBB (Administrators of the estate of the late CCCC)', 'respondents': '1. DDDD\n2. EEEE', 'deponent': 'AAAA', 'filing details': 'MMMM Advocates, [address withheld]'})
