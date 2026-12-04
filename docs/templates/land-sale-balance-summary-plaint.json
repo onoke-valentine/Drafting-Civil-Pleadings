@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.1",
+  "id": "land-sale-balance-summary-plaint",
+  "title": "Plaint: outstanding land-sale balance",
+  "jurisdiction": "Uganda",
+  "purpose": "Summary plaint, evidence summary and verifying affidavit for a land-sale balance.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "procedural basis",
+    "plaintiff details and address",
+    "defendant details and service",
+    "claim",
+    "sellers and agreement",
+    "agreement annexure",
+    "price payments and balance",
+    "repayment deadline and demands",
+    "defence allegation",
+    "notice",
+    "jurisdiction",
+    "principal",
+    "costs and other relief",
+    "place and date",
+    "signature and filing details",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities",
+    "deponent details",
+    "capacity and knowledge",
+    "debt and particulars",
+    "belief as to defence",
+    "verification and truth",
+    "jurat place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendant}} .................... DEFENDANT\n\nPLAINT UNDER SUMMARY PROCEDURE\n{{procedural basis}}",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant",
+        "procedural basis"
+      ],
+      "instruction": "Identify the parties, court and applicable procedure."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff details and address}}.\n\n2. {{defendant details and service}}.\n\n3. {{claim}}.",
+      "fields": [
+        "plaintiff details and address",
+        "defendant details and service",
+        "claim"
+      ],
+      "instruction": "Identify the parties, service and the claimed liquidated sum."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{sellers and agreement}}. {{agreement annexure}}.\n\n(b) {{price payments and balance}}.\n\n(c) {{repayment deadline and demands}}.\n\n5. {{defence allegation}}.\n\n6. {{notice}}.\n\n7. {{jurisdiction}}.",
+      "fields": [
+        "sellers and agreement",
+        "agreement annexure",
+        "price payments and balance",
+        "repayment deadline and demands",
+        "defence allegation",
+        "notice",
+        "jurisdiction"
+      ],
+      "instruction": "Plead the parties to the contract, entitlement to the balance, price, credits, due date and demands."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{principal}}.\n(b) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\n{{signature and filing details}}",
+      "fields": [
+        "principal",
+        "costs and other relief",
+        "place and date",
+        "signature and filing details"
+      ],
+      "instruction": "Check the account, standing, appropriate forum and summary procedure."
+    },
+    {
+      "id": "section-5",
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\n{{summary of evidence}}\n\nLIST OF WITNESSES\n{{witnesses}}\n\nLIST OF DOCUMENTS\n{{documents}}\n\nLIST OF AUTHORITIES\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\n{{signature and filing details}}",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date",
+        "signature and filing details"
+      ],
+      "instruction": "List documents, witnesses and authorities."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "AFFIDAVIT VERIFYING PLAINT\n\nI, {{deponent details}}, swear and state:\n\n1. {{capacity and knowledge}}.\n\n2. {{debt and particulars}}.\n\n3. {{belief as to defence}}.\n\n4. {{verification and truth}}.\n\nSWORN at {{jurat place and date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n\n____________________________\nCOMMISSIONER FOR OATHS",
+      "fields": [
+        "deponent details",
+        "capacity and knowledge",
+        "debt and particulars",
+        "belief as to defence",
+        "verification and truth",
+        "jurat place and date"
+      ],
+      "instruction": "Use the deponent’s own knowledge and beliefs and the applicable form; do not pre-sign a jurat."
+    }
+  ],
+  "safety": "Verify the agreement, translation, standing, payments, affidavit, summary procedure and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
