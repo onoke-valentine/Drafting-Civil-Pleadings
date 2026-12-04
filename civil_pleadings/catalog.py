@@ -1458,10 +1458,15 @@ TEMPLATES['substituted-service-submissions'] = {
     'fields': list(dict.fromkeys(f for _, text, _ in SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
 
 from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
+from .election_petition_appeal_strike_out_motion import SECTIONS as ELECTION_PETITION_APPEAL_STRIKE_OUT_SECTIONS
 TEMPLATES['appeal-strike-out-motion'] = {
     'title': 'Notice of motion: strike out notice of appeal for failure to institute the appeal',
     'description': 'Application to the Court of Appeal to strike out a notice of appeal (treated as withdrawn) where the intended appellant has failed to take the essential steps to institute the appeal within the prescribed time, with affidavit and summary of evidence.',
     'fields': list(dict.fromkeys(f for _, text, _ in APPEAL_STRIKE_OUT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['election-petition-appeal-strike-out-motion'] = {
+    'title': 'Notice of motion: strike out an election petition appeal for failure to take essential steps',
+    'description': 'Application to the Court of Appeal to strike out an election petition appeal for want of a valid oral notice of appeal, non-service of the notice of appeal and a record of appeal filed out of time, with supporting affidavit and summary of evidence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ELECTION_PETITION_APPEAL_STRIKE_OUT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
 
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 TEMPLATES['substituted-party-submissions'] = {

@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "id": "election-petition-appeal-strike-out-motion",
+  "title": "Notice of motion: strike out an election petition appeal for failure to take essential steps",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to the Court of Appeal to strike out an election petition appeal for want of a valid oral notice of appeal, non-service of the notice of appeal and a record of appeal filed out of time, with supporting affidavit and summary of evidence.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "petition number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing day",
+    "hearing month",
+    "year",
+    "hearing time",
+    "strike out order",
+    "costs order",
+    "deponent",
+    "judgment date",
+    "notice date",
+    "service period",
+    "place",
+    "day",
+    "month",
+    "applicant counsel",
+    "co-counsel",
+    "lodge day",
+    "filing details",
+    "deponent address",
+    "counsel addresses",
+    "petition role",
+    "appeal role",
+    "oral notice provision",
+    "annexure B",
+    "memorandum date",
+    "record period",
+    "lapse date",
+    "record date",
+    "annexure C",
+    "annexure D",
+    "jurat day",
+    "jurat place",
+    "commissioner details",
+    "joint filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nELECTION PETITION APPEAL CIVIL APPLICATION NO. {{application number}}\n(ARISING FROM ELECTION PETITION APPEAL NO. {{appeal number}})\n(ARISING FROM {{petition number}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "petition number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Check the court station, the appeal and the election petition from which it arises; confirm the rules invoked and whether a single justice or the full court must hear the application."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} of {{hearing month}}, {{year}} at {{hearing time}} o'clock in the forenoon or afternoon or soon thereafter as the Applicant can be heard on an application for orders that:\n\n1. {{strike out order}}.\n2. {{costs order}}.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "strike out order",
+        "costs order"
+      ],
+      "instruction": "State the essential-steps failure with particularity; include a costs order; keep the orders within the application's scope."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds upon which this application is based are set out in the affidavit of {{deponent}}, the Applicant, attached hereto, which shall be read and relied upon at the hearing but briefly are that:\n\n(i) No valid oral notice of appeal was given by the Respondent upon delivery of the judgment of the lower court on {{judgment date}}.\n(ii) The Respondent accordingly filed a written notice of appeal on the {{notice date}}, which was signed and sealed by the lower court on the same day.\n(iii) The notice of appeal was not served on the Applicant or his lawyers within {{service period}} as required by law or at all.\n(iv) The Respondent filed the record of appeal in this Court outside the time prescribed by law.\n(v) The Respondent accordingly failed to take the essential steps in the proceedings within the prescribed time without sufficient or justifiable cause.\n(vi) The Applicant shall be prejudiced by having to defend an appeal that is incompetent within the law.\n(vii) The interests of justice demand that this application is allowed.",
+      "fields": [
+        "deponent",
+        "judgment date",
+        "notice date",
+        "service period"
+      ],
+      "instruction": "Set out the chronology with dates from the record; identify the specific rule for each step; annex documentary proof of each failure."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{applicant counsel}}\nJOINT COUNSEL FOR THE APPLICANT\n\n{{co-counsel}}\nJOINT COUNSEL FOR THE APPLICANT\n\nLODGED in the Registry of this Honourable Court this {{lodge day}} day of {{month}}, {{year}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "applicant counsel",
+        "co-counsel",
+        "lodge day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Confirm joint filing where instructed; verify the lodging note, the registrar's seal and each counsel's signature block."
+    },
+    {
+      "id": "section-5",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nELECTION PETITION APPEAL CIVIL APPLICATION NO. {{application number}}\n(ARISING FROM ELECTION PETITION APPEAL NO. {{appeal number}})\n(ARISING FROM {{petition number}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nAPPLICANT'S SUMMARY OF EVIDENCE\n\nThe Applicant shall lead evidence at the hearing that no valid oral notice of appeal was given upon delivery of the judgment of the lower court, and that the written notice of appeal filed afterwards was not served on the Applicant within the prescribed time; and that the record of appeal was filed out of time.\n\nLIST OF WITNESSES\n1. The Applicant.\n2. Others with leave of the Court.\n\nLIST OF DOCUMENTS\n1. All annexures to the affidavit in support of the application.\n2. Others with leave of the Court.\n\nLIST OF AUTHORITIES\n1. The Constitution of the Republic of Uganda.\n2. The Judicature Act, Cap 13.\n3. The Parliamentary Elections Act, 2005, as amended.\n4. The Judicature (Court of Appeal Rules) Directions, S.I. 13-10.\n5. The Parliamentary Elections (Election Petitions) Rules, S.I. 141-2.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{applicant counsel}}\nJOINT COUNSEL FOR THE APPLICANT",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "petition number",
+        "applicant",
+        "respondent",
+        "place",
+        "day",
+        "month",
+        "year",
+        "applicant counsel"
+      ],
+      "instruction": "Match the summary to the affidavit paragraph by paragraph; keep the witness, document and authority lists accurate and modest."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nELECTION PETITION APPEAL CIVIL APPLICATION NO. {{application number}}\n(ARISING FROM ELECTION PETITION APPEAL NO. {{appeal number}})\n(ARISING FROM {{petition number}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF THE NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "petition number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the notice of motion exactly, including the appeal and petition numbers."
+    },
+    {
+      "id": "section-7",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}} AND C/o {{counsel addresses}}, do hereby solemnly take oath and state that:\n\n1. I am an adult Ugandan of sound mind and the Applicant herein. I swear this affidavit in that capacity.\n\n2. I was the {{petition role}} in {{petition number}} before the High Court and the {{appeal role}} in the appeal to this Court arising out of that petition.\n\n3. Judgment in the lower court was delivered on the {{judgment date}} by the Honourable Judge.\n\n4. Upon delivery of the judgment, the Respondent's counsel purported to give an oral notice of appeal against the decision of the lower court.\n\n5. I am advised by my lawyers, which advice I verily believe, that the purported oral notice of appeal did not comply with {{oral notice provision}}, among others.\n\n6. Realizing that no valid oral notice of appeal had been given in the lower court in accordance with the law, the Respondent accordingly filed a written notice of appeal on the {{notice date}}, which was signed and sealed by the Registrar of the High Court on the same day. A copy of the notice of appeal is annexed hereto as \"{{annexure B}}\".\n\n7. The notice of appeal was not served on me or my counsel within {{service period}} as required by law or at all to date.\n\n8. Furthermore, the Respondent filed the record of appeal in this Court outside the prescribed time without justifiable cause. The memorandum of appeal was filed in Court on the {{memorandum date}}. The {{record period}} within which the record of appeal ought to have been filed lapsed on the {{lapse date}}, yet the record was filed on the {{record date}} after the expiry of the time prescribed by law. Copies of the memorandum of appeal and the record of appeal are annexed hereto as \"{{annexure C}}\" and \"{{annexure D}}\".\n\n9. I am advised by my lawyers, which advice I verily believe, that the Respondent accordingly failed to take the essential steps in the proceedings within the prescribed time without sufficient or justifiable cause.\n\n10. I will be prejudiced by having to defend an appeal that is incompetent within the law.\n\n11. The interests of justice demand that this application is allowed.\n\n12. I swear this affidavit in support of my application for the orders sought therein.\n\n13. Whatever I have stated herein is true to the best of my knowledge save for the information and advice the sources whereof are stated herein.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "counsel addresses",
+        "petition role",
+        "petition number",
+        "appeal role",
+        "judgment date",
+        "oral notice provision",
+        "notice date",
+        "annexure B",
+        "service period",
+        "memorandum date",
+        "record period",
+        "lapse date",
+        "record date",
+        "annexure C",
+        "annexure D"
+      ],
+      "instruction": "Anchor every date to the record; separate personal knowledge from advice of counsel; annex the judgment, the notice of appeal, the memorandum and the record with filing particulars."
+    },
+    {
+      "id": "section-8",
+      "heading": "Annexures",
+      "text": "A. Extract of the record of the lower court showing delivery of judgment, the purported oral notice of appeal and the exchanges between counsel.\nB. The written notice of appeal, signed and sealed by the lower court.\nC. The memorandum of appeal and its filing particulars.\nD. The record of appeal and the receipts evidencing the date of filing.\n\nEach annexure must be marked, certified as a true copy where required, and referred to in the affidavit by letter.",
+      "fields": [],
+      "instruction": "Mark annexures consecutively; certify true copies; cross-reference every date in the affidavit to a lettered annexure."
+    },
+    {
+      "id": "section-9",
+      "heading": "Jurat",
+      "text": "SWORN this {{jurat day}} day of {{month}}, {{year}} at {{jurat place}} before me the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n{{commissioner details}}\n\nDRAWN AND FILED BY:\n{{filing details}}\n\nJOINTLY PREPARED AND FILED BY:\n{{joint filing details}}",
+      "fields": [
+        "jurat day",
+        "month",
+        "year",
+        "jurat place",
+        "deponent",
+        "commissioner details",
+        "filing details",
+        "joint filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer; list every jointly instructing firm."
+    }
+  ],
+  "safety": "Verify the record of the lower court, the oral notice of appeal, the service and filing dates of the written notice of appeal, the memorandum and record of appeal and their lapse dates, the current Court of Appeal Rules and the Parliamentary Elections (Election Petitions) Rules, and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
