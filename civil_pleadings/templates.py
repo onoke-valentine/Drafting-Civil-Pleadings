@@ -43,6 +43,7 @@ from .administrator_pendente_lite_opposition import SECTIONS as ADMINISTRATOR_PE
 from .stay_proceedings_motion import SECTIONS as STAY_PROCEEDINGS_MOTION_SECTIONS
 from .stay_leave_appeal_motion import SECTIONS as STAY_LEAVE_APPEAL_MOTION_SECTIONS
 from .administrator_ad_litem_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS
+from .set_aside_non_service_submissions import SECTIONS as SET_ASIDE_NON_SERVICE_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -286,6 +287,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(STAY_LEAVE_APPEAL_MOTION_SECTIONS), 'safety': 'Verify the leave-to-appeal gateway and current Court of Appeal Rules, the ECCMIS chronology, the res judicata and new-evidence position, the search reports and photographs evidencing subdivision and waste, the withdrawn parallel applications and every citation.'}
     if slug == 'administrator-ad-litem-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS), 'safety': 'Verify the Succession Act and Court of Appeal Rules provisions (limited grants and substitution of deceased parties), the death certificate and NIRA confirmation, the pending grant application, the mediation referral and willingness-to-settle letter, the proposed administrator consent and every citation.'}
+    if slug == 'set-aside-non-service-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_NON_SERVICE_SECTIONS), 'safety': 'Verify the ex parte date and decree, the affidavit-of-service challenge (method, date, email/phone, substituted-service order), the instructions-less representation allegations, the fraud particulars under Order 6 rule 7 CPR and every citation and current rule number.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
