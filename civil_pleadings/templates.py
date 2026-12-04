@@ -36,6 +36,7 @@ from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
 from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
 from .reinstate_appeal_submissions import SECTIONS as REINSTATE_APPEAL_SUBMISSIONS_SECTIONS
+from .stay_execution_opposition import SECTIONS as STAY_EXECUTION_OPPOSITION_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -265,6 +266,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(RESPONDENT_REPLY_AFFIDAVIT_SECTIONS), 'safety': 'Verify the affidavit in support paragraph by paragraph, the decision or order defended, the deponent\'s acquired interest, the annexures and the citations and current law.'}
     if slug == 'reinstate-appeal-submissions':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(REINSTATE_APPEAL_SUBMISSIONS_SECTIONS), 'safety': 'Verify the sufficient-cause authorities, the service evidence and acknowledgement, the record of change of advocates and the ECCMIS filing history, and the citations and current law.'}
+    if slug == 'stay-execution-opposition':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(STAY_EXECUTION_OPPOSITION_SECTIONS), 'safety': 'Verify the decree under execution, every certificate of taxation and interest computation, the grounds of appeal, the history of applications and any bank guarantee counter-proposal, and the citations and current law.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
