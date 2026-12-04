@@ -1665,3 +1665,60 @@ TEMPLATES['small-claims-execution-application'] = {
     'title': 'Small Claims execution application: warrant of arrest (Order 22 rule 8 CPR)',
     'description': 'Judgment creditor application to the Chief Magistrate under the Judicature (Small Claims Procedure) Rules 2011 and Order 22 rule 8 CPR for execution of a small claims decree by warrant of arrest: decretal sum, filing fees, total, against whom execution is sought, warrant of arrest with interest, and the small claims decree extract (ordered in the claimant\'s presence, absent the respondent).',
     'fields': list(dict.fromkeys(f for _, text, _ in SMALL_CLAIMS_EXECUTION_APPLICATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .arrest_warrant_execution import SECTIONS as ARREST_WARRANT_EXECUTION_SECTIONS
+from .arrest_warrant_renewal_application import SECTIONS as ARREST_WARRANT_RENEWAL_SECTIONS
+from .bailiff_recommendation_letter import SECTIONS as BAILIFF_RECOMMENDATION_LETTER_SECTIONS
+from .garnishee_reply_affidavit_insolvency import SECTIONS as GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_SECTIONS
+from .insolvency_liquidation_petition import SECTIONS as INSOLVENCY_LIQUIDATION_PETITION_SECTIONS
+from .show_cause_government_objection_submissions import SECTIONS as SHOW_CAUSE_GOVERNMENT_OBJECTION_SECTIONS
+from .show_cause_reply_submissions_applicant import SECTIONS as SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_SECTIONS
+from .representative_action_chamber_summons import SECTIONS as REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_SECTIONS
+from .representative_action_supporting_affidavit import SECTIONS as REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS
+from .motor_vehicle_declaration_transfer import SECTIONS as MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS
+from .trial_bundle_document_list import SECTIONS as TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS
+
+TEMPLATES['arrest-warrant-execution'] = {
+    'title': 'Warrant of arrest in execution (Order 22 rule 35)',
+    'description': 'Court-issued template for a warrant of arrest in execution: direction to a licensed bailiff, arrest command unless the decretal sum and taxed costs are paid, return endorsement by the stated date, police-assistance direction and court authentication. Template only; the court supplies signature and seal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ARREST_WARRANT_EXECUTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['arrest-warrant-renewal-application'] = {
+    'title': 'Application to renew an expired warrant of arrest',
+    'description': 'Bailiff’s application to the Registrar or Chief Magistrate to renew an expired unexecuted warrant of arrest in execution, identifying the trace, the unpaid decretal balance, the attached expired warrants and the consent-guarantor position where applicable.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ARREST_WARRANT_RENEWAL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['bailiff-recommendation-letter'] = {
+    'title': 'Recommendation of court bailiff letter',
+    'description': 'Advocate’s letter recommending a licensed court bailiff to receive and execute a warrant, enclosing the bailiff’s licence and requesting lawful assistance from the court and police.',
+    'fields': list(dict.fromkeys(f for _, text, _ in BAILIFF_RECOMMENDATION_LETTER_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['garnishee-reply-affidavit-insolvency'] = {
+    'title': 'Affidavit in reply to garnishee application; insolvency bar',
+    'description': 'Judgment debtor’s affidavit in reply to an ex parte garnishee chamber summons, acknowledging the decree, disputing taxation, offering compromise and pleading pending insolvency proceedings as a bar to the execution sought, with the petition annexed.',
+    'fields': list(dict.fromkeys(f for _, text, _ in GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['insolvency-liquidation-petition'] = {
+    'title': 'Petition for liquidation of company unable to pay debts',
+    'description': 'Petition for liquidation under the Insolvency Act where the company has failed to comply with a statutory demand after judgment, with debt history, execution attempts, insolvency assertion and prayers.',
+    'fields': list(dict.fromkeys(f for _, text, _ in INSOLVENCY_LIQUIDATION_PETITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['show-cause-government-objection-submissions'] = {
+    'title': 'Submissions against execution: Government entity objection',
+    'description': 'Judgment debtor’s submissions on notice to show cause why execution should not issue, invoking the Government Proceedings Act, Constitution Articles 153 and 154, the Civil Procedure (Government Proceedings) Rules and Nampogo v Attorney General.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SHOW_CAUSE_GOVERNMENT_OBJECTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['show-cause-reply-submissions-applicant'] = {
+    'title': 'Applicant’s reply submissions on notice to show cause',
+    'description': 'Judgment creditor’s reply to a preliminary objection on a notice to show cause in execution: unimpeached Order 36 judgment, part-executed garnishee absolute order, circular timing, collateral-attack bar and prayers.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['representative-action-chamber-summons'] = {
+    'title': 'Representative action chamber summons',
+    'description': 'Chamber summons under Order 1 rule 8 CPR for a representative order where many persons have the same interest and seek the same relief against the same respondents.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['representative-action-supporting-affidavit'] = {
+    'title': 'Representative action supporting affidavit',
+    'description': 'Affidavit supporting an Order 1 rule 8 representative-action chamber summons, with authority from the class, same-interest evidence, publication or meeting proof and requested representative order.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['motor-vehicle-declaration-transfer'] = {
+    'title': 'Notice of motion: beneficial ownership of motor vehicle and transfer',
+    'description': 'Notice of motion under section 98 CPA and Order 52 CPR seeking a declaration of beneficial ownership of a motor vehicle, transfer by the Motor Vehicle Registry and costs, with diligent-search and advertisement proof.',
+    'fields': list(dict.fromkeys(f for _, text, _ in MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['trial-bundle-document-list'] = {
+    'title': 'Trial bundle document list',
+    'description': 'Paginated trial bundle index listing items, page ranges, descriptions and exhibit marks for the hearing, with a note that the bundle is a reference tool and not proof of admissibility.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

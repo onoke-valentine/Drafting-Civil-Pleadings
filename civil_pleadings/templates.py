@@ -109,6 +109,17 @@ from .estate_account import SECTIONS as ESTATE_ACCOUNT_SECTIONS
 from .vehicle_sale_evidence import SECTIONS as VEHICLE_SALE_EVIDENCE_SECTIONS
 from .property_rates import SECTIONS as RATES_SECTIONS, EVIDENCE_SECTIONS as RATES_EVIDENCE_SECTIONS
 from .batch_plaints import DATA as BATCH_PLAINTS
+from .arrest_warrant_execution import SECTIONS as ARREST_WARRANT_EXECUTION_SECTIONS
+from .arrest_warrant_renewal_application import SECTIONS as ARREST_WARRANT_RENEWAL_SECTIONS
+from .bailiff_recommendation_letter import SECTIONS as BAILIFF_RECOMMENDATION_LETTER_SECTIONS
+from .garnishee_reply_affidavit_insolvency import SECTIONS as GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_SECTIONS
+from .insolvency_liquidation_petition import SECTIONS as INSOLVENCY_LIQUIDATION_PETITION_SECTIONS
+from .show_cause_government_objection_submissions import SECTIONS as SHOW_CAUSE_GOVERNMENT_OBJECTION_SECTIONS
+from .show_cause_reply_submissions_applicant import SECTIONS as SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_SECTIONS
+from .representative_action_chamber_summons import SECTIONS as REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_SECTIONS
+from .representative_action_supporting_affidavit import SECTIONS as REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS
+from .motor_vehicle_declaration_transfer import SECTIONS as MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS
+from .trial_bundle_document_list import SECTIONS as TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -242,8 +253,8 @@ for _slug in ('plaint-evidence', 'summary-evidence', 'defence-evidence'):
 SPECS['land-neighbour-witness'] = list(SPECS['land-witness-statement'])
 SPECS['land-community-witness'] = list(SPECS['land-witness-statement'])
 
-AFFIDAVITS = {'verifying-affidavit','affidavit-service','failed-service-affidavit','leave-defend-affidavit','set-aside-affidavit','reinstatement-affidavit'}
-COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons'}
+AFFIDAVITS = {'verifying-affidavit','affidavit-service','failed-service-affidavit','leave-defend-affidavit','set-aside-affidavit','reinstatement-affidavit','garnishee-reply-affidavit-insolvency','representative-action-supporting-affidavit'}
+COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons','arrest-warrant-execution'}
 EVIDENCE = {'plaint-evidence','summary-evidence','defence-evidence'}
 MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion','reinstatement-motion'}
 
@@ -251,6 +262,22 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
+    source_modules = {
+        'arrest-warrant-execution': (ARREST_WARRANT_EXECUTION_SECTIONS, 'Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 35 CPR, the decree, notice to show cause, ability to pay, return date, police assistance and the lawful basis for arrest before the court signs and seals any warrant.'),
+        'arrest-warrant-renewal-application': (ARREST_WARRANT_RENEWAL_SECTIONS, 'Court-process request only. Verify the expired warrants, trace report, decree balance, consent-guarantor position, licence and current execution practice; do not represent a renewed warrant as available before the court grants it.'),
+        'bailiff-recommendation-letter': (BAILIFF_RECOMMENDATION_LETTER_SECTIONS, 'Letter requests lawful assistance only; it does not appoint a bailiff, direct the court, or authorise execution beyond the warrant actually issued and sealed.'),
+        'garnishee-reply-affidavit-insolvency': (GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_SECTIONS, 'Illustrative affidavit. Verify the decree, taxation dispute, insolvency petition and current moratorium provisions; identify sources of information; do not execute jurat outside an authorised commissioner.'),
+        'insolvency-liquidation-petition': (INSOLVENCY_LIQUIDATION_PETITION_SECTIONS, 'Petition template for liquidation. Verify the Insolvency Act and Regulations in force, statutory demand service and currency, debt proof, solvency test, consent or court directions and possible debtor applications; do not allege insolvency without evidence.'),
+        'show-cause-government-objection-submissions': (SHOW_CAUSE_GOVERNMENT_OBJECTION_SECTIONS, 'Submissions template. Verify the Government Proceedings Act, Constitution Articles 153-154, Civil Procedure (Government Proceedings) Rules, Principal Judge Circular No. 3 of 2026, Nampogo v Attorney General and the respondent entity status; citations must be checked for current standing.'),
+        'show-cause-reply-submissions-applicant': (SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_SECTIONS, 'Submissions template. Verify the orders, garnishee absolute position, circular timing, authorities on collateral attacks and the actual balance transferred; do not misstate the legal effect of a circular.'),
+        'representative-action-chamber-summons': (REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_SECTIONS, 'Order 1 rule 8 CPR representative-action request. Verify the common interest, authority to represent, public notice or evidence of the class, supporting affidavit and service directions before filing.'),
+        'representative-action-supporting-affidavit': (REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS, 'Affidavit template. Verify the authority or mandate, class size evidence, subject-matter records and annexures; identify disclosed information sources; complete jurat only before an authorised commissioner.'),
+        'motor-vehicle-declaration-transfer': (MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS, 'Notice of motion template. Verify the vehicle registration process, sale-chain documents, search efforts, publication and non-objection before seeking transfer directions; false statements about ownership or searches may have serious consequences.'),
+        'trial-bundle-document-list': (TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS, 'Reference document only. A trial bundle does not prove admissibility; verify court directions on pagination, exhibit marks, copies and service; do not mark originals beyond agreed exhibits.'),
+    }
+    if slug in source_modules:
+        sections, safety = source_modules[slug]
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised Drive corpus document type', 'scope': 'Source-informed structure; private filings and identifiers omitted; independently worded. Verify current law and facts.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(sections), 'safety': safety}
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
     if slug == 'treatment-misrepresentation-plaint':

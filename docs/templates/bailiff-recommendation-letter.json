@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.1",
+  "id": "bailiff-recommendation-letter",
+  "title": "Recommendation of court bailiff letter",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Advocate’s letter recommending a licensed court bailiff to receive and execute a warrant, enclosing the bailiff’s licence and requesting lawful assistance from the court and police.",
+  "fields": [
+    "reference",
+    "date",
+    "addressee title",
+    "addressee station",
+    "matter reference",
+    "bailiff name",
+    "bailiff firm",
+    "licence number",
+    "licence expiry",
+    "advocate firm",
+    "party capacity"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Reference and addressee",
+      "text": "{{reference}}\n\n{{date}}\n\nTO THE:\n{{addressee title}}\n{{addressee station}}\n\nYour Worship,\n\nRE: RECOMMENDATION OF COURT BAILIFF IN {{matter reference}}",
+      "fields": [
+        "reference",
+        "date",
+        "addressee title",
+        "addressee station",
+        "matter reference"
+      ],
+      "instruction": "Use the actual matter reference; address the court officer by title and station as shown in the court file; verify the advocate’s instructions and the licence enclosed."
+    },
+    {
+      "id": "section-2",
+      "heading": "Recommendation",
+      "text": "We hereby recommend {{bailiff name}}, T/A {{bailiff firm}}, as the bailiff to receive and execute the warrant issued by this honourable court in the above matter.\n\nAttached hereto is a copy of the bailiff’s licence No. {{licence number}}, valid until {{licence expiry}}.",
+      "fields": [
+        "bailiff name",
+        "bailiff firm",
+        "licence number",
+        "licence expiry"
+      ],
+      "instruction": "Enclose only an authentic current licence; confirm the bailiff is licensed for the court and process concerned; do not imply an appointment by the advocate where only the court appoints."
+    },
+    {
+      "id": "section-3",
+      "heading": "Request for assistance",
+      "text": "Any assistance rendered to the bailiff in the lawful execution of the warrant is highly appreciated.\n\nYours faithfully,\n\n{{advocate firm}}\nCounsel for the {{party capacity}}",
+      "fields": [
+        "advocate firm",
+        "party capacity"
+      ],
+      "instruction": "The letter requests assistance; it does not direct the court or its officers; verify the signature block and contact details against the practicing certificate and instructions."
+    }
+  ],
+  "safety": "Letter requests lawful assistance only; it does not appoint a bailiff, direct the court, or authorise execution beyond the warrant actually issued and sealed."
+}

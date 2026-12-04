@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.1",
+  "id": "trial-bundle-document-list",
+  "title": "Trial bundle document list",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Paginated trial bundle index listing items, page ranges, descriptions and exhibit marks for the hearing, with a note that the bundle is a reference tool and not proof of admissibility.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "party side",
+    "bundle rows",
+    "place",
+    "day",
+    "month",
+    "filing party or counsel",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\n(LAND REGISTRY)\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendant}} .................................. DEFENDANT\n\n{{party side}} TRIAL BUNDLE",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant",
+        "party side"
+      ],
+      "instruction": "Verify the land registry designation, the suit number, the parties and the side filing the bundle."
+    },
+    {
+      "id": "section-2",
+      "heading": "Index of documents",
+      "text": "| ITEM NO. | PAGE NUMBER | ITEM / DESCRIPTION | MARKED EXHIBIT |\n|---|---|---|---|\n{{bundle rows}}\n\nThe bundle contains only documents intended to be referred to at the hearing. Each page is numbered; each exhibit is marked; annexures are identified by letter or number consistently with the pleadings and witness statements.",
+      "fields": [
+        "bundle rows"
+      ],
+      "instruction": "Do not list documents you do not intend to use; do not mark an exhibit before opposing counsel and the court agree its admissibility; keep the index in the same order as the pages."
+    },
+    {
+      "id": "section-3",
+      "heading": "Preparation note and filing",
+      "text": "A party’s trial bundle is a convenience and reference tool; it is not evidence by itself, does not prove admissibility and does not replace cross-examination or the court’s directions on proof.\n\nDated at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{filing party or counsel}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing party or counsel",
+        "filing details"
+      ],
+      "instruction": "Confirm the court’s trial bundle or document-list requirements, including number of copies, pagination, exhibit marks and service, before lodging."
+    }
+  ],
+  "safety": "Reference document only. A trial bundle does not prove admissibility; verify court directions on pagination, exhibit marks, copies and service; do not mark originals beyond agreed exhibits."
+}

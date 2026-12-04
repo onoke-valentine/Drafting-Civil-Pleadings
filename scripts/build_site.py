@@ -47,6 +47,17 @@ from civil_pleadings.substituted_service_submissions import EXAMPLE as SUBSTITUT
 from civil_pleadings.appeal_strike_out_motion import EXAMPLE as APPEAL_STRIKE_OUT_MOTION_EXAMPLE
 from civil_pleadings.election_petition_appeal_strike_out_motion import EXAMPLE as ELECTION_PETITION_APPEAL_STRIKE_OUT_MOTION_EXAMPLE
 from civil_pleadings.attachment_before_judgment_summons import EXAMPLE as ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_EXAMPLE
+from civil_pleadings.arrest_warrant_execution import EXAMPLE as ARREST_WARRANT_EXECUTION_EXAMPLE
+from civil_pleadings.arrest_warrant_renewal_application import EXAMPLE as ARREST_WARRANT_RENEWAL_EXAMPLE
+from civil_pleadings.bailiff_recommendation_letter import EXAMPLE as BAILIFF_RECOMMENDATION_LETTER_EXAMPLE
+from civil_pleadings.garnishee_reply_affidavit_insolvency import EXAMPLE as GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_EXAMPLE
+from civil_pleadings.insolvency_liquidation_petition import EXAMPLE as INSOLVENCY_LIQUIDATION_PETITION_EXAMPLE
+from civil_pleadings.show_cause_government_objection_submissions import EXAMPLE as SHOW_CAUSE_GOVERNMENT_OBJECTION_EXAMPLE
+from civil_pleadings.show_cause_reply_submissions_applicant import EXAMPLE as SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_EXAMPLE
+from civil_pleadings.representative_action_chamber_summons import EXAMPLE as REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_EXAMPLE
+from civil_pleadings.representative_action_supporting_affidavit import EXAMPLE as REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_EXAMPLE
+from civil_pleadings.motor_vehicle_declaration_transfer import EXAMPLE as MOTOR_VEHICLE_DECLARATION_TRANSFER_EXAMPLE
+from civil_pleadings.trial_bundle_document_list import EXAMPLE as TRIAL_BUNDLE_DOCUMENT_LIST_EXAMPLE
 from civil_pleadings.administrator_ad_litem_execution_motion import EXAMPLE as ADMINISTRATOR_AD_LITEM_EXECUTION_MOTION_EXAMPLE
 from civil_pleadings.execution_stay_reply_affidavit import EXAMPLE as EXECUTION_STAY_REPLY_AFFIDAVIT_EXAMPLE
 from civil_pleadings.taxation_bill_of_costs_submissions import EXAMPLE as TAXATION_BILL_OF_COSTS_SUBMISSIONS_EXAMPLE
@@ -164,6 +175,7 @@ GROUPS = [
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
     ('Service of court process', ['electronic-service-affidavit', 'affidavit-service', 'substituted-service-motion', 'failed-service-affidavit', 'execution-substituted-service-summons']),
     ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
+    ('Drive batch 3: OCR-derived execution and application documents', ['arrest-warrant-execution', 'arrest-warrant-renewal-application', 'bailiff-recommendation-letter', 'garnishee-reply-affidavit-insolvency', 'insolvency-liquidation-petition', 'show-cause-government-objection-submissions', 'show-cause-reply-submissions-applicant', 'representative-action-chamber-summons', 'representative-action-supporting-affidavit', 'motor-vehicle-declaration-transfer', 'trial-bundle-document-list']),
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 
@@ -581,6 +593,21 @@ def guide(slug, item):
     plaint_first = {'wrongful-arrest-evidence': 'wrongful-arrest-plaint', 'property-rates-evidence': 'property-rates-recovery-plaint', 'vehicle-sale-fraud-evidence': 'vehicle-sale-fraud-plaint', 'two-loan-evidence': 'two-loan-summary-plaint', 'two-loan-verifying-affidavit': 'two-loan-summary-plaint'}
     if slug == 'two-loan-summary-plaint':
         item = {**item, 'title': 'Plaint: two short-term loans'}
+    if slug in {'arrest-warrant-execution','arrest-warrant-renewal-application','bailiff-recommendation-letter','garnishee-reply-affidavit-insolvency','insolvency-liquidation-petition','show-cause-government-objection-submissions','show-cause-reply-submissions-applicant','representative-action-chamber-summons','representative-action-supporting-affidavit','motor-vehicle-declaration-transfer','trial-bundle-document-list'}:
+        variant = {
+            'arrest-warrant-execution': ARREST_WARRANT_EXECUTION_EXAMPLE,
+            'arrest-warrant-renewal-application': ARREST_WARRANT_RENEWAL_EXAMPLE,
+            'bailiff-recommendation-letter': BAILIFF_RECOMMENDATION_LETTER_EXAMPLE,
+            'garnishee-reply-affidavit-insolvency': GARNISHEE_REPLY_AFFIDAVIT_INSOLVENCY_EXAMPLE,
+            'insolvency-liquidation-petition': INSOLVENCY_LIQUIDATION_PETITION_EXAMPLE,
+            'show-cause-government-objection-submissions': SHOW_CAUSE_GOVERNMENT_OBJECTION_EXAMPLE,
+            'show-cause-reply-submissions-applicant': SHOW_CAUSE_REPLY_SUBMISSIONS_APPLICANT_EXAMPLE,
+            'representative-action-chamber-summons': REPRESENTATIVE_ACTION_CHAMBER_SUMMONS_EXAMPLE,
+            'representative-action-supporting-affidavit': REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_EXAMPLE,
+            'motor-vehicle-declaration-transfer': MOTOR_VEHICLE_DECLARATION_TRANSFER_EXAMPLE,
+            'trial-bundle-document-list': TRIAL_BUNDLE_DOCUMENT_LIST_EXAMPLE,
+        }[slug]
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
     before_draft = paired if slug in plaint_first else ''
     if before_draft:
         paired = ''
