@@ -1372,3 +1372,9 @@ TEMPLATES['fatal-security-shooting-plaint'] = {
     'title': 'Plaint: dependency following a security shooting',
     'description': 'Dependency plaint and summons arising from an alleged security officer shooting.',
     'fields': list(dict.fromkeys(f for _, text, _ in FATAL_SECURITY_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .treatment_misrepresentation import SECTIONS as TREATMENT_MISREPRESENTATION_SECTIONS
+TEMPLATES['treatment-misrepresentation-plaint'] = {
+    'title': 'Plaint: treatment misrepresentation',
+    'description': 'Plaint and evidence summary concerning alleged misrepresentations about a medical treatment.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TREATMENT_MISREPRESENTATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

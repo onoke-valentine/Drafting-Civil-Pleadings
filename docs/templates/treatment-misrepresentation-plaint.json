@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.1",
+  "id": "treatment-misrepresentation-plaint",
+  "title": "Plaint: treatment misrepresentation",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint and evidence summary concerning alleged misrepresentations about a medical treatment.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details and service",
+    "defendant details and service",
+    "cause and claim",
+    "representations",
+    "reliance and purchase",
+    "purchase annexures",
+    "medical chronology and outcome",
+    "medical annexures",
+    "knowledge and approval allegations",
+    "particulars",
+    "loss",
+    "demand",
+    "demand annexure",
+    "jurisdiction",
+    "declaration",
+    "damages",
+    "interest",
+    "costs and other relief",
+    "place and date",
+    "filing details",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendant}} .................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the parties, court and any representative capacity."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff details and service}}.\n\n2. {{defendant details and service}}.\n\n3. {{cause and claim}}.",
+      "fields": [
+        "plaintiff details and service",
+        "defendant details and service",
+        "cause and claim"
+      ],
+      "instruction": "Identify the claimant, defendant, nature of the claim and relief."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{representations}}.\n\n(b) {{reliance and purchase}}. {{purchase annexures}}.\n\n(c) {{medical chronology and outcome}}. {{medical annexures}}.\n\n5. {{knowledge and approval allegations}}.",
+      "fields": [
+        "representations",
+        "reliance and purchase",
+        "purchase annexures",
+        "medical chronology and outcome",
+        "medical annexures",
+        "knowledge and approval allegations"
+      ],
+      "instruction": "Plead who made each representation, reliance, purchase, medical chronology and evidential basis without assuming causation."
+    },
+    {
+      "id": "section-4",
+      "heading": "Particulars",
+      "text": "PARTICULARS OF NEGLIGENT OR FRAUDULENT MISREPRESENTATION\n\n{{particulars}}\n\n6. {{loss}}.\n\n7. {{demand}}. {{demand annexure}}.\n\n8. {{jurisdiction}}.",
+      "fields": [
+        "particulars",
+        "loss",
+        "demand",
+        "demand annexure",
+        "jurisdiction"
+      ],
+      "instruction": "Particularise fraud and negligence separately, including knowledge and reliance, and protect medical information."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declaration}}.\n(b) {{damages}}.\n(c) {{interest}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declaration",
+        "damages",
+        "interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify standing, causation, evidence, damages, limitation and current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\n{{summary of evidence}}\n\nLIST OF WITNESSES\n{{witnesses}}\n\nLIST OF DOCUMENTS\n{{documents}}\n\nLIST OF AUTHORITIES\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date"
+      ],
+      "instruction": "List the evidence and authorities subject to applicable disclosure and privacy rules."
+    }
+  ],
+  "safety": "Verify standing, statements, reliance, medical evidence, causation, privacy and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
