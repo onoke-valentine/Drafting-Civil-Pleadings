@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.1",
+  "id": "registrar-appointment-plaint",
+  "title": "Plaint: staff tribunal appointment and salary arrears",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint and evidence summary concerning an unimplemented staff tribunal appointment ruling.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details",
+    "service address",
+    "defendant details",
+    "service on defendant",
+    "claim",
+    "employment and appointment",
+    "appointment annexure",
+    "applications and interviews",
+    "staff appeal",
+    "ruling annexure",
+    "implementation and salaries",
+    "salary annexure",
+    "financial loss and social security",
+    "other loss",
+    "notice",
+    "notice annexure",
+    "jurisdiction",
+    "declaration and appointment relief",
+    "salary and arrears",
+    "damages",
+    "interest",
+    "costs and other relief",
+    "place and date",
+    "filing details",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendant}} .................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the court, parties and proceeding."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. The Plaintiff is {{plaintiff details}}. The address for service is {{service address}}.\n\n2. The Defendant is {{defendant details}}. {{service on defendant}}.\n\n3. The Plaintiff claims {{claim}}.",
+      "fields": [
+        "plaintiff details",
+        "service address",
+        "defendant details",
+        "service on defendant",
+        "claim"
+      ],
+      "instruction": "Identify the parties, capacities, address and relief."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{employment and appointment}}. {{appointment annexure}}.\n\n(b) {{applications and interviews}}.\n\n(c) {{staff appeal}}. {{ruling annexure}}.\n\n(d) {{implementation and salaries}}. {{salary annexure}}.\n\n(e) {{financial loss and social security}}.",
+      "fields": [
+        "employment and appointment",
+        "appointment annexure",
+        "applications and interviews",
+        "staff appeal",
+        "ruling annexure",
+        "implementation and salaries",
+        "salary annexure",
+        "financial loss and social security"
+      ],
+      "instruction": "Plead the employment history, ruling, implementation, salary comparison and supporting records accurately."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notice and jurisdiction",
+      "text": "5. {{other loss}}.\n\n6. {{notice}}. {{notice annexure}}.\n\n7. {{jurisdiction}}.",
+      "fields": [
+        "other loss",
+        "notice",
+        "notice annexure",
+        "jurisdiction"
+      ],
+      "instruction": "Plead loss, notice and the facts supporting jurisdiction."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer",
+      "text": "WHEREFORE the Plaintiff prays for:\n\n(a) {{declaration and appointment relief}}.\n(b) {{salary and arrears}}.\n(c) {{damages}}.\n(d) {{interest}}.\n(e) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "declaration and appointment relief",
+        "salary and arrears",
+        "damages",
+        "interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Reconcile arrears and contributions, avoid double counting and verify the proper forum, remedies and current law."
+    },
+    {
+      "id": "section-6",
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\n{{summary of evidence}}\n\nLIST OF WITNESSES\n{{witnesses}}\n\nLIST OF DOCUMENTS\n{{documents}}\n\nLIST OF AUTHORITIES\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date"
+      ],
+      "instruction": "List evidence and authorities to be relied on, subject to applicable disclosure rules."
+    }
+  ],
+  "safety": "Verify the ruling and forum, calculation, contributions, limitation and applicable law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
