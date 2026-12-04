@@ -31,6 +31,7 @@ from civil_pleadings.appeal_interim_summons import EXAMPLE as APPEAL_INTERIM_EXA
 from civil_pleadings.amend_motion_application import EXAMPLE as AMEND_MOTION_EXAMPLE
 from civil_pleadings.execution_service_summons import EXAMPLE as EXECUTION_NOTICE_EXAMPLE
 from civil_pleadings.default_execution_stay import EXAMPLE as DEFAULT_EXECUTION_STAY_EXAMPLE
+from civil_pleadings.show_cause_substituted_service import EXAMPLE as SHOW_CAUSE_SUBSTITUTED_SERVICE_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
 from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
@@ -90,7 +91,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -201,6 +202,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in HOSPITAL_DEBT_EXAMPLE]
     if slug == 'security-guard-injury-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SECURITY_INJURY_EXAMPLE]
+    if slug == 'show-cause-substituted-service-motion':
+        example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SHOW_CAUSE_SUBSTITUTED_SERVICE_EXAMPLE]
     if slug == 'default-judgment-execution-stay':
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in DEFAULT_EXECUTION_STAY_EXAMPLE]
     if slug == 'execution-substituted-service-summons':
