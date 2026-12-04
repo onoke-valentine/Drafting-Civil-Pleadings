@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.1",
+  "id": "shop-goods-trespass-plaint",
+  "title": "Plaint: trespass to shop goods",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint for trespass, conversion and detention of a tenant’s stock and goods.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "plaintiff details and service",
+    "defendant details and service",
+    "cause and relief",
+    "goodwill and tenancy",
+    "tenancy annexures",
+    "rent and arrears",
+    "first entry and property",
+    "first photographs",
+    "police report and later entry",
+    "correspondence annexures",
+    "later removal and property",
+    "later photographs",
+    "business and later occupation",
+    "business annexures",
+    "particulars",
+    "special damage and proof",
+    "threats and further loss",
+    "notice",
+    "jurisdiction",
+    "declarations",
+    "return of goods or value",
+    "documents and money",
+    "damages",
+    "interest and costs",
+    "other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendants}} ................... DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Identify the court and parties."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff details and service}}.\n\n2. {{defendant details and service}}.\n\n3. {{cause and relief}}.",
+      "fields": [
+        "plaintiff details and service",
+        "defendant details and service",
+        "cause and relief"
+      ],
+      "instruction": "Identify each party, the tenancy and the claims made."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{goodwill and tenancy}}. {{tenancy annexures}}.\n\n(b) {{rent and arrears}}.\n\n(c) {{first entry and property}}. {{first photographs}}.\n\n(d) {{police report and later entry}}. {{correspondence annexures}}.\n\n(e) {{later removal and property}}. {{later photographs}}.\n\n(f) {{business and later occupation}}. {{business annexures}}.",
+      "fields": [
+        "goodwill and tenancy",
+        "tenancy annexures",
+        "rent and arrears",
+        "first entry and property",
+        "first photographs",
+        "police report and later entry",
+        "correspondence annexures",
+        "later removal and property",
+        "later photographs",
+        "business and later occupation",
+        "business annexures"
+      ],
+      "instruction": "Plead dates, possession, specific acts, goods, reports and the circumstances of the tenancy."
+    },
+    {
+      "id": "section-4",
+      "heading": "Particulars",
+      "text": "5. PARTICULARS OF TRESPASS, CONVERSION AND DETINUE\n{{particulars}}\n\n6. PARTICULARS OF SPECIAL DAMAGE\n{{special damage and proof}}\n\n7. {{threats and further loss}}.",
+      "fields": [
+        "particulars",
+        "special damage and proof",
+        "threats and further loss"
+      ],
+      "instruction": "Distinguish return of goods from alternative value; particularise and prove each loss and avoid double recovery."
+    },
+    {
+      "id": "section-5",
+      "heading": "Notice and relief",
+      "text": "8. {{notice}}.\n\n9. {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declarations}}.\n(b) {{return of goods or value}}.\n(c) {{documents and money}}.\n(d) {{damages}}.\n(e) {{interest and costs}}.\n(f) {{other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "notice",
+        "jurisdiction",
+        "declarations",
+        "return of goods or value",
+        "documents and money",
+        "damages",
+        "interest and costs",
+        "other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify lawful possession, ownership, value, limitation, interest, damages and procedure."
+    }
+  ],
+  "safety": "Verify possession, ownership, inventory, loss, limitation and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
