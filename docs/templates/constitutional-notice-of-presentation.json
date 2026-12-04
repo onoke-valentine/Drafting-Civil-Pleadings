@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.1",
+  "id": "constitutional-notice-of-presentation",
+  "title": "Notice of presentation of a constitutional petition",
+  "jurisdiction": "Uganda",
+  "purpose": "Court-issued notice to the respondent (for example the Attorney General) that a constitutional petition has been filed, requiring an answer within the period fixed by the Constitutional Petitions Rules, warning that judgment may be given in absence, signed and sealed by the Registrar.",
+  "fields": [
+    "court",
+    "petition number",
+    "originating proceedings",
+    "petitioner",
+    "respondent",
+    "respondent title",
+    "number of days",
+    "day",
+    "month",
+    "year"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n{{petition number}}\n{{originating proceedings}}\n\n{{petitioner}} .................................. PETITIONER\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF PRESENTATION",
+      "fields": [
+        "court",
+        "petition number",
+        "originating proceedings",
+        "petitioner",
+        "respondent"
+      ],
+      "instruction": "Verify the court, the petition number as allocated, and the originating proceedings (the criminal case numbers or other matters from which the petition arises) exactly as they appear on the petition; confirm the petition was lodged before this notice is issued."
+    },
+    {
+      "id": "section-2",
+      "heading": "Notice to respondent",
+      "text": "TO: THE {{respondent title}}\n\nWhereas the above petitioner has instituted the petition particulars of which are set out in the copy of the petition attached hereto.\n\nYou are hereby required to file an answer to the said petition within {{number of days}} days.",
+      "fields": [
+        "respondent title",
+        "number of days"
+      ],
+      "instruction": "The respondent is the Attorney General as the respondent to a constitutional petition against the government; verify the copy of the petition attached is the complete filed petition with annexures; the seven-day period is the default under the Constitutional Petitions Rules and must be verified against the current rules as at the date of issue."
+    },
+    {
+      "id": "section-3",
+      "heading": "Default",
+      "text": "Should you fail to file the said answer, the petition may proceed and judgment may be given in your absence.",
+      "fields": [],
+      "instruction": "Reproduce the default warning faithfully; do not soften or omit it."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue and seal",
+      "text": "Given under my hand and seal of the court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nREGISTRAR",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The notice may only be signed and sealed by the Registrar of the court; do not generate a signed or sealed notice; the signature and seal are the court's; serve on the Attorney General promptly with proof of service, otherwise the time for the answer may not begin to run."
+    }
+  ],
+  "safety": "Verify the petition number and originating proceedings exactly as filed, the period for the answer under the Constitutional Petitions Rules in force, that the copy of the petition attached is complete, and that the notice may only be signed and sealed by the Registrar; serve with proof.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

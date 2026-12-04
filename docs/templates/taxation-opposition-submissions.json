@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.1",
+  "id": "taxation-opposition-submissions",
+  "title": "Respondent's arguments in opposition to a bill of costs",
+  "jurisdiction": "Uganda",
+  "purpose": "Respondent written arguments in opposition to a bill of costs at taxation: preliminary objections on points of law (costs of a separate proceeding, manifest excess, misplaced taxation fee, duplication, mathematical inconsistency, ambiguous presentation), an item-by-item OPPOSED table with counter-figures, opposition to attendances and disbursements (ECCMIS, receipts), and the prayer in the alternative.",
+  "fields": [
+    "court",
+    "taxation application number",
+    "originating proceedings",
+    "applicant",
+    "respondent",
+    "objection one",
+    "objection items one",
+    "objection two",
+    "objection three",
+    "objection four",
+    "objection five",
+    "objection six",
+    "item one number",
+    "item one description",
+    "item one claim",
+    "item one ground",
+    "item one authority",
+    "item one alternative",
+    "counter figure one",
+    "item two number",
+    "item two description",
+    "item two claim",
+    "item two ground",
+    "item two authority",
+    "item two alternative",
+    "counter figure two",
+    "further items",
+    "attendances items",
+    "attendances ground",
+    "electronic filing ground",
+    "clerk attendances ground",
+    "voucher ground",
+    "attendances outcome",
+    "place",
+    "day",
+    "month",
+    "year",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n{{taxation application number}}\n{{originating proceedings}}\n\n{{applicant}} .................................. APPLICANT/PLAINTIFF\nVERSUS\n{{respondent}} .................................. RESPONDENT/DEFENDANT\n\nRESPONDENT'S ARGUMENTS IN OPPOSITION TO BILL OF COSTS",
+      "fields": [
+        "court",
+        "taxation application number",
+        "originating proceedings",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the taxation application number, the originating proceedings from which it arises, the court and the parties as they appear on the application and on the bill."
+    },
+    {
+      "id": "section-2",
+      "heading": "Preliminary objections",
+      "text": "The Respondent shall, at the hearing of the Applicant's Bill of Costs, raise the following preliminary objections on points of law:\n\n1. That {{objection one}} (Items {{objection items one}}).\n\n2. That {{objection two}}.\n\n3. That {{objection three}}.\n\n4. That {{objection four}}.\n\n5. That {{objection five}}.\n\n6. That {{objection six}}.",
+      "fields": [
+        "objection one",
+        "objection items one",
+        "objection two",
+        "objection three",
+        "objection four",
+        "objection five",
+        "objection six"
+      ],
+      "instruction": "Formulate preliminary objections on points of law only; tie each objection to the items it impugns; do not allege fraud or bad faith without particulars. Typical grounds: costs of a separate proceeding; manifest excess; fees for attending taxation placed inside the bill instead of at the end with the amount left blank for the taxing officer; duplicated items; mathematical inconsistencies between items, subtotals and the grand total; ambiguous presentation of the party on whose behalf the bill is filed."
+    },
+    {
+      "id": "section-3",
+      "heading": "Prayer on the objections",
+      "text": "WHEREFORE, the Respondent shall pray that:\n\na) The preliminary objections be upheld.\n\nb) The Bill of Costs be struck out as incompetent.\n\nc) The costs of the preliminary objections be awarded to the Respondent.",
+      "fields": [],
+      "instruction": "The prayer on the objections must be dispositive in terms; if objections fail, the opposition on the merits applies in the alternative."
+    },
+    {
+      "id": "section-4",
+      "heading": "Item-by-item opposition",
+      "text": "WITHOUT PREJUDICE TO THE FOREGOING;\n\n{{item one number}} - {{item one description}} UGX {{item one claim}} - OPPOSED\na) {{item one ground}}.\nb) {{item one authority}}.\nc) {{item one alternative}}.\nd) It is proposed to be allowed at UGX {{counter figure one}}.\n\n{{item two number}} - {{item two description}} UGX {{item two claim}} - OPPOSED\na) {{item two ground}}.\nb) {{item two authority}}.\nc) {{item two alternative}}.\nd) It is proposed to be allowed at UGX {{counter figure two}}.\n\n{{further items}}",
+      "fields": [
+        "item one number",
+        "item one description",
+        "item one claim",
+        "item one ground",
+        "item one authority",
+        "item one alternative",
+        "counter figure one",
+        "item two number",
+        "item two description",
+        "item two claim",
+        "item two ground",
+        "item two authority",
+        "item two alternative",
+        "counter figure two",
+        "further items"
+      ],
+      "instruction": "Repeat the pattern per item: (a) ground of objection, (b) authority, (c) alternative position, (d) the proposed allowance; every opposed item needs its own counter-figure or disallowance; cite the scale/schedule item for each fee claimed."
+    },
+    {
+      "id": "section-5",
+      "heading": "Opposition to attendances and disbursements",
+      "text": "In respect of {{attendances items}}, the Respondent objects on the following grounds:\na) {{attendances ground}}.\nb) {{electronic filing ground}}.\nc) {{clerk attendances ground}}.\nd) {{voucher ground}}.\ne) It is proposed that {{attendances outcome}}.",
+      "fields": [
+        "attendances items",
+        "attendances ground",
+        "electronic filing ground",
+        "clerk attendances ground",
+        "voucher ground",
+        "attendances outcome"
+      ],
+      "instruction": "Support the opposition to attendances and disbursements with the ECCMIS/electronic-filing position and the receipts requirement; do not oppose any item properly vouched."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer",
+      "text": "WHEREFORE, it is prayed that:\n\na) The preliminary objections be upheld and the Bill of Costs be struck out as incompetent.\n\nb) In the alternative, the Bill of Costs be taxed and allowed only to the extent of the counter-figures proposed above and the items wholly disallowed be allowed at NIL.\n\nc) The costs of and incidental to this opposition be awarded to the Respondent.",
+      "fields": [],
+      "instruction": "The alternative prayer must mirror the item-by-item counter-figures; quantify the counter-total if possible; claim costs expressly."
+    },
+    {
+      "id": "section-7",
+      "heading": "Drawn and filed",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE RESPONDENT\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Sign in the correct capacity; serve on the Applicant's counsel; file within the time fixed by the taxation directions; keep the filing within the page and ECCMIS format limits."
+    }
+  ],
+  "safety": "Verify each objection against the items it impugns, the scale/schedule authorities cited for every fee, the ECCMIS and receipts position on attendances and disbursements, and the counter-figures before filing; do not oppose any properly vouched item.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

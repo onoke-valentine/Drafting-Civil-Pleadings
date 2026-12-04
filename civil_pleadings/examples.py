@@ -440,4 +440,22 @@ def example_values(slug):
     if slug == 'taxation-hearing-notice':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'notice-of-withdrawal':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'advocates': '[FIRM] Advocates', 'capacity': 'APPLICANTS'})
+    if slug == 'taxation-application':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondents': 'BBBB & CCCC', 'deponent': 'AAAA', 'filing details': '[FIRM] Advocates, [address withheld]', 'magistrate or registrar': 'MAGISTRATE'})
+    if slug == 'taxation-opposition-submissions':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'taxation-rejoinder-submissions':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]', 'title': 'Worship'})
+    if slug == 'preliminary-points-of-law-submissions':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]', 'title': 'Worship'})
+    if slug == 'constitutional-notice-of-presentation':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'petitioner': 'AAAA', 'respondent': 'ATTORNEY GENERAL', 'respondent title': 'ATTORNEY GENERAL OF THE REPUBLIC OF UGANDA'})
     return {field: values[field] for section in get_template(slug)['sections'] for field in section['fields']}
