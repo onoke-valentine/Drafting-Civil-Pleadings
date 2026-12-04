@@ -96,6 +96,13 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing fields. It does not produce pleadings, validate assertions, or transmit data.
 
+## Drive batch 4: OCR-derived eviction and attachment-execution documents
+
+- [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)
+- [Notice of eviction (Land Evictions Practice Directions, 2021)](guides/eviction-notice.md)
+- [Bailiff’s return of warrant of arrest letter](guides/bailiff-return-of-warrant-letter.md)
+- [Warrant of attachment and sale of movable property in execution](guides/warrant-of-attachment-sale.md)
+
 ## Drive batch 3: OCR-derived execution and application documents
 
 - [Warrant of arrest in execution](guides/arrest-warrant-execution.md)
