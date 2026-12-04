@@ -1336,3 +1336,9 @@ TEMPLATES['gps-subscription-summary-plaint'] = {
     'title': 'Plaint: unpaid GPS tracking subscriptions',
     'description': 'Summary plaint and evidence summary for unpaid vehicle tracking subscriptions.',
     'fields': list(dict.fromkeys(f for _, text, _ in GPS_SUBSCRIPTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .perimeter_wall_contract import SECTIONS as PERIMETER_WALL_SECTIONS
+TEMPLATES['perimeter-wall-contract-plaint'] = {
+    'title': 'Plaint: perimeter wall construction contract',
+    'description': 'Construction debt plaint and evidence summary concerning a changed perimeter wall design.',
+    'fields': list(dict.fromkeys(f for _, text, _ in PERIMETER_WALL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
