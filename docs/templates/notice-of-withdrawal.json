@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-withdrawal",
+  "title": "Notice of withdrawal of an application",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice by the applicant that a pending civil or taxation application is wholly withdrawn (for example under Rule 94 of the Court of Appeal Rules), reciting the parties and the application, the withdrawal against all or some respondents, the costs position agreed or reserved under the settlement, mediation or consent instrument, and lodgment with the registry.",
+  "fields": [
+    "court",
+    "application number",
+    "originating proceedings",
+    "applicant",
+    "respondent",
+    "rule basis",
+    "multiple applicants",
+    "verb agreement",
+    "all or some respondents",
+    "costs basis",
+    "place",
+    "day",
+    "month",
+    "year",
+    "advocates",
+    "capacity"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n{{application number}}\n{{originating proceedings}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF WITHDRAWAL\n({{rule basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "originating proceedings",
+        "applicant",
+        "respondent",
+        "rule basis"
+      ],
+      "instruction": "Verify the court, the application number, the originating proceedings from which the application arises and the parties as they appear on the application and the court record."
+    },
+    {
+      "id": "section-2",
+      "heading": "Withdrawal",
+      "text": "TAKE NOTICE that the Applicant{{multiple applicants}} hereby withdraw{{verb agreement}} the said application against the {{all or some respondents}} and do not intend to further prosecute the same.",
+      "fields": [
+        "multiple applicants",
+        "verb agreement",
+        "all or some respondents"
+      ],
+      "instruction": "Name every respondent against whom the withdrawal operates; confirm with each client that the withdrawal instruction is documented; if only some respondents are affected, list them expressly; if a hearing is pending, notify the registry or ECCMIS forthwith."
+    },
+    {
+      "id": "section-3",
+      "heading": "Costs and settlement",
+      "text": "{{costs basis}}",
+      "fields": [
+        "costs basis"
+      ],
+      "instruction": "State the costs position expressly (for example that each party bears its own costs, or the costs agreed under a settlement, mediation or consent); if the withdrawal is pursuant to a settlement, identify the settlement instrument (settlement agreement, mediation cause or consent order) without disclosing privileged material beyond what the court needs; confirm the other side has been given notice of the withdrawal."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and signature",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{advocates}}\nCOUNSEL FOR THE {{capacity}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "advocates",
+        "capacity"
+      ],
+      "instruction": "Sign in the correct capacity; confirm the advocate is on the record for the applicant; serve a copy on the other side and lodge a copy with the registry/ECCMIS before the next hearing, or the matter may be disposed of in error."
+    }
+  ],
+  "safety": "Verify the application number and originating proceedings, the respondents against whom the withdrawal operates, the documented settlement/consent instrument and the costs position, and lodge with the registry and serve before the next hearing date.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

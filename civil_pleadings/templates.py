@@ -46,6 +46,12 @@ from .election_petition_po_submissions_petitioner import SECTIONS as ELECTION_PE
 from .execution_application_decree import SECTIONS as EXECUTION_APPLICATION_DECREE_SECTIONS
 from .execution_show_cause_notice import SECTIONS as EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS
 from .taxation_hearing_notice import SECTIONS as TAXATION_HEARING_NOTICE_SECTIONS
+from .notice_of_withdrawal import SECTIONS as NOTICE_OF_WITHDRAWAL_SECTIONS
+from .taxation_application import SECTIONS as TAXATION_APPLICATION_SECTIONS
+from .taxation_opposition_submissions import SECTIONS as TAXATION_OPPOSITION_SUBMISSIONS_SECTIONS
+from .taxation_rejoinder_submissions import SECTIONS as TAXATION_REJOINDER_SUBMISSIONS_SECTIONS
+from .preliminary_points_of_law_submissions import SECTIONS as PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS
+from .constitutional_notice_of_presentation import SECTIONS as CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
 from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
@@ -447,6 +453,18 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS), 'safety': 'Verify the assignment of the decree relied on, the suit number and the return day; the notice is court-issued and must be signed and sealed by the court; serve with proof of service.'}
     if slug == 'taxation-hearing-notice':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_HEARING_NOTICE_SECTIONS), 'safety': 'Verify the taxation application number, the date, time and seat fixed by the taxing officer, the ECCMIS security code confidentiality, and service on both parties; the notice may only be issued by the court.'}
+    if slug == 'notice-of-withdrawal':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(NOTICE_OF_WITHDRAWAL_SECTIONS), 'safety': 'Verify the application number and originating proceedings, the respondents against whom the withdrawal operates, the documented settlement/consent instrument and the costs position, and lodge with the registry and serve before the next hearing date.'}
+    if slug == 'taxation-application':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_APPLICATION_SECTIONS), 'safety': 'Verify the default judgment and costs award, the bill of costs as drawn and to scale, the Taxation Regulations and regulation numbers in force, the annexures (judgment and bill), the commissioner for oaths for the affidavit, and service with proof before the hearing.'}
+    if slug == 'taxation-opposition-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_OPPOSITION_SUBMISSIONS_SECTIONS), 'safety': 'Verify each objection against the items it impugns, the scale/schedule authorities cited for every fee, the ECCMIS and receipts position on attendances and disbursements, and the counter-figures before filing; do not oppose any properly vouched item.'}
+    if slug == 'taxation-rejoinder-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_REJOINDER_SUBMISSIONS_SECTIONS), 'safety': 'Verify the pre-taxation meeting date and the receipts attached to the bill, the ECCMIS verification of filing fees, the volume comparison against the record of appeal, the principal instruction-fee authority and current law, and the time fixed for filing the rejoinder.'}
+    if slug == 'preliminary-points-of-law-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS), 'safety': 'Verify the Order 6 rule 28 CPR basis, the exact statutory forum and mandatory provisions relied on, the cited authorities and their current standing, that the points arise from the pleadings alone (no fact-finding), and service on the other side.'}
+    if slug == 'constitutional-notice-of-presentation':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS), 'safety': 'Verify the petition number and originating proceedings exactly as filed, the period for the answer under the Constitutional Petitions Rules in force, that the copy of the petition attached is complete, and that the notice may only be signed and sealed by the Registrar; serve with proof.'}
     fields = entry['fields']
     sections = []
     if 'court' in fields:

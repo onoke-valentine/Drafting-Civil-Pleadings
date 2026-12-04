@@ -1617,3 +1617,39 @@ TEMPLATES['taxation-hearing-notice'] = {
     'title': 'Taxation hearing notice (ECCMIS)',
     'description': 'Court-issued taxation hearing notice fixing the date, time and seat of the taxation of a bill of costs, warning that an absent party may be taxed in absence, bearing the ECCMIS security code block for first-time case access and to be served on both parties.',
     'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_HEARING_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .notice_of_withdrawal import SECTIONS as NOTICE_OF_WITHDRAWAL_SECTIONS
+TEMPLATES['notice-of-withdrawal'] = {
+    'title': 'Notice of withdrawal of an application',
+    'description': 'Notice by the applicant that a pending civil or taxation application is wholly withdrawn (for example under Rule 94 of the Court of Appeal Rules), reciting the parties and the application, the withdrawal against all or some respondents, the costs position agreed or reserved under the settlement, mediation or consent instrument, and lodgment with the registry.',
+    'fields': list(dict.fromkeys(f for _, text, _ in NOTICE_OF_WITHDRAWAL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .taxation_application import SECTIONS as TAXATION_APPLICATION_SECTIONS
+TEMPLATES['taxation-application'] = {
+    'title': 'Notice of motion and affidavit in support: bill of costs be taxed',
+    'description': 'Notice of motion and affidavit in support (Advocates (Remuneration and Taxation of Costs) Regulations) asking the court to tax a bill of costs dated and quantified, and to issue a certificate of taxation for the amount taxed and allowed, grounded in a default judgment with costs and supported by annexed judgment and bill.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_APPLICATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .taxation_opposition_submissions import SECTIONS as TAXATION_OPPOSITION_SUBMISSIONS_SECTIONS
+TEMPLATES['taxation-opposition-submissions'] = {
+    'title': "Respondent's arguments in opposition to a bill of costs",
+    'description': 'Respondent written arguments in opposition to a bill of costs at taxation: preliminary objections on points of law (costs of a separate proceeding, manifest excess, misplaced taxation fee, duplication, mathematical inconsistency, ambiguous presentation), an item-by-item OPPOSED table with counter-figures, opposition to attendances and disbursements (ECCMIS, receipts), and the prayer in the alternative.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_OPPOSITION_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .taxation_rejoinder_submissions import SECTIONS as TAXATION_REJOINDER_SUBMISSIONS_SECTIONS
+TEMPLATES['taxation-rejoinder-submissions'] = {
+    'title': "Applicant's rejoinder submissions at the taxation of a bill of costs",
+    'description': 'Applicant short rejoinder at taxation: disbursements explained against ECCMIS verification (filing fees, clerk transport, commissioning fee), rebuttal of the novelty objection using the volume comparison, and restatement of the principal instruction-fee authority and the figure claimed.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_REJOINDER_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .preliminary_points_of_law_submissions import SECTIONS as PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS
+TEMPLATES['preliminary-points-of-law-submissions'] = {
+    'title': "Respondent's submissions on preliminary points of law",
+    'description': 'Respondent written submissions on preliminary points of law capable of disposing of the suit (Order 6 rule 28 CPR): jurisdiction (creature of statute), absence of a cause of action, and abuse of process through failure to exhaust mandatory statutory remedies, with an express dismissal-with-costs prayer.',
+    'fields': list(dict.fromkeys(f for _, text, _ in PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .constitutional_notice_of_presentation import SECTIONS as CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS
+TEMPLATES['constitutional-notice-of-presentation'] = {
+    'title': 'Notice of presentation of a constitutional petition',
+    'description': 'Court-issued notice to the respondent (for example the Attorney General) that a constitutional petition has been filed, requiring an answer within the period fixed by the Constitutional Petitions Rules, warning that judgment may be given in absence, signed and sealed by the Registrar.',
+    'fields': list(dict.fromkeys(f for _, text, _ in CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.1",
+  "id": "taxation-rejoinder-submissions",
+  "title": "Applicant's rejoinder submissions at the taxation of a bill of costs",
+  "jurisdiction": "Uganda",
+  "purpose": "Applicant short rejoinder at taxation: disbursements explained against ECCMIS verification (filing fees, clerk transport, commissioning fee), rebuttal of the novelty objection using the volume comparison, and restatement of the principal instruction-fee authority and the figure claimed.",
+  "fields": [
+    "court",
+    "taxation application number",
+    "originating proceedings",
+    "applicant",
+    "respondent",
+    "title",
+    "pre-taxation date",
+    "receipt items",
+    "filing fee items",
+    "clerk transport item",
+    "commissioning item",
+    "commissioning fee",
+    "respondent novelty argument",
+    "volume mismatch",
+    "volume comparison",
+    "interest at stake",
+    "authority on instruction fees",
+    "headline holding",
+    "instruction fee",
+    "place",
+    "day",
+    "month",
+    "year",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n{{taxation application number}}\n{{originating proceedings}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICANT'S REJOINDER",
+      "fields": [
+        "court",
+        "taxation application number",
+        "originating proceedings",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, the taxation application number, the originating proceedings and the parties; confirm the time and directions for filing the rejoinder are met."
+    },
+    {
+      "id": "section-2",
+      "heading": "Disbursements",
+      "text": "Your {{title}}, in the pre-taxation meeting on {{pre-taxation date}}, I informed the respondent's advocates that the receipts for items {{receipt items}} were attached to the bill of costs which we uploaded on ECCMIS.\n\nItems {{filing fee items}} are filing fees which he could verify on ECCMIS.\n\nItem {{clerk transport item}} is the clerk's transport to serve the bill of costs, taxation hearing notice and pre-taxation letter. It is a reasonable amount and we pray that it be allowed.\n\nItem {{commissioning item}} is the fee for commissioning the affidavit of service. UGX {{commissioning fee}} is the standard fee charged by commissioners for oaths.\n\nWe pray that the disbursements be allowed.",
+      "fields": [
+        "title",
+        "pre-taxation date",
+        "receipt items",
+        "filing fee items",
+        "clerk transport item",
+        "commissioning item",
+        "commissioning fee"
+      ],
+      "instruction": "Address every disbursement item the respondent opposed; point to the receipts attached to the bill and to ECCMIS for verification; do not repeat the whole bill."
+    },
+    {
+      "id": "section-3",
+      "heading": "Instruction fees",
+      "text": "The respondent's advocates contend that {{respondent novelty argument}} and that the amount of research carried out should be disregarded.\n\nHowever, this submission ignores the {{volume mismatch}}, which was {{volume comparison}}.\n\nThis demonstrates {{interest at stake}}.\n\nConcerning the decision in {{authority on instruction fees}}, the taxing officer's decision was overturned. The court held that {{headline holding}}.",
+      "fields": [
+        "respondent novelty argument",
+        "volume mismatch",
+        "volume comparison",
+        "interest at stake",
+        "authority on instruction fees",
+        "headline holding"
+      ],
+      "instruction": "Keep the rejoinder short: rebut the novelty argument with the volume comparison, then restate the principal instruction-fee authority and why it supports the claimed fee; engage the respondent's cited authorities honestly."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer",
+      "text": "We reiterate our prayer that this {{title}} be pleased to award UGX {{instruction fee}} as instruction fees.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nADVOCATE FOR THE APPLICANT\n\nDRAWN & FILED By:\n{{filing details}}",
+      "fields": [
+        "title",
+        "instruction fee",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The prayer must repeat only the instruction fee figure actually claimed; sign and date; file within the date fixed; serve the respondent."
+    }
+  ],
+  "safety": "Verify the pre-taxation meeting date and the receipts attached to the bill, the ECCMIS verification of filing fees, the volume comparison against the record of appeal, the principal instruction-fee authority and current law, and the time fixed for filing the rejoinder.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

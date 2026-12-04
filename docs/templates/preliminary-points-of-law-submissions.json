@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.1",
+  "id": "preliminary-points-of-law-submissions",
+  "title": "Respondent's submissions on preliminary points of law",
+  "jurisdiction": "Uganda",
+  "purpose": "Respondent written submissions on preliminary points of law capable of disposing of the suit (Order 6 rule 28 CPR): jurisdiction (creature of statute), absence of a cause of action, and abuse of process through failure to exhaust mandatory statutory remedies, with an express dismissal-with-costs prayer.",
+  "fields": [
+    "court",
+    "cause number",
+    "matter title",
+    "applicant",
+    "respondent",
+    "title",
+    "brief facts",
+    "point one",
+    "point two",
+    "point three",
+    "preliminary objection authority",
+    "jurisdiction authority",
+    "jurisdiction application",
+    "cause of action authority",
+    "cause of action application",
+    "abuse of process authority",
+    "abuse of process application",
+    "place",
+    "day",
+    "month",
+    "year",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\n{{cause number}}\n{{matter title}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nRESPONDENT'S SUBMISSIONS ON PRELIMINARY POINTS OF LAW",
+      "fields": [
+        "court",
+        "cause number",
+        "matter title",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the cause number, the matter title (IN THE MATTER OF ...), the parties and the capacity in which the submissions are filed; confirm leave of the court to raise the points is not required before the hearing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction and brief facts",
+      "text": "Your {{title}},\n\n{{brief facts}}.\n\nThe points that arise are:\n(i) {{point one}};\n(ii) {{point two}};\n(iii) {{point three}}.",
+      "fields": [
+        "title",
+        "brief facts",
+        "point one",
+        "point two",
+        "point three"
+      ],
+      "instruction": "Keep the brief facts short and tied to the pleadings; do not convert the preliminary objections into a trial of the merits; identify the exact pleadings and orders on which each point arises."
+    },
+    {
+      "id": "section-3",
+      "heading": "The law on preliminary points",
+      "text": "Order 6 rule 28 of the Civil Procedure Rules provides that a party is entitled to raise by his or her pleadings any point of law, which when so raised is capable of disposing of the suit, to be set down for hearing and disposed of at any time before the hearing.\n\nIn {{preliminary objection authority}}, the court observed that a preliminary objection consists of a point of law which has been pleaded, or which arises by clear implication out of the pleadings, and which if argued as a preliminary point may dispose of the suit; in any preliminary objection there is no room for ascertainment of facts through affidavit or oral evidence.",
+      "fields": [
+        "preliminary objection authority"
+      ],
+      "instruction": "Quote the current rule number and wording correctly; verify the authority is good law; confine the objection to points of law that dispose of the matter without fact-finding."
+    },
+    {
+      "id": "section-4",
+      "heading": "Jurisdiction",
+      "text": "THE COURT DOES NOT HAVE JURISDICTION TO ENTERTAIN THIS MATTER\n\nThe law is that a court shall not try a matter without jurisdiction. Jurisdiction is a creature of statute and it is what gives court the power or capacity to act in relation to a subject matter.\n\nIn {{jurisdiction authority}}, the court held that jurisdiction is everything, without it a court has no power to take one more step.\n\n{{jurisdiction application}}.",
+      "fields": [
+        "jurisdiction authority",
+        "jurisdiction application"
+      ],
+      "instruction": "Identify the specific statute conferring (or divesting) jurisdiction; if the objection is based on exhaustion of statutory remedies or a mandatory tribunal forum, identify the exact provision; ground the point in the pleadings, not in new evidence. Typical authorities: Desai v Warsama (1967) EA 351; Pulkeria Nakaggwa v Kiggundu [1978] HCB 310; Owners of Motor Vessel Lillian v Caltex Oil (Kenya) Ltd [1989] KLR 1."
+    },
+    {
+      "id": "section-5",
+      "heading": "No cause of action",
+      "text": "THE APPLICANT HAS NO CAUSE OF ACTION\n\n{{cause of action authority}}.\n\n{{cause of action application}}.",
+      "fields": [
+        "cause of action authority",
+        "cause of action application"
+      ],
+      "instruction": "Only include this point if it genuinely arises from the pleadings; if not, delete the section and adjust the issues list."
+    },
+    {
+      "id": "section-6",
+      "heading": "Abuse of process and exhaustion of statutory remedies",
+      "text": "THE SUIT IS AN ABUSE OF THE COURT PROCESS\n\n{{abuse of process authority}}.\n\n{{abuse of process application}}.",
+      "fields": [
+        "abuse of process authority",
+        "abuse of process application"
+      ],
+      "instruction": "The statutory remedies point must name the unexhausted remedy and its mandatory nature; do not merge distinct points into one."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prayer",
+      "text": "Your {{title}}, it is our humble prayer that the preliminary points of law be upheld and that this application/cause be dismissed with costs to the Respondent.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE RESPONDENT\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "title",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "State the prayer precisely (dismissal/dismissal with costs/costs in any event); sign and date; serve on the other side."
+    }
+  ],
+  "safety": "Verify the Order 6 rule 28 CPR basis, the exact statutory forum and mandatory provisions relied on, the cited authorities and their current standing, that the points arise from the pleadings alone (no fact-finding), and service on the other side.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
