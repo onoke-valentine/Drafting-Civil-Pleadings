@@ -1324,3 +1324,9 @@ TEMPLATES['registrar-appointment-plaint'] = {
     'title': 'Plaint: staff tribunal appointment and salary arrears',
     'description': 'Plaint and evidence summary concerning an unimplemented staff tribunal appointment ruling.',
     'fields': list(dict.fromkeys(f for _, text, _ in REGISTRAR_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .outdoor_advertising_refund import SECTIONS as OUTDOOR_REFUND_SECTIONS
+TEMPLATES['outdoor-advertising-refund-plaint'] = {
+    'title': 'Plaint: outdoor advertising fee refund',
+    'description': 'Plaint and evidence summary seeking repayment of challenged outdoor advertising fees.',
+    'fields': list(dict.fromkeys(f for _, text, _ in OUTDOOR_REFUND_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
