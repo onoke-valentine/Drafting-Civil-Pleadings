@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.1",
+  "id": "reinstate-appeal-submissions",
+  "title": "Written submissions: opposition to reinstatement of an appeal dismissed for non-appearance",
+  "jurisdiction": "Uganda",
+  "purpose": "Respondent's written submissions opposing an application to set aside the dismissal of an appeal for non-attendance and reinstate the appeal, applying the sufficient-cause test, the presumption of service on the advocate on record and the notice-to-registrar requirement on change of advocates.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "applicant deponent",
+    "additional applicant deponent",
+    "service details",
+    "background chronology: the appeal litigation history, the proceedings below, the hearing date, the service effected, the dismissal for non-attendance, and the procedural posture of this application",
+    "appeal history",
+    "service history",
+    "service analysis",
+    "counsel on record",
+    "evidence of no change of advocates",
+    "personal service or acknowledgment",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nRESPONDENT’S WRITTEN SUBMISSIONS",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, the application, the appeal number and the capacity in which the Respondent appears."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "1.1 These submissions are filed by the Respondent in opposition to the application brought under {{procedural basis}} and Section 33 of the Judicature Act, seeking orders that the dismissal of {{appeal number}} for non-attendance be set aside and the appeal reinstated.\n\n1.2 The application is supported by an affidavit of {{applicant deponent}} and {{additional applicant deponent}}. The Respondent deposed an affidavit in reply opposing the application, together with a copy of the affidavit of service effected on {{service details}}.",
+      "fields": [
+        "procedural basis",
+        "appeal number",
+        "applicant deponent",
+        "additional applicant deponent",
+        "service details"
+      ],
+      "instruction": "Identify the procedural basis, both parties' affidavits and the affidavit of service relied upon; do not plead grounds that are not in the affidavit in reply."
+    },
+    {
+      "id": "section-3",
+      "heading": "Background",
+      "text": "2.1 The background is as follows. {{background chronology: the appeal litigation history, the proceedings below, the hearing date, the service effected, the dismissal for non-attendance, and the procedural posture of this application}}.\n\n2.2 {{appeal history}}.\n\n2.3 {{service history}}.",
+      "fields": [
+        "background chronology: the appeal litigation history, the proceedings below, the hearing date, the service effected, the dismissal for non-attendance, and the procedural posture of this application",
+        "appeal history",
+        "service history"
+      ],
+      "instruction": "Reproduce only deponed facts; annex the affidavit of service, the hearing notice, the acknowledgment by counsel and any ECCMIS correspondence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue 1",
+      "text": "Issue 1: Whether the applicant was prevented by sufficient cause from appearing in court when the appeal was called for hearing.\n\n3.1 The burden lies on the applicant to show that he or she was prevented by sufficient cause from appearing when the appeal was called for hearing. Sufficient cause depends on the circumstances of each case and must relate to the inability or failure to take the particular step in time (the leading authority is Florence Nabatanzi v Noome Einsobedde, Supreme Court Civil Application No. 6 of 1987; verify its current standing and any local circuit authority).\n\n3.2 Sufficient cause is a question of fact and of degree: inability or failure to take the very step in time is what counts, not a general explanation for the conduct of the matter as a whole.\n\n3.3 Service of the hearing notice: {{service analysis}}. Order 3 rule 4 of the Civil Procedure Rules, S.I. 71-1, provides that any process served on the advocate of any party, or left at the office or ordinary residence of the advocate, shall be presumed to be duly communicated and made known to the party whom the advocate represents, and shall be as effectual for that purpose as if the process had been given to or served on the party in person.\n\n3.4 The acknowledgement of the service by {{counsel on record}} in writing, endorsed on the hearing notice or evidenced by the annexed affidavit of service, is conclusive of effective service in the absence of a challenge on that basis.",
+      "fields": [
+        "service analysis",
+        "counsel on record"
+      ],
+      "instruction": "Apply the sufficient-cause test to the particular step (attendance), not to the case generally; attach the affidavit of service and the acknowledgement; test every claim of non-receipt against the record."
+    },
+    {
+      "id": "section-5",
+      "heading": "Issue 2",
+      "text": "Issue 2: Whether the applicant changed advocates, and if so, whether the change was notified to this Court and served on the Respondent.\n\n4.1 Rule 24 of the Judicature (Court of Appeal) Rules, S.I. 13-10, provides that where a party to an application or appeal changes his or her advocate, he or she shall, as soon as practicable, lodge with the Registrar notice of the change and shall serve a copy on the other party.\n\n4.2 No such notice was lodged with the Registrar and none was served on the Respondent or his counsel. {{evidence of no change of advocates}}.\n\n4.3 Attendance holding brief by counsel does not confer instructions: instructions rest on the client's act, and a holding brief evidences only a chamber arrangement at a particular date. The record shows no notice of change of advocates, no instruction letter, and no proof of the new counsel acting in the appeal thereafter.\n\n4.4 Even if the correct position were that the counsel in the room had instructions, that does not shift the burden on the applicant to show sufficient cause for non-attendance on the actual hearing date; the applicant must show inability for that date.\n\n4.5 Electronic service: under the Judicature (Electronic Filing, Service and Virtual Proceedings) Rules, 2025 (S.I. 21 of 2025), service through the system is effective where the hearing notice was uploaded on the system addressed to the advocates on record, and {{personal service or acknowledgment}}.",
+      "fields": [
+        "evidence of no change of advocates",
+        "personal service or acknowledgment"
+      ],
+      "instruction": "Concede nothing on notice of change of advocates without evidence; read Rule 24 alongside the affirming acceptance requirements; verify the current citation of the 2025 e-filing rules and their application to the appellate courts."
+    },
+    {
+      "id": "section-6",
+      "heading": "Issue 3",
+      "text": "Issue 3: Whether the application should be granted.\n\n5.1 The applicant neither fixed the appeal for hearing, nor filed conferencing notes, nor filed written submissions over a long period; the Respondent did all those things. The appeal cannot be kept in abeyance without time or limit at the whim of a non-attending party.\n\n5.2 Service was duly effected on the advocate on record, who had lodged the appeal, and the acknowledgement leaves no doubt that the hearing date was known. The applicant has offered no credible excuse for non-attendance on the hearing date.\n\n5.3 The justice of the matter lies in the Respondent, having prosecuted his side to a dismissal for non-appearance, being entitled to the outcome of that dismissal; the application is speculative, vexatious and contrary to the administration of justice.\n\n5.4 The applicant has failed to demonstrate sufficient cause within the meaning of the applicable rule, and the application ought to be dismissed with costs.",
+      "fields": [],
+      "instruction": "Do not exaggerate the appellant's failures; tie each point to the record; resist ad hominem attacks on the applicant or counsel; show why dismissal (not adjournment) is the right order."
+    },
+    {
+      "id": "section-7",
+      "heading": "Conclusion and prayer",
+      "text": "6.1 For the reasons set out above, the Respondent prays that this Honourable Court dismisses the application with costs.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE RESPONDENT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Pray for dismissal with costs; do not introduce new grounds; serve and file as directed by current practice."
+    }
+  ],
+  "safety": "Verify the sufficient-cause authorities, the service evidence and acknowledgement, the record of change of advocates and the ECCMIS filing history, and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
