@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "perimeter-wall-contract-plaint",
+  "title": "Plaint: perimeter wall construction contract",
+  "jurisdiction": "Uganda",
+  "purpose": "Construction debt plaint and evidence summary concerning a changed perimeter wall design.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendants",
+    "plaintiff details and address",
+    "first defendant and service",
+    "second defendant and service",
+    "claim",
+    "agreement and original design",
+    "original bill annexure",
+    "deposit",
+    "design change",
+    "revised costs",
+    "revised bill annexure",
+    "completion",
+    "photograph annexures",
+    "invoice and balance",
+    "invoice annexure",
+    "discounts and demand",
+    "demand annexure",
+    "loss",
+    "notice",
+    "jurisdiction",
+    "declaration",
+    "balance",
+    "damages and interest",
+    "costs and other relief",
+    "place and date",
+    "filing details",
+    "summary of evidence",
+    "witnesses",
+    "documents",
+    "authorities"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendants}} .................... DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Identify the court and parties."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff details and address}}.\n\n2. {{first defendant and service}}.\n\n3. {{second defendant and service}}.\n\n4. {{claim}}.",
+      "fields": [
+        "plaintiff details and address",
+        "first defendant and service",
+        "second defendant and service",
+        "claim"
+      ],
+      "instruction": "Identify each party, service and relief."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "5. The facts constituting the cause of action are:\n\n(a) {{agreement and original design}}. {{original bill annexure}}.\n\n(b) {{deposit}}.\n\n(c) {{design change}}.\n\n(d) {{revised costs}}. {{revised bill annexure}}.\n\n(e) {{completion}}. {{photograph annexures}}.\n\n(f) {{invoice and balance}}. {{invoice annexure}}.\n\n(g) {{discounts and demand}}. {{demand annexure}}.",
+      "fields": [
+        "agreement and original design",
+        "original bill annexure",
+        "deposit",
+        "design change",
+        "revised costs",
+        "revised bill annexure",
+        "completion",
+        "photograph annexures",
+        "invoice and balance",
+        "invoice annexure",
+        "discounts and demand",
+        "demand annexure"
+      ],
+      "instruction": "Plead original agreement, changes, authority, work, payments, invoices and supporting records."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notice and relief",
+      "text": "6. {{loss}}.\n\n7. {{notice}}.\n\n8. {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{declaration}}.\n(b) {{balance}}.\n(c) {{damages and interest}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "loss",
+        "notice",
+        "jurisdiction",
+        "declaration",
+        "balance",
+        "damages and interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Reconcile costs, VAT, credits, variations and invoice; verify contract, remedies and current law."
+    },
+    {
+      "id": "section-5",
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\n{{summary of evidence}}\n\nLIST OF WITNESSES\n{{witnesses}}\n\nLIST OF DOCUMENTS\n{{documents}}\n\nLIST OF AUTHORITIES\n{{authorities}}\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF",
+      "fields": [
+        "summary of evidence",
+        "witnesses",
+        "documents",
+        "authorities",
+        "place and date"
+      ],
+      "instruction": "Identify evidence, witnesses and relevant authorities."
+    }
+  ],
+  "safety": "Verify contract variations, invoices, payments, calculations, limitation and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
