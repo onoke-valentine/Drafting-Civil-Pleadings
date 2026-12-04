@@ -1516,3 +1516,9 @@ TEMPLATES['stay-proceedings-motion'] = {
     'title': 'Notice of motion: stay of proceedings pending appeal',
     'description': 'Notice of motion and supporting affidavit (with schematic written submissions) seeking a stay of lower-court or interlocutory proceedings pending appeal, applying the direct-filing, exceptional circumstances, undue prejudice, abuse-of-process and appeal-rendered-nugatory tests.',
     'fields': list(dict.fromkeys(f for _, text, _ in STAY_PROCEEDINGS_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .stay_leave_appeal_motion import SECTIONS as STAY_LEAVE_APPEAL_MOTION_SECTIONS
+TEMPLATES['stay-leave-appeal-motion'] = {
+    'title': 'Notice of motion: stay of execution pending leave to appeal',
+    'description': 'Notice of motion and supporting affidavit (with schematic written submissions) seeking a stay of execution pending a leave-to-appeal application, with a mandatory injunction preserving the status quo over land undergoing subdivision and alienation, and readiness to provide security.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_LEAVE_APPEAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
