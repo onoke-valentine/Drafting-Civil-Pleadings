@@ -27,6 +27,7 @@ from .perimeter_wall_contract import SECTIONS as PERIMETER_WALL_SECTIONS
 from .attorney_loan_plaint import SECTIONS as ATTORNEY_LOAN_SECTIONS
 from .land_sale_balance import SECTIONS as LAND_SALE_BALANCE_SECTIONS
 from .shop_goods_trespass import SECTIONS as SHOP_GOODS_SECTIONS
+from .agency_marketing_refund import SECTIONS as AGENCY_MARKETING_SECTIONS
 from .pledged_vehicle_loan import SECTIONS as PLEDGED_LOAN_SECTIONS
 from .undelivered_vehicle import SECTIONS as UNDELIVERED_VEHICLE_SECTIONS
 from .electronic_service_affidavit import SECTIONS as ELECTRONIC_SERVICE_SECTIONS
@@ -200,6 +201,8 @@ def _get_template(slug):
     entry = TEMPLATES[slug]
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
+    if slug == 'agency-marketing-refund-plaint':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(AGENCY_MARKETING_SECTIONS), 'safety': 'Verify the agreement, funds, expenditure, accounting, limitation and current law.'}
     if slug == 'shop-goods-trespass-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SHOP_GOODS_SECTIONS), 'safety': 'Verify possession, ownership, inventory, loss, limitation and current law.'}
     if slug == 'land-sale-balance-summary-plaint':
