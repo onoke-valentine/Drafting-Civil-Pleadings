@@ -1432,3 +1432,15 @@ TEMPLATES['enlarge-time-defence-motion'] = {
     'title': 'Notice of motion: extension of time to file a written statement of defence',
     'description': 'Application to enlarge time to file a written statement of defence and to adopt a statement already on the record, with affidavit and summary of evidence.',
     'fields': list(dict.fromkeys(f for _, text, _ in ENLARGE_TIME_DEFENCE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .security_costs_appeal_motion import SECTIONS as SECURITY_COSTS_APPEAL_SECTIONS
+TEMPLATES['security-costs-appeal-motion'] = {
+    'title': 'Notice of motion: security for costs in the Court of Appeal',
+    'description': 'Application to the Court of Appeal for an order that the appellant furnish security for the decreed sums, the costs of the suit and further security for the costs of opposing the appeal, with affidavit and summary of evidence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SECURITY_COSTS_APPEAL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .stay_execution_appeal_motion import SECTIONS as STAY_EXECUTION_APPEAL_SECTIONS
+TEMPLATES['stay-execution-appeal-motion'] = {
+    'title': 'Notice of motion: stay of execution pending appeal in the Court of Appeal',
+    'description': 'Application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal, with affidavit and summary of evidence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_APPEAL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
