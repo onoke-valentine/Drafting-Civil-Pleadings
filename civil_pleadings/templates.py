@@ -32,6 +32,7 @@ from .stay_execution_appeal_motion import SECTIONS as STAY_EXECUTION_APPEAL_SECT
 from .stay_execution_submissions import SECTIONS as STAY_EXECUTION_SUBMISSIONS_SECTIONS
 from .substituted_service_submissions import SECTIONS as SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS
 from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
+from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -253,6 +254,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS), 'safety': 'Verify the issue and lapse of summons, the attempts at service and any electronic service, the fifteen-day extension window, the citations and current law and procedural practice for filing submissions.'}
     if slug == 'appeal-strike-out-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(APPEAL_STRIKE_OUT_SECTIONS), 'safety': 'Verify the notice of appeal, the appeal file in this Court, the statutory timelines for requesting the record and lodging the memorandum of appeal, the citations and current law and procedural practice.'}
+    if slug == 'substituted-party-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS), 'safety': 'Verify the grant of letters of administration, the pending proceedings, the non-abatement rules, the succession provision for limited grants and the citations and current law.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
