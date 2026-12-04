@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.1",
+  "id": "representative-action-chamber-summons",
+  "title": "Representative action chamber summons",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Chamber summons under Order 1 rule 8 CPR for a representative order where many persons have the same interest and seek the same relief against the same respondents.",
+  "fields": [
+    "court",
+    "station",
+    "cause number",
+    "year",
+    "subject matter",
+    "intending plaintiffs",
+    "respondents",
+    "hearing day",
+    "hearing month",
+    "hearing year",
+    "hearing time",
+    "applicant counsel",
+    "class description",
+    "authorised deponent",
+    "applicant description",
+    "authority source",
+    "impugned conduct",
+    "number affected",
+    "annexures",
+    "service",
+    "hearing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n(IN THE MATTER OF {{subject matter}})\n(IN THE MATTER OF A REPRESENTATIVE ACTION)\n\n{{intending plaintiffs}} .................................. APPLICANTS/INTENDING PLAINTIFFS\nVERSUS\n{{respondents}} .................................. RESPONDENTS/INTENDING DEFENDANTS\n\nCHAMBER SUMMONS\n(Under Order 1 rule 8 of the Civil Procedure Rules and section 98 Civil Procedure Act)",
+      "fields": [
+        "court",
+        "station",
+        "cause number",
+        "year",
+        "subject matter",
+        "intending plaintiffs",
+        "respondents"
+      ],
+      "instruction": "Verify the cause number, the parties and capacity, the intended suit and the exact land, asset or claim to which the representative action relates."
+    },
+    {
+      "id": "section-2",
+      "heading": "Application and orders sought",
+      "text": "TAKE NOTICE that this honourable court shall be moved on the {{hearing day}} day of {{hearing month}}, {{hearing year}} at {{hearing time}} or as soon afterwards as {{applicant counsel}} may be heard on orders that:\n\na) A representative order be granted to the applicant to sue on behalf of {{class description}} having the same interest in the intended suit;\n\nb) Costs of this application be provided for.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "hearing year",
+        "hearing time",
+        "applicant counsel",
+        "class description"
+      ],
+      "instruction": "State the representative order sought precisely; the class must be identified by common interest, not by an open-ended list of names; verify the current rule."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE NOTICE that the grounds of this application, supported by the affidavit of {{authorised deponent}}, are briefly:\n\n1. The applicants are {{applicant description}} with capacity to sue and are authorised by {{authority source}}.\n\n2. The respondents have {{impugned conduct}} concerning {{subject matter}}.\n\n3. The persons affected are {{number affected}} and they have the same claim or action against the respondents, seeking the same relief.\n\n4. A representative action would be more expeditious and convenient than separate suits by each affected person.\n\n5. The applicants are in lawful possession or are entitled to the subject matter and the respondents have acted without colour of right.",
+      "fields": [
+        "authorised deponent",
+        "applicant description",
+        "authority source",
+        "impugned conduct",
+        "subject matter",
+        "number affected"
+      ],
+      "instruction": "Link each ground to annexed evidence; identify the authority to sue for the class; show how the same interest and same relief are established."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence and hearing",
+      "text": "The application is supported by the affidavit of {{authorised deponent}}, which shall be read and relied upon at the hearing.\n\nThe applicants rely on {{annexures}}.\n\nThe application shall be served on {{service}} or as the court directs, at {{hearing details}}.",
+      "fields": [
+        "authorised deponent",
+        "annexures",
+        "service",
+        "hearing details"
+      ],
+      "instruction": "Annex the authority, search or title, meeting minutes, notice or publication and any expert advice; service and hearing date must match the court’s directions."
+    }
+  ],
+  "safety": "Order 1 rule 8 CPR representative-action request. Verify the common interest, authority to represent, public notice or evidence of the class, supporting affidavit and service directions before filing."
+}

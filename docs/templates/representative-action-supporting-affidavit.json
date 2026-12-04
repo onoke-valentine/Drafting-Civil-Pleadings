@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "representative-action-supporting-affidavit",
+  "title": "Representative action supporting affidavit",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Affidavit supporting an Order 1 rule 8 representative-action chamber summons, with authority from the class, same-interest evidence, publication or meeting proof and requested representative order.",
+  "fields": [
+    "court",
+    "station",
+    "cause number",
+    "year",
+    "subject matter",
+    "intending plaintiffs",
+    "respondents",
+    "deponent",
+    "deponent address",
+    "deponent capacity",
+    "deponent role in intended suit",
+    "authority basis",
+    "applicants",
+    "intended cause of action",
+    "applicants and others",
+    "respondents conduct",
+    "annexures describing conduct",
+    "number affected",
+    "same relief",
+    "impugned process",
+    "advocate",
+    "advice received",
+    "specific meeting, publication or warning",
+    "date",
+    "annexure mark",
+    "jurat place",
+    "jurat day",
+    "jurat month",
+    "jurat year",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n(IN THE MATTER OF {{subject matter}})\n(IN THE MATTER OF A REPRESENTATIVE ACTION)\n\n{{intending plaintiffs}} .................................. APPLICANTS/INTENDING PLAINTIFFS\nVERSUS\n{{respondents}} .................................. RESPONDENTS/INTENDING DEFENDANTS\n\nAFFIDAVIT IN SUPPORT OF CHAMBER SUMMONS",
+      "fields": [
+        "court",
+        "station",
+        "cause number",
+        "year",
+        "subject matter",
+        "intending plaintiffs",
+        "respondents"
+      ],
+      "instruction": "Verify the caption and parties exactly as in the chamber summons and the intended suit."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent and authority",
+      "text": "I, {{deponent}} of {{deponent address}}, do hereby solemnly swear and state as follows:\n\n1. I am {{deponent capacity}} and swear this affidavit in that capacity.\n\n2. I am the {{deponent role in intended suit}} and have been duly authorised by {{authority basis}} to swear this affidavit for and on behalf of {{applicants}}. A copy of the authority is attached and marked Annexure “A”.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "deponent capacity",
+        "deponent role in intended suit",
+        "authority basis",
+        "applicants"
+      ],
+      "instruction": "Attach the actual authority or mandate; state who signed it and when; without authority the deponent cannot swear for the class."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts supporting the representative order",
+      "text": "3. That {{applicants}} wish to file a suit for {{intended cause of action}} against {{respondents}} concerning {{subject matter}}.\n\n4. That {{applicants and others}} have the same cause of action against {{respondents}}.\n\n5. That {{respondents conduct}} without any colour of right, as more particularly shown in {{annexures describing conduct}}.\n\n6. That the persons affected by {{respondents conduct}} are {{number affected}} and they all seek the same relief, namely {{same relief}}.\n\n7. That {{applicants}} are in lawful possession, occupation or are entitled to {{subject matter}} and were not aware of {{impugned process}}.",
+      "fields": [
+        "applicants",
+        "intended cause of action",
+        "respondents",
+        "subject matter",
+        "applicants and others",
+        "respondents",
+        "respondents conduct",
+        "annexures describing conduct",
+        "respondents conduct",
+        "number affected",
+        "same relief",
+        "applicants",
+        "subject matter",
+        "impugned process"
+      ],
+      "instruction": "Use consistent identifiers for the land, company or asset; quote the authority and possession facts; do not state the number affected beyond the evidence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Convenience and knowledge",
+      "text": "8. That a representative suit would be more expeditious and convenient than separate suits by all affected persons seeking the same remedy against the same respondents.\n\n9. That I was advised by {{advocate}}, which advice I verily believe to be true, that {{advice received}}.\n\n10. That {{specific meeting, publication or warning}} occurred on {{date}} and a copy is attached and marked {{annexure mark}}.",
+      "fields": [
+        "advocate",
+        "advice received",
+        "specific meeting, publication or warning",
+        "date",
+        "annexure mark"
+      ],
+      "instruction": "State the advice actually received and from whom; attach the meeting minutes, radio notice, search or instruction; exclude unverified hearsay."
+    },
+    {
+      "id": "section-5",
+      "heading": "Truth and prayer",
+      "text": "11. That these proceedings are intended to protect the common interest and avoid conflicting decisions on the same questions.\n\n12. That whatever is stated herein is true to the best of my knowledge and belief, save for matters identified as information whose source is disclosed.\n\nSWORN / AFFIRMED by the deponent at {{jurat place}} this {{jurat day}} day of {{jurat month}}, {{jurat year}} before:\n\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat day",
+        "jurat month",
+        "jurat year",
+        "filing details"
+      ],
+      "instruction": "The jurat is completed only before an authorised commissioner; the affidavit must be read and, where necessary, corrected by the deponent before signing."
+    }
+  ],
+  "safety": "Affidavit template. Verify the authority or mandate, class size evidence, subject-matter records and annexures; identify disclosed information sources; complete jurat only before an authorised commissioner."
+}

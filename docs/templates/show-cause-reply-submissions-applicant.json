@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.1",
+  "id": "show-cause-reply-submissions-applicant",
+  "title": "Applicant’s reply submissions on notice to show cause",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Judgment creditor’s reply to a preliminary objection on a notice to show cause in execution: unimpeached Order 36 judgment, part-executed garnishee absolute order, circular timing, collateral-attack bar and prayers.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit reference",
+    "creditor",
+    "debtor",
+    "claim nature",
+    "ex parte or otherwise",
+    "judgment date",
+    "nisi date",
+    "absolute date",
+    "amount paid",
+    "balance",
+    "benefit received",
+    "procedure",
+    "issuing officer",
+    "place",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM {{suit reference}})\n\n{{creditor}} .................................. APPLICANT/JUDGMENT CREDITOR\nVERSUS\n{{debtor}} .................................. RESPONDENT/JUDGMENT DEBTOR\n\nAPPLICANT’S SUBMISSIONS IN REPLY TO THE RESPONDENT’S PRELIMINARY OBJECTION AND SUBMISSIONS ON THE NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit reference",
+        "creditor",
+        "debtor"
+      ],
+      "instruction": "Verify the title of the application, the notice, the parties and the decree; state whether the respondent’s objection was taken orally, by affidavit or by written submissions."
+    },
+    {
+      "id": "section-2",
+      "heading": "Brief facts",
+      "text": "A. BRIEF FACTS\n\n1. The applicant instituted {{suit reference}} against the respondent for {{claim nature}}.\n\n2. The suit proceeded {{ex parte or otherwise}} and judgment was entered on {{judgment date}}. The judgment has never been set aside, varied or appealed against.\n\n3. In execution the applicant obtained a garnishee nisi on {{nisi date}}, made absolute on {{absolute date}}.\n\n4. UGX {{amount paid}}/= was transferred, leaving UGX {{balance}}/=.\n\n5. The notice to show cause now seeks recovery of the admitted balance.",
+      "fields": [
+        "suit reference",
+        "claim nature",
+        "ex parte or otherwise",
+        "judgment date",
+        "nisi date",
+        "absolute date",
+        "amount paid",
+        "balance"
+      ],
+      "instruction": "Tie each date to a court order, filed document or bank transfer; concede only what the record establishes; attach the orders relied on."
+    },
+    {
+      "id": "section-3",
+      "heading": "Issues",
+      "text": "B. ISSUES FOR DETERMINATION\n\nThe applicant adopts the respondent’s issue and adds:\n\ni. Whether the application for execution is properly before this court.\n\nii. Whether the respondent should be permitted to frustrate recovery of a valid and subsisting judgment debt after receiving and utilising {{benefit received}}.",
+      "fields": [
+        "benefit received"
+      ],
+      "instruction": "Frame only issues arising from the objection and the record; do not widen the dispute into a general appeal from the decree."
+    },
+    {
+      "id": "section-4",
+      "heading": "Reply and prayer",
+      "text": "C. SUBMISSIONS\n\nISSUE ONE: The execution application is properly before this court.\n\nThe respondent contends that execution can only proceed by a certificate of order against the Government. The judgment was entered under {{procedure}} and has not been challenged or set aside. The garnishee absolute order was made by {{issuing officer}} on {{absolute date}} and part-executed; the circular relied on by the respondent post-dates that order. A circular is not a substitute for an application to set aside a judgment or a lawful order.\n\nISSUE TWO: The respondent cannot retain the benefit and resist payment.\n\nThe respondent admits receiving and utilising {{benefit received}}. The allegations about procurement, absence of a formal contract, or non-service of the original plaint are matters that must be taken in an application to set aside the judgment; they cannot be raised collaterally after partial execution.\n\nD. CONCLUSION AND PRAYERS\n\nThe applicant prays that this court:\n\nA. Overrules the respondent’s preliminary objection in its entirety.\n\nB. Finds that the notice to show cause is properly before court and that execution may lawfully issue for the outstanding balance of UGX {{balance}}/=.\n\nC. Directs compliance with the garnishee absolute order as it applies to the remaining balance.\n\nD. Awards the costs of this application to the applicant.\n\nDated at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "procedure",
+        "issuing officer",
+        "absolute date",
+        "benefit received",
+        "balance",
+        "place",
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "Verify the procedural route and the citation for the collateral-attack point; authorities must be checked for currency and applicability; do not misstate the circular’s effective date."
+    }
+  ],
+  "safety": "Submissions template. Verify the orders, garnishee absolute position, circular timing, authorities on collateral attacks and the actual balance transferred; do not misstate the legal effect of a circular."
+}

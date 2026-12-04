@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.1",
+  "id": "arrest-warrant-execution",
+  "title": "Warrant of arrest in execution (Order 22 rule 35)",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Court-issued template for a warrant of arrest in execution: direction to a licensed bailiff, arrest command unless the decretal sum and taxed costs are paid, return endorsement by the stated date, police-assistance direction and court authentication. Template only; the court supplies signature and seal.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "decree reference",
+    "applicant",
+    "respondent",
+    "bailiff name",
+    "bailiff firm",
+    "decretal sum",
+    "taxed costs",
+    "return day",
+    "return month",
+    "return year",
+    "day",
+    "month",
+    "presiding officer"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nEXECUTION APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM {{decree reference}})\n\n{{applicant}} .................................. APPLICANT/JUDGMENT CREDITOR\nVERSUS\n{{respondent}} .................................. RESPONDENT/JUDGMENT DEBTOR\n\nWARRANT OF ARREST IN EXECUTION\n(Order 22 rule 35 of the Civil Procedure Rules)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "decree reference",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the issuing court and station, the execution application number, the decree reference and the parties exactly as they appear in the decree."
+    },
+    {
+      "id": "section-2",
+      "heading": "Direction to the court bailiff",
+      "text": "TO:\n{{bailiff name}}\nT/A {{bailiff firm}}\nBailiff of the Court\n\nWhereas judgment was entered against {{respondent}} and it was ordered that {{applicant}} recover the decretal sum of UGX {{decretal sum}} and taxed costs of UGX {{taxed costs}}, and whereas the said sum has not been paid; this is to command you to arrest the said {{respondent}} unless he or she shall pay UGX {{decretal sum}}, taxed costs of UGX {{taxed costs}} and the costs of executing this process, and to bring the {{respondent}} before the court with all convenient speed.",
+      "fields": [
+        "bailiff name",
+        "bailiff firm",
+        "respondent",
+        "applicant",
+        "decretal sum",
+        "taxed costs",
+        "respondent",
+        "decretal sum",
+        "taxed costs",
+        "respondent"
+      ],
+      "instruction": "Check the decree amount, taxed costs and the identity of the judgment debtor against the entered decree before any warrant is signed; a bailiff executes only the process actually issued and sealed by the court."
+    },
+    {
+      "id": "section-3",
+      "heading": "Return and police assistance",
+      "text": "You are further commanded to return this warrant on or before the {{return day}} day of {{return month}}, {{return year}}, with an endorsement certifying the day on which and the manner in which it has been executed, or the reason why it has not been executed.\n\nThis also serves to direct officers of the Uganda Police Force to ensure that the execution of this order is done in an orderly and peaceful manner.",
+      "fields": [
+        "return day",
+        "return month",
+        "return year"
+      ],
+      "instruction": "The return endorsement must reflect what actually happened; police assistance is to keep order, not to substitute for lawful arrest procedure; verify the return date and the assistance request with the Registry."
+    },
+    {
+      "id": "section-4",
+      "heading": "Authentication",
+      "text": "Given under my hand and seal of the Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{presiding officer}}",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "presiding officer"
+      ],
+      "instruction": "This is a court-issued document. Do not sign, seal or purport to issue it. The hand, seal and date are supplied by the court only after the lawful basis for arrest is shown and any required show-cause process is satisfied."
+    }
+  ],
+  "safety": "Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 35 CPR, the decree, notice to show cause, ability to pay, return date, police assistance and the lawful basis for arrest before the court signs and seals any warrant."
+}

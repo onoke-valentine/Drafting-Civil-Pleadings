@@ -95,3 +95,17 @@ Each guide contains an annotated document illustration and a downloadable struct
 ## Using the Python checker
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing fields. It does not produce pleadings, validate assertions, or transmit data.
+
+## Drive batch 3: OCR-derived execution and application documents
+
+- [Warrant of arrest in execution](guides/arrest-warrant-execution.md)
+- [Application to renew an expired warrant of arrest](guides/arrest-warrant-renewal-application.md)
+- [Recommendation of court bailiff letter](guides/bailiff-recommendation-letter.md)
+- [Affidavit in reply to garnishee application; insolvency bar](guides/garnishee-reply-affidavit-insolvency.md)
+- [Petition for liquidation of company unable to pay](guides/insolvency-liquidation-petition.md)
+- [Submissions against execution: Government entity objection](guides/show-cause-government-objection-submissions.md)
+- [Applicant’s reply submissions on notice to show cause](guides/show-cause-reply-submissions-applicant.md)
+- [Representative action chamber summons](guides/representative-action-chamber-summons.md)
+- [Representative action supporting affidavit](guides/representative-action-supporting-affidavit.md)
+- [Notice of motion: beneficial ownership of motor vehicle](guides/motor-vehicle-declaration-transfer.md)
+- [Trial bundle document list](guides/trial-bundle-document-list.md)

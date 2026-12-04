@@ -1,0 +1,10 @@
+"""Advocate's letter recommending a licensed court bailiff to a Registrar or Chief Magistrate."""
+
+SECTIONS = [
+ ('Reference and addressee', '{{reference}}\n\n{{date}}\n\nTO THE:\n{{addressee title}}\n{{addressee station}}\n\nYour Worship,\n\nRE: RECOMMENDATION OF COURT BAILIFF IN {{matter reference}}', 'Use the actual matter reference; address the court officer by title and station as shown in the court file; verify the advocate’s instructions and the licence enclosed.'),
+ ('Recommendation', 'We hereby recommend {{bailiff name}}, T/A {{bailiff firm}}, as the bailiff to receive and execute the warrant issued by this honourable court in the above matter.\n\nAttached hereto is a copy of the bailiff’s licence No. {{licence number}}, valid until {{licence expiry}}.', 'Enclose only an authentic current licence; confirm the bailiff is licensed for the court and process concerned; do not imply an appointment by the advocate where only the court appoints.'),
+ ('Request for assistance', 'Any assistance rendered to the bailiff in the lawful execution of the warrant is highly appreciated.\n\nYours faithfully,\n\n{{advocate firm}}\nCounsel for the {{party capacity}}', 'The letter requests assistance; it does not direct the court or its officers; verify the signature block and contact details against the practicing certificate and instructions.')]
+EXAMPLE = [
+ ('Reference and addressee', '[REFERENCE]\n\n[day] [month] 20[year]\n\nTO THE:\nTHE CHIEF MAGISTRATE\n[STATION]\n\nYour Worship,\n\nRE: RECOMMENDATION OF COURT BAILIFF IN [matter reference]'),
+ ('Recommendation', 'We hereby recommend [BAILIFF NAME], T/A [BAILIFF FIRM], as the bailiff to receive and execute the warrant issued by this honourable court in the above matter.\n\nAttached hereto is a copy of the bailiff’s licence No. [licence number], valid until [expiry date].'),
+ ('Request for assistance', 'Any assistance rendered to the bailiff in the lawful execution of the warrant is highly appreciated.\n\nYours faithfully,\n\n[FIRM] Advocates\nCounsel for the APPLICANT')]

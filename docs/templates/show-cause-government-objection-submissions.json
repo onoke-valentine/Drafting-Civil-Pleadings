@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.1",
+  "id": "show-cause-government-objection-submissions",
+  "title": "Submissions against execution: Government entity objection",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Judgment debtor’s submissions on notice to show cause why execution should not issue, invoking the Government Proceedings Act, Constitution Articles 153 and 154, the Civil Procedure (Government Proceedings) Rules and Nampogo v Attorney General.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit reference",
+    "creditor",
+    "debtor",
+    "notice date",
+    "balance",
+    "supply or claim background",
+    "ex parte or otherwise",
+    "judgment date",
+    "garnishee nisi date",
+    "garnishee absolute date",
+    "amount paid",
+    "ground of government character",
+    "place",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM {{suit reference}})\n\n{{creditor}} .................................. JUDGMENT CREDITOR/APPLICANT\nVERSUS\n{{debtor}} .................................. JUDGMENT DEBTOR/RESPONDENT\n\nTHE RESPONDENT’S SUBMISSIONS ON NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit reference",
+        "creditor",
+        "debtor"
+      ],
+      "instruction": "Verify the court station, the application number, the suit reference, and the parties as shown in the notice to show cause before settling the submissions."
+    },
+    {
+      "id": "section-2",
+      "heading": "Brief facts",
+      "text": "Your Worship, the applicant applied to this court for execution of the decree in {{suit reference}}. On {{notice date}} the court issued a notice to show cause why execution should not issue for recovery of UGX {{balance}}/=, being the decretal balance.\n\nBriefly:\n\n1. {{supply or claim background}}.\n\n2. The suit proceeded {{ex parte or otherwise}} and judgment was entered on {{judgment date}}.\n\n3. A garnishee nisi was made on {{garnishee nisi date}} and made absolute on {{garnishee absolute date}}.\n\n4. A sum of UGX {{amount paid}}/= was transferred, leaving UGX {{balance}}/=.\n\n5. On {{notice date}} a notice to show cause was issued for the balance.",
+      "fields": [
+        "suit reference",
+        "notice date",
+        "balance",
+        "supply or claim background",
+        "ex parte or otherwise",
+        "judgment date",
+        "garnishee nisi date",
+        "garnishee absolute date",
+        "amount paid",
+        "balance",
+        "notice date"
+      ],
+      "instruction": "State facts from the record only; quote the garnishee orders and accounts exactly; exclude any undisclosed bank particulars from the public version."
+    },
+    {
+      "id": "section-3",
+      "heading": "Objection to execution",
+      "text": "THE RESPONDENT’S SUBMISSIONS ON NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE\n\nThe general rule is that payment from a Government entity requires compliance with the Government Proceedings Act and the relevant regulations. Article 153 and Article 154 of the Constitution of the Republic of Uganda provide that monies shall not be withdrawn from the consolidated fund unless authorised by the Constitution, an Act of Parliament or an Appropriation Act.\n\nSection 19(4) of the Government Proceedings Act, understood together with the Civil Procedure (Government Proceedings) Rules, requires a certificate of order against the Government before payment is made. The applicable rules exclude defined execution provisions of the Civil Procedure Rules against the Government and its agencies.\n\nIn Nampogo Robert and Anor v Attorney General, Constitutional Petition No. 43 of 2012, the Constitutional Court held that section 19(4) of the Government Proceedings Act is not contrary to the Constitution: withdrawals from the consolidated fund must be authorised by the legislature through appropriation. Payments in satisfaction of court decisions must therefore be covered under the Government budget.\n\nThe position is further reflected by the Principal Judge Administrative Circular No. 3 of 2026 dated 1 April 2026, directing strict compliance with the Government Proceedings Act and the Civil Procedure (Government Proceedings) Rules in execution against the Government, agencies and district local governments.",
+      "fields": [],
+      "instruction": "Quote the Constitution, the statute, the rules and the circular only after verifying current text and applicability; the circular’s effective date and transition position must be checked against the actual notice issued."
+    },
+    {
+      "id": "section-4",
+      "heading": "Conclusion and prayer",
+      "text": "The respondent falls within the description of a Government entity, as {{ground of government character}}. The procedure being undertaken to execute against the respondent is therefore contrary to the lawful mechanism established for decrees against Government entities.\n\nWe therefore pray that the application for execution be dismissed for being brought under the wrong law and procedure, with costs.\n\nDated at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE RESPONDENT",
+      "fields": [
+        "ground of government character",
+        "place",
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "Tie each fact to a source; do not present the circular as retroactively invalidating an already-completed payment unless the court has pronounced on its effect; verify all citations."
+    }
+  ],
+  "safety": "Submissions template. Verify the Government Proceedings Act, Constitution Articles 153-154, Civil Procedure (Government Proceedings) Rules, Principal Judge Circular No. 3 of 2026, Nampogo v Attorney General and the respondent entity status; citations must be checked for current standing."
+}
