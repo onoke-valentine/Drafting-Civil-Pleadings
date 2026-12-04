@@ -103,20 +103,15 @@ Attendances and submissions are computed on a folio basis; one folio is {{words}
 ```text
 DISBURSEMENTS
 
-{{court fee 1}} | {{disbursement amount 1}}
-Court fees for affidavit in reply ({{application}}) | {{disbursement amount 1}}
-{{court fee 2}} | {{disbursement amount 2}}
-Fees for commissioning affidavit in reply | {{disbursement amount 2}}
-{{court fee 3}} | {{disbursement amount 3}}
-Court fees for affidavit in support ({{application}}) | {{disbursement amount 3}}
-{{commissioning fee}} | {{disbursement amount 4}}
-Fees for commissioning affidavit in support | {{disbursement amount 4}}
-{{transportation fee}} | {{disbursement amount 5}}
-Transportation for commissioning, filing and serving court process | {{disbursement amount 5}}
-{{transportation}} | {{disbursement amount 6}}
-Transportation for counsel in private car to attend court {{times}} times @ {{rate}} for hearings and all filings and related attendances | {{disbursement amount 6}}
-{{client transport}} | {{disbursement amount 7}}
-Transportation for client to attend court {{times}} times @ {{rate}} each attendance | {{disbursement amount 7}}
+AMOUNT | DISBURSEMENT
+----- | -----
+{{court fee 1}} | Court fees for affidavit in reply ({{application}})
+{{commissioning fee 1}} | Fees for commissioning affidavit in reply
+{{court fee 2}} | Court fees for affidavit in support ({{application}})
+{{commissioning fee 2}} | Fees for commissioning affidavit in support
+{{transportation fee 1}} | Transportation for commissioning, filing and serving court process
+{{counsel transport}} | Transportation for counsel in private car to attend court {{times}} times @ {{rate}} for hearings and all filings and related attendances
+{{client transport}} | Transportation for client to attend court {{times}} times @ {{rate}} each attendance
 
 SUB TOTAL (DISBURSEMENTS) {{disbursements subtotal}}
 
@@ -125,7 +120,7 @@ GRAND TOTAL {{grand total}}
 
 → **Fill / review:** Disbursements must be vouched; attach receipts where obtainable; transport claims need number of attendances and rate; leave VAT to be claimed separately if applicable.
 
-→ **Placeholders:** `{{court fee 1}}`, `{{disbursement amount 1}}`, `{{application}}`, `{{disbursement amount 1}}`, `{{court fee 2}}`, `{{disbursement amount 2}}`, `{{disbursement amount 2}}`, `{{court fee 3}}`, `{{disbursement amount 3}}`, `{{application}}`, `{{disbursement amount 3}}`, `{{commissioning fee}}`, `{{disbursement amount 4}}`, `{{disbursement amount 4}}`, `{{transportation fee}}`, `{{disbursement amount 5}}`, `{{disbursement amount 5}}`, `{{transportation}}`, `{{disbursement amount 6}}`, `{{times}}`, `{{rate}}`, `{{disbursement amount 6}}`, `{{client transport}}`, `{{disbursement amount 7}}`, `{{times}}`, `{{rate}}`, `{{disbursement amount 7}}`, `{{disbursements subtotal}}`, `{{grand total}}`.
+→ **Placeholders:** `{{court fee 1}}`, `{{application}}`, `{{commissioning fee 1}}`, `{{court fee 2}}`, `{{application}}`, `{{commissioning fee 2}}`, `{{transportation fee 1}}`, `{{counsel transport}}`, `{{times}}`, `{{rate}}`, `{{client transport}}`, `{{times}}`, `{{rate}}`, `{{disbursements subtotal}}`, `{{grand total}}`.
 
 ### 5. Certification
 

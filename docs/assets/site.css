@@ -25,3 +25,4 @@ body{font-family:"Century Gothic",CenturyGothic,Questrial,Arial,sans-serif}
 @media(max-width:600px){.illustrated-header img{object-position:center}.illustrated-header{height:112px}}
 
 .example-workspace { grid-template-columns: minmax(0, 1fr); }
+.cost-table{width:100%;border-collapse:collapse;margin:10px 0 16px;font:13px/1.45 ui-sans-serif,system-ui,sans-serif;white-space:normal;color:#161e29}.cost-table th{background:#edf1f5;border:1px solid #c6d0db;text-align:left;padding:7px 9px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#123f6a}.cost-table td{border:1px solid #c6d0db;padding:6px 9px;vertical-align:top}.cost-table tr:nth-child(even) td{background:#f7fafc}.cost-table tr:hover td{background:#eef4fa}@media(max-width:760px){.cost-table{font-size:12px}.cost-table th,.cost-table td{padding:5px 6px}}

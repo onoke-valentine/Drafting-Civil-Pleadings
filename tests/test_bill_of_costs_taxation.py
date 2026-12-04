@@ -31,6 +31,20 @@ class BillOfCostsTaxationTests(unittest.TestCase):
         self.assertLess(worked.index('BILL OF COSTS'), worked.index('CERTIFY'))
         self.assertTrue(Path('_site/pdf', slug + '.pdf').exists())
 
+    def test_bill_items_render_as_html_tables(self):
+        subprocess.run([sys.executable, 'scripts/build_site.py'], check=True)
+        slug = 'bill-of-costs-taxation'
+        page = Path('_site/guides', slug + '.html').read_text()
+        draft_end = page.index('id="worked-example"')
+        draft = page[page.index('id="draft"'):draft_end]
+        directions = page.index('id="directions"', draft_end)
+        worked = page[draft_end:directions]
+        for region in (draft, worked):
+            self.assertIn('<table class="cost-table">', region)
+            self.assertGreaterEqual(region.count('</table>'), 2)
+        self.assertIn('<th>AMOUNT</th><th>DISBURSEMENT</th>', page)
+        self.assertIn('<th>PARTICULARS OF SERVICES</th>', worked)
+
 
 if __name__ == '__main__':
     unittest.main()
