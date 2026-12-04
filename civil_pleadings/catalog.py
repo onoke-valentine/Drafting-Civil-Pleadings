@@ -1354,3 +1354,9 @@ TEMPLATES['land-sale-balance-summary-plaint'] = {
     'title': 'Plaint: outstanding land-sale balance',
     'description': 'Summary plaint, evidence summary and verifying affidavit for a land-sale balance.',
     'fields': list(dict.fromkeys(f for _, text, _ in LAND_SALE_BALANCE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .shop_goods_trespass import SECTIONS as SHOP_GOODS_SECTIONS
+TEMPLATES['shop-goods-trespass-plaint'] = {
+    'title': 'Plaint: trespass to shop goods',
+    'description': 'Plaint for trespass, conversion and detention of a tenant’s stock and goods.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SHOP_GOODS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
