@@ -1444,3 +1444,9 @@ TEMPLATES['stay-execution-appeal-motion'] = {
     'title': 'Notice of motion: stay of execution pending appeal in the Court of Appeal',
     'description': 'Application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal, with affidavit and summary of evidence.',
     'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_APPEAL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .stay_execution_submissions import SECTIONS as STAY_EXECUTION_SUBMISSIONS_SECTIONS
+TEMPLATES['stay-execution-submissions'] = {
+    'title': 'Written submissions: stay of execution pending appeal in the Court of Appeal',
+    'description': 'Written submissions in support of an application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
