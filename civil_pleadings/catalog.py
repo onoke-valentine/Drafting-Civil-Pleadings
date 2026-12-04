@@ -1528,3 +1528,9 @@ TEMPLATES['administrator-ad-litem-motion'] = {
     'title': 'Notice of motion: appointment of an administrator ad litem (pending appeal / mediation settlement)',
     'description': 'Notice of motion and supporting affidavit (with schematic written submissions and summary of evidence) seeking appointment of an administrator ad litem for the limited purpose of representing the estate of a deceased appellant in a pending appeal and giving effect to a mediated settlement, with substitution of the deceased party and adoption of the settlement.',
     'fields': list(dict.fromkeys(f for _, text, _ in ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .set_aside_non_service_submissions import SECTIONS as SET_ASIDE_NON_SERVICE_SECTIONS
+TEMPLATES['set-aside-non-service-submissions'] = {
+    'title': 'Written submissions: setting aside an ex parte judgment for non-service (sufficient cause and fraud)',
+    'description': 'Applicant written submissions in support of an application to set aside an ex parte judgment and decree for failure to serve the defendant with summons, applying the sufficient-cause test, the invalidity of substituted service without court order, instructions-less representation by purported advocates and the fraud-and-forgery investigation on a sufficiency-of-particulars basis.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_NON_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
