@@ -1504,3 +1504,9 @@ TEMPLATES['reopening-opposition-affidavit'] = {
     'title': 'Affidavit in opposition to re-opening or reviewing an appellate judgment',
     'description': 'Affidavit in opposition to an application to recall or review a concluded appellate judgment and admit allegedly newly discovered evidence, applying finality, chain-of-discovery, laches and inherent-jurisdiction limits.',
     'fields': list(dict.fromkeys(f for _, text, _ in REOPENING_OPPOSITION_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .administrator_pendente_lite_opposition import SECTIONS as ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_SECTIONS
+TEMPLATES['administrator-pendente-lite-opposition'] = {
+    'title': 'Affidavit in opposition to the appointment of an administrator pendente lite',
+    'description': 'Affidavit in opposition to appointment of an administrator pendente lite, applying the no-competent-appeal ground, the limited scope and strict-neutrality requirements of the succession provision, the estate-stability rebuttal and the pre-emption-of-appeal/abuse-of-process analysis.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
