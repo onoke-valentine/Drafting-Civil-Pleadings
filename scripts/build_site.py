@@ -37,6 +37,7 @@ from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
 from civil_pleadings.outdoor_advertising_refund import EXAMPLE as OUTDOOR_REFUND_EXAMPLE
 from civil_pleadings.gps_subscription_plaint import EXAMPLE as GPS_SUBSCRIPTION_EXAMPLE
 from civil_pleadings.perimeter_wall_contract import EXAMPLE as PERIMETER_WALL_EXAMPLE
+from civil_pleadings.attorney_loan_plaint import EXAMPLE as ATTORNEY_LOAN_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -90,7 +91,7 @@ GROUPS = [
     ('Project management disputes', ['project-funds-mismanagement-defence']),
     ('Employment offer disputes', ['conditional-offer-employment-defence', 'interdiction-injunction-summons']),
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
-    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint', 'security-guard-injury-plaint', 'hospital-treatment-debt-plaint', 'registrar-appointment-plaint', 'outdoor-advertising-refund-plaint', 'gps-subscription-summary-plaint', 'perimeter-wall-contract-plaint']),
+    ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint', 'security-guard-injury-plaint', 'hospital-treatment-debt-plaint', 'registrar-appointment-plaint', 'outdoor-advertising-refund-plaint', 'gps-subscription-summary-plaint', 'perimeter-wall-contract-plaint', 'attorney-loan-recovery-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
     ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons', 'amend-motion-chamber-summons']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
@@ -171,6 +172,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'attorney-loan-recovery-plaint':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ATTORNEY_LOAN_EXAMPLE]
     if slug == 'perimeter-wall-contract-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in PERIMETER_WALL_EXAMPLE]
     if slug == 'gps-subscription-summary-plaint':
