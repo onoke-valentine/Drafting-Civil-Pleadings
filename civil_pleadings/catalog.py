@@ -1534,3 +1534,9 @@ TEMPLATES['set-aside-non-service-submissions'] = {
     'title': 'Written submissions: setting aside an ex parte judgment for non-service (sufficient cause and fraud)',
     'description': 'Applicant written submissions in support of an application to set aside an ex parte judgment and decree for failure to serve the defendant with summons, applying the sufficient-cause test, the invalidity of substituted service without court order, instructions-less representation by purported advocates and the fraud-and-forgery investigation on a sufficiency-of-particulars basis.',
     'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_NON_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .bill_of_costs_taxation import SECTIONS as BILL_OF_COSTS_TAXATION_SECTIONS
+TEMPLATES['bill-of-costs-taxation'] = {
+    'title': 'Bill of costs for taxation in a civil appeal',
+    'description': 'Bill of costs for taxation in a Court of Appeal civil matter, drawn in item/folio/scale format with instructions fees keyed to the subject-matter value and each opposed interlocutory application, disbursements, certification of folios and the taxation certificate block.',
+    'fields': list(dict.fromkeys(f for _, text, _ in BILL_OF_COSTS_TAXATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
