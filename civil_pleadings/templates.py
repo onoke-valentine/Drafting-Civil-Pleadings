@@ -30,6 +30,7 @@ from .enlarge_time_defence_motion import SECTIONS as ENLARGE_TIME_DEFENCE_SECTIO
 from .security_costs_appeal_motion import SECTIONS as SECURITY_COSTS_APPEAL_SECTIONS
 from .stay_execution_appeal_motion import SECTIONS as STAY_EXECUTION_APPEAL_SECTIONS
 from .stay_execution_submissions import SECTIONS as STAY_EXECUTION_SUBMISSIONS_SECTIONS
+from .substituted_service_submissions import SECTIONS as SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -247,6 +248,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(STAY_EXECUTION_APPEAL_SECTIONS), 'safety': 'Verify the judgment and decree, the appeal and its record, the acts of execution complained of, the photographs and annexures, the timing, the prospects of the appeal, procedural basis and current law.'}
     if slug == 'stay-execution-submissions':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(STAY_EXECUTION_SUBMISSIONS_SECTIONS), 'safety': 'Verify the judgment and decree, the appeal and its record, the acts of execution complained of, the citations and current law, the prospects of the appeal and procedural practice for filing submissions.'}
+    if slug == 'substituted-service-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS), 'safety': 'Verify the issue and lapse of summons, the attempts at service and any electronic service, the fifteen-day extension window, the citations and current law and procedural practice for filing submissions.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
