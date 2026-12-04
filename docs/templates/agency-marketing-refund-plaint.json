@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.1",
+  "id": "agency-marketing-refund-plaint",
+  "title": "Plaint: refund of agency marketing funds",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaint seeking recovery of funds advanced for real-estate marketing.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "defendant",
+    "plaintiff details and service",
+    "defendant details and service",
+    "cause and claim",
+    "proposal and accountability",
+    "proposal annexure",
+    "agency agreement",
+    "agreement annexure",
+    "budget and funding",
+    "funding annexure",
+    "accountability and refund terms",
+    "performance and alleged failure",
+    "demands",
+    "demand annexure",
+    "entitlement and loss",
+    "notice",
+    "jurisdiction",
+    "refund",
+    "interest",
+    "damages",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}} .................... PLAINTIFF\nVERSUS\n{{defendant}} .................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Identify the court and parties."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff details and service}}.\n\n2. {{defendant details and service}}.\n\n3. {{cause and claim}}.",
+      "fields": [
+        "plaintiff details and service",
+        "defendant details and service",
+        "cause and claim"
+      ],
+      "instruction": "Identify the trust or other claimant, legal capacity, defendant and relief."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{proposal and accountability}}. {{proposal annexure}}.\n\n(b) {{agency agreement}}. {{agreement annexure}}.\n\n(c) {{budget and funding}}. {{funding annexure}}.\n\n(d) {{accountability and refund terms}}.\n\n(e) {{performance and alleged failure}}.\n\n(f) {{demands}}. {{demand annexure}}.",
+      "fields": [
+        "proposal and accountability",
+        "proposal annexure",
+        "agency agreement",
+        "agreement annexure",
+        "budget and funding",
+        "funding annexure",
+        "accountability and refund terms",
+        "performance and alleged failure",
+        "demands",
+        "demand annexure"
+      ],
+      "instruction": "Plead the contractual terms, funds, performance, accounting and refund basis with records."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notice and relief",
+      "text": "5. {{entitlement and loss}}.\n\n6. {{notice}}.\n\n7. {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{refund}}.\n(b) {{interest}}.\n(c) {{damages}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "entitlement and loss",
+        "notice",
+        "jurisdiction",
+        "refund",
+        "interest",
+        "damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify terms, expenditure, credits, limitation, interest and jurisdiction before filing."
+    }
+  ],
+  "safety": "Verify the agreement, funds, expenditure, accounting, limitation and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

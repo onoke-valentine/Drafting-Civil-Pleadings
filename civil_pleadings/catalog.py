@@ -1360,3 +1360,9 @@ TEMPLATES['shop-goods-trespass-plaint'] = {
     'title': 'Plaint: trespass to shop goods',
     'description': 'Plaint for trespass, conversion and detention of a tenant’s stock and goods.',
     'fields': list(dict.fromkeys(f for _, text, _ in SHOP_GOODS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .agency_marketing_refund import SECTIONS as AGENCY_MARKETING_SECTIONS
+TEMPLATES['agency-marketing-refund-plaint'] = {
+    'title': 'Plaint: refund of agency marketing funds',
+    'description': 'Plaint seeking recovery of funds advanced for real-estate marketing.',
+    'fields': list(dict.fromkeys(f for _, text, _ in AGENCY_MARKETING_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
