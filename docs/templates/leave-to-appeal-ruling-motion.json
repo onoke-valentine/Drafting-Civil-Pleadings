@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.1",
+  "id": "leave-to-appeal-ruling-motion",
+  "title": "Notice of motion: leave to appeal against a ruling",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of motion and supporting affidavit for leave to appeal against a ruling.",
+  "fields": [
+    "court",
+    "application number",
+    "original application number",
+    "underlying suit number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "leave to appeal",
+    "deponent",
+    "original application",
+    "parties and representative suit",
+    "consent judgment",
+    "entitlement",
+    "refusal to pay",
+    "respondent changed position",
+    "ruling and amount",
+    "death of original applicant",
+    "letters of administration",
+    "substitution",
+    "dissatisfaction and proposed grounds",
+    "ends of justice",
+    "notice of appeal and record",
+    "no automatic right of appeal",
+    "interest of justice",
+    "place and date",
+    "issue date",
+    "filing details",
+    "address",
+    "capacity",
+    "source of information",
+    "death and letters of administration",
+    "dissatisfaction and grounds",
+    "notice of appeal",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING OUT OF MISCELLANEOUS APPLICATION NO. {{original application number}})\n(ARISING OUT OF CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nNOTICE OF MOTION\n(Brought under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "original application number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, related proceedings, applicant capacity and procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or as soon thereafter when counsel for the Applicant shall be heard in an application for orders that:\n\n(a) {{leave to appeal}}.\n(b) Costs of this application be provided for.",
+      "fields": [
+        "hearing date and time",
+        "leave to appeal"
+      ],
+      "instruction": "Identify the ruling, the court that made it and the orders appealed against."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the facts and grounds upon which this application is premised are contained in the affidavit in support sworn by {{deponent}}, but briefly they are:\n\n1. {{original application}}.\n2. {{parties and representative suit}}.\n3. {{consent judgment}}.\n4. {{entitlement}}.\n5. {{refusal to pay}}.\n6. {{respondent changed position}}.\n7. {{ruling and amount}}.\n8. {{death of original applicant}}.\n9. {{letters of administration}}.\n10. {{substitution}}.\n11. {{dissatisfaction and proposed grounds}}.\n12. {{ends of justice}}.\n13. {{notice of appeal and record}}.\n14. {{no automatic right of appeal}}.\n15. {{interest of justice}}.",
+      "fields": [
+        "deponent",
+        "original application",
+        "parties and representative suit",
+        "consent judgment",
+        "entitlement",
+        "refusal to pay",
+        "respondent changed position",
+        "ruling and amount",
+        "death of original applicant",
+        "letters of administration",
+        "substitution",
+        "dissatisfaction and proposed grounds",
+        "ends of justice",
+        "notice of appeal and record",
+        "no automatic right of appeal",
+        "interest of justice"
+      ],
+      "instruction": "State supported grounds and the proposed grounds of appeal briefly and accurately."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of this Honourable Court this {{issue date}}.\n\n____________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING OUT OF MISCELLANEOUS APPLICATION NO. {{original application number}})\n(ARISING OUT OF CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "original application number",
+        "underlying suit number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion and related proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do hereby swear and state as follows:\n\n1. That I am {{capacity}}.\n\n2. That {{original application}}.\n\n3. That {{parties and representative suit}}.\n\n4. That I was informed by {{source of information}}, which information I verily believe to be true, that {{consent judgment}}.\n\n5. That {{entitlement}}.\n\n6. That {{death and letters of administration}}.\n\n7. That {{refusal to pay}}.\n\n8. That {{respondent changed position}}.\n\n9. That {{ruling and amount}}.\n\n10. That {{dissatisfaction and grounds}}.\n\n11. That {{ends of justice}}.\n\n12. That {{notice of appeal}}.\n\n13. That {{no automatic right of appeal}}.\n\n14. That {{interest of justice}}.\n\n15. That {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "original application",
+        "parties and representative suit",
+        "source of information",
+        "consent judgment",
+        "entitlement",
+        "death and letters of administration",
+        "refusal to pay",
+        "respondent changed position",
+        "ruling and amount",
+        "dissatisfaction and grounds",
+        "ends of justice",
+        "notice of appeal",
+        "no automatic right of appeal",
+        "interest of justice",
+        "truth and sources"
+      ],
+      "instruction": "Verify chronology, amounts and case numbers; identify information and its source, and attach genuine documents."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    }
+  ],
+  "safety": "Verify the ruling, applicant capacity, amounts, case numbers, proposed grounds, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
