@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.1",
+  "id": "administrator-pendente-lite-opposition",
+  "title": "Affidavit in opposition to the appointment of an administrator pendente lite",
+  "jurisdiction": "Uganda",
+  "purpose": "Affidavit in opposition to appointment of an administrator pendente lite, applying the no-competent-appeal ground, the limited scope and strict-neutrality requirements of the succession provision, the estate-stability rebuttal and the pre-emption-of-appeal/abuse-of-process analysis.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "underlying proceedings",
+    "applicant",
+    "respondents",
+    "deponent",
+    "deponent advocates",
+    "respondent capacity",
+    "deceased",
+    "appeal filing date",
+    "reference number",
+    "notice date",
+    "bank",
+    "preservatory orders",
+    "trial judge",
+    "date of ruling",
+    "concealed application number",
+    "date of impugned order",
+    "date of stay",
+    "according to the court's orders",
+    "jurat place",
+    "jurat date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{underlying proceedings}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nAFFIDAVIT IN OPPOSITION",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying proceedings",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Verify the court, the application, the appeal and the underlying proceedings."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "I, {{deponent}}, of c/o {{deponent advocates}}, do hereby solemnly swear and state as follows:\n\n1. That I am the {{respondent capacity}}, one of the executors named in the Last Will and Testament of the late {{deceased}}, one of the Appellants in {{appeal number}} (filed on {{appeal filing date}} and pending before this Honourable Court), one of the Applicants in {{reference number}} and one of the Respondents in this application. I am therefore conversant with the facts and competent to swear this affidavit in reply on behalf of all the Respondents.\n\n2. That I have read the Applicant's Motion and Affidavit in Support and swear this affidavit in reply opposing the application for appointment of an Administrator Pendente Lite.",
+      "fields": [
+        "deponent",
+        "deponent advocates",
+        "respondent capacity",
+        "deceased",
+        "appeal number",
+        "appeal filing date",
+        "reference number"
+      ],
+      "instruction": "Identify the deponent's capacities on each of the pending matters; disclose conflicts; confirm full reading of the Motion and Supporting Affidavit."
+    },
+    {
+      "id": "section-3",
+      "heading": "No competent appeal",
+      "text": "3. That I am advised by my Advocates, whose advice I verily believe to be true, that: (a) the Applicant has not filed any appeal; she merely lodged a Notice of Appeal on {{notice date}} and applied for leave to appeal, which remains undetermined to date; (b) a Notice of Appeal does not constitute an appeal, and without leave, no competent appeal exists capable of triggering Rule 6(2)(b) of the Judicature (Court of Appeal) Rules or the succession provision (verify citations; Section 214 of the Succession Act, Cap 162); (c) the Applicant's stay application in the High Court (or the court below) has not been heard, and to date no appellate proceedings exist requiring protection; and (d) the Applicant's claim of a subsisting intended appeal is therefore false, misleading and legally untenable.\n\n4. That the Respondents' Memorandum of Appeal in {{appeal number}} has been pending before this Court since {{appeal filing date}}. The Applicant's Motion seeks to pre-emptively seize control of the estate before this Court determines the Respondents' pending appeal.\n\n5. That the Applicant has not filed any appeal; she merely lodged a Notice of Appeal and applied for leave to appeal, which remains undetermined; a Notice of Appeal does not constitute an appeal; without leave, no appeal exists to trigger the succession provision; her stay application has not been heard, and no appellate proceedings exist requiring protection, rendering the intended-appeal claim legally incorrect and misleading.",
+      "fields": [
+        "notice date",
+        "appeal number",
+        "appeal filing date"
+      ],
+      "instruction": "Gather documentary proof: no memorandum of appeal, no record of appeal, undetermined leave application, nothing in the file triggering the succession provision; exhibit ECCMIS printouts if available."
+    },
+    {
+      "id": "section-4",
+      "heading": "Scope and neutrality",
+      "text": "6. That I am further advised by my Advocates, whose advice I verily believe to be true, that the succession provision (verify: Section 214 of the Succession Act, Cap 162) applies only to suits touching: (a) the validity of a will; (b) suits for obtaining or revoking probate; and (c) suits for obtaining or revoking letters of administration.\n\n7. That I am further advised that the Applicant's intended appeal does not fall within any of these categories; the succession provision therefore does not apply; the directive invoked to appoint an administrator pendente lite was ultra vires; and the Applicant's attempt to rely on it is legally untenable.\n\n8. That I am further advised by my Advocates, whose advice I verily believe to be true, that section 214 of the Succession Act requires strict neutrality; the Applicant is not neutral: (a) she is a party to the intended appeal; (b) she is actively litigating against the Respondents; (c) she is challenging the Respondents' authority; (d) she is seeking to overturn the High Court's ruling on the grant of stay of execution pending appeal in the court below, which was the basis for the Respondents' pending appeal before this Honourable Court; and (e) she is personally interested in taking control of the estate.\n\n9. That the Applicant is therefore legally disqualified from appointment under the succession provision (verify: Section 214 of the Succession Act), because strict neutrality is a mandatory precondition.",
+      "fields": [],
+      "instruction": "Map the applicant's interest against the neutrality precondition with filed colour prints; quote the Applicant's own motion for conflict annexed to it; dispose of every supposed ground of urgency with the record."
+    },
+    {
+      "id": "section-5",
+      "heading": "Estate status and no danger",
+      "text": "10. That I am advised by my Advocates, whose advice I verily believe to be true, that the Applicant has produced no evidence of mismanagement, waste, concealment, dissipation or danger to the estate.\n\n11. That the estate remains stable: (a) rental income is deposited into the estate account held in {{bank}}; (b) the rental payment records are preserved; (c) tenants continue to pay rent; and (d) no statutory obligations have been neglected.\n\n12. That I am further advised by my said Advocates, whose advice I verily believe to be true, that the High Court's safeguards under {{preservatory orders}} of the ruling of {{trial judge}} dated {{date of ruling}} remain intact and have not been breached by the Respondents.\n\n13. That I am advised by my said Advocates, whose advice I verily believe to be true, that the mere fact that the estate property is valuable does not establish danger, and the Applicant's allegations are speculative, unsubstantiated and contradicted by the record.\n\n14. That I am further advised by my said Advocates, whose advice I verily believe to be true, that the Applicant concealed her High Court application for leave to appeal ({{concealed application number}}) from the Respondents, who were never served; the said concealment demonstrates bad faith and a calculated attempt to prosecute parallel proceedings behind the Respondents' backs; and the failure to serve the Respondents was intended to obtain secret interim orders, mislead this Court regarding timelines, create a false narrative of compliance, prejudice the Respondents' pending appeal, and seize control of the estate without due process.",
+      "fields": [
+        "bank",
+        "preservatory orders",
+        "trial judge",
+        "date of ruling",
+        "concealed application number"
+      ],
+      "instruction": "Produce statements and bank records showing stability; attach the preservatory orders and show non-breach; attach the concealed application and service defects; rebut every assertion with file-true data."
+    },
+    {
+      "id": "section-6",
+      "heading": "Effect of granting",
+      "text": "15. That I am advised by my Advocates, whose advice I verily believe to be true, that the Applicant's application is a disguised attempt to obtain administrative control of the estate under the succession provision after her earlier installation as executor under an impugned court order dated {{date of impugned order}}, which was stayed on {{date of stay}} pending appeal, and against which the Respondents have appealed.\n\n16. That I am further advised by my said Advocates, whose advice I verily believe to be true, that the Applicant's actions constitute a deliberate abuse of court process.\n\n17. That I am further advised by my said Advocates, whose advice I verily believe to be true, that granting the Applicant's motion would: (a) undermine the appellate jurisdiction of this Court; (b) render the Respondents' appeal nugatory; (c) create a parallel administrative regime inconsistent with the High Court's preserved status quo; and (d) prejudice the Respondents' rights and the estate beneficiaries' consent order reflecting the testator's wishes.\n\n18. That I am further advised by my said Advocates, whose advice I verily believe to be true, that the Applicant's motion is therefore premature, misconceived, and designed to defeat the appellate process of this Court in the Respondents' earlier filed appeal {{appeal number}}.\n\n19. That the Respondents' Memorandum of Appeal has been pending before this Court since {{appeal filing date}}, and the Applicant's Motion seeks to pre-emptively seize control of the estate before this Court determines it.",
+      "fields": [
+        "date of impugned order",
+        "date of stay",
+        "appeal number",
+        "appeal filing date"
+      ],
+      "instruction": "Highlight pre-emption of the appellate process; cite abuse of process authorities; show the cumulative effect of secret orders and parallel proceedings; keep arguments anchored to the file."
+    },
+    {
+      "id": "section-7",
+      "heading": "Opposition and prayer",
+      "text": "20. That the Respondents currently lack or hold authority over the estate {{according to the court's orders}}; that the 2009 consent order reflects the testator wishes; and that the Applicant cannot, under any guise, assume office before this Court determines the appeal.\n\n21. That the Applicant's motion is premature, misconceived and designed to defeat the appellate process of this Court; the Applicant has shown no evidence of mismanagement, waste, concealment, dissipation or lack of transparency; the estate remains stable; and there is no danger demonstrated.\n\n22. I therefore swear this affidavit in reply opposing the application and pray that it be dismissed with costs.\n\n23. That whatever is stated herein is true to the best of my knowledge and belief, save for the paragraphs based on information or advice, the sources of which I have disclosed.\n\nSWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "according to the court's orders",
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Pray for dismissal with costs; distinguish authoritative positions on interim orders; truth-and-sources clause; complete jurat before an authorised officer."
+    }
+  ],
+  "safety": "Verify the appeal and leave status, the succession provision (scope and strict neutrality), the preservatory orders, the estate stability annexures, the concealed leave application and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
