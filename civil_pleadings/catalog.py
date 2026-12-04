@@ -1378,3 +1378,9 @@ TEMPLATES['treatment-misrepresentation-plaint'] = {
     'title': 'Plaint: treatment misrepresentation',
     'description': 'Plaint and evidence summary concerning alleged misrepresentations about a medical treatment.',
     'fields': list(dict.fromkeys(f for _, text, _ in TREATMENT_MISREPRESENTATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .show_cause_substituted_service import SECTIONS as SHOW_CAUSE_SUBSTITUTED_SERVICE_SECTIONS
+TEMPLATES['show-cause-substituted-service-motion'] = {
+    'title': 'Notice of motion: substituted service of notice to show cause',
+    'description': 'Notice of motion and supporting affidavit for substituted service of a notice to show cause.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SHOW_CAUSE_SUBSTITUTED_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
