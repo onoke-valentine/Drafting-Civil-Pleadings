@@ -34,6 +34,7 @@ from .substituted_service_submissions import SECTIONS as SUBSTITUTED_SERVICE_SUB
 from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
+from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -259,6 +260,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS), 'safety': 'Verify the grant of letters of administration, the pending proceedings, the non-abatement rules, the succession provision for limited grants and the citations and current law.'}
     if slug == 'interim-administrators-opposition':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS), 'safety': 'Verify the subsisting judgment, the grant of letters of administration, the stay order, the intermeddling findings, the proposed escrow/estate account terms and the citations and current law.'}
+    if slug == 'respondent-reply-affidavit':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(RESPONDENT_REPLY_AFFIDAVIT_SECTIONS), 'safety': 'Verify the affidavit in support paragraph by paragraph, the decision or order defended, the deponent\'s acquired interest, the annexures and the citations and current law.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
