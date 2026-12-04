@@ -1468,3 +1468,9 @@ TEMPLATES['substituted-party-submissions'] = {
     'title': 'Written submissions: substitution of a deceased party in a pending appeal',
     'description': 'Written submissions in support of an application to substitute a deceased party in a pending appeal or application in the Court of Appeal, including appointment as legal representative and a limited grant to a nominee.',
     'fields': list(dict.fromkeys(f for _, text, _ in SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
+TEMPLATES['interim-administrators-opposition'] = {
+    'title': 'Affidavit in reply: opposition to appointment of interim administrators pending appeal',
+    'description': 'Affidavit in reply opposing an application to appoint interim administrators of a deceased person\'s estate pending appeal, on the footing of a subsisting judgment, a non-appointed stay of execution, and a proposed restricted, court-supervised variation of the stay with escrow accounting.',
+    'fields': list(dict.fromkeys(f for _, text, _ in INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
