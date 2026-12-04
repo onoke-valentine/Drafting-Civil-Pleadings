@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.1",
+  "id": "respondent-reply-affidavit",
+  "title": "Respondent's affidavit in reply: opposition to an application",
+  "jurisdiction": "Uganda",
+  "purpose": "General template for a respondent's affidavit in reply opposing an application, with preliminary points of law, calibre of paragraph-by-paragraph responses, a defence of the prior decision, an assertion of the deponent's acquired interest and an opposition and truth clause.",
+  "fields": [
+    "court",
+    "application number",
+    "originating proceedings",
+    "applicant",
+    "respondents",
+    "deponent",
+    "deponent's advocates",
+    "address",
+    "capacity",
+    "respondent capacity",
+    "supporting deponent",
+    "supporting capacity",
+    "preliminary point of law",
+    "preliminary grounds",
+    "orders sought cannot be granted",
+    "paragraphs not within knowledge",
+    "paragraphs admitted in part",
+    "limited admissions",
+    "paragraphs noted",
+    "paragraphs on the challenged decision",
+    "decision challenged",
+    "interest purchased or acquired",
+    "extent of opposition to relief",
+    "characterisation of the application",
+    "jurat place",
+    "jurat date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{originating proceedings}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nRESPONDENT’S AFFIDAVIT IN REPLY",
+      "fields": [
+        "court",
+        "application number",
+        "originating proceedings",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Verify the court, the application number, the originating proceedings and how the deponent is described."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "I, {{deponent}}, of c/o {{deponent's advocates}}, {{address}}, do solemnly make oath and state as follows:\n\n1. That I am a {{capacity}}, the {{respondent capacity}} from whom this application is directed, well versed with the facts pertaining to this matter, and I depone to this affidavit in that capacity.\n\n2. That I have, with the help of my lawyers, {{deponent's advocates}}, read and understood the application and the affidavit in support sworn by {{supporting deponent}}, the {{supporting capacity}}, and I wish to respond thereto as hereunder.",
+      "fields": [
+        "deponent",
+        "deponent's advocates",
+        "address",
+        "capacity",
+        "respondent capacity",
+        "deponent's advocates",
+        "supporting deponent",
+        "supporting capacity"
+      ],
+      "instruction": "Identify the deponent and their status in the application; confirm the affidavit in support has actually been read in full."
+    },
+    {
+      "id": "section-3",
+      "heading": "Preliminary points of law",
+      "text": "3. That I am firmly advised by my lawyers, whose advice I verily believe to be true, that {{preliminary point of law}}, on the grounds that {{preliminary grounds}}.\n\n4. That I am further firmly advised by my lawyers, whose advice I verily believe to be true, that {{orders sought cannot be granted}}.\n\n5. That in the alternative but without prejudice to the foregoing, I reply to the application on the merits as follows.",
+      "fields": [
+        "preliminary point of law",
+        "preliminary grounds",
+        "orders sought cannot be granted"
+      ],
+      "instruction": "Only plead points of law that can be orally argued at the hearing; do not use them to dodge engaging the allegations on their merits."
+    },
+    {
+      "id": "section-4",
+      "heading": "Paragraph-by-paragraph reply",
+      "text": "6. That in specific reply to paragraphs {{paragraphs not within knowledge}} of the affidavit in support of the application, the averments therein are not within my knowledge. The Applicant shall be put to strict proof thereof.\n\n7. That in reply to paragraphs {{paragraphs admitted in part}} of the affidavit in support of the application, the contents therein are true only to the extent that {{limited admissions}}.\n\n8. That in reply to paragraphs {{paragraphs noted}} of the affidavit in support of the application, the contents therein are duly noted.",
+      "fields": [
+        "paragraphs not within knowledge",
+        "paragraphs admitted in part",
+        "limited admissions",
+        "paragraphs noted"
+      ],
+      "instruction": "Mirror the paragraph numbers of the affidavit in support exactly; make limited and express admissions where the facts genuinely support them; deny the remainder on a disclosed basis; put the applicant to strict proof where the facts are uniquely within the applicant's knowledge."
+    },
+    {
+      "id": "section-5",
+      "heading": "Decision upheld and interest asserted",
+      "text": "9. That in reply to paragraphs {{paragraphs on the challenged decision}} of the affidavit in support of the application, I have been advised by my lawyers that {{decision challenged}} was properly made, and that the application should not lie to interfere with it.\n\n10. That all I know is that {{interest purchased or acquired}}.\n\n11. That {{extent of opposition to relief}}.",
+      "fields": [
+        "paragraphs on the challenged decision",
+        "decision challenged",
+        "interest purchased or acquired",
+        "extent of opposition to relief"
+      ],
+      "instruction": "State exactly what decision is defended and why; attach or identify the acquisition or grant on which the deponent's interest rests; do not misstate the effect of the decision."
+    },
+    {
+      "id": "section-6",
+      "heading": "Opposition and truth",
+      "text": "12. That I contend that the Applicant is accordingly not entitled to any of the reliefs sought in the application.\n\n13. That I swear this affidavit in opposition to and in reply to Application No. {{application number}}, which is {{characterisation of the application}}.\n\n14. That whatever I have deposed hereinabove is true and correct to the best of my knowledge and belief, save for the paragraphs whose source is herein disclosed, which is based on advice and belief.\n\nAFFIRMED at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "application number",
+        "characterisation of the application",
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Characterise the application only on a supported factual basis; complete the jurat before an authorised officer; attach the orders and documents relied upon."
+    }
+  ],
+  "safety": "Verify the affidavit in support paragraph by paragraph, the decision or order defended, the deponent's acquired interest, the annexures and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

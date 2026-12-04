@@ -1474,3 +1474,9 @@ TEMPLATES['interim-administrators-opposition'] = {
     'title': 'Affidavit in reply: opposition to appointment of interim administrators pending appeal',
     'description': 'Affidavit in reply opposing an application to appoint interim administrators of a deceased person\'s estate pending appeal, on the footing of a subsisting judgment, a non-appointed stay of execution, and a proposed restricted, court-supervised variation of the stay with escrow accounting.',
     'fields': list(dict.fromkeys(f for _, text, _ in INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
+TEMPLATES['respondent-reply-affidavit'] = {
+    'title': 'Respondent\'s affidavit in reply: opposition to an application',
+    'description': 'General template for a respondent\'s affidavit in reply opposing an application, with preliminary points of law, calibre of paragraph-by-paragraph responses, a defence of the prior decision, an assertion of the deponent\'s acquired interest and an opposition and truth clause.',
+    'fields': list(dict.fromkeys(f for _, text, _ in RESPONDENT_REPLY_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
