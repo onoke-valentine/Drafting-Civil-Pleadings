@@ -35,6 +35,7 @@ from civil_pleadings.show_cause_substituted_service import EXAMPLE as SHOW_CAUSE
 from civil_pleadings.security_costs_chamber_summons import EXAMPLE as SECURITY_COSTS_CHAMBER_SUMMONS_EXAMPLE
 from civil_pleadings.leave_to_appeal_motion import EXAMPLE as LEAVE_TO_APPEAL_MOTION_EXAMPLE
 from civil_pleadings.reinstatement_motion import EXAMPLE as REINSTATEMENT_MOTION_EXAMPLE
+from civil_pleadings.social_media_injunction import EXAMPLE as SOCIAL_MEDIA_INJUNCTION_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
 from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
@@ -94,7 +95,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -205,6 +206,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in HOSPITAL_DEBT_EXAMPLE]
     if slug == 'security-guard-injury-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SECURITY_INJURY_EXAMPLE]
+    if slug == 'social-media-interim-injunction-motion':
+        example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SOCIAL_MEDIA_INJUNCTION_EXAMPLE]
     if slug == 'reinstatement-dismissed-suit-motion':
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in REINSTATEMENT_MOTION_EXAMPLE]
     if slug == 'leave-to-appeal-ruling-motion':

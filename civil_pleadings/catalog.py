@@ -1402,3 +1402,9 @@ TEMPLATES['reinstatement-dismissed-suit-motion'] = {
     'title': 'Notice of motion: reinstatement of a dismissed suit',
     'description': 'Notice of motion, supporting affidavit and summary of evidence for reinstatement of a dismissed suit.',
     'fields': list(dict.fromkeys(f for _, text, _ in REINSTATEMENT_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .social_media_injunction import SECTIONS as SOCIAL_MEDIA_INJUNCTION_SECTIONS
+TEMPLATES['social-media-interim-injunction-motion'] = {
+    'title': 'Notice of motion: interim injunction restraining social-media publications',
+    'description': 'Notice of motion and supporting affidavit for an interim injunction restraining social-media publications.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SOCIAL_MEDIA_INJUNCTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
