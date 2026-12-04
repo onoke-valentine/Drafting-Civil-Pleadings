@@ -96,6 +96,10 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing fields. It does not produce pleadings, validate assertions, or transmit data.
 
+## Drive batch 5: OCR-derived execution-stage opposition submissions
+
+- [Written submissions in opposition to a stay of execution pending appeal](guides/stay-execution-opposition-submissions.md)
+
 ## Drive batch 4: OCR-derived eviction and attachment-execution documents
 
 - [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)

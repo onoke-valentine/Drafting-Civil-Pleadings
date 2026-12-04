@@ -124,6 +124,7 @@ from .eviction_order_application import SECTIONS as EVICTION_ORDER_APPLICATION_S
 from .eviction_notice import SECTIONS as EVICTION_NOTICE_SECTIONS
 from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS
 from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
+from .stay_execution_opposition_submissions import SECTIONS as STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -282,6 +283,7 @@ def _get_template(slug):
         'eviction-notice': (EVICTION_NOTICE_SECTIONS, 'Court-issued notice template only. Do not sign, date or purport to issue it; verify the eviction order actually made, the persons and portions identified, the land description and the date specified by the court; the notice must not purport to authorise eviction beyond the order.'),
         'bailiff-return-of-warrant-letter': (BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS, 'Bailiff’s letter returning process and requesting renewal only. Verify the returned warrant, the trace efforts and the decree balance; the letter requests, it does not renew or extend any warrant; only the court issues a fresh warrant.'),
         'warrant-of-attachment-sale': (WARRANT_OF_ATTACHMENT_SALE_SECTIONS, 'Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 40 CPR, the decree, the attachment schedule and registration numbers, the 30-day notification-of-sale publication modes, the brokers circular and the return date before the court issues any warrant.'),
+        'stay-execution-opposition-submissions': (STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS, 'Written submissions template. Verify the chronology of the appeal (section 79 CPA, Order 43 rules 1, 3, 4 and 10 CPR), service history and record management system entries (Order 49 rule 2 and Order 5 rule 19(2) CPR), the decretal sum and delay period, and the standing of the cited decisions; do not assert non-service against a record that shows service; costs prayers must follow the event.'),
     }
     if slug in source_modules:
         sections, safety = source_modules[slug]
