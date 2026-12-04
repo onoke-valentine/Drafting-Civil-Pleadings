@@ -1,0 +1,55 @@
+"""Application for an eviction order (Constitution (Land Evictions) (Practice) Directions, 2021)."""
+
+CAPTION_TEMPLATE = '''THE REPUBLIC OF UGANDA
+IN THE {{court}} AT {{station}}
+EXECUTION (MISCELLANEOUS) APPLICATION NO. {{application number}} OF {{year}}
+(ARISING FROM {{suit reference}})
+
+IN THE MATTER OF THE CONSTITUTION (LAND EVICTIONS) (PRACTICE)
+DIRECTIONS, 2021
+
+IN THE MATTER OF AN APPLICATION FOR AN EVICTION ORDER IN RESPECT OF
+LAND COMPRISED IN {{land description}}
+
+{{applicants}} .................................. APPLICANTS
+VERSUS
+{{respondents}} .................................. RESPONDENTS
+
+'''
+SECTIONS = [
+ ('Caption', CAPTION_TEMPLATE + 'APPLICATION FOR AN EVICTION ORDER', 'Verify the execution application reference, the underlying suit, the court and station, the parties and the land description exactly as they appear in the decree and the registered title; the 2021 Directions must be the ones in force on the filing date.'),
+ ('To the Registrar', 'To: The Registrar,\n{{court}} at {{station}}.\n\nThe Applicants, through their advocates {{advocate firm}}, apply to this honourable court for an eviction order in respect of the land comprised in {{land description}}, subject to the findings, declarations and protections contained in the judgment delivered on {{judgment date}} in {{suit reference}}, and state as follows:', 'Confirm the filing advocate is on record and holds instructions to make this application; confirm the application is the one authorised by the judgment and decree and by the 2021 Directions.'),
+ ('Parties', 'The Applicants are {{applicants}}, who are the judgment creditors in {{suit reference}}.\n\nThe Respondents are {{respondents}}, judgment debtors (or other lawful respondents) in {{suit reference}}, whose identity and the specific portions of land they occupy must each be identified.', 'Identify each Respondent who would be affected by the order by name and the portion each occupies; do not apply against persons who were not parties or who are not shown to occupy unlawfully.'),
+ ('The land and the Applicants’ interest', 'The land in respect of which this application is made is {{land description}}, as more particularly described in the registered title and any deed plan or survey records attached.\n\nThe Applicants claim their interest in the suit land as registered proprietors under {{title reference}}. The registered title of the Applicants and the lawfulness of its acquisition were considered and upheld in {{suit reference}}.', 'Attach the certificate of title and deed plan only if they support the registered-proprietor position relied on in the judgment; do not overstate the extent or ownership of the land.'),
+ ('Judgment relied upon', 'On {{judgment date}}, this honourable court entered judgment in {{suit reference}}. The court found, among other things, that the parties named as Applicants had lawfully acquired the land and that the judgment debtors’ claim to the land failed or their occupancy was otherwise adjudicated unlawful.\n\nThe matters finally decided in that judgment bind the parties to it and frame the persons and portions to which any eviction order may lawfully relate.', 'Read the judgment and decree carefully; confirm what was decided, who was a party and against whom eviction is available in principle; do not seek to enlarge or vary the judgment through an eviction application.'),
+ ('Basis of the application', 'The Applicants state that, notwithstanding the judgment, the Respondents continue to occupy portions of the suit land. The Applicants accordingly seek the intervention of this honourable court to determine whether an eviction order may lawfully issue against the specifically identified persons and portions of land, consistently with the judgment and the Constitution (Land Evictions) (Practice) Directions, 2021.\n\nThe application shall not extend to persons whose interests were expressly preserved by the judgment or to persons who are not lawfully subject to the proposed order.', 'The application is a request for determination and an order, not an execution without notice; be precise about which persons and portions are in scope and which are not.'),
+ ('Notice and period for voluntary vacation', 'The Applicants pray that, should the court find that an eviction order is legally available against any identified person, the order shall require the Respondents to vacate the suit land within {{vacation days}} days from the date of service of this application (or of the order), and that the prescribed notice be served upon the affected persons in accordance with the Directions.', 'The 2021 Directions prescribe the form and period of notice before eviction; verify the prescribed period and service mode before praying for a different one; voluntary vacation is the ordinary expectation before a warrant issues.'),
+ ('Orders sought', 'The Applicants accordingly pray that this honourable court be pleased to:\n\n(a) Consider the judgment and decree in {{suit reference}} and determine the persons, if any, against whom an eviction order may lawfully issue.\n\n(b) Issue an eviction order in the prescribed Form A against only those persons found to be lawfully subject to eviction, identifying each person and the relevant portion of land.\n\n(c) Direct the affected persons to vacate within {{vacation days}} days from the date of issuance of the order in accordance with the Constitution (Land Evictions) (Practice) Directions, 2021.\n\n(d) Direct service of the prescribed eviction notice upon the affected persons.\n\n(e) Upon compliance with the applicable legal requirements and the expiry of the period specified in the order, issue a warrant of eviction where legally justified.\n\n(f) Direct the court bailiff to execute any warrant issued by the court and file the prescribed return of eviction.\n\n(g) Make such further orders as the court may deem just and appropriate, including as to costs.', 'The prayers mirror the staged scheme of the 2021 Directions: order, notice, then warrant and bailiff execution with a prescribed return; the court controls each stage; do not treat the warrant or the bailiff’s execution as automatic.'),
+ ('Execution block', 'DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n{{advocate firm}}\nADVOCATES FOR THE APPLICANTS\n\nDrawn and filed by: {{advocate firm}}\n{{advocate address}}', 'Verify the advocate’s standing and address for service, the date of signing, any fee note or filing reference required by the registry, and the client instruction to seek eviction.')]
+CAPTION = '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT [STATION]
+EXECUTION (MISCELLANEOUS) APPLICATION NO. [NUMBER] OF 20[YEAR]
+(ARISING FROM CIVIL SUIT NO. [NUMBER] OF 20[YEAR])
+
+IN THE MATTER OF THE CONSTITUTION (LAND EVICTIONS) (PRACTICE)
+DIRECTIONS, 2021
+
+IN THE MATTER OF AN APPLICATION FOR AN EVICTION ORDER IN RESPECT OF
+LAND COMPRISED IN [land description]
+
+1. AAAA
+2. BBBB .................................. APPLICANTS
+VERSUS
+CCCC & OTHERS .................................. RESPONDENTS
+
+'''
+EXAMPLE = [
+ ('Caption', CAPTION + 'APPLICATION FOR AN EVICTION ORDER'),
+ ('To the Registrar', 'To: The Registrar,\nTHE HIGH COURT OF UGANDA AT [STATION].\n\nThe Applicants, through their advocates [FIRM] Advocates, apply to this honourable court for an eviction order in respect of the land comprised in [land description], subject to the findings, declarations and protections contained in the judgment delivered on [judgment date] in CIVIL SUIT NO. [NUMBER] OF 20[YEAR], and state as follows:'),
+ ('Parties', 'The Applicants are AAAA and BBBB, who are the judgment creditors in CIVIL SUIT NO. [NUMBER] OF 20[YEAR].\n\nThe Respondents are CCCC and OTHERS, judgment debtors in CIVIL SUIT NO. [NUMBER] OF 20[YEAR], whose identity and the specific portions of land they occupy are identified in schedule [A] to this application.'),
+ ('The land and the Applicants’ interest', 'The land in respect of which this application is made is [land description], as more particularly described in the registered title and any deed plan or survey records attached.\n\nThe Applicants claim their interest in the suit land as registered proprietors under [title reference]. The registered title of the Applicants and the lawfulness of its acquisition were considered and upheld in CIVIL SUIT NO. [NUMBER] OF 20[YEAR].'),
+ ('Judgment relied upon', 'On [judgment date], this honourable court entered judgment in CIVIL SUIT NO. [NUMBER] OF 20[YEAR]. The court found, among other things, that the Applicants had lawfully acquired the land and that the Respondents’ claim to the land failed.\n\nThe matters finally decided in that judgment frame the persons and portions to which any eviction order may lawfully relate.'),
+ ('Basis of the application', 'The Applicants state that, notwithstanding the judgment, the Respondents continue to occupy portions of the suit land. The Applicants accordingly seek the intervention of this honourable court to determine whether an eviction order may lawfully issue against the specifically identified persons and portions of land, consistently with the judgment and the Constitution (Land Evictions) (Practice) Directions, 2021.\n\nThe application shall not extend to persons whose interests were expressly preserved by the judgment or to persons who are not lawfully subject to the proposed order.'),
+ ('Notice and period for voluntary vacation', 'The Applicants pray that, should the court find that an eviction order is legally available against any identified person, the order shall require the Respondents to vacate the suit land within 60 days from the date of service of the order, and that the prescribed notice be served upon the affected persons in accordance with the Directions.'),
+ ('Orders sought', 'The Applicants accordingly pray that this honourable court be pleased to:\n\n(a) Consider the judgment and decree and determine the persons, if any, against whom an eviction order may lawfully issue.\n\n(b) Issue an eviction order in the prescribed Form A against only those persons found to be lawfully subject to eviction, identifying each person and the relevant portion of land.\n\n(c) Direct the affected persons to vacate within 60 days from the date of issuance of the order in accordance with the Constitution (Land Evictions) (Practice) Directions, 2021.\n\n(d) Direct service of the prescribed eviction notice upon the affected persons.\n\n(e) Upon compliance with the applicable legal requirements and the expiry of the period specified in the order, issue a warrant of eviction where legally justified.\n\n(f) Direct the court bailiff to execute any warrant issued by the court and file the prescribed return of eviction.\n\n(g) Make such further orders as the court may deem just and appropriate, including as to costs.'),
+ ('Execution block', 'DATED at [PLACE] this [day] day of [month], 20[year].\n\n[FIRM] Advocates\nADVOCATES FOR THE APPLICANTS\n\nDrawn and filed by: [FIRM] Advocates\n[address withheld]')]

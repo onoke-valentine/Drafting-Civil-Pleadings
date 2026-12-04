@@ -120,6 +120,10 @@ from .representative_action_chamber_summons import SECTIONS as REPRESENTATIVE_AC
 from .representative_action_supporting_affidavit import SECTIONS as REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS
 from .motor_vehicle_declaration_transfer import SECTIONS as MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS
 from .trial_bundle_document_list import SECTIONS as TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS
+from .eviction_order_application import SECTIONS as EVICTION_ORDER_APPLICATION_SECTIONS
+from .eviction_notice import SECTIONS as EVICTION_NOTICE_SECTIONS
+from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS
+from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -254,7 +258,7 @@ SPECS['land-neighbour-witness'] = list(SPECS['land-witness-statement'])
 SPECS['land-community-witness'] = list(SPECS['land-witness-statement'])
 
 AFFIDAVITS = {'verifying-affidavit','affidavit-service','failed-service-affidavit','leave-defend-affidavit','set-aside-affidavit','reinstatement-affidavit','garnishee-reply-affidavit-insolvency','representative-action-supporting-affidavit'}
-COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons','arrest-warrant-execution'}
+COURT_ISSUED = {'summons-defence','summary-summons','hearing-notice','originating-summons','arrest-warrant-execution','eviction-notice','warrant-of-attachment-sale'}
 EVIDENCE = {'plaint-evidence','summary-evidence','defence-evidence'}
 MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion','reinstatement-motion'}
 
@@ -274,6 +278,10 @@ def _get_template(slug):
         'representative-action-supporting-affidavit': (REPRESENTATIVE_ACTION_SUPPORTING_AFFIDAVIT_SECTIONS, 'Affidavit template. Verify the authority or mandate, class size evidence, subject-matter records and annexures; identify disclosed information sources; complete jurat only before an authorised commissioner.'),
         'motor-vehicle-declaration-transfer': (MOTOR_VEHICLE_DECLARATION_TRANSFER_SECTIONS, 'Notice of motion template. Verify the vehicle registration process, sale-chain documents, search efforts, publication and non-objection before seeking transfer directions; false statements about ownership or searches may have serious consequences.'),
         'trial-bundle-document-list': (TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS, 'Reference document only. A trial bundle does not prove admissibility; verify court directions on pagination, exhibit marks, copies and service; do not mark originals beyond agreed exhibits.'),
+        'eviction-order-application': (EVICTION_ORDER_APPLICATION_SECTIONS, 'Application template. Verify the Constitution (Land Evictions) (Practice) Directions, the judgment and decree, the registered title of the land, the specific persons and portions in scope, the prescribed Form A and the prescribed notice and period before praying for a warrant of eviction.'),
+        'eviction-notice': (EVICTION_NOTICE_SECTIONS, 'Court-issued notice template only. Do not sign, date or purport to issue it; verify the eviction order actually made, the persons and portions identified, the land description and the date specified by the court; the notice must not purport to authorise eviction beyond the order.'),
+        'bailiff-return-of-warrant-letter': (BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS, 'Bailiff’s letter returning process and requesting renewal only. Verify the returned warrant, the trace efforts and the decree balance; the letter requests, it does not renew or extend any warrant; only the court issues a fresh warrant.'),
+        'warrant-of-attachment-sale': (WARRANT_OF_ATTACHMENT_SALE_SECTIONS, 'Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 40 CPR, the decree, the attachment schedule and registration numbers, the 30-day notification-of-sale publication modes, the brokers circular and the return date before the court issues any warrant.'),
     }
     if slug in source_modules:
         sections, safety = source_modules[slug]

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.1",
+  "id": "bailiff-return-of-warrant-letter",
+  "title": "Bailiff’s return of warrant of arrest letter",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Court bailiff’s letter returning an unexecuted warrant of arrest to the Deputy Registrar with the trace efforts and a request for renewal of a fresh warrant against all judgment debtors; encloses the returned warrant and copies counsel for the judgment creditor.",
+  "fields": [
+    "date",
+    "court",
+    "station",
+    "division",
+    "application reference",
+    "decree reference",
+    "parties line",
+    "judgment debtors",
+    "ordinal judgment debtor",
+    "trace status",
+    "whereabouts status",
+    "advocate for the applicant",
+    "party capacity",
+    "bailiff name",
+    "bailiff firm",
+    "contact details",
+    "place",
+    "day",
+    "month",
+    "year"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Reference and addressee",
+      "text": "{{date}}\n\nTO THE:\nTHE DEPUTY REGISTRAR\n{{court}} at {{station}}\n{{division}}\n\nYour Worship,\n\nRE: RETURN OF WARRANT OF ARREST VIDE {{application reference}}\n(ARISING OUT OF {{decree reference}})\n{{parties line}}",
+      "fields": [
+        "date",
+        "court",
+        "station",
+        "division",
+        "application reference",
+        "decree reference",
+        "parties line"
+      ],
+      "instruction": "Verify the application number, the decree reference, the court station and the parties exactly as they appear in the court file; confirm the warrant referred to is the one issued to this bailiff."
+    },
+    {
+      "id": "section-2",
+      "heading": "The warrant issued",
+      "text": "A warrant of arrest was issued by this honourable court to arrest the indicated judgment debtors:\n{{judgment debtors}}.",
+      "fields": [
+        "judgment debtors"
+      ],
+      "instruction": "Attach or enclose the actual warrant returned; the letter and the returned warrant must match in number, date and terms."
+    },
+    {
+      "id": "section-3",
+      "heading": "Trace efforts",
+      "text": "We traced and tracked down {{ordinal judgment debtor}} who later received information that we were closing down on him or her and thereafter went into hiding.\n\nOur efforts to locate {{ordinal judgment debtor}} have so far established {{trace status}}.",
+      "fields": [
+        "ordinal judgment debtor",
+        "ordinal judgment debtor",
+        "trace status"
+      ],
+      "instruction": "Record only genuine trace activity; do not fabricate surveillance, informants or sightings; if the trace is incomplete, say so plainly."
+    },
+    {
+      "id": "section-4",
+      "heading": "Return of the warrant and request",
+      "text": "By copy of this letter we return the warrant to this honourable court and request the renewal of a fresh warrant against all the judgment debtors, since their whereabouts are now {{whereabouts status}}.",
+      "fields": [
+        "whereabouts status"
+      ],
+      "instruction": "The letter returns process and asks the court to renew or re-issue; it does not grant authority to arrest; the court alone decides whether to issue a fresh warrant."
+    },
+    {
+      "id": "section-5",
+      "heading": "Enclosure and copy",
+      "text": "The warrant is returned herewith.\n\ncc: {{advocate for the applicant}}\n(cc: {{party capacity}})",
+      "fields": [
+        "advocate for the applicant",
+        "party capacity"
+      ],
+      "instruction": "Send the letter and warrant to the registry by the means the registry requires; copy counsel only as instructed; keep proof of lodging for the warrant’s return date."
+    },
+    {
+      "id": "section-6",
+      "heading": "Closing",
+      "text": "Yours faithfully,\n\n{{bailiff name}}\nT/A {{bailiff firm}}\nBailiff of the Court\nContact: {{contact details}}\n\nDated at {{place}} this {{day}} day of {{month}}, {{year}}.",
+      "fields": [
+        "bailiff name",
+        "bailiff firm",
+        "contact details",
+        "place",
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The licensed bailiff signs; verify licence currency and identity; the court, not the bailiff, renews the warrant."
+    }
+  ],
+  "safety": "Bailiff’s letter returning process and requesting renewal only. Verify the returned warrant, the trace efforts and the decree balance; the letter requests, it does not renew or extend any warrant; only the court issues a fresh warrant."
+}

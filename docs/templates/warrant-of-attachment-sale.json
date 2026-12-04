@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.1",
+  "id": "warrant-of-attachment-sale",
+  "title": "Warrant of attachment and sale of movable property in execution (Order 22 rule 40)",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Court-issued warrant of attachment and sale of movable property in execution under Order 22 rule 40 CPR: direction to a licensed bailiff to attach the movable property in the attached schedule and sell by public auction unless the decretal sum and execution costs are paid, return command, police facilitation, 30-day notification-of-sale requirement and court authentication. Template only; the court supplies signature and seal.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit reference",
+    "applicant",
+    "respondent",
+    "bailiff name",
+    "bailiff firm",
+    "bailiff contact",
+    "decretal sum",
+    "execution costs",
+    "return day",
+    "return month",
+    "return year",
+    "schedule description",
+    "estimated value",
+    "day",
+    "month",
+    "presiding officer"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nEXECUTION (MISCELLANEOUS) APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM {{suit reference}})\n\n{{applicant}} .................................. APPLICANT/JUDGMENT CREDITOR\nVERSUS\n{{respondent}} .................................. RESPONDENT/JUDGMENT DEBTOR\n\nWARRANT OF ATTACHMENT AND SALE OF MOVEABLE PROPERTY IN EXECUTION\n(Order 22 rule 40 of the Civil Procedure Rules)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit reference",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the execution reference, the suit reference, the court and station and the parties exactly as they appear in the decree; confirm rule 40 is the correct current rule for attachment and sale of movable property."
+    },
+    {
+      "id": "section-2",
+      "heading": "Direction to the court bailiff",
+      "text": "TO:\n{{bailiff name}}\nT/A {{bailiff firm}}\nContact: {{bailiff contact}}\n\nWHEREAS {{respondent}} was ordered to pay the decree-holder the sum of UGX {{decretal sum}} inclusive of interest from the date of filing the suit until payment in full, and whereas the said {{respondent}} has not paid the said sum in satisfaction of the said decree:\n\nTHESE ARE TO COMMAND you to attach the movable properties of the defendant as set forth in the schedule on the reverse of this warrant and which shall be pointed out to you by the plaintiff, his agent or advocate; and, unless the said defendant shall pay the sum of UGX {{decretal sum}}, together with UGX {{execution costs}} being the costs of executing this process, to attach and sell by public auction, at the time, on the date and subject to the conditions set out in the notification of sale, a copy of which shall be forwarded to you in due course, the movable properties in execution of the decree/order or so much of them as will realise the sum of UGX {{decretal sum}}.",
+      "fields": [
+        "bailiff name",
+        "bailiff firm",
+        "bailiff contact",
+        "respondent",
+        "decretal sum",
+        "respondent",
+        "decretal sum",
+        "execution costs",
+        "decretal sum"
+      ],
+      "instruction": "Check the decree, the interest position and the execution costs against the sealed decree and any taxation; attach only movable property pointed out by the decree-holder’s agent or advocate and only what the judgment in fact covers."
+    },
+    {
+      "id": "section-3",
+      "heading": "Return and police facilitation",
+      "text": "YOU ARE FURTHER COMMANDED to return this warrant on or before the {{return day}} day of {{return month}}, {{return year}}, with an endorsement certifying the day on which and the manner in which it has been executed, or the reason why it has not been executed.\n\nThis also serves to direct every police officer and every relevant security authority to facilitate and assist the court bailiff in executing this order of court in an orderly and peaceful manner, without delay or obstruction.",
+      "fields": [
+        "return day",
+        "return month",
+        "return year"
+      ],
+      "instruction": "Police facilitate lawful execution only; the bailiff’s return must certify what actually happened; the return date and the assistance direction must be settled by the court."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notification of sale and schedule",
+      "text": "NOTE: The sale hereby ordered will not take place until after thirty (30) days from the publication of the notification of the sale, which will contain the date, terms and conditions of such sale. The notification will be published by:\n\n· Posting on the property to be sold.\n· Posting on the board of this court.\n· Posting on the premises.\n· Such other mode as the court directs, including advertisement in a newspaper of general circulation.\n\nThe terms of sale are set out in the High Court Circular/instructions issued to court brokers. The public notice and advertisement shall be in the form and manner set in that circular.\n\nSCHEDULE ( movable property attached):\n{{schedule description}}\n\nEstimated at UGX {{estimated value}}, and in the names of the judgment debtor.",
+      "fields": [
+        "schedule description",
+        "estimated value"
+      ],
+      "instruction": "The 30-day publication period and the publication modes are mandatory; verify the current brokers circular and the exact registration numbers, descriptions and estimated values before any attachment; the schedule describes property in the judgment debtor’s names only."
+    },
+    {
+      "id": "section-5",
+      "heading": "Authentication",
+      "text": "GIVEN under my hand and seal of the Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{presiding officer}}",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "presiding officer"
+      ],
+      "instruction": "This is a court-issued document. Do not sign, seal or issue it; the hand, seal and date are supplied by the court only after the lawful basis for attachment and sale is shown."
+    }
+  ],
+  "safety": "Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 40 CPR, the decree, the attachment schedule and registration numbers, the 30-day notification-of-sale publication modes, the brokers circular and the return date before the court issues any warrant."
+}

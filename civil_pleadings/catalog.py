@@ -1722,3 +1722,24 @@ TEMPLATES['trial-bundle-document-list'] = {
     'title': 'Trial bundle document list',
     'description': 'Paginated trial bundle index listing items, page ranges, descriptions and exhibit marks for the hearing, with a note that the bundle is a reference tool and not proof of admissibility.',
     'fields': list(dict.fromkeys(f for _, text, _ in TRIAL_BUNDLE_DOCUMENT_LIST_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .eviction_order_application import SECTIONS as EVICTION_ORDER_APPLICATION_SECTIONS
+from .eviction_notice import SECTIONS as EVICTION_NOTICE_SECTIONS
+from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS
+from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
+TEMPLATES['eviction-order-application'] = {
+    'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
+    'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
+    'fields': list(dict.fromkeys(f for _, text, _ in EVICTION_ORDER_APPLICATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['eviction-notice'] = {
+    'title': 'Notice of eviction (Land Evictions Practice Directions, 2021)',
+    'description': 'Court-issued notice of eviction under the Constitution (Land Evictions) (Practice) Directions, 2021: persons identified in the eviction order, land description, date to vacate and remove household and movable property, consequences of non-compliance (warrant of eviction and licensed court-bailiff execution) and a note that the notice does not authorise eviction of persons outside the order. Template only; the court supplies date, hand and seal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in EVICTION_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['bailiff-return-of-warrant-letter'] = {
+    'title': 'Bailiff’s return of warrant of arrest letter',
+    'description': 'Court bailiff’s letter returning an unexecuted warrant of arrest to the Deputy Registrar with the trace efforts and a request for renewal of a fresh warrant against all judgment debtors; encloses the returned warrant and copies counsel for the judgment creditor.',
+    'fields': list(dict.fromkeys(f for _, text, _ in BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['warrant-of-attachment-sale'] = {
+    'title': 'Warrant of attachment and sale of movable property in execution (Order 22 rule 40)',
+    'description': 'Court-issued warrant of attachment and sale of movable property in execution under Order 22 rule 40 CPR: direction to a licensed bailiff to attach the movable property in the attached schedule and sell by public auction unless the decretal sum and execution costs are paid, return command, police facilitation, 30-day notification-of-sale requirement and court authentication. Template only; the court supplies signature and seal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in WARRANT_OF_ATTACHMENT_SALE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
