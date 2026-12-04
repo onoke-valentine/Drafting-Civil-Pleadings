@@ -1498,3 +1498,9 @@ TEMPLATES['interim-escrow-submissions'] = {
     'title': 'Written submissions: interim protection of estate rental proceeds pending appeal',
     'description': 'Applicants\' written submissions in an application for an order halting collection of rent from deceased\'s estate properties and for a court-managed escrow account where proceeds must be deposited pending determination of an appeal.',
     'fields': list(dict.fromkeys(f for _, text, _ in INTERIM_ESCROW_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .reopening_opposition_affidavit import SECTIONS as REOPENING_OPPOSITION_AFFIDAVIT_SECTIONS
+TEMPLATES['reopening-opposition-affidavit'] = {
+    'title': 'Affidavit in opposition to re-opening or reviewing an appellate judgment',
+    'description': 'Affidavit in opposition to an application to recall or review a concluded appellate judgment and admit allegedly newly discovered evidence, applying finality, chain-of-discovery, laches and inherent-jurisdiction limits.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REOPENING_OPPOSITION_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
