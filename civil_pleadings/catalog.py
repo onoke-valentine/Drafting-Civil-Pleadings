@@ -1540,3 +1540,9 @@ TEMPLATES['bill-of-costs-taxation'] = {
     'title': 'Bill of costs for taxation in a civil appeal',
     'description': 'Bill of costs for taxation in a Court of Appeal civil matter, drawn in item/folio/scale format with instructions fees keyed to the subject-matter value and each opposed interlocutory application, disbursements, certification of folios and the taxation certificate block.',
     'fields': list(dict.fromkeys(f for _, text, _ in BILL_OF_COSTS_TAXATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .counterclaim_strike_out_opposition import SECTIONS as COUNTERCLAIM_STRIKE_OUT_OPPOSITION_SECTIONS
+TEMPLATES['counterclaim-strike-out-opposition'] = {
+    'title': 'Respondent written submissions in opposition to striking out a counterclaim',
+    'description': 'Respondent written submissions in opposition to a motion to strike out a counterclaim as barred, frivolous, vexatious or misconceived, applying Order 8 rules 2, 7, 8, 9 and 10 CPR (identification, title, service and appearance of added parties), the Nampera Trading v Ssemwanje distinction on non-served added parties, costs under s. 27(2) CPA and the Article 126(2)(e) Constitution substantial-justice plea.',
+    'fields': list(dict.fromkeys(f for _, text, _ in COUNTERCLAIM_STRIKE_OUT_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
