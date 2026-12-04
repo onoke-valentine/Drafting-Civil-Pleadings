@@ -458,4 +458,10 @@ def example_values(slug):
     if slug == 'constitutional-notice-of-presentation':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'petitioner': 'AAAA', 'respondent': 'ATTORNEY GENERAL', 'respondent title': 'ATTORNEY GENERAL OF THE REPUBLIC OF UGANDA'})
+    if slug == 'consent-judgment-execution-application':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB & CCCC', 'filing details': '[FIRM] Advocates, [address withheld]', 'counsel': '[FIRM] Advocates'})
+    if slug == 'small-claims-execution-application':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'claimant': 'AAAA', 'respondent': 'BBBB', 'filing details': 'CLAIMANT'})
     return {field: values[field] for section in get_template(slug)['sections'] for field in section['fields']}

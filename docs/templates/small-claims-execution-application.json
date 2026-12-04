@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.1",
+  "id": "small-claims-execution-application",
+  "title": "Small Claims execution application: warrant of arrest (Order 22 rule 8 CPR)",
+  "jurisdiction": "Uganda",
+  "purpose": "Judgment creditor application to the Chief Magistrate under the Judicature (Small Claims Procedure) Rules 2011 and Order 22 rule 8 CPR for execution of a small claims decree by warrant of arrest: decretal sum, filing fees, total, against whom execution is sought, warrant of arrest with interest, and the small claims decree extract (ordered in the claimant's presence, absent the respondent).",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "small claims number",
+    "claimant",
+    "respondent",
+    "parties",
+    "appeal or NIL",
+    "adjustment or NIL",
+    "previous applications or NIL",
+    "decretal sum",
+    "costs or NIL",
+    "filing fees",
+    "total",
+    "persons against whom",
+    "amount in words",
+    "presiding officer",
+    "principal",
+    "principal in words",
+    "filing fees in words",
+    "total in words",
+    "day",
+    "month",
+    "place",
+    "claimant or counsel",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE CHIEF MAGISTRATE OF {{court}} AT {{station}}\nEXECUTION APPLICATION NO. {{application number}} OF {{year}}\nTHE JUDICATURE (SMALL CLAIMS PROCEDURE) RULES, 2011\nSMALL CLAIMS NO. {{small claims number}} OF {{year}}\n\n{{claimant}} .................................. CLAIMANT/JUDGMENT CREDITOR\nVERSUS\n{{respondent}} .................................. RESPONDENT/JUDGMENT DEBTOR\n\nAPPLICATION FOR EXECUTION OF DECREE\n(Order 22 rule 8 of the Civil Procedure Rules)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "small claims number",
+        "year",
+        "claimant",
+        "respondent"
+      ],
+      "instruction": "Verify the Chief Magistrate court and station, the small claims number and year, the parties exactly as styled in the decree, and the application number allocated by the registry."
+    },
+    {
+      "id": "section-2",
+      "heading": "Application table",
+      "text": "I, {{claimant}}, the decree-holder, hereby apply for execution of the order/decree herein below set forth:\n\nNAME OF THE SUIT | | Small Claims No. {{small claims number}}\nNAME OF THE PARTIES | | {{parties}}\nWHETHER ANY APPEAL PREFERRED FROM JUDGMENT | | {{appeal or NIL}}\nPAYMENT OF ADJUSTMENT MADE, IF ANY | | {{adjustment or NIL}}\nPREVIOUS APPLICATION, IF ANY, WITH DATE AND RESULT | | {{previous applications or NIL}}\nDECRETAL SUM | | {{decretal sum}}\nCOSTS | | {{costs or NIL}}\nCOURT FILING FEES | | {{filing fees}}\nTOTAL | | {{total}}\nAGAINST WHOM TO BE EXECUTED | | {{persons against whom}}",
+      "fields": [
+        "claimant",
+        "small claims number",
+        "parties",
+        "appeal or NIL",
+        "adjustment or NIL",
+        "previous applications or NIL",
+        "decretal sum",
+        "costs or NIL",
+        "filing fees",
+        "total",
+        "persons against whom"
+      ],
+      "instruction": "Complete every row from the small claims decree; state amounts in words and figures; if a row does not apply write NIL rather than leaving it blank; confirm the decree is final and no appeal is pending."
+    },
+    {
+      "id": "section-3",
+      "heading": "Mode of execution",
+      "text": "ASSISTANCE OF COURT IS REQUIRED.\n\nI pray that the total amount of {{amount in words}} (UGX {{total}}/=) together with interest on the principal sum up to date of payment and the costs of taking out this execution be realized by way of arrest and detention in civil prison.",
+      "fields": [
+        "amount in words",
+        "total"
+      ],
+      "instruction": "Civil imprisonment in execution is available where the judgment debtor has or has had the means to pay and has refused or neglected to pay; verify the means position, the absence of an appeal or pending application, and that the Chief Magistrate has power to issue a warrant of arrest for this decree under Order 22 rule 8."
+    },
+    {
+      "id": "section-4",
+      "heading": "Small claims decree extract",
+      "text": "This matter coming up for final disposal before {{presiding officer}} in the presence of the claimant and the absence of the respondent, IT IS HEREBY ORDERED;\n\n1. That the respondent pay the principal sum of UGX {{principal}}/= ({{principal in words}}).\n\n2. Filing fees of {{filing fees}}/= ({{filing fees in words}}).\n\n3. All this totaling to UGX {{total}}/= ({{total in words}}) to be paid by the respondent.\n\nGiven under my hand and seal of the Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{presiding officer}}\nSMALL CLAIMS DECREE",
+      "fields": [
+        "presiding officer",
+        "principal",
+        "principal in words",
+        "filing fees",
+        "filing fees in words",
+        "total",
+        "total in words",
+        "day",
+        "month",
+        "year",
+        "presiding officer"
+      ],
+      "instruction": "Attach a certified or stamped copy of the small claims decree; the application must correspond exactly with the decree (parties, principal, filing fees, total); the extract is court-issued - do not complete or alter it."
+    },
+    {
+      "id": "section-5",
+      "heading": "Dated and signed",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{claimant or counsel}}\n\nEXTRACT/EXTRACTED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "claimant or counsel",
+        "filing details"
+      ],
+      "instruction": "Date on the day of filing; the claimant signs personally where permitted by the Small Claims Procedure or through counsel; the court then issues a notice to show cause which must be served and a return filed before any warrant of arrest issues."
+    }
+  ],
+  "safety": "Verify the small claims decree (principal, filing fees, total), that no appeal or payment is pending, the means position for civil imprisonment, Order 22 rule 8 CPR and the Small Claims Procedure Rules, and service of the notice to show cause before a warrant of arrest issues.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

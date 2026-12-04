@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "id": "consent-judgment-execution-application",
+  "title": "Application for execution of a consent judgment by arrest and detention",
+  "jurisdiction": "Uganda",
+  "purpose": "Table-form execution application (Order 22, Miscellaneous Application) for a consent judgment: suit and consent dates, appeal/adjustment/previous applications rows, decretal amount and costs, total, against whom execution is sought, and execution by arrest and detention of the judgment debtor, with the consent judgment extract (by consent of both parties, court-approved, final settlement and execution-on-default clauses).",
+  "fields": [
+    "court",
+    "application number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "counsel",
+    "consent date",
+    "appeal or NONE",
+    "adjustment or NONE",
+    "previous applications or NONE",
+    "decree particulars",
+    "costs awarded",
+    "total",
+    "persons against whom",
+    "presiding officer",
+    "decretal sum",
+    "default consequence, for example pay interest at an agreed rate or be liable to execution",
+    "costs",
+    "day",
+    "month",
+    "place",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT/PLAINTIFF\nVERSUS\n{{respondent}} .................................. RESPONDENT/DEFENDANT\n\nAPPLICATION FOR EXECUTION OF CONSENT JUDGMENT",
+      "fields": [
+        "court",
+        "application number",
+        "year",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, the application number allocated by the registry, the underlying civil suit from which the consent judgment was taken, and the parties exactly as they appear on the consent judgment."
+    },
+    {
+      "id": "section-2",
+      "heading": "Application table",
+      "text": "WHEREAS, {{applicant}}, the plaintiff in the above Civil Suit through {{counsel}}, hereby apply for execution of the consent Judgment herein set forth:\n\nNUMBER OF THE SUIT | | {{suit number}}\nDATE OF CONSENT JUDGMENT/ORDER | | {{consent date}}\nWHETHER ANY APPEAL PREFERRED | | {{appeal or NONE}}\nPAYMENT OR ADJUSTMENT MADE (IF ANY) | | {{adjustment or NONE}}\nPREVIOUS APPLICATIONS, IF ANY, WITH DATE AND RESULT | | {{previous applications or NONE}}\nAMOUNT WITH INTEREST DUE UPON DECREE AND THE RELIEF GRANTED THEREBY TOGETHER WITH PARTICULARS OF ANY CROSS DECREE | | {{decree particulars}}\nAMOUNT OF COSTS, IF ANY AWARDED | | {{costs awarded}}\nTOTAL | | {{total}}\nAGAINST WHOM TO BE EXECUTED | | {{persons against whom}}",
+      "fields": [
+        "applicant",
+        "counsel",
+        "suit number",
+        "consent date",
+        "appeal or NONE",
+        "adjustment or NONE",
+        "previous applications or NONE",
+        "decree particulars",
+        "costs awarded",
+        "total",
+        "persons against whom"
+      ],
+      "instruction": "Complete every row of the table from the consent judgment and the record; state each amount in words and figures; if a row does not apply write NONE rather than leaving it blank; verify the consent judgment was approved by the court and entered under its hand and seal before applying."
+    },
+    {
+      "id": "section-3",
+      "heading": "Mode of execution",
+      "text": "MODE IN WHICH THE ASSISTANCE OF COURT IS REQUIRED\n\nBy way of Arrest and Detention of the Judgment Debtor.",
+      "fields": [],
+      "instruction": "Arrest and detention in civil prison is available for decrees for payment of money where the judgment debtor is able to pay but refuses or neglects; verify the decree qualifies, that a means/ability inquiry is required or has been undertaken, that the court in question has power to order civil imprisonment for this decree, and swear the particulars of the judgment debtor's ability to pay if the form or the court requires it."
+    },
+    {
+      "id": "section-4",
+      "heading": "Consent judgment extract",
+      "text": "BY CONSENT OF both parties before {{presiding officer}} and with the approval of this Honourable Court, it is ORDERED as follows:\n\n1. THAT the Defendant do pay UGX {{decretal sum}} to the Plaintiff.\n\n2. THAT in default of payment of the said sum, the Defendant do {{default consequence, for example pay interest at an agreed rate or be liable to execution}}.\n\n3. THAT the Defendant shall further pay UGX {{costs}} as costs of the suit.\n\n4. THAT this consent judgment shall be the full and final agreement of the parties in respect of the claims the Plaintiff has against the Defendant.\n\n5. THAT the Plaintiff shall commence execution Proceedings against the Defendant in case of default of any of the terms of the consent Judgement.\n\nENTERED under my Hand and the Seal of this Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{presiding officer}}",
+      "fields": [
+        "presiding officer",
+        "decretal sum",
+        "default consequence, for example pay interest at an agreed rate or be liable to execution",
+        "costs",
+        "day",
+        "month",
+        "year",
+        "presiding officer"
+      ],
+      "instruction": "Attach a certified copy or stamped copy of the consent judgment; check that the consent terms are precisely those of the signed agreement, that the presiding officer approved it, that the signatures of both parties (or their counsel) are on the record, and that the extract lodged with the application is identical to the entered consent."
+    },
+    {
+      "id": "section-5",
+      "heading": "Dated and signed",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Date the application on the day of filing; the address for service must be that of counsel on record; the court normally issues a notice to show cause before a warrant of arrest issues, so file a copy for the judgment debtor to be served or serve personally as the registry directs."
+    }
+  ],
+  "safety": "Verify the consent judgment was approved by the court and entered under its hand and seal, the execution mode (arrest and detention) is available for this decree and court, the ability-to-pay or means position, the application fee, and service of the show-cause notice before any warrant of arrest.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

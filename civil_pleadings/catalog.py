@@ -1653,3 +1653,15 @@ TEMPLATES['constitutional-notice-of-presentation'] = {
     'title': 'Notice of presentation of a constitutional petition',
     'description': 'Court-issued notice to the respondent (for example the Attorney General) that a constitutional petition has been filed, requiring an answer within the period fixed by the Constitutional Petitions Rules, warning that judgment may be given in absence, signed and sealed by the Registrar.',
     'fields': list(dict.fromkeys(f for _, text, _ in CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .consent_judgment_execution_application import SECTIONS as CONSENT_JUDGMENT_EXECUTION_APPLICATION_SECTIONS
+TEMPLATES['consent-judgment-execution-application'] = {
+    'title': 'Application for execution of a consent judgment by arrest and detention',
+    'description': 'Table-form execution application (Order 22, Miscellaneous Application) for a consent judgment: suit and consent dates, appeal/adjustment/previous applications rows, decretal amount and costs, total, against whom execution is sought, and execution by arrest and detention of the judgment debtor, with the consent judgment extract (by consent of both parties, court-approved, final settlement and execution-on-default clauses).',
+    'fields': list(dict.fromkeys(f for _, text, _ in CONSENT_JUDGMENT_EXECUTION_APPLICATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .small_claims_execution_application import SECTIONS as SMALL_CLAIMS_EXECUTION_APPLICATION_SECTIONS
+TEMPLATES['small-claims-execution-application'] = {
+    'title': 'Small Claims execution application: warrant of arrest (Order 22 rule 8 CPR)',
+    'description': 'Judgment creditor application to the Chief Magistrate under the Judicature (Small Claims Procedure) Rules 2011 and Order 22 rule 8 CPR for execution of a small claims decree by warrant of arrest: decretal sum, filing fees, total, against whom execution is sought, warrant of arrest with interest, and the small claims decree extract (ordered in the claimant\'s presence, absent the respondent).',
+    'fields': list(dict.fromkeys(f for _, text, _ in SMALL_CLAIMS_EXECUTION_APPLICATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

@@ -52,6 +52,8 @@ from .taxation_opposition_submissions import SECTIONS as TAXATION_OPPOSITION_SUB
 from .taxation_rejoinder_submissions import SECTIONS as TAXATION_REJOINDER_SUBMISSIONS_SECTIONS
 from .preliminary_points_of_law_submissions import SECTIONS as PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS
 from .constitutional_notice_of_presentation import SECTIONS as CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS
+from .consent_judgment_execution_application import SECTIONS as CONSENT_JUDGMENT_EXECUTION_APPLICATION_SECTIONS
+from .small_claims_execution_application import SECTIONS as SMALL_CLAIMS_EXECUTION_APPLICATION_SECTIONS
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
 from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
@@ -465,6 +467,10 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(PRELIMINARY_POINTS_OF_LAW_SUBMISSIONS_SECTIONS), 'safety': 'Verify the Order 6 rule 28 CPR basis, the exact statutory forum and mandatory provisions relied on, the cited authorities and their current standing, that the points arise from the pleadings alone (no fact-finding), and service on the other side.'}
     if slug == 'constitutional-notice-of-presentation':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(CONSTITUTIONAL_NOTICE_OF_PRESENTATION_SECTIONS), 'safety': 'Verify the petition number and originating proceedings exactly as filed, the period for the answer under the Constitutional Petitions Rules in force, that the copy of the petition attached is complete, and that the notice may only be signed and sealed by the Registrar; serve with proof.'}
+    if slug == 'consent-judgment-execution-application':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(CONSENT_JUDGMENT_EXECUTION_APPLICATION_SECTIONS), 'safety': 'Verify the consent judgment was approved by the court and entered under its hand and seal, the execution mode (arrest and detention) is available for this decree and court, the ability-to-pay or means position, the application fee, and service of the show-cause notice before any warrant of arrest.'}
+    if slug == 'small-claims-execution-application':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SMALL_CLAIMS_EXECUTION_APPLICATION_SECTIONS), 'safety': 'Verify the small claims decree (principal, filing fees, total), that no appeal or payment is pending, the means position for civil imprisonment, Order 22 rule 8 CPR and the Small Claims Procedure Rules, and service of the notice to show cause before a warrant of arrest issues.'}
     fields = entry['fields']
     sections = []
     if 'court' in fields:
