@@ -133,6 +133,10 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'first defendant': '1. YYYY', 'second defendant': '2. ZZZZ SECURITY LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})
         return values
+    if slug == 'shareholder-derivative-injunction-summons':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA INVESTMENT (U) LIMITED', 'respondents': '1. DDDD\n2. ZZZZ LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'social-media-interim-injunction-motion':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'XXXX', 'respondent': 'YYYY t/a [online account name withheld]', 'filing details': 'MMMM Advocates, [address withheld]'})

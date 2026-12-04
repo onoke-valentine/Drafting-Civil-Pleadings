@@ -1408,3 +1408,9 @@ TEMPLATES['social-media-interim-injunction-motion'] = {
     'title': 'Notice of motion: interim injunction restraining social-media publications',
     'description': 'Notice of motion and supporting affidavit for an interim injunction restraining social-media publications.',
     'fields': list(dict.fromkeys(f for _, text, _ in SOCIAL_MEDIA_INJUNCTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .shareholder_derivative_injunction import SECTIONS as SHAREHOLDER_DERIVATIVE_INJUNCTION_SECTIONS
+TEMPLATES['shareholder-derivative-injunction-summons'] = {
+    'title': 'Chamber summons: temporary injunction in shareholder derivative proceedings',
+    'description': 'Chamber summons and supporting affidavit for a temporary injunction restraining a majority shareholder from dealing with company funds pending a derivative suit.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SHAREHOLDER_DERIVATIVE_INJUNCTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
