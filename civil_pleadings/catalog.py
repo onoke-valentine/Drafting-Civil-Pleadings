@@ -1510,3 +1510,9 @@ TEMPLATES['administrator-pendente-lite-opposition'] = {
     'title': 'Affidavit in opposition to the appointment of an administrator pendente lite',
     'description': 'Affidavit in opposition to appointment of an administrator pendente lite, applying the no-competent-appeal ground, the limited scope and strict-neutrality requirements of the succession provision, the estate-stability rebuttal and the pre-emption-of-appeal/abuse-of-process analysis.',
     'fields': list(dict.fromkeys(f for _, text, _ in ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .stay_proceedings_motion import SECTIONS as STAY_PROCEEDINGS_MOTION_SECTIONS
+TEMPLATES['stay-proceedings-motion'] = {
+    'title': 'Notice of motion: stay of proceedings pending appeal',
+    'description': 'Notice of motion and supporting affidavit (with schematic written submissions) seeking a stay of lower-court or interlocutory proceedings pending appeal, applying the direct-filing, exceptional circumstances, undue prejudice, abuse-of-process and appeal-rendered-nugatory tests.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_PROCEEDINGS_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

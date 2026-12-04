@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.1",
+  "id": "stay-proceedings-motion",
+  "title": "Notice of motion: stay of proceedings pending appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of motion and supporting affidavit (with schematic written submissions) seeking a stay of lower-court or interlocutory proceedings pending appeal, applying the direct-filing, exceptional circumstances, undue prejudice, abuse-of-process and appeal-rendered-nugatory tests.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "lower application",
+    "consolidated suits",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "hearing date and time",
+    "deponent",
+    "lower court judge",
+    "place and date",
+    "counsel",
+    "issue date",
+    "court officer",
+    "filing details",
+    "address",
+    "capacity",
+    "upload dates",
+    "order dates",
+    "lower hearing date",
+    "notice date",
+    "appeal filing date",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{lower application}})\n(ALSO ARISING OUT OF {{consolidated suits}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} ........................... RESPONDENTS\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "lower application",
+        "consolidated suits",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify jurisdiction, the procedural basis (for example the Judicature Act provisions and the Court of Appeal Rules on appeals from interlocutory orders and direct applications to the Court of Appeal) and whether direct filing in the appellate court is justified on the facts."
+    },
+    {
+      "id": "section-2",
+      "heading": "Hearing and orders",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or as soon thereafter as counsel for the Applicant can be heard for orders that:\n\n1. The proceedings in {{lower application}} (and all steps taken therein) be stayed pending the hearing and final determination of {{appeal number}}.\n2. The costs of this application be provided for.",
+      "fields": [
+        "hearing date and time",
+        "lower application",
+        "appeal number"
+      ],
+      "instruction": "Identify the exact lower proceedings and every order to be stayed; state whether any interim order is sought and its duration."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are contained in the accompanying affidavit of {{deponent}}, which shall be read and relied upon but briefly are:\n\na) The Applicant has filed a valid and competent appeal ({{appeal number}}) against the order of {{lower court judge}} in {{lower application}}.\nb) The appeal is meritorious and has a high chance of success.\nc) There are exceptional and special circumstances that warrant the application being filed directly in this Honourable Court.\nd) Continuing with {{lower application}} pending the appeal will occasion undue prejudice to the Applicant.\ne) Continuing with {{lower application}} on the strength of the impugned orders is an abuse of court process.\nf) If this application is not granted, the appeal will be rendered nugatory.\ng) The application has been brought without undue delay and it is just and equitable that it is granted.\n\nDATED at {{place and date}}.\n\n____________________________\n{{counsel}}\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and the seal of this Honourable Court this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "appeal number",
+        "lower court judge",
+        "lower application",
+        "lower application",
+        "lower application",
+        "place and date",
+        "counsel",
+        "issue date",
+        "court officer",
+        "filing details"
+      ],
+      "instruction": "Cross-check every ground against the record: the notice of appeal, the memorandum of appeal, the impugned order, the lower court record and the ECCMIS history."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{lower application}})\n(ALSO ARISING OUT OF {{consolidated suits}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondents}} ........................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF THE APPLICATION",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "lower application",
+        "consolidated suits",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the motion caption and the appeal and lower proceedings referenced there."
+    },
+    {
+      "id": "section-5",
+      "heading": "Exceptional circumstances",
+      "text": "I, {{deponent}} of {{address}}, do solemnly make oath and state as follows:\n\n1. That I am a {{capacity}} of sound mind, the Applicant herein, and I am well conversant with the facts of this matter. I swear this affidavit from my own knowledge and belief.\n\n2. That I have been advised by my advocates, whose advice I verily believe to be true, that the first court has no application on record for the orders impugned in the appeal; that the orders were made without an application, notice or hearing; and that extracting or enforcing such orders would be without basis on the record.\n\n3. That I have not received copies of the impugned orders through the ordinary process; I was first served with the extracted orders only after they had been uploaded to the court system on {{upload dates}}, although they were dated {{order dates}}.\n\n4. That the orders were made or uploaded after the hearing had been scheduled and in circumstances in which there was no procedural opportunity to be heard, and I swear this application without unreasonable delay.\n\n5. That the lower court has fixed {{lower hearing date}} for the further hearing of the lower proceedings, which date leaves too little time to seek the stay from that court.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "upload dates",
+        "order dates",
+        "lower hearing date"
+      ],
+      "instruction": "Attach the orders as they were served, proof of the upload dates from the court system, the absence of any application on the record, and the proof of service or non-service of the impugned orders."
+    },
+    {
+      "id": "section-6",
+      "heading": "The appeal and grounds of stay",
+      "text": "6. That the Applicant, being aggrieved by the said orders, lodged a notice of appeal on {{notice date}} and instituted {{appeal number}} on {{appeal filing date}} by filing the memorandum of appeal.\n\n7. That I have further been advised by my advocates, whose advice I verily believe to be true, that the appeal is meritorious and has a high chance of success, the grounds set out in the memorandum of appeal being, in summary:\na) That the learned trial judge erred in law and in fact in signing and issuing the substantive order without any application on the record and without an opportunity to be heard;\nb) That the learned trial judge erred in law and in fact in backdating the orders to {{order dates}}, the orders having only been uploaded to the court record on {{upload dates}};\nc) That the learned trial judge erred in law and in fact in signing a formal order in the absence of any application for it on the court record;\nd) That the learned trial judge erred in law and in fact in signing an order inconsistent with the record of the hearing of {{lower hearing date}};\ne) That the learned trial judge erred in permitting the extraction of an order that did not conform to the record of proceedings.",
+      "fields": [
+        "notice date",
+        "appeal number",
+        "appeal filing date",
+        "order dates",
+        "upload dates",
+        "lower hearing date"
+      ],
+      "instruction": "List only grounds actually raised in the memorandum of appeal; attach the notice of appeal and the memorandum of appeal; verify that the appeal is competent before swearing to its merits."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prejudice, abuse and nugatory",
+      "text": "8. That continuing with {{lower application}} pending this appeal will occasion undue prejudice to me, because:\na) The orders were issued without an application, notice or hearing, and I would now be required to defend proceedings that rest on orders I never had the chance to answer;\nb) Any order or enforcement step flowing from the lower hearing cannot be undone if the appeal succeeds, and damages cannot compensate me for them;\nc) The right to a fair hearing (including the right to be heard before orders are made against one) cannot be restored by a later award of damages.\n\n9. That proceeding pending this appeal would also be an abuse of court process, because:\na) Any hearing of the lower proceedings would proceed on orders for which no application is on the court record;\nb) Enforcement of the impugned orders would be enforcement of relief that was never applied for or served;\nc) Proceeding while the appeal is pending creates a risk of conflicting findings between the lower court and this Court on the same orders.\n\n10. That, if not granted, this application will render the appeal entirely nugatory: what is being enforced is the very orders under appeal, and a successful appeal would have no practical value.\n\n11. That this application has been brought without undue delay, and it is just and equitable that it be granted.",
+      "fields": [
+        "lower application"
+      ],
+      "instruction": "Ground the undue-prejudice and abuse-of-process averments in the record: dates of service, hearing dates, uploaded-order dates and the specific orders impugned; cite the constitutional fair-hearing guarantee where relevant and verify the current text."
+    },
+    {
+      "id": "section-8",
+      "heading": "Written submissions",
+      "text": "12. That in support of this application, and by way of written submissions, the Applicant contends:\n\n(a) The law on stay of proceedings pending appeal is to be found in the recognised texts and authorities: a stay of proceedings is a discretionary, summary and inherent-jurisdiction exercise, sparingly granted, and only in exceptional circumstances; the understood test is whether the pending appeal raises undue prejudice or an abuse of the court process if the lower proceedings continue (verify the texts and authorities relied on, including any extract from Halsbury's Laws of England and the decisions of this Court, the High Court and the East African Community common market areas).\n\n(b) Exceptional circumstances exist where the orders sought to be relied on below were made without any application, notice or hearing, and the appeal challenges precisely those features of the record; continuing would foist on the Applicant the obligation to defend an application built on an absent foundation.\n\n(c) The appeal will be rendered nugatory if the lower proceedings continue, because what is sought to be enforced is the very subject matter of the appeal and a successful appeal would afford no practical remedy (verify the authorities on nugatory appeals and irreparable, non-compensatable prejudice).\n\n(d) The Applicant has not been guilty of undue delay; the application follows the impugned orders promptly and the constitutional fair-hearing right underpins the stay.\n\nWe pray that this Honourable Court finds that continuing with the lower proceedings will occasion undue prejudice to the Applicant and would amount to an abuse of court process, and that this application be granted.",
+      "fields": [],
+      "instruction": "Replace the schematic authorities with verified citations only; set out the hearing timeline, the ECCMIS chronology and the precise prejudice; never argue outside the record."
+    },
+    {
+      "id": "section-9",
+      "heading": "Prayer and truth",
+      "text": "13. That whatever is stated above is true and correct to the best of my knowledge, save for such information whose source has been disclosed, which I also verily believe to be true.\n\nPRAYER\n\nThe Applicant prays that this Honourable Court be pleased to grant the orders sought in the notice of motion, with costs of the application.",
+      "fields": [],
+      "instruction": "Disclose every source of information; do not state facts from advocates as personal knowledge; confirm the prayer matches the orders in the motion."
+    },
+    {
+      "id": "section-10",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place}} this {{jurat date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS / NOTARY PUBLIC\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place",
+        "jurat date",
+        "filing details"
+      ],
+      "instruction": "Complete only when actually sworn or affirmed before an authorised officer; confirm the jurat date precedes filing."
+    }
+  ],
+  "safety": "Verify the direct-filing gateway and current Court of Appeal Rules, the competence of the appeal, the ECCMIS chronology, the impugned orders (absence of any application on the record), the undue-prejudice and abuse-of-process averments and every citation.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

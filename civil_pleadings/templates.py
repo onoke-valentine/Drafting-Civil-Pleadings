@@ -40,6 +40,7 @@ from .stay_execution_opposition import SECTIONS as STAY_EXECUTION_OPPOSITION_SEC
 from .interim_escrow_submissions import SECTIONS as INTERIM_ESCROW_SUBMISSIONS_SECTIONS
 from .reopening_opposition_affidavit import SECTIONS as REOPENING_OPPOSITION_AFFIDAVIT_SECTIONS
 from .administrator_pendente_lite_opposition import SECTIONS as ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_SECTIONS
+from .stay_proceedings_motion import SECTIONS as STAY_PROCEEDINGS_MOTION_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -277,6 +278,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(REOPENING_OPPOSITION_AFFIDAVIT_SECTIONS), 'safety': 'Verify the judgment and decree, the payment finding, each allegedly new document\'s provenance and discovery timeline, the laches analysis and the citations and current law.'}
     if slug == 'administrator-pendente-lite-opposition':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_SECTIONS), 'safety': 'Verify the appeal and leave status, the succession provision (scope and strict neutrality), the preservatory orders, the estate stability annexures, the concealed leave application and the citations and current law.'}
+    if slug == 'stay-proceedings-motion':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(STAY_PROCEEDINGS_MOTION_SECTIONS), 'safety': 'Verify the direct-filing gateway and current Court of Appeal Rules, the competence of the appeal, the ECCMIS chronology, the impugned orders (absence of any application on the record), the undue-prejudice and abuse-of-process averments and every citation.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
