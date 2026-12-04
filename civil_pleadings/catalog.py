@@ -1456,3 +1456,9 @@ TEMPLATES['substituted-service-submissions'] = {
     'title': 'Written submissions: substituted service and extension of time',
     'description': 'Written submissions in support of a chamber summons under Order 5 rules 1(2), 18 and 32 of the Civil Procedure Rules seeking extension of time and substituted service of summons to file a defence.',
     'fields': list(dict.fromkeys(f for _, text, _ in SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
+TEMPLATES['appeal-strike-out-motion'] = {
+    'title': 'Notice of motion: strike out notice of appeal for failure to institute the appeal',
+    'description': 'Application to the Court of Appeal to strike out a notice of appeal (treated as withdrawn) where the intended appellant has failed to take the essential steps to institute the appeal within the prescribed time, with affidavit and summary of evidence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in APPEAL_STRIKE_OUT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

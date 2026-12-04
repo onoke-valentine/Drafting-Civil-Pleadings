@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.1",
+  "id": "appeal-strike-out-motion",
+  "title": "Notice of motion: strike out notice of appeal for failure to institute the appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to the Court of Appeal to strike out a notice of appeal (treated as withdrawn) where the intended appellant has failed to take the essential steps to institute the appeal within the prescribed time, with affidavit and summary of evidence.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "underlying appeal number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "strike out notice of appeal",
+    "treat as withdrawn",
+    "costs",
+    "deponent",
+    "judgment and orders in the applicant’s favour",
+    "lodging of notice of appeal",
+    "filing in this court and creation of file",
+    "failure to request proceedings",
+    "expiry of time to request proceedings",
+    "failure to file record and memorandum of appeal",
+    "expiry of time for memorandum of appeal",
+    "inordinate delay",
+    "untenable notice of appeal",
+    "prejudice to the successful party",
+    "interest of justice",
+    "place and date",
+    "issue date",
+    "filing details",
+    "service address",
+    "capacity",
+    "judgment and orders",
+    "notice of appeal annexure",
+    "electronic filing and appeal file",
+    "evidence of filing",
+    "advice on service of request for proceedings",
+    "advice on computation of time",
+    "advice on valid institution of appeal",
+    "failure to file memorandum and record of appeal",
+    "neglect demonstrates lack of interest",
+    "advice on filing via electronic system does not dispense with appeal steps",
+    "no extension of time sought",
+    "advice on failure within prescribed time",
+    "continued existence prejudicial",
+    "inordinate and unjustified delay",
+    "notice of appeal liable to be treated as withdrawn",
+    "court has power to strike out",
+    "interest of finality",
+    "swears for strike out",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{underlying appeal number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying appeal number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the appeal, the underlying appeal and the procedural basis, including any provision for striking out or treating a notice of appeal as withdrawn."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n1. {{strike out notice of appeal}}.\n2. {{treat as withdrawn}}.\n3. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "strike out notice of appeal",
+        "treat as withdrawn",
+        "costs"
+      ],
+      "instruction": "Identify the notice of appeal and the appeal it gave rise to; state both the strike-out and the costs orders."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds upon which this application is premised are particularly contained in the affidavit of {{deponent}}, the Applicant herein, which shall be read and relied upon at the hearing, but briefly are that:\n\n1. {{judgment and orders in the applicant’s favour}}.\n2. {{lodging of notice of appeal}}.\n3. {{filing in this court and creation of file}}.\n4. {{failure to request proceedings}}.\n5. {{expiry of time to request proceedings}}.\n6. {{failure to file record and memorandum of appeal}}.\n7. {{expiry of time for memorandum of appeal}}.\n8. {{inordinate delay}}.\n9. {{untenable notice of appeal}}.\n10. {{prejudice to the successful party}}.\n11. {{interest of justice}}.",
+      "fields": [
+        "deponent",
+        "judgment and orders in the applicant’s favour",
+        "lodging of notice of appeal",
+        "filing in this court and creation of file",
+        "failure to request proceedings",
+        "expiry of time to request proceedings",
+        "failure to file record and memorandum of appeal",
+        "expiry of time for memorandum of appeal",
+        "inordinate delay",
+        "untenable notice of appeal",
+        "prejudice to the successful party",
+        "interest of justice"
+      ],
+      "instruction": "Set out the chronology of the appeal steps not taken; connect the failures to the prescribed timelines and the prejudice to the successful party."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nLODGED in the Registry of this Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements and any joint filing."
+    },
+    {
+      "id": "section-5",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{underlying appeal number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICANT’S SUMMARY OF EVIDENCE\n\nThe Applicant shall at the hearing of this application lead evidence to show that despite the Respondent lodging the Notice of Appeal, the Respondent has failed to take the requisite essential legal steps within the prescribed time to institute and prosecute the intended appeal, thus rendering the Notice of Appeal untenable and liable to be struck out.\n\nWITNESSES\n1. The Applicant.\n2. Any other with leave of court.\n\nLIST OF DOCUMENTS\n1. As attached to the affidavit in support.\n2. Any other with leave of court.\n\nLIST OF AUTHORITIES\n1. The Judicature Act.\n2. The Evidence Act.\n3. The Judicature (Court of Appeal) Rules.\n4. Any other authorities with leave of court.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying appeal number",
+        "applicant",
+        "respondent",
+        "place and date"
+      ],
+      "instruction": "Match the motion and the affidavit; keep lists accurate and modest."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{underlying appeal number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF THE APPLICATION TO STRIKE OUT THE NOTICE OF APPEAL",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "underlying appeal number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion, the appeal and the underlying appeal."
+    },
+    {
+      "id": "section-7",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} care of {{service address}} do solemnly swear and state as follows:\n\n1. THAT {{capacity}}.\n\n2. THAT {{judgment and orders}}.\n\n3. THAT {{lodging of notice of appeal}}. {{notice of appeal annexure}}\n\n4. THAT {{electronic filing and appeal file}}. {{evidence of filing}}\n\n5. THAT {{advice on service of request for proceedings}}.\n\n6. THAT {{failure to request proceedings}}.\n\n7. THAT {{advice on computation of time}}.\n\n8. THAT {{advice on valid institution of appeal}}.\n\n9. THAT {{failure to file memorandum and record of appeal}}.\n\n10. THAT {{neglect demonstrates lack of interest}}.\n\n11. THAT {{advice on filing via electronic system does not dispense with appeal steps}}.\n\n12. THAT {{no extension of time sought}}.\n\n13. THAT {{advice on failure within prescribed time}}.\n\n14. THAT {{continued existence prejudicial}}.\n\n15. THAT {{inordinate and unjustified delay}}.\n\n16. THAT {{notice of appeal liable to be treated as withdrawn}}.\n\n17. THAT {{court has power to strike out}}.\n\n18. THAT {{interest of finality}}.\n\n19. THAT {{swears for strike out}}.\n\n20. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "service address",
+        "capacity",
+        "judgment and orders",
+        "lodging of notice of appeal",
+        "notice of appeal annexure",
+        "electronic filing and appeal file",
+        "evidence of filing",
+        "advice on service of request for proceedings",
+        "failure to request proceedings",
+        "advice on computation of time",
+        "advice on valid institution of appeal",
+        "failure to file memorandum and record of appeal",
+        "neglect demonstrates lack of interest",
+        "advice on filing via electronic system does not dispense with appeal steps",
+        "no extension of time sought",
+        "advice on failure within prescribed time",
+        "continued existence prejudicial",
+        "inordinate and unjustified delay",
+        "notice of appeal liable to be treated as withdrawn",
+        "court has power to strike out",
+        "interest of finality",
+        "swears for strike out",
+        "truth and sources"
+      ],
+      "instruction": "Verify the judgment, the appeal steps, the statutory timelines and the annexures; attach the notice of appeal and any correspondence; distinguish knowledge from advice of counsel."
+    },
+    {
+      "id": "section-8",
+      "heading": "Jurat",
+      "text": "SWORN / AFFIRMED by {{deponent}} at {{jurat place}} this {{jurat date}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place",
+        "jurat date",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer."
+    }
+  ],
+  "safety": "Verify the notice of appeal, the appeal file in this Court, the statutory timelines for requesting the record and lodging the memorandum of appeal, the citations and current law and procedural practice.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
