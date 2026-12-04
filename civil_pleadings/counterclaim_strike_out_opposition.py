@@ -23,7 +23,7 @@ SECTIONS = [
 CAPTION = '''THE REPUBLIC OF UGANDA
 IN THE CHIEF MAGISTRATE'S COURT OF [COURT STATION]
 MISCELLANEOUS APPLICATION NO. [NUMBER] OF 2026
-(Arising out of Civil Suit/Counterclaim No. [NUMBER] of 2021)
+(Arising out of Civil Suit/Counterclaim No. [NUMBER] of [YEAR])
 
 AAAA INVESTMENTS (U) LTD & 3 OTHERS ................ APPLICANTS
 VERSUS
@@ -39,9 +39,9 @@ EXAMPLE = [
 1.1. A declaration that, upon proper interpretation and consideration of Order 8 rules 2, 8, 9 and 10, the said counterclaim is neither barred in law, frivolous, vexatious, nor is it misconceived and should be deemed to be properly filed before this Court.
 
 1.2. This application be dismissed with costs.'''),
- ('Background', '''2. This application arises from Civil Suit/Counterclaim No. [NUMBER] of 2021 before this Honourable Court. The Respondent, BBBB, was originally the 4th defendant in the main suit and subsequently filed a counterclaim against his co-defendants and CCCC Investments (U) Ltd.
+ ('Background', '''2. This application arises from Civil Suit/Counterclaim No. [NUMBER] of [YEAR] before this Honourable Court. The Respondent, BBBB, was originally the 4th defendant in the main suit and subsequently filed a counterclaim against his co-defendants and CCCC Investments (U) Ltd.
 
-2.1. The counterclaim arises from a transaction dated [8 January] 2020, in which CCCC Investments (U) Ltd allegedly purported to sell a portion measuring approximately twenty (20) feet of the Respondent's kibanja, together with the same being remainder belonging to the original plaintiff, to the 2nd, 3rd and 4th Counter-Defendants.
+2.1. The counterclaim arises from a transaction dated [date], in which CCCC Investments (U) Ltd allegedly purported to sell a portion of the Respondent's land, together with the same being remainder belonging to the original plaintiff, to the 2nd, 3rd and 4th Counter-Defendants.
 
 2.2. The Applicants subsequently filed the present Amended Notice of Motion seeking orders to strike out the Respondent's counterclaim on grounds that it is barred in law, frivolous, vexatious and misconceived. They contend, among other things, that the counterclaim was improperly brought against the co-defendants and CCCC Investments (U) Ltd while excluding the original plaintiff in the main suit.
 
@@ -80,9 +80,9 @@ EXAMPLE = [
 7.4. The Court explained that rule 8 contemplated a counterclaim raising questions between the defendant and the original plaintiff together with other persons. It further considered the requirements for serving the additional parties and bringing them before the court.
 7.5. The Court found that the added parties had not been shown to have been served in accordance with rule 9 or to have appeared in accordance with rule 10. It concluded that the procedural requirements had not been fully complied with and held the amended written statement of defence incompetent in the circumstances before it.
 7.6. However, in the instant case, there is glaring evidence that the Applicants had been served with the counterclaim.
-7.7. In his affidavit in reply, the Respondent deposes under paragraph 10: "THAT I am advised by my lawyers, whose advice I believe to be true, that the Applicants, having made a reply to the counterclaim, it follows that they had been served with the counterclaim."
-7.8. He further deposes under paragraph 11: "THAT I am further advised by my lawyers that indeed, the Applicants appeared before this honourable Court, specifically on the 14th of July, 2026 and on 03rd September, 2026, through their advocates."
-7.9. Additionally, the Applicants in their own Amended Notice of Motion through a supplementary affidavit sworn by DDDD depose under paragraph 2 that he has authority to depose the affidavit on behalf of all the Applicants, including CCCC Investments (U) Ltd.
+7.7. In his affidavit in reply, the Respondent deposes under paragraph [N]: "THAT I am advised by my lawyers, whose advice I believe to be true, that the Applicants, having made a reply to the counterclaim, it follows that they had been served with the counterclaim."
+7.8. He further deposes under paragraph [N+1]: "THAT I am further advised by my lawyers that indeed, the Applicants appeared before this honourable Court, specifically on the [date(s) of appearance], through their advocates."
+7.9. Additionally, the Applicants in their own Amended Notice of Motion through a supplementary affidavit sworn by DDDD depose under paragraph [N] that he has authority to depose the affidavit on behalf of all the Applicants, including CCCC Investments (U) Ltd.
 
 8. We submit that all the above read together confirm one fact: that the Applicants were properly served with the counterclaim since they entered appearance, and therefore their claim that the counterclaim is frivolous is not only misguided but also misconceived.
 8.1. Order 8 rule 10 provides that a person who was not already a party to the suit and who is served with the defence and counterclaim must appear as though served with a summons to appear in the suit.
