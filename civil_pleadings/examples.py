@@ -85,6 +85,10 @@ BASE = {
 
 
 def example_values(slug):
+    if slug == 'fatal-security-shooting-plaint':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiffs and next friends': '1. XXXX\n2. YYYY\n3. ZZZZ, suing through next friends AAAA and BBBB', 'defendants': '1. CCCC\n2. DDDD\n3. EEEE SECURITY LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'agency-marketing-refund-plaint':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'THE REGISTERED TRUSTEES OF XXXX RETIREMENT BENEFITS SCHEME', 'defendant': 'YYYY LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})

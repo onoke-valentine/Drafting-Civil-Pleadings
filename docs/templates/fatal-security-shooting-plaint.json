@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1",
+  "id": "fatal-security-shooting-plaint",
+  "title": "Plaint: dependency following a security shooting",
+  "jurisdiction": "Uganda",
+  "purpose": "Dependency plaint and summons arising from an alleged security officer shooting.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiffs and next friends",
+    "defendants",
+    "plaintiffs and representation",
+    "individual defendants and service",
+    "employer and service",
+    "claim",
+    "incident",
+    "incident annexures",
+    "firearm and defendants",
+    "firearm annexure",
+    "initial treatment",
+    "police annexure",
+    "transfer and death",
+    "medical annexures",
+    "investigation and employment",
+    "employment annexures",
+    "dependants",
+    "earnings and expenses",
+    "demands and notice",
+    "jurisdiction",
+    "dependency and other compensation",
+    "general and special damages",
+    "costs and other relief",
+    "place and date",
+    "filing details",
+    "response period",
+    "issue place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiffs and next friends}} .......... PLAINTIFFS\nVERSUS\n{{defendants}} ........................... DEFENDANTS\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiffs and next friends",
+        "defendants"
+      ],
+      "instruction": "Identify the parties, minors, next friends and court."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiffs and representation}}.\n\n2. {{individual defendants and service}}.\n\n3. {{employer and service}}.\n\n4. {{claim}}.",
+      "fields": [
+        "plaintiffs and representation",
+        "individual defendants and service",
+        "employer and service",
+        "claim"
+      ],
+      "instruction": "Verify representation of minors, capacities, dependants and relief."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "5. The facts constituting the cause of action are:\n\n(a) {{incident}}. {{incident annexures}}.\n\n(b) {{firearm and defendants}}. {{firearm annexure}}.\n\n(c) {{initial treatment}}. {{police annexure}}.\n\n(d) {{transfer and death}}. {{medical annexures}}.\n\n(e) {{investigation and employment}}. {{employment annexures}}.\n\n(f) {{dependants}}.",
+      "fields": [
+        "incident",
+        "incident annexures",
+        "firearm and defendants",
+        "firearm annexure",
+        "initial treatment",
+        "police annexure",
+        "transfer and death",
+        "medical annexures",
+        "investigation and employment",
+        "employment annexures",
+        "dependants"
+      ],
+      "instruction": "Plead facts, roles, medical chronology, supporting records and the basis of employer liability."
+    },
+    {
+      "id": "section-4",
+      "heading": "Loss",
+      "text": "6. PARTICULARS OF LOSS\n\n{{earnings and expenses}}\n\n7. {{demands and notice}}.\n\n8. {{jurisdiction}}.",
+      "fields": [
+        "earnings and expenses",
+        "demands and notice",
+        "jurisdiction"
+      ],
+      "instruction": "Particularise income, actual dependency and burial expenditure; check calculations and legal entitlement."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer",
+      "text": "WHEREFORE the Plaintiffs pray for:\n\n(a) {{dependency and other compensation}}.\n(b) {{general and special damages}}.\n(c) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFFS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "dependency and other compensation",
+        "general and special damages",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify the proper causes, parties, dependency, loss and remedies."
+    },
+    {
+      "id": "section-6",
+      "heading": "Summons",
+      "text": "SUMMONS TO FILE A DEFENCE\n\nTO: {{defendants}}\n\nWHEREAS the Plaintiffs have instituted a suit against you upon the claim in the attached plaint.\n\nYOU ARE HEREBY REQUIRED to file a defence within {{response period}} after service in the manner prescribed by the applicable rules. If you fail to do so the Plaintiffs may proceed and judgment may be given in your absence in accordance with those rules.\n\nGIVEN under my hand and the seal of this Court at {{issue place and date}}.\n\n____________________________\nREGISTRAR",
+      "fields": [
+        "defendants",
+        "response period",
+        "issue place and date"
+      ],
+      "instruction": "Use the current court-issued form, applicable response period and proper service requirements."
+    }
+  ],
+  "safety": "Verify next-friend authority, eligible dependants, income, liability, calculation and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
