@@ -1396,3 +1396,9 @@ TEMPLATES['leave-to-appeal-ruling-motion'] = {
     'title': 'Notice of motion: leave to appeal against a ruling',
     'description': 'Notice of motion and supporting affidavit for leave to appeal against a ruling.',
     'fields': list(dict.fromkeys(f for _, text, _ in LEAVE_TO_APPEAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .reinstatement_motion import SECTIONS as REINSTATEMENT_MOTION_SECTIONS
+TEMPLATES['reinstatement-dismissed-suit-motion'] = {
+    'title': 'Notice of motion: reinstatement of a dismissed suit',
+    'description': 'Notice of motion, supporting affidavit and summary of evidence for reinstatement of a dismissed suit.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REINSTATEMENT_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
