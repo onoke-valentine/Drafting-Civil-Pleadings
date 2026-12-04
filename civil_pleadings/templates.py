@@ -45,6 +45,7 @@ from .stay_leave_appeal_motion import SECTIONS as STAY_LEAVE_APPEAL_MOTION_SECTI
 from .administrator_ad_litem_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_MOTION_SECTIONS
 from .set_aside_non_service_submissions import SECTIONS as SET_ASIDE_NON_SERVICE_SECTIONS
 from .bill_of_costs_taxation import SECTIONS as BILL_OF_COSTS_TAXATION_SECTIONS
+from .counterclaim_strike_out_opposition import SECTIONS as COUNTERCLAIM_STRIKE_OUT_OPPOSITION_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -292,6 +293,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_NON_SERVICE_SECTIONS), 'safety': 'Verify the ex parte date and decree, the affidavit-of-service challenge (method, date, email/phone, substituted-service order), the instructions-less representation allegations, the fraud particulars under Order 6 rule 7 CPR and every citation and current rule number.'}
     if slug == 'bill-of-costs-taxation':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(BILL_OF_COSTS_TAXATION_SECTIONS), 'safety': 'Verify the subject-matter valuation basis, every folio count against the pleadings, the tariff tiers for the appeal and each opposed application, every disbursement and transport attendance, the certification block and the current taxation rules, tariff and procedure.'}
+    if slug == 'counterclaim-strike-out-opposition':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(COUNTERCLAIM_STRIKE_OUT_OPPOSITION_SECTIONS), 'safety': 'Verify the Order 8 rules (current numbering and wording), the counterclaim title and parties, the service and appearance record of the added parties, the Nampera Trading v Ssemwanje distinction, the costs and Article 126(2)(e) authorities and every citation.'}
     if slug == 'set-aside-ex-parte-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_EX_PARTE_SECTIONS), 'safety': 'Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.'}
     if slug == 'set-aside-taxation-dismissal-motion':
