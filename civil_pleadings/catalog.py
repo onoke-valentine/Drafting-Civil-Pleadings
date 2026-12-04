@@ -1420,3 +1420,9 @@ TEMPLATES['set-aside-taxation-dismissal-motion'] = {
     'title': 'Notice of motion: set aside dismissal of taxation application for non-attendance',
     'description': 'Application to set aside the taxing officer’s dismissal of a taxation application for non-attendance on sufficient cause (illness), with affidavit.',
     'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_TAXATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .set_aside_ex_parte_motion import SECTIONS as SET_ASIDE_EX_PARTE_SECTIONS
+TEMPLATES['set-aside-ex-parte-motion'] = {
+    'title': 'Notice of motion: set aside an ex parte order for non-service of hearing notice',
+    'description': 'Application to set aside an ex parte order and proceedings for failure to serve the hearing notice, with affidavit setting out the cause-list and ECCMIS record.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_EX_PARTE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
