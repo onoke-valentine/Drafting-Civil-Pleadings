@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.1",
+  "id": "taxation-hearing-notice",
+  "title": "Taxation hearing notice (ECCMIS)",
+  "jurisdiction": "Uganda",
+  "purpose": "Court-issued taxation hearing notice fixing the date, time and seat of the taxation of a bill of costs, warning that an absent party may be taxed in absence, bearing the ECCMIS security code block for first-time case access and to be served on both parties.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "applicant",
+    "respondent",
+    "parties and counsel",
+    "date",
+    "month",
+    "time",
+    "issue date",
+    "taxing officer",
+    "security code",
+    "parties and counsel to be served"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nTAXATION APPLICATION NO. {{application number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nTAXATION HEARING NOTICE",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the taxation application number, the court and station, and the exact description of the parties; confirm the bill of costs to which the notice relates."
+    },
+    {
+      "id": "section-2",
+      "heading": "To the parties",
+      "text": "To: {{parties and counsel}}.\n\nTAKE NOTICE that the taxation of this case has been fixed for the {{date}} day of {{month}}, {{year}} at {{time}} o'clock in the fore/afternoon or soon thereafter as the case may be heard in this Court.",
+      "fields": [
+        "parties and counsel",
+        "date",
+        "month",
+        "year",
+        "time"
+      ],
+      "instruction": "Insert the date, time and seat of the taxation exactly as the taxing officer directs; state the forenoon/afternoon as applicable; do not amend a court-issued date."
+    },
+    {
+      "id": "section-3",
+      "heading": "Non-appearance",
+      "text": "If no appearance is made on your behalf by yourself or by a pleader or by someone by law authorised to act for you, the case may be taxed in your absence.",
+      "fields": [],
+      "instruction": "The warning about being taxed in absence must be reproduced faithfully; do not weaken it."
+    },
+    {
+      "id": "section-4",
+      "heading": "Given under hand and seal",
+      "text": "Given under my hand and the Seal of this Court this {{issue date}}.\n\n____________________________\n{{taxing officer}}",
+      "fields": [
+        "issue date",
+        "taxing officer"
+      ],
+      "instruction": "The notice is signed and sealed by the taxing officer; the applicant or respondent may apply in writing for a change of date if a genuine conflict exists."
+    },
+    {
+      "id": "section-5",
+      "heading": "ECCMIS security code",
+      "text": "To access this case in ECCMIS for the first time, register to get credentials, then click on the button \"Find Case with Security Code\" and enter the case number and the security code: {{security code}}.",
+      "fields": [
+        "security code"
+      ],
+      "instruction": "The ECCMIS security code is case-sensitive and confidential; share it only with the parties and their counsel; do not publish it in open filings or on notice boards."
+    },
+    {
+      "id": "section-6",
+      "heading": "Service",
+      "text": "To be served on:\n{{parties and counsel to be served}}.",
+      "fields": [
+        "parties and counsel to be served"
+      ],
+      "instruction": "Serve the notice on the parties and their counsel by the method the court directs (ECCMIS/email/physical); file proof of service before the taxation date."
+    }
+  ],
+  "safety": "Verify the taxation application number, the date, time and seat fixed by the taxing officer, the ECCMIS security code confidentiality, and service on both parties; the notice may only be issued by the court.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1",
+  "id": "small-claims-demand-notice",
+  "title": "Notice of demand (Small Claims Procedure)",
+  "jurisdiction": "Uganda",
+  "purpose": "Pre-claim notice of demand under the Small Claims Procedure demanding payment or settlement within fourteen (14) days, identifying the claimant, the sum claimed in words and figures, the nature of the debt and the consequence of failure (a claim for a decree and permitted expenses).",
+  "fields": [
+    "court station",
+    "place",
+    "number",
+    "year",
+    "claimant",
+    "defendant",
+    "occupation",
+    "residence",
+    "amount in words",
+    "amount in figures",
+    "nature of the debt",
+    "day",
+    "month",
+    "claimant telephone"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE CHIEF MAGISTRATE'S COURT OF {{court station}} AT {{place}}\n\nDEMAND NOTICE NO. {{number}} OF {{year}}\n\n{{claimant}} ............................ CLAIMANT\nVERSUS\n{{defendant}} ............................ DEFENDANT\n\nNOTICE OF DEMAND",
+      "fields": [
+        "court station",
+        "place",
+        "number",
+        "year",
+        "claimant",
+        "defendant"
+      ],
+      "instruction": "Verify the court station and the claimant and defendant names and descriptions; confirm the demand-notice numbering in use in the small claims registry; confirm the claim meets the small claims jurisdictional limit before issuing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Recipient and claim",
+      "text": "TO: {{defendant}}\n\nI, {{claimant}}, a {{occupation}} residing in {{residence}}, claim {{amount in words}} ({{amount in figures}}) from you, arising from ({{nature of the debt}}).",
+      "fields": [
+        "defendant",
+        "claimant",
+        "occupation",
+        "residence",
+        "amount in words",
+        "amount in figures",
+        "nature of the debt"
+      ],
+      "instruction": "Identify the claimant by full name, occupation and residence; state the exact sum claimed both in words and figures; describe the nature of the debt precisely (loan, goods supplied, services rendered and so on) so the defendant knows the basis of the claim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Requirement to pay",
+      "text": "YOU ARE REQUIRED within fourteen (14) days from the service of this notice of demand to pay or settle the debt mentioned above. If you pay or settle the debt, I will give you a receipt acknowledging settlement of the debt owing.",
+      "fields": [],
+      "instruction": "Keep the fourteen (14) day demand period unless the rules in force prescribe another period; offer a receipt on settlement; do not threaten criminal action for a civil debt."
+    },
+    {
+      "id": "section-4",
+      "heading": "Consequence of failure",
+      "text": "IF YOU FAIL to comply with this notice of demand within the fourteen (14) days, I will file a claim against you under the Small Claims Procedure to obtain a decree for the amount claimed together with the expenses permitted by the Court.",
+      "fields": [],
+      "instruction": "State the consequence accurately: a civil claim under the Small Claims Procedure, a decree and the permitted expenses - nothing more; do not exaggerate or threaten improper consequences."
+    },
+    {
+      "id": "section-5",
+      "heading": "Dated and signature",
+      "text": "Dated this {{day}} day of {{month}} {{year}}.\n\n____________________________\n{{claimant}}\nCLAIMANT\n\n({{claimant telephone}})",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "claimant",
+        "claimant telephone"
+      ],
+      "instruction": "The claimant signs personally; include a working telephone contact for service and settlement discussions; keep a copy of the served notice and the affidavit of service for the eventual claim."
+    }
+  ],
+  "safety": "Verify the small claims jurisdictional limit and current demand procedure, the claimant residence and the fourteen-day demand period against the rules in force, and keep the served notice and proof of service for the claim.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

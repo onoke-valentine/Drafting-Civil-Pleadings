@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.1",
+  "id": "taxation-bill-of-costs-submissions",
+  "title": "Written submissions: in support of a bill of costs at taxation",
+  "jurisdiction": "Uganda",
+  "purpose": "Written submissions in support of a bill of costs on taxation in the Court of Appeal civil jurisdiction, anchored in Rule 9 of the Third Schedule to the Judicature (Court of Appeal Rules) Directions, covering the value of the subject matter and the ten per cent instruction-fee band, the authorities on quantum and consistency, perusal and attendance items, VAT with certificate, disbursements and the prayer.",
+  "fields": [
+    "court",
+    "application number",
+    "originating proceedings",
+    "applicant",
+    "respondent",
+    "capacity",
+    "means of filing",
+    "taxation date",
+    "taxing officer",
+    "late filing explanation",
+    "subject matter value",
+    "valuation basis",
+    "fx rate",
+    "fx date",
+    "instruction fee",
+    "attendance items",
+    "clerk attendance item",
+    "other party",
+    "number of attendances",
+    "dates",
+    "rate",
+    "copies",
+    "vat rate",
+    "vat items",
+    "amount 1",
+    "item 1",
+    "amount 2",
+    "item 2",
+    "amount 3",
+    "attendances",
+    "amount 4",
+    "clerk attendances",
+    "clerk rate",
+    "amount 5",
+    "years",
+    "disbursements subtotal",
+    "grand total",
+    "place",
+    "day",
+    "month",
+    "year",
+    "counsel",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nTAXATION APPLICATION NO. {{application number}}\nARISING FROM {{originating proceedings}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\n{{capacity}}'S SUBMISSIONS IN SUPPORT OF THE BILL OF COSTS",
+      "fields": [
+        "court",
+        "application number",
+        "originating proceedings",
+        "applicant",
+        "respondent",
+        "capacity"
+      ],
+      "instruction": "Verify the taxation application number, the originating proceedings from which it arises, the coram, and the capacity (applicant or respondent) in which the bill is drawn; confirm the taxation jurisdiction and the tariff in force."
+    },
+    {
+      "id": "section-2",
+      "heading": "Background",
+      "text": "The Applicant was successful in {{originating proceedings}} and was awarded costs; the bill of costs was filed {{means of filing}} and the matter was fixed for taxation on {{taxation date}} before {{taxing officer}}. The parties were directed to file written submissions. The bill is drawn to scale and it is prayed that it be taxed as presented. {{late filing explanation}}",
+      "fields": [
+        "originating proceedings",
+        "means of filing",
+        "taxation date",
+        "taxing officer",
+        "late filing explanation"
+      ],
+      "instruction": "State the outcome of the underlying matter and the basis on which costs were awarded; explain the taxation pathway (filing, allocation, directions issued); if submissions are out of time, apologise and pray for validation; do not overstate the file."
+    },
+    {
+      "id": "section-3",
+      "heading": "The law",
+      "text": "The law governing taxation of a bill of costs is the Judicature (Court of Appeal Rules) Directions 2000, Third Schedule, Rule 9(2), (3) and (4). The fee for instructions to appeal or to oppose an appeal shall be a sum that the taxing officer considers reasonable, having regard to the amount involved in the appeal, its nature, importance and difficulty, the interests of the parties, the other costs to be allowed, the general conduct of the proceedings, the fund or person to bear the costs and all other relevant circumstances. The sum allowed includes all work necessarily and properly done in connection with the appeal and not otherwise chargeable, including attendances, correspondence, perusals and consulting authorities. Instruction fees principles: Hajji Haruna Mulangwa v Shariff Osman, Supreme Court Civil Reference No. 3 of 2004; Bank of Uganda v Sudhir Ruparelia & Meera Investments Ltd, S.C. Taxation Reference No. 1 of 2023; Tumushabe v Attorney General (Civil Reference No. 3 of 2009) [2009] UGSC 36; National Insurance Corporation v Pelican Services Ltd (Civil Reference No. 13 of 2005) [2006] UGCA 35; Development Finance Co. (U) Ltd v Uganda Polybags (Civil Appeal No. 58 of 1999) [2000] UGCA 31; Attorney General v Uganda Blanket Manufacturers (Civil Application No. 17 of 1993) [1993] UGSC 13.",
+      "fields": [],
+      "instruction": "Quote Rule 9 accurately and verify the current schedule; cite the authorities relied on with correct citations and check they are reports of decisions still good law."
+    },
+    {
+      "id": "section-4",
+      "heading": "Item 1 - instructions fees",
+      "text": "The value of the subject matter is {{subject matter value}}, derived from {{valuation basis}} (for example, the decretal sum plus interest accrued at the applicable rate to the date of filing); converted at {{fx rate}} as at {{fx date}}. Ten (10) per cent of the value of the subject matter is {{instruction fee}}. The consistent approach of the Court permits an instruction fee in the band of eight (8) to ten (10) per cent of the value of the subject matter, assessed by reference to the nature, importance and difficulty of the matter and the work done. There is no mathematical formula; the taxing officer exercises a judicious, not whimsical, discretion, balancing the successful party's entitlement to reimbursement against the duty not to drive costs to levels that deny litigants access to court; consistency of awards is a desirable practice. National Insurance Corporation v Pelican Services Ltd (supra); Development Finance Co. (U) Ltd v Uganda Polybags (supra); Attorney General v Uganda Blanket Manufacturers (supra); Bank of Uganda v Sudhir Ruparelia & Meera Investments Ltd (supra).",
+      "fields": [
+        "subject matter value",
+        "valuation basis",
+        "fx rate",
+        "fx date",
+        "instruction fee"
+      ],
+      "instruction": "Disclose the valuation basis and currency conversion transparently; state the date and source of the rate; anchor the percentage in the authorities and in the matter's specific importance and difficulty; do not inflate the subject matter."
+    },
+    {
+      "id": "section-5",
+      "heading": "Perusals, attendances and clerk attendance",
+      "text": "The perusal and attendance items ({{attendance items}}) are claimed at the prescribed scale; attendances by the clerk are permitted under Item {{clerk attendance item}} of the relevant Schedule; the clerk attended court to file pleadings and serve the {{other party}}. The record bears {{number of attendances}} attendances by counsel and the clerk on {{dates}} at {{rate}} per attendance. Copying of documents for the court and parties at {{copies}} sets each was necessary throughout the life of the proceedings.",
+      "fields": [
+        "attendance items",
+        "clerk attendance item",
+        "other party",
+        "number of attendances",
+        "dates",
+        "rate",
+        "copies"
+      ],
+      "instruction": "Match every item to the court record (attendances, filings, service); quote the rates and multiply correctly; verify the schedule item number for clerk attendance before filing."
+    },
+    {
+      "id": "section-6",
+      "heading": "VAT",
+      "text": "The bill lists VAT at {{vat rate}} per cent on the professional fees for Items {{vat items}}. A VAT certificate of the firm is attached as proof of VAT registration; see Bank of Uganda v Sudhir Ruparelia and Another [2023] UGSC 18 (5 May 2023). VAT may only be claimed on professional fees, not on disbursements.",
+      "fields": [
+        "vat rate",
+        "vat items"
+      ],
+      "instruction": "Annex the current VAT certificate; apply VAT only to fee items; compute on the fees as taxed, not on the sums claimed."
+    },
+    {
+      "id": "section-7",
+      "heading": "Disbursements",
+      "text": "DISBURSEMENTS\n\nAMOUNT | DISBURSEMENT\n----- | -----\n{{amount 1}} | Filing fees for the notice of appeal (Item {{item 1}})\n{{amount 2}} | Filing fees for the memorandum of appeal (Item {{item 2}})\n{{amount 3}} | Transport of counsel to attend court by private car on each of the {{attendances}} occasions at {{rate}} per attendance\n{{amount 4}} | Transport of the clerk on {{clerk attendances}} occasions at {{clerk rate}} per attendance for filings and service\n{{amount 5}} | Miscellaneous expenses (telephone, correspondence, photocopying across the {{years}} year life span of the proceedings)\n\nSUB TOTAL (DISBURSEMENTS) {{disbursements subtotal}}",
+      "fields": [
+        "amount 1",
+        "item 1",
+        "amount 2",
+        "item 2",
+        "amount 3",
+        "attendances",
+        "rate",
+        "amount 4",
+        "clerk attendances",
+        "clerk rate",
+        "amount 5",
+        "years",
+        "disbursements subtotal"
+      ],
+      "instruction": "Disbursements must be vouched; state the number of attendances and the rate for each; keep VAT out of disbursements; disallow anything not traceable to the record."
+    },
+    {
+      "id": "section-8",
+      "heading": "Prayers",
+      "text": "Your Worship / Your Lordship / Your Ladyship, it is our humble prayer, given the cited jurisprudence and the submissions above, that the {{capacity}}'s bill of costs be taxed and allowed as presented at {{grand total}} (summarised in the bill). The VAT certificate is relied on in support of the VAT claimed. We so pray.",
+      "fields": [
+        "capacity",
+        "grand total"
+      ],
+      "instruction": "The prayer must match the bill line for line; state the grand total in figures and in words consistently with the bill; do not claim more than the bill shows."
+    },
+    {
+      "id": "section-9",
+      "heading": "Drawn and filed by",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{counsel}}\nCOUNSEL FOR THE {{capacity}}\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "counsel",
+        "capacity",
+        "filing details"
+      ],
+      "instruction": "Sign in the correct capacity; serve on the other party's counsel; file within the time set by the taxation directions."
+    }
+  ],
+  "safety": "Verify the taxation application and originating proceedings, the ECCMIS allocation directions, the Rule 9 Third Schedule tariff in force, the valuation basis and FX rate, the VAT certificate, the authorities cited and the current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
