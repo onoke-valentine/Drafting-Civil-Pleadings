@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.1",
+  "id": "attachment-before-judgment-summons",
+  "title": "Chamber summons (ex parte): attachment of movable property before judgment",
+  "jurisdiction": "Uganda",
+  "purpose": "Ex parte chamber summons for a warrant of attachment of a respondent's movable property before judgment where the claimant shows a recoverable debt and a risk of dissipation, with supporting affidavit and summary of evidence.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing day",
+    "hearing month",
+    "year",
+    "hearing time",
+    "attachment order",
+    "costs order",
+    "deponent",
+    "applicant counsel",
+    "day",
+    "month",
+    "seal day",
+    "filing details",
+    "place",
+    "deponent address",
+    "deponent capacity",
+    "transaction description",
+    "transaction document",
+    "amount paid",
+    "balance due",
+    "due date",
+    "jurat place",
+    "jurat day"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISC. APPLICATION NO. {{application number}}\n(ARISING FROM {{underlying suit}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nCHAMBER SUMMONS (EX PARTE)\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Check the court and station, the underlying suit, the movable property sought to be attached and that the order is sought before judgment."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "LET THE PARTIES concerned attend the learned Magistrate's court on the {{hearing day}} of {{hearing month}}, {{year}} at {{hearing time}} o'clock as counsel for the Applicant will move this Honourable Court on an application for orders that:\n\n1. {{attachment order}}.\n2. {{costs order}}.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "attachment order",
+        "costs order"
+      ],
+      "instruction": "Describe the specific movable property to be attached (description and registration particulars); include a costs order; keep the application within the pre-judgment attachment scope."
+    },
+    {
+      "id": "section-3",
+      "heading": "Support and return",
+      "text": "Take notice that this Application is supported by the Affidavit of {{deponent}}, which shall be relied on at the hearing.\nThis chamber summons is taken out by {{applicant counsel}} this {{day}} day of {{month}}, {{year}}.\n\nGiven under my hand and seal of Court this {{seal day}} day of {{month}}, {{year}}.\n\n____________________________\nMAGISTRATE\n\nDrawn and filed by:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "applicant counsel",
+        "day",
+        "month",
+        "year",
+        "seal day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Confirm the supporting affidavit is sworn and filed with the summons; verify the seal and signature lines and the firm taking out the summons."
+    },
+    {
+      "id": "section-4",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISC. APPLICATION NO. {{application number}}\n(ARISING FROM {{underlying suit}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nSUMMARY OF EVIDENCE\n\nThe applicant shall adduce evidence to prove that the respondent is indebted to the applicant and has refused to pay the sums due, and that the movable property identified in the affidavit is liable to attachment before judgment.\n\nLIST OF WITNESSES\n1. The Applicant.\n2. Any other witnesses with leave of Court.\n\nLIST OF DOCUMENTS\n1. The documents cited.\n2. Any other documents with leave of Court.\n\nLIST OF AUTHORITIES\n1. The Civil Procedure Act.\n2. The Civil Procedure Rules.\n3. The Contracts Act.\n4. The Sale of Goods and Supply of Services Act.\n5. The Evidence Act.\n6. Relevant case law.\n7. Any other authorities with leave of Court.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDrawn and filed by:\n{{filing details}}",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondent",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Match the summary to the affidavit; keep the witness, document and authority lists accurate."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISC. APPLICATION NO. {{application number}}\n(ARISING FROM {{underlying suit}})\n\n{{applicant}} ................................. APPLICANT\nVERSUS\n{{respondent}} ................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the summons caption exactly."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{deponent address}}, do swear as follows:\n\n1. That I am an adult Ugandan of sound mind and the {{deponent capacity}} of the Applicant, and I swear this affidavit in that capacity.\n\n2. That I {{transaction description}}. A copy of the {{transaction document}} is attached as Annexure \"A\".\n\n3. That the Respondent so far paid {{amount paid}}, leaving a balance of {{balance due}}, payable by {{due date}}.\n\n4. That the Respondent has refused to pay the balance as agreed.\n\n5. That I tried several times to demand for the balance but whenever the Respondent is demanded, he totally brags, changes location and has since disappeared with the money, and the identified movable property is spotted displayed for sale, thus the need to have the property urgently attached or the Respondent deposit security for litigation as it is the only known property of the Respondent.\n\n6. That what I have stated above is true to the best of my knowledge and belief.",
+      "fields": [
+        "deponent",
+        "deponent address",
+        "deponent capacity",
+        "transaction description",
+        "transaction document",
+        "amount paid",
+        "balance due",
+        "due date"
+      ],
+      "instruction": "Anchor every date and figure to the annexed transaction document; describe the evasive conduct with particulars; show the asset is at risk of dissipation and is the only known property."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "Sworn by the said {{deponent}} at {{jurat place}} this {{jurat day}} day of {{month}}, {{year}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDrawn and filed by:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "jurat place",
+        "jurat day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Annexures",
+      "text": "A. The {{transaction document}} (or other instrument creating the debt), certified as a true copy.\nB. Any security for litigation deposited pursuant to liberty given by the court.\nC. Any search, registration or identification particulars of the movable property sought to be attached.\n\nEach annexure must be marked, certified as a true copy where required, and referred to in the affidavit by letter.",
+      "fields": [
+        "transaction document"
+      ],
+      "instruction": "Mark annexures consecutively; certify true copies; cross-reference every material fact in the affidavit to a lettered annexure."
+    }
+  ],
+  "safety": "Verify the underlying suit, the debt and part payment against the annexed instrument, the precisely described movable property, the risk of dissipation and only-known-property assertion, the current rule numbering for attachment before judgment and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
