@@ -24,6 +24,7 @@ from .leave_to_appeal_motion import SECTIONS as LEAVE_TO_APPEAL_MOTION_SECTIONS
 from .reinstatement_motion import SECTIONS as REINSTATEMENT_MOTION_SECTIONS
 from .social_media_injunction import SECTIONS as SOCIAL_MEDIA_INJUNCTION_SECTIONS
 from .shareholder_derivative_injunction import SECTIONS as SHAREHOLDER_DERIVATIVE_INJUNCTION_SECTIONS
+from .set_aside_taxation_motion import SECTIONS as SET_ASIDE_TAXATION_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -233,6 +234,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(HOSPITAL_DEBT_SECTIONS), 'safety': 'Verify the defendant’s obligation, authorisation, charges, payments, confidentiality, limitation and current procedure.'}
     if slug == 'security-guard-injury-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SECURITY_INJURY_SECTIONS), 'safety': 'Verify negligence, employment and vicarious liability, treatment, special damages, limitation and current procedure.'}
+    if slug == 'set-aside-taxation-dismissal-motion':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SET_ASIDE_TAXATION_SECTIONS), 'safety': entry['safety'] if 'safety' in entry else 'Verify the taxation application, dismissal order, illness and supporting medical evidence, the appeal ruling, procedural basis and current law.'}
     if slug == 'shareholder-derivative-injunction-summons':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SHAREHOLDER_DERIVATIVE_INJUNCTION_SECTIONS), 'safety': 'Verify the shareholding, the account and statements, the withdrawals and their application, the derivative cause, the joint signatory alternative, procedural basis and current law.'}
     if slug == 'social-media-interim-injunction-motion':
