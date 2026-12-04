@@ -133,6 +133,10 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'plaintiff': 'XXXX', 'first defendant': '1. YYYY', 'second defendant': '2. ZZZZ SECURITY LIMITED', 'filing details': 'MMMM Advocates, [address withheld]'})
         return values
+    if slug == 'reinstatement-dismissed-suit-motion':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA (U) LIMITED', 'respondent': '1. CCCC\n2. DDDD\n3. EEEE\n4. FFFF\n5. GGGG\n6. HHHH', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'leave-to-appeal-ruling-motion':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'BBBB, as administrator of the estate of the late AAAA', 'respondent': 'THE ATTORNEY GENERAL', 'filing details': 'MMMM Advocates, [address withheld]'})

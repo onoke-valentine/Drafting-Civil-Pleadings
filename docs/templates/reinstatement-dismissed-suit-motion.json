@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.1",
+  "id": "reinstatement-dismissed-suit-motion",
+  "title": "Notice of motion: reinstatement of a dismissed suit",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of motion, supporting affidavit and summary of evidence for reinstatement of a dismissed suit.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "set aside dismissal",
+    "reinstatement",
+    "costs",
+    "deponent",
+    "no information from lawyers",
+    "delay and non-service",
+    "addresses established",
+    "dismissal",
+    "continuing interest",
+    "interest of justice",
+    "place and date",
+    "lodging date",
+    "filing details",
+    "address",
+    "capacity",
+    "suit and claim",
+    "appearances and non-service",
+    "annexure",
+    "former lawyers",
+    "new advocates",
+    "advice",
+    "truth and sources",
+    "jurat place",
+    "jurat date",
+    "sufficient cause"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} ................................... RESPONDENT(S)\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, dismissed suit, parties and procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon afterwards as counsel for the Applicant can be heard on an application for orders that:\n\n1. {{set aside dismissal}}.\n2. {{reinstatement}}.\n3. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "set aside dismissal",
+        "reinstatement",
+        "costs"
+      ],
+      "instruction": "Identify the dismissal order and the suit to be reinstated."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds upon which this application is based are contained in the affidavit of {{deponent}}, which shall be read and relied upon at the hearing, but briefly are:\n\n1. {{no information from lawyers}}.\n2. {{delay and non-service}}.\n3. {{addresses established}}.\n4. {{dismissal}}.\n5. {{continuing interest}}.\n6. {{interest of justice}}.",
+      "fields": [
+        "deponent",
+        "no information from lawyers",
+        "delay and non-service",
+        "addresses established",
+        "dismissal",
+        "continuing interest",
+        "interest of justice"
+      ],
+      "instruction": "State the reason for non-appearance and the steps taken to cure it; do not rely on counsel's conduct alone."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nLODGED in the Court Registry on {{lodging date}}.\n\n____________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "lodging date",
+        "filing details"
+      ],
+      "instruction": "Verify lodging, issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} ................................... RESPONDENT(S)\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion and related proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly make oath and sincerely state as follows:\n\n1. That I am {{capacity}}.\n\n2. That {{suit and claim}}.\n\n3. That {{appearances and non-service}}.\n\n4. That {{addresses established}}.\n\n5. That {{dismissal}}. {{annexure}}.\n\n6. That {{former lawyers}}.\n\n7. That {{continuing interest}}.\n\n8. That {{new advocates}}.\n\n9. That {{advice}}.\n\n10. That {{interest of justice}}.\n\n11. That {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "suit and claim",
+        "appearances and non-service",
+        "addresses established",
+        "dismissal",
+        "annexure",
+        "former lawyers",
+        "continuing interest",
+        "new advocates",
+        "advice",
+        "interest of justice",
+        "truth and sources"
+      ],
+      "instruction": "Verify the dismissal order, appearances, service history and the applicant's continuing interest; attach the dismissal order."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Summary of evidence",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} ................................... RESPONDENT(S)\n\nSUMMARY OF EVIDENCE\n\nThe Applicant shall adduce evidence to show that {{sufficient cause}}.\n\nLIST OF WITNESSES\n1. The Applicant.\n2. Any other witness with leave of Court.\n\nLIST OF DOCUMENTS\n1. All annexures to the application.\n2. Any other document with leave of Court.\n\nLIST OF AUTHORITIES\n1. The Civil Procedure Act.\n2. The Civil Procedure Rules.\n3. Any other authority with leave of Court.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "sufficient cause",
+        "place and date"
+      ],
+      "instruction": "State the evidence and authorities relied upon; disclose only what is lawful and necessary."
+    }
+  ],
+  "safety": "Verify the dismissal order, service history, sufficient cause, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
