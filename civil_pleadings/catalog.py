@@ -1390,3 +1390,9 @@ TEMPLATES['security-costs-chamber-summons'] = {
     'title': 'Chamber summons: security for costs against a foreign party',
     'description': 'Chamber summons, supporting affidavit and summary of evidence seeking security for costs.',
     'fields': list(dict.fromkeys(f for _, text, _ in SECURITY_COSTS_CHAMBER_SUMMONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .leave_to_appeal_motion import SECTIONS as LEAVE_TO_APPEAL_MOTION_SECTIONS
+TEMPLATES['leave-to-appeal-ruling-motion'] = {
+    'title': 'Notice of motion: leave to appeal against a ruling',
+    'description': 'Notice of motion and supporting affidavit for leave to appeal against a ruling.',
+    'fields': list(dict.fromkeys(f for _, text, _ in LEAVE_TO_APPEAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
