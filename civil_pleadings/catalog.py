@@ -1486,3 +1486,9 @@ TEMPLATES['reinstate-appeal-submissions'] = {
     'title': 'Written submissions: opposition to reinstatement of an appeal dismissed for non-appearance',
     'description': 'Respondent\'s written submissions opposing an application to set aside the dismissal of an appeal for non-attendance and reinstate the appeal, applying the sufficient-cause test, the presumption of service on the advocate on record and the notice-to-registrar requirement on change of advocates.',
     'fields': list(dict.fromkeys(f for _, text, _ in REINSTATE_APPEAL_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .stay_execution_opposition import SECTIONS as STAY_EXECUTION_OPPOSITION_SECTIONS
+TEMPLATES['stay-execution-opposition'] = {
+    'title': 'Affidavit in opposition to stay of execution pending appeal',
+    'description': 'Respondent\'s affidavit in opposition to an application for stay of execution pending appeal, with analysis of the decree under execution, computation of sums due, successive litigation history, no security offered and a counter-proposal to deposit the decretal sum or an unconditional bank guarantee failing which the stay lapses.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

@@ -173,6 +173,10 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'applicant deponent': 'AAAA', 'additional applicant deponent': 'CCCC', 'filing details': 'MMMM Advocates, [address withheld]'})
         return values
+    if slug == 'stay-execution-opposition':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'deponent': 'BBBB', 'filing details': 'MMMM Advocates, [address withheld]'})
+        return values
     if slug == 'set-aside-ex-parte-motion':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'XXXX STEEL LIMITED', 'respondent': 'YYYY', 'filing details': 'MMMM Advocates, [address withheld]'})
