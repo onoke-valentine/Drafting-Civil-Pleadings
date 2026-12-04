@@ -1330,3 +1330,9 @@ TEMPLATES['outdoor-advertising-refund-plaint'] = {
     'title': 'Plaint: outdoor advertising fee refund',
     'description': 'Plaint and evidence summary seeking repayment of challenged outdoor advertising fees.',
     'fields': list(dict.fromkeys(f for _, text, _ in OUTDOOR_REFUND_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .gps_subscription_plaint import SECTIONS as GPS_SUBSCRIPTION_SECTIONS
+TEMPLATES['gps-subscription-summary-plaint'] = {
+    'title': 'Plaint: unpaid GPS tracking subscriptions',
+    'description': 'Summary plaint and evidence summary for unpaid vehicle tracking subscriptions.',
+    'fields': list(dict.fromkeys(f for _, text, _ in GPS_SUBSCRIPTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
