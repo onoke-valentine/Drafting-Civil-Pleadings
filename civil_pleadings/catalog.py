@@ -1414,3 +1414,9 @@ TEMPLATES['shareholder-derivative-injunction-summons'] = {
     'title': 'Chamber summons: temporary injunction in shareholder derivative proceedings',
     'description': 'Chamber summons and supporting affidavit for a temporary injunction restraining a majority shareholder from dealing with company funds pending a derivative suit.',
     'fields': list(dict.fromkeys(f for _, text, _ in SHAREHOLDER_DERIVATIVE_INJUNCTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .set_aside_taxation_motion import SECTIONS as SET_ASIDE_TAXATION_SECTIONS
+TEMPLATES['set-aside-taxation-dismissal-motion'] = {
+    'title': 'Notice of motion: set aside dismissal of taxation application for non-attendance',
+    'description': 'Application to set aside the taxing officer’s dismissal of a taxation application for non-attendance on sufficient cause (illness), with affidavit.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_TAXATION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

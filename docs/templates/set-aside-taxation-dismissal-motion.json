@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.1",
+  "id": "set-aside-taxation-dismissal-motion",
+  "title": "Notice of motion: set aside dismissal of taxation application for non-attendance",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to set aside the taxing officer’s dismissal of a taxation application for non-attendance on sufficient cause (illness), with affidavit.",
+  "fields": [
+    "court",
+    "application number",
+    "taxation application number",
+    "main cause number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "set aside dismissal",
+    "costs",
+    "sufficient cause",
+    "interest of justice",
+    "deponent",
+    "place and date",
+    "issue date",
+    "filing details",
+    "address",
+    "capacity",
+    "order for taxation",
+    "annexure",
+    "taxation application filed",
+    "illness",
+    "non-attendance and dismissal",
+    "appeal filed",
+    "taxing officer without jurisdiction",
+    "swearing for set aside",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING OUT OF TAXATION APPLICATION NO. {{taxation application number}} AND MISCELLANEOUS CAUSE NO. {{main cause number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAMENDED NOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "taxation application number",
+        "main cause number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the taxation application and main cause, the parties and the procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that the Registrar shall be moved on {{hearing date and time}} or as soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n1. {{set aside dismissal}}.\n2. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "set aside dismissal",
+        "costs"
+      ],
+      "instruction": "Identify the taxing officer, the date and the order sought to be set aside; state the application to be reinstated."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are that:\n\na. {{sufficient cause}}.\nb. {{interest of justice}}.\nand as further contained in the affidavit of {{deponent}}, annexed hereto in support of this application.",
+      "fields": [
+        "sufficient cause",
+        "interest of justice",
+        "deponent"
+      ],
+      "instruction": "State the sufficient cause (illness or other inability), its date and supporting evidence; do not rely on inconvenience alone."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and the seal of this Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING OUT OF TAXATION APPLICATION NO. {{taxation application number}} AND MISCELLANEOUS CAUSE NO. {{main cause number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT OF AMENDED NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "application number",
+        "taxation application number",
+        "main cause number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion and related proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}} do hereby swear and state as follows:\n\n1. THAT I am {{capacity}}.\n\n2. THAT {{order for taxation}}. {{annexure}}.\n\n3. THAT {{taxation application filed}}.\n\n4. THAT {{illness}}. {{annexure}}.\n\n5. THAT {{non-attendance and dismissal}}. {{annexure}}.\n\n6. THAT {{appeal filed}}. {{annexure}}.\n\n7. THAT {{taxing officer without jurisdiction}}.\n\n8. THAT {{swearing for set aside}}.\n\n9. THAT {{interest of justice}}.\n\n10. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "order for taxation",
+        "annexure",
+        "taxation application filed",
+        "illness",
+        "annexure",
+        "non-attendance and dismissal",
+        "annexure",
+        "appeal filed",
+        "annexure",
+        "taxing officer without jurisdiction",
+        "swearing for set aside",
+        "interest of justice",
+        "truth and sources"
+      ],
+      "instruction": "Verify the illness and its onset, the request to hold a brief, the dismissal order, the appeal ruling and the advice of counsel; attach genuine medical and court documents."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    }
+  ],
+  "safety": "Verify the taxation application, dismissal order, illness and supporting medical evidence, the appeal ruling, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
