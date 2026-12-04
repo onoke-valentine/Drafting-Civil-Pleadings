@@ -44,6 +44,7 @@ from civil_pleadings.security_costs_appeal_motion import EXAMPLE as SECURITY_COS
 from civil_pleadings.stay_execution_appeal_motion import EXAMPLE as STAY_EXECUTION_APPEAL_MOTION_EXAMPLE
 from civil_pleadings.stay_execution_submissions import EXAMPLE as STAY_EXECUTION_SUBMISSIONS_EXAMPLE
 from civil_pleadings.substituted_service_submissions import EXAMPLE as SUBSTITUTED_SERVICE_SUBMISSIONS_EXAMPLE
+from civil_pleadings.appeal_strike_out_motion import EXAMPLE as APPEAL_STRIKE_OUT_MOTION_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
 from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
@@ -103,7 +104,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions', 'appeal-strike-out-motion']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -225,6 +226,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in STAY_EXECUTION_SUBMISSIONS_EXAMPLE]
     if slug == 'substituted-service-submissions':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SUBSTITUTED_SERVICE_SUBMISSIONS_EXAMPLE]
+    if slug == 'appeal-strike-out-motion':
+        example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption", "Summary of evidence"} else ""}">{escape(text)}</div>' for heading, text in APPEAL_STRIKE_OUT_MOTION_EXAMPLE]
     if slug == 'set-aside-ex-parte-motion':
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SET_ASIDE_EX_PARTE_EXAMPLE]
     if slug == 'set-aside-taxation-dismissal-motion':
