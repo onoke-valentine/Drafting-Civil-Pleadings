@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.1",
+  "id": "security-costs-chamber-summons",
+  "title": "Chamber summons: security for costs against a foreign party",
+  "jurisdiction": "Uganda",
+  "purpose": "Chamber summons, supporting affidavit and summary of evidence seeking security for costs.",
+  "fields": [
+    "court",
+    "application number",
+    "related proceedings",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "security for costs",
+    "deponent",
+    "foreign party",
+    "proceedings lack merit",
+    "prejudice",
+    "security amount",
+    "prospects",
+    "justice",
+    "applicant advocates",
+    "issue date",
+    "court officer",
+    "respondent advocates",
+    "filing details",
+    "address",
+    "capacity",
+    "respondent status",
+    "financial status",
+    "annexures",
+    "advice",
+    "purpose",
+    "truth",
+    "jurat place",
+    "jurat date",
+    "summary of evidence",
+    "first witness",
+    "principal statute",
+    "place and date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{related proceedings}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nCHAMBER SUMMONS\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "related proceedings",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, related proceedings and procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "LET ALL PARTIES CONCERNED attend the Trial Judge in Chambers at {{court}} on {{hearing date and time}} or soon thereafter as counsel for the Applicant can be heard for orders that:\n\n1. {{security for costs}}.\n2. Costs of this application be provided for.",
+      "fields": [
+        "court",
+        "hearing date and time",
+        "security for costs"
+      ],
+      "instruction": "Identify the proceedings covered and the amount and form of security sought."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "The grounds upon which this application is based are set out in the affidavit of {{deponent}}, which is Attached Hereto and relied upon at the hearing, but briefly are:\n\n1. {{foreign party}}.\n2. {{proceedings lack merit}}.\n3. {{prejudice}}.\n4. {{security amount}}.\n5. {{prospects}}.\n6. {{justice}}.",
+      "fields": [
+        "deponent",
+        "foreign party",
+        "proceedings lack merit",
+        "prejudice",
+        "security amount",
+        "prospects",
+        "justice"
+      ],
+      "instruction": "State supported grounds and connect them to the security sought."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue and service",
+      "text": "THESE SUMMONS HAVE BEEN TAKEN OUT BY {{applicant advocates}}.\n\nGIVEN under my hand and the seal of the Court this {{issue date}}.\n\n____________________________\n{{court officer}}\n\nTO BE SERVED UPON:\n{{respondent advocates}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "applicant advocates",
+        "issue date",
+        "court officer",
+        "respondent advocates",
+        "filing details"
+      ],
+      "instruction": "Verify issue, service and the correct advocates."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{related proceedings}})\n\n{{applicant}} ............................ APPLICANT\nVERSUS\n{{respondent}} ........................... RESPONDENT\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "application number",
+        "related proceedings",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the summons and related proceedings."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do hereby take oath and depose as follows:\n\n1. THAT {{capacity}}.\n\n2. THAT {{respondent status}}.\n\n3. THAT {{financial status}}.\n\n4. THAT {{proceedings lack merit}}.\n\n5. THAT {{prejudice}}. {{annexures}}.\n\n6. THAT {{security amount}}.\n\n7. THAT {{advice}}.\n\n8. THAT {{justice}}.\n\n9. THAT {{purpose}}.\n\n10. THAT {{truth}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "respondent status",
+        "financial status",
+        "proceedings lack merit",
+        "prejudice",
+        "annexures",
+        "security amount",
+        "advice",
+        "justice",
+        "purpose",
+        "truth"
+      ],
+      "instruction": "Verify the respondent's status, the proceedings, prospects and the amount of security; distinguish personal knowledge from legal advice."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "DEPOSED at {{jurat place}} on the {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    },
+    {
+      "id": "section-8",
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\n{{summary of evidence}}\n\nLIST OF WITNESSES\n1. {{first witness}}.\n2. Any other witness with leave of Court.\n\nLIST OF DOCUMENTS\n1. As annexed to the affidavit.\n2. Any other document with leave of Court.\n\nLIST OF AUTHORITIES\n1. {{principal statute}}.\n2. Any other authority with leave of Court.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT",
+      "fields": [
+        "summary of evidence",
+        "first witness",
+        "principal statute",
+        "place and date"
+      ],
+      "instruction": "State the evidence and authorities relied upon; disclose only what is lawful and necessary."
+    }
+  ],
+  "safety": "Verify the foreign party, proceedings, prospects, security amount, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

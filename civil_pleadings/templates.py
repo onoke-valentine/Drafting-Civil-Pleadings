@@ -19,6 +19,7 @@ from .amend_motion_application import SECTIONS as AMEND_MOTION_SECTIONS
 from .execution_service_summons import SECTIONS as EXECUTION_NOTICE_SECTIONS
 from .default_execution_stay import SECTIONS as DEFAULT_EXECUTION_STAY_SECTIONS
 from .show_cause_substituted_service import SECTIONS as SHOW_CAUSE_SUBSTITUTED_SERVICE_SECTIONS
+from .security_costs_chamber_summons import SECTIONS as SECURITY_COSTS_CHAMBER_SUMMONS_SECTIONS
 from .security_guard_injury import SECTIONS as SECURITY_INJURY_SECTIONS
 from .hospital_treatment_debt import SECTIONS as HOSPITAL_DEBT_SECTIONS
 from .registrar_appointment import SECTIONS as REGISTRAR_SECTIONS
@@ -228,6 +229,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(HOSPITAL_DEBT_SECTIONS), 'safety': 'Verify the defendant’s obligation, authorisation, charges, payments, confidentiality, limitation and current procedure.'}
     if slug == 'security-guard-injury-plaint':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SECURITY_INJURY_SECTIONS), 'safety': 'Verify negligence, employment and vicarious liability, treatment, special damages, limitation and current procedure.'}
+    if slug == 'security-costs-chamber-summons':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SECURITY_COSTS_CHAMBER_SUMMONS_SECTIONS), 'safety': 'Verify the foreign party, proceedings, prospects, security amount, procedural basis and current law.'}
     if slug == 'show-cause-substituted-service-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SHOW_CAUSE_SUBSTITUTED_SERVICE_SECTIONS), 'safety': 'Verify the notice, service history, prior orders, addresses, procedural basis and current law.'}
     if slug == 'default-judgment-execution-stay':

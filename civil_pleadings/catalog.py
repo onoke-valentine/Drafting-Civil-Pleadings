@@ -1384,3 +1384,9 @@ TEMPLATES['show-cause-substituted-service-motion'] = {
     'title': 'Notice of motion: substituted service of notice to show cause',
     'description': 'Notice of motion and supporting affidavit for substituted service of a notice to show cause.',
     'fields': list(dict.fromkeys(f for _, text, _ in SHOW_CAUSE_SUBSTITUTED_SERVICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .security_costs_chamber_summons import SECTIONS as SECURITY_COSTS_CHAMBER_SUMMONS_SECTIONS
+TEMPLATES['security-costs-chamber-summons'] = {
+    'title': 'Chamber summons: security for costs against a foreign party',
+    'description': 'Chamber summons, supporting affidavit and summary of evidence seeking security for costs.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SECURITY_COSTS_CHAMBER_SUMMONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
