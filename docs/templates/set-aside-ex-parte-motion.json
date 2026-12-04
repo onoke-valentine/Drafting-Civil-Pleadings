@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.1",
+  "id": "set-aside-ex-parte-motion",
+  "title": "Notice of motion: set aside an ex parte order for non-service of hearing notice",
+  "jurisdiction": "Uganda",
+  "purpose": "Application to set aside an ex parte order and proceedings for failure to serve the hearing notice, with affidavit setting out the cause-list and ECCMIS record.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "hearing date and time",
+    "set aside ex parte",
+    "inter parte hearing",
+    "costs",
+    "deponent",
+    "attendance history",
+    "indisposed hearing",
+    "promise of new date",
+    "non-service of hearing notice",
+    "good defence",
+    "no notification of ex parte hearing",
+    "place and date",
+    "issue date",
+    "filing details",
+    "address",
+    "capacity",
+    "presence and adjournment",
+    "objection letter",
+    "annexure",
+    "non-service",
+    "prior notices",
+    "cause list",
+    "ECCMIS check",
+    "second ECCMIS check",
+    "ECCMIS outage",
+    "notices section",
+    "no affidavit of service",
+    "willingness to prosecute",
+    "estoppel defence",
+    "prayer for set aside",
+    "just fair and equitable",
+    "swearing for set aside",
+    "truth",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Motion caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court station where the suit is pending, the suit number, the parties and the procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on {{hearing date and time}} or soon thereafter as counsel for the Applicant shall move Court to be heard for orders that:\n\n1. {{set aside ex parte}}.\n2. {{inter parte hearing}}.\n3. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "set aside ex parte",
+        "inter parte hearing",
+        "costs"
+      ],
+      "instruction": "Identify the ex parte order and proceedings to be set aside and the suit to be heard inter parte."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are supported by an affidavit sworn by {{deponent}}, which shall be read and relied on at the hearing but briefly are:\n\n1. {{attendance history}}.\n2. {{indisposed hearing}}.\n3. {{promise of new date}}.\n4. {{non-service of hearing notice}}.\n5. {{good defence}}.\n6. {{no notification of ex parte hearing}}.\n\nIt is just, fair and equitable that the said orders be set aside and the Applicant be accorded a fair hearing.",
+      "fields": [
+        "deponent",
+        "attendance history",
+        "indisposed hearing",
+        "promise of new date",
+        "non-service of hearing notice",
+        "good defence",
+        "no notification of ex parte hearing"
+      ],
+      "instruction": "State the attendance history, the adjourned date, the failure to serve a hearing notice and the defence; do not allege bad faith without evidence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "DATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of this Honourable Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM CIVIL SUIT NO. {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAFFIDAVIT IN SUPPORT",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Match the motion and the underlying suit."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}} do hereby make oath and state as follows:\n\n1. THAT I am {{capacity}}.\n\n2. THAT {{presence and adjournment}}.\n\n3. THAT {{objection letter}}. {{annexure}}.\n\n4. THAT {{indisposed hearing}}.\n\n5. THAT {{promise of new date}}.\n\n6. THAT {{non-service}}.\n\n7. THAT {{prior notices}}. {{annexure}}.\n\n8. THAT {{cause list}}.\n\n9. THAT {{ECCMIS check}}.\n\n10. THAT {{second ECCMIS check}}.\n\n11. THAT {{ECCMIS outage}}. {{annexure}}.\n\n12. THAT {{notices section}}.\n\n13. THAT {{no affidavit of service}}.\n\n14. THAT {{willingness to prosecute}}.\n\n15. THAT {{estoppel defence}}. {{annexure}}.\n\n16. THAT {{prayer for set aside}}.\n\n17. THAT {{just fair and equitable}}.\n\n18. THAT {{swearing for set aside}}.\n\n19. THAT {{truth}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity",
+        "presence and adjournment",
+        "objection letter",
+        "annexure",
+        "indisposed hearing",
+        "promise of new date",
+        "non-service",
+        "prior notices",
+        "annexure",
+        "cause list",
+        "ECCMIS check",
+        "second ECCMIS check",
+        "ECCMIS outage",
+        "annexure",
+        "notices section",
+        "no affidavit of service",
+        "willingness to prosecute",
+        "estoppel defence",
+        "annexure",
+        "prayer for set aside",
+        "just fair and equitable",
+        "swearing for set aside",
+        "truth"
+      ],
+      "instruction": "Verify the hearing history, cause-list and ECCMIS entries, the absence of a hearing notice and the deed on estoppel; attach genuine notices and correspondence."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    }
+  ],
+  "safety": "Verify the hearing history, the cause-list and ECCMIS record, the absence of proof of service, the deed on estoppel, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
