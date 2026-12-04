@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.1",
+  "id": "shareholder-derivative-injunction-summons",
+  "title": "Chamber summons: temporary injunction in shareholder derivative proceedings",
+  "jurisdiction": "Uganda",
+  "purpose": "Chamber summons and supporting affidavit for a temporary injunction restraining a majority shareholder from dealing with company funds pending a derivative suit.",
+  "fields": [
+    "court",
+    "application number",
+    "related cause number",
+    "applicant",
+    "respondents",
+    "procedural basis",
+    "hearing date and time",
+    "temporary injunction",
+    "alternative joint signatory",
+    "costs",
+    "deponent",
+    "shareholder interest",
+    "majority control and sole account access",
+    "unauthorised withdrawals",
+    "escalating dissipation",
+    "diversion of funds",
+    "failure to account",
+    "derivative cause",
+    "render proceedings nugatory",
+    "irreparable injury",
+    "balance of convenience",
+    "jurisdiction",
+    "just and equitable",
+    "filing details",
+    "place and date",
+    "issue date",
+    "address",
+    "capacity and sound mind",
+    "applicant incorporation",
+    "annexure",
+    "share purchase",
+    "member status and interest",
+    "majority control",
+    "sole account access",
+    "bank statements annexure",
+    "no authority and no consent",
+    "fraud and breach of duty",
+    "advice serious and triable issues",
+    "risk to pending and intended proceedings",
+    "advice irreparable injury",
+    "no prejudice and alternative order",
+    "ready to abide by terms",
+    "swearing for injunction",
+    "truth and sources",
+    "jurat place",
+    "jurat date"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Summons caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM MISCELLANEOUS CAUSE NO. {{related cause number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} ............................... RESPONDENTS\n\nCHAMBER SUMMONS\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "related cause number",
+        "applicant",
+        "respondents",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, the related cause, the parties and the procedural basis and division."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "LET ALL PARTIES CONCERNED attend {{hearing date and time}} or soon thereafter as counsel for the Applicant may be heard, on an application for orders that:\n\n1. {{temporary injunction}}.\n2. {{alternative joint signatory}}.\n3. {{costs}}.",
+      "fields": [
+        "hearing date and time",
+        "temporary injunction",
+        "alternative joint signatory",
+        "costs"
+      ],
+      "instruction": "Identify the account and bank to be restrained, the alternative joint signatory order and the duration of the restraint."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE NOTICE that this application is supported by the affidavit of {{deponent}}, a director and shareholder of the Applicant, which shall be read and relied upon at the hearing, but the grounds are briefly as follows:\n\n1. {{shareholder interest}}.\n2. {{majority control and sole account access}}.\n3. {{unauthorised withdrawals}}.\n4. {{escalating dissipation}}.\n5. {{diversion of funds}}.\n6. {{failure to account}}.\n7. {{derivative cause}}.\n8. {{render proceedings nugatory}}.\n9. {{irreparable injury}}.\n10. {{balance of convenience}}.\n11. {{jurisdiction}}.\n12. {{just and equitable}}.",
+      "fields": [
+        "deponent",
+        "shareholder interest",
+        "majority control and sole account access",
+        "unauthorised withdrawals",
+        "escalating dissipation",
+        "diversion of funds",
+        "failure to account",
+        "derivative cause",
+        "render proceedings nugatory",
+        "irreparable injury",
+        "balance of convenience",
+        "jurisdiction",
+        "just and equitable"
+      ],
+      "instruction": "State the shareholding and control, the unauthorised withdrawals, the derivative cause and the risk to the proceedings; do not exaggerate the account history."
+    },
+    {
+      "id": "section-4",
+      "heading": "Date and issue",
+      "text": "This Chamber Summons is taken out by {{filing details}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and the Seal of this Honourable Court this {{issue date}}.\n\n____________________________\nREGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "filing details",
+        "place and date",
+        "issue date",
+        "filing details"
+      ],
+      "instruction": "Verify issue, notice and service requirements."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affidavit caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM MISCELLANEOUS CAUSE NO. {{related cause number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondents}} ............................... RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF THE CHAMBER SUMMONS",
+      "fields": [
+        "court",
+        "application number",
+        "related cause number",
+        "applicant",
+        "respondents"
+      ],
+      "instruction": "Match the summons and related cause."
+    },
+    {
+      "id": "section-6",
+      "heading": "Affidavit",
+      "text": "I, {{deponent}} of {{address}}, do solemnly make oath and state as follows:\n\n1. THAT I am {{capacity and sound mind}}.\n\n2. THAT {{applicant incorporation}}. {{annexure}}.\n\n3. THAT {{share purchase}}. {{annexure}}.\n\n4. THAT {{member status and interest}}.\n\n5. THAT {{majority control}}. {{annexure}}.\n\n6. THAT {{sole account access}}.\n\n7. THAT {{unauthorised withdrawals}}. {{annexure}}.\n\n8. THAT {{escalating dissipation}}. Refer to {{bank statements annexure}}.\n\n9. THAT {{no authority and no consent}}.\n\n10. THAT {{diversion of funds}}.\n\n11. THAT {{fraud and breach of duty}}.\n\n12. THAT {{failure to account}}.\n\n13. THAT {{derivative cause}}. {{annexure}}.\n\n14. THAT {{advice serious and triable issues}}.\n\n15. THAT {{risk to pending and intended proceedings}}.\n\n16. THAT {{advice irreparable injury}}.\n\n17. THAT {{balance of convenience}}.\n\n18. THAT {{no prejudice and alternative order}}.\n\n19. THAT {{ready to abide by terms}}.\n\n20. THAT {{just and equitable}}.\n\n21. THAT {{swearing for injunction}}.\n\n22. THAT {{truth and sources}}.",
+      "fields": [
+        "deponent",
+        "address",
+        "capacity and sound mind",
+        "applicant incorporation",
+        "annexure",
+        "share purchase",
+        "annexure",
+        "member status and interest",
+        "majority control",
+        "annexure",
+        "sole account access",
+        "unauthorised withdrawals",
+        "annexure",
+        "escalating dissipation",
+        "bank statements annexure",
+        "no authority and no consent",
+        "diversion of funds",
+        "fraud and breach of duty",
+        "failure to account",
+        "derivative cause",
+        "annexure",
+        "advice serious and triable issues",
+        "risk to pending and intended proceedings",
+        "advice irreparable injury",
+        "balance of convenience",
+        "no prejudice and alternative order",
+        "ready to abide by terms",
+        "just and equitable",
+        "swearing for injunction",
+        "truth and sources"
+      ],
+      "instruction": "Verify the shareholding, the account and statements, the withdrawals and their application, the derivative cause and the advice of counsel; attach genuine search statements, agreements and bank statements."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{jurat date}} by the said {{deponent}}.\n\n____________________________\nDEPONENT\n\nBEFORE ME:\n____________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "jurat date",
+        "deponent",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath before an authorised officer."
+    }
+  ],
+  "safety": "Verify the shareholding, the account and statements, the withdrawals and their application, the derivative cause, the joint signatory alternative, procedural basis and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

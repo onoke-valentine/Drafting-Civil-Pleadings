@@ -36,6 +36,7 @@ from civil_pleadings.security_costs_chamber_summons import EXAMPLE as SECURITY_C
 from civil_pleadings.leave_to_appeal_motion import EXAMPLE as LEAVE_TO_APPEAL_MOTION_EXAMPLE
 from civil_pleadings.reinstatement_motion import EXAMPLE as REINSTATEMENT_MOTION_EXAMPLE
 from civil_pleadings.social_media_injunction import EXAMPLE as SOCIAL_MEDIA_INJUNCTION_EXAMPLE
+from civil_pleadings.shareholder_derivative_injunction import EXAMPLE as SHAREHOLDER_DERIVATIVE_INJUNCTION_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
 from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
@@ -103,7 +104,8 @@ GROUPS = [
     ('Defamation disputes', ['employment-reference-defamation-plaint']),
     ('Compensation claims', ['disability-compensation-plaint', 'wrongful-arrest-plaint', 'wrongful-arrest-evidence', 'fatal-road-accident-dependency-plaint', 'security-guard-injury-plaint', 'hospital-treatment-debt-plaint', 'registrar-appointment-plaint', 'outdoor-advertising-refund-plaint', 'gps-subscription-summary-plaint', 'perimeter-wall-contract-plaint', 'attorney-loan-recovery-plaint', 'land-sale-balance-summary-plaint', 'shop-goods-trespass-plaint', 'agency-marketing-refund-plaint', 'fatal-security-shooting-plaint', 'treatment-misrepresentation-plaint']),
     ('Further commercial and property disputes', ['mistaken-transfer-plaint', 'title-processing-plaint', 'truck-hire-guarantee-plaint', 'dishonoured-cheque-summary-plaint', 'coerced-vehicle-transfer-plaint']),
-    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons', 'amend-motion-chamber-summons']),
+    ('Commercial and banking disputes', ['vehicle-sale-fraud-plaint', 'vehicle-sale-fraud-evidence', 'construction-guarantee-plaint', 'bank-title-negligence-plaint', 'import-clearance-injunction', 'import-clearance-interim-motion', 'shareholder-derivative-injunction-summons',
+    'small-claim-stay-motion', 'consent-execution-interim-motion', 'appeal-interim-stay-summons', 'amend-motion-chamber-summons']),
     ('Local authority rates disputes', ['property-rates-recovery-plaint', 'property-rates-evidence']),
     ('Estate administration disputes', ['estate-bank-account-plaint']),
     ('Business premises disputes', ['taxi-park-eviction-plaint', 'performance-contract-plaint']),
@@ -206,6 +208,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in HOSPITAL_DEBT_EXAMPLE]
     if slug == 'security-guard-injury-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SECURITY_INJURY_EXAMPLE]
+    if slug == 'shareholder-derivative-injunction-summons':
+        example = [f'<div class="draft-section {"caption" if heading in {"Summons caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SHAREHOLDER_DERIVATIVE_INJUNCTION_EXAMPLE]
     if slug == 'social-media-interim-injunction-motion':
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SOCIAL_MEDIA_INJUNCTION_EXAMPLE]
     if slug == 'reinstatement-dismissed-suit-motion':
