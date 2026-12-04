@@ -1480,3 +1480,9 @@ TEMPLATES['respondent-reply-affidavit'] = {
     'title': 'Respondent\'s affidavit in reply: opposition to an application',
     'description': 'General template for a respondent\'s affidavit in reply opposing an application, with preliminary points of law, calibre of paragraph-by-paragraph responses, a defence of the prior decision, an assertion of the deponent\'s acquired interest and an opposition and truth clause.',
     'fields': list(dict.fromkeys(f for _, text, _ in RESPONDENT_REPLY_AFFIDAVIT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .reinstate_appeal_submissions import SECTIONS as REINSTATE_APPEAL_SUBMISSIONS_SECTIONS
+TEMPLATES['reinstate-appeal-submissions'] = {
+    'title': 'Written submissions: opposition to reinstatement of an appeal dismissed for non-appearance',
+    'description': 'Respondent\'s written submissions opposing an application to set aside the dismissal of an appeal for non-attendance and reinstate the appeal, applying the sufficient-cause test, the presumption of service on the advocate on record and the notice-to-registrar requirement on change of advocates.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REINSTATE_APPEAL_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
