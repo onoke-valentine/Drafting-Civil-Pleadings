@@ -35,6 +35,7 @@ from .appeal_strike_out_motion import SECTIONS as APPEAL_STRIKE_OUT_SECTIONS
 from .election_petition_appeal_strike_out_motion import SECTIONS as ELECTION_PETITION_APPEAL_STRIKE_OUT_SECTIONS
 from .attachment_before_judgment_summons import SECTIONS as ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_SECTIONS
 from .administrator_ad_litem_execution_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_EXECUTION_SECTIONS
+from .execution_stay_reply_affidavit import SECTIONS as EXECUTION_STAY_REPLY_AFFIDAVIT_SECTIONS
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
 from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
@@ -276,6 +277,8 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_SECTIONS), 'safety': 'Verify the underlying suit, the debt and part payment against the annexed instrument, the precisely described movable property, the risk of dissipation and only-known-property assertion, the current rule numbering for attachment before judgment and the citations and current law.'}
     if slug == 'administrator-ad-litem-execution-motion':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ADMINISTRATOR_AD_LITEM_EXECUTION_SECTIONS), 'safety': "Verify the underlying judgment and its execution status, the death of the judgment debtor, the respondents' relationship to the deceased, the absence of any step to take out a general grant, the limited scope of the ad litem grant and amendment orders, and the citations and current law."}
+    if slug == 'execution-stay-reply-affidavit':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_STAY_REPLY_AFFIDAVIT_SECTIONS), 'safety': 'Verify the application, the execution application and the underlying suit chain, the decree and the proof of effective service, the guarantee and facility annexures, the paragraph-by-paragraph replies and the source attribution and belief for information-based paragraphs, and the citations and current law.'}
     if slug == 'substituted-party-submissions':
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS), 'safety': 'Verify the grant of letters of administration, the pending proceedings, the non-abatement rules, the succession provision for limited grants and the citations and current law.'}
     if slug == 'interim-administrators-opposition':
