@@ -161,6 +161,10 @@ def example_values(slug):
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'deponent': 'AAAA', 'filing details': '[FIRM ONE] Advocates, [address withheld], jointly with [FIRM TWO] Advocates, [address withheld]', 'joint filing details': '[FIRM ONE] Advocates, [address withheld]\n[FIRM TWO] Advocates, [address withheld]', 'applicant counsel': '[FIRM ONE] ADVOCATES', 'co-counsel': '[FIRM TWO] ADVOCATES', 'commissioner details': '[COMMISSIONER FOR OATHS]'})
         return values
+    if slug == 'attachment-before-judgment-summons':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA LIMITED', 'respondent': 'BBBB', 'deponent': 'AAAA', 'applicant counsel': '[FIRM] ADVOCATES', 'filing details': '[FIRM] Advocates, [address withheld]', 'jurisdiction note': '[court station]'})
+        return values
     if slug == 'substituted-party-submissions':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicants': '1. AAAA\n2. BBBB (Administrators of the estate of the late CCCC)', 'respondents': '1. DDDD\n2. EEEE', 'deponent': 'AAAA', 'filing details': 'MMMM Advocates, [address withheld]'})
