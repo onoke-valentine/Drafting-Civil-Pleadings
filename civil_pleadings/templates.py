@@ -125,6 +125,7 @@ from .eviction_notice import SECTIONS as EVICTION_NOTICE_SECTIONS
 from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS
 from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
 from .stay_execution_opposition_submissions import SECTIONS as STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS
+from .judicial_review_notice_motion import SECTIONS as JUDICIAL_REVIEW_NOTICE_MOTION_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -284,6 +285,7 @@ def _get_template(slug):
         'bailiff-return-of-warrant-letter': (BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS, 'Bailiff’s letter returning process and requesting renewal only. Verify the returned warrant, the trace efforts and the decree balance; the letter requests, it does not renew or extend any warrant; only the court issues a fresh warrant.'),
         'warrant-of-attachment-sale': (WARRANT_OF_ATTACHMENT_SALE_SECTIONS, 'Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 40 CPR, the decree, the attachment schedule and registration numbers, the 30-day notification-of-sale publication modes, the brokers circular and the return date before the court issues any warrant.'),
         'stay-execution-opposition-submissions': (STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS, 'Written submissions template. Verify the chronology of the appeal (section 79 CPA, Order 43 rules 1, 3, 4 and 10 CPR), service history and record management system entries (Order 49 rule 2 and Order 5 rule 19(2) CPR), the decretal sum and delay period, and the standing of the cited decisions; do not assert non-service against a record that shows service; costs prayers must follow the event.'),
+        'judicial-review-notice-motion': (JUDICIAL_REVIEW_NOTICE_MOTION_SECTIONS, 'Notice of motion template. Verify amenability to judicial review (a public authority or person acting in the exercise of public power), the precise impugned decision(s), the statutory basis of the power claimed and whether it was exceeded, notice and the opportunity to be heard, the remedies exhausted (and the absence of an equally convenient, beneficial and effective alternative), the absence of unreasonable delay, any leave-of-court requirement or time limit under the Judicature (Judicial Review) Rules, 2009 as amended, and whether the damages prayer discloses a cause of action; prerogative orders are discretionary and are refused against a record showing delay, acquiescence or failure to pursue available remedies.'),
     }
     if slug in source_modules:
         sections, safety = source_modules[slug]

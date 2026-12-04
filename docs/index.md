@@ -100,6 +100,10 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 
 - [Written submissions in opposition to a stay of execution pending appeal](guides/stay-execution-opposition-submissions.md)
 
+## Drive batch 6: OCR-derived judicial review application documents
+
+- [Notice of motion for judicial review (prerogative orders)](guides/judicial-review-notice-motion.md)
+
 ## Drive batch 4: OCR-derived eviction and attachment-execution documents
 
 - [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)
