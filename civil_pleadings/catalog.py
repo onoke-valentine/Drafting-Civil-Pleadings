@@ -1492,3 +1492,9 @@ TEMPLATES['stay-execution-opposition'] = {
     'title': 'Affidavit in opposition to stay of execution pending appeal',
     'description': 'Respondent\'s affidavit in opposition to an application for stay of execution pending appeal, with analysis of the decree under execution, computation of sums due, successive litigation history, no security offered and a counter-proposal to deposit the decretal sum or an unconditional bank guarantee failing which the stay lapses.',
     'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .interim_escrow_submissions import SECTIONS as INTERIM_ESCROW_SUBMISSIONS_SECTIONS
+TEMPLATES['interim-escrow-submissions'] = {
+    'title': 'Written submissions: interim protection of estate rental proceeds pending appeal',
+    'description': 'Applicants\' written submissions in an application for an order halting collection of rent from deceased\'s estate properties and for a court-managed escrow account where proceeds must be deposited pending determination of an appeal.',
+    'fields': list(dict.fromkeys(f for _, text, _ in INTERIM_ESCROW_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.1",
+  "id": "interim-escrow-submissions",
+  "title": "Written submissions: interim protection of estate rental proceeds pending appeal",
+  "jurisdiction": "Uganda",
+  "purpose": "Applicants' written submissions in an application for an order halting collection of rent from deceased's estate properties and for a court-managed escrow account where proceeds must be deposited pending determination of an appeal.",
+  "fields": [
+    "court",
+    "application number",
+    "appeal number",
+    "suit number",
+    "applicants",
+    "respondents",
+    "deceased",
+    "supporting deponent",
+    "party description and relationship to the deceased",
+    "background chronology: death intestate, distribution (whether under customary or religious law), High Court proceedings, the appeal, parties' present positions on the properties",
+    "estate properties",
+    "distribution and dispute history",
+    "applicants' beneficial entitlement to shares",
+    "respondents' lack of entitlement and of administrator appointment",
+    "analysis of irrecoverability",
+    "respondent's preliminary point (if any)",
+    "first instance court rule",
+    "reply to the preliminary point",
+    "reason this Court is seised",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL APPLICATION NO. {{application number}}\n(ARISING FROM {{appeal number}})\n(ARISING FROM {{suit number}})\n\n{{applicants}} .................................. APPLICANTS\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nAPPLICANTS’ WRITTEN SUBMISSIONS",
+      "fields": [
+        "court",
+        "application number",
+        "appeal number",
+        "suit number",
+        "applicants",
+        "respondents"
+      ],
+      "instruction": "Verify the court, the application, the appeal and the suit number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "1.1 These written submissions are filed on behalf of the Applicants. The Applicants brought this application seeking orders that: (a) the Respondents be halted from collecting rent from the properties of the late {{deceased}}; (b) an escrow account be opened and managed by this Court, where all rent or proceeds from the properties shall be deposited; (c) the costs of this application be provided for.\n\n1.2 The application is supported by affidavit(s) of {{supporting deponent}}, filed in this matter. The Respondents swore an affidavit in reply opposing the application.\n\n1.3 {{party description and relationship to the deceased}}",
+      "fields": [
+        "deceased",
+        "supporting deponent",
+        "party description and relationship to the deceased"
+      ],
+      "instruction": "Identify the deponent and relationship; confirm the orders sought verbatim against the motion."
+    },
+    {
+      "id": "section-3",
+      "heading": "Background",
+      "text": "2.1 The background is as follows. {{background chronology: death intestate, distribution (whether under customary or religious law), High Court proceedings, the appeal, parties' present positions on the properties}}.\n\n2.2 The estate includes {{estate properties}}, all rentable properties generating monthly income.\n\n2.3 {{distribution and dispute history}}",
+      "fields": [
+        "background chronology: death intestate, distribution (whether under customary or religious law), High Court proceedings, the appeal, parties' present positions on the properties",
+        "estate properties",
+        "distribution and dispute history"
+      ],
+      "instruction": "Set out a full and accurate chronology; annex the death certificate, the distribution documents, the High Court judgment, and the appeal memorandum; do not concede distribution or title unless the record compels it."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue 1",
+      "text": "Issue 1: Whether the Respondents should be halted from collecting rent from the properties of the late {{deceased}}.\n\n3.1 It is trite law that upon the death of a person intestate the property of the deceased is distributed to those entitled to benefit from the estate, which include surviving spouse(s), lineal descendants, customary heir(es) and dependant relatives.\n\n3.2 Authority to distribute the estate of a deceased person is vested in the court, which grants letters of administration or probate to the persons chosen to administer the estate.\n\n3.3 Section 23 of the Succession Act, Cap 162 (verify current numbering), provides for distribution of property on death intestate. In the case of Dr. Diana Kanzira v Herbert Natukunda Rwachwende, Court of Appeal Civil Appeal No. 81 of 2020 (verify), the Court affirmed the interests and rights of beneficiaries even before the court issues letters of administration. Verify the citation and the current status of this authority before filing.\n\n3.4 {{applicants' beneficial entitlement to shares}}. It follows that the Applicants are beneficiaries of the estate entitled to their shares.\n\n3.5 {{respondents' lack of entitlement and of administrator appointment}}. The Respondents are neither beneficiaries of the distribution nor appointed administrators of the estate.\n\n3.6 {{analysis of irrecoverability}}: monthly income collected by the Respondents is shared only amongst themselves at the expense of the rightful beneficiaries; money spent cannot be retraced after the appeal; if this application is not granted, it will be impracticable to recover the monies taken and consumed.\n\n3.7 It is imperative that this Court makes an order to halt the Respondents from collecting the rent pending final determination of the appeal in this Honourable Court.",
+      "fields": [
+        "deceased",
+        "applicants' beneficial entitlement to shares",
+        "respondents' lack of entitlement and of administrator appointment",
+        "analysis of irrecoverability"
+      ],
+      "instruction": "Connect the beneficiary rule to the facts; verify the citation; show concretely the irrecoverability risk and the beneficial entitlement; do not overstate the claim against the respondents if the facts show they have some basis."
+    },
+    {
+      "id": "section-5",
+      "heading": "Issue 2",
+      "text": "Issue 2: Whether an escrow account should be opened where the rent is deposited.\n\n4.1 An escrow is an instrument which by its terms imports a legal obligation, and which is deposited by the grantor or promisor with a third party to be held by the depositary until the performance of a condition or the happening of a certain event, and thereafter delivered to the grantee or oblige. (Black's Law Dictionary, revised 4th Edition, p. 641; verify the definition edition before citing.)\n\n4.2 An escrow account is opened in instances where the person entitled to receive payment reasonably apprehends that he or she may not be paid when the condition occurs; this also arises where people hold interests in estates or land in contention, and the account safeguards the income into the estate pending resolution.\n\n4.3 In this case, the Applicants, as beneficiaries of the estate, hold interests in the proceeds from the properties. The necessity for such an account is exact: the appeal is pending; the Respondents collect while not being beneficiaries or administrators; and if the Applicants succeed, restitution would be practically impossible without an escrow.\n\n4.4 Opening an escrow account managed by this Honourable Court would safeguard the beneficiaries' interests in the proceeds of the estate from dissipation, and it would be just and fair that all proceeds be deposited there to be released after determination of the appeal.\n\n4.5 {{respondent's preliminary point (if any)}}: If a preliminary point of law is raised (e.g., a submission that the prayer should be repeated in the High Court before this Court, citing {{first instance court rule}}), the reply should be: {{reply to the preliminary point}}. The application is filed before this Court because {{reason this Court is seised}}.",
+      "fields": [
+        "respondent's preliminary point (if any)",
+        "first instance court rule",
+        "reply to the preliminary point",
+        "reason this Court is seised"
+      ],
+      "instruction": "Define escrow precisely; tie the necessity to the facts; anticipate the respondent's preliminary point (including first-instance court rules); do not pre-empt findings on the appeal itself."
+    },
+    {
+      "id": "section-6",
+      "heading": "Conclusion and prayer",
+      "text": "5.1 For the reasons set out above, the Applicants pray that this Honourable Court grant the orders sought and: (a) order that the Respondents be halted from collecting rent from all the properties of the late {{deceased}}; (b) order that an escrow account be opened and managed by this Honourable Court, where all proceeds and rent from the properties shall henceforth be deposited; and (c) order that the costs of this application be provided for.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deceased",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Keep the prayer faithful to the motion; date, sign and file through the authorised filing channel; serve as the Court directs."
+    }
+  ],
+  "safety": "Verify the estate distribution, the beneficiary entitlement, the rentable properties and income, the irrecoverability analysis, any preliminary point of law (first-instance rule), the escrow mechanics and the citations and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
