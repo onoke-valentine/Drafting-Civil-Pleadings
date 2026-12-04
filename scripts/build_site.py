@@ -13,7 +13,7 @@ from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
 
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
@@ -170,16 +170,57 @@ def section_html(text, heading):
     return markdown.markdown(match.group(1).strip()) if match else ''
 
 
+def _is_separator_row(cells):
+    return bool(cells) and all(c.strip(' -–—=:') == '' and c.strip() for c in cells)
+
+
+def _table_html(lines, cell_fn):
+    rows = [[c.strip() for c in line.split('|')] for line in lines]
+    width = max(len(r) for r in rows)
+    rows = [r + [''] * (width - len(r)) for r in rows]
+    header = None
+    body = rows
+    if len(rows) >= 2 and _is_separator_row(rows[1]):
+        header = rows[0]
+        body = rows[2:]
+    out = ['<table class="cost-table">']
+    if header is not None:
+        out.append('<thead><tr>' + ''.join(f'<th>{cell_fn(c)}</th>' for c in header) + '</tr></thead>')
+    out.append('<tbody>')
+    for r in body:
+        out.append('<tr>' + ''.join(f'<td>{cell_fn(c)}</td>' for c in r) + '</tr>')
+    out.append('</tbody></table>')
+    return ''.join(out)
+
+
+def _render_blocks(text, cell_fn):
+    # Lines containing pipes form an HTML table; other lines stay pre-wrapped text.
+    out, buf = [], []
+    def flush():
+        if buf:
+            out.append(_table_html(buf, cell_fn))
+            buf.clear()
+    for line in text.split('\n'):
+        if '|' in line and line.strip():
+            buf.append(line)
+        else:
+            flush()
+            out.append(cell_fn(line))
+    flush()
+    return '\n'.join(out)
+
+
 def draft_text(text):
     # Escape before adding markup so data cannot inject HTML.
-    return re.sub(r'\{\{([^{}]+)\}\}', lambda m: '<span class="placeholder">[' + escape(m.group(1)) + ']</span>', escape(text))
+    cell = lambda s: re.sub(r'\{\{([^{}]+)\}\}', lambda m: '<span class="placeholder">[' + escape(m.group(1)) + ']</span>', escape(s))
+    return _render_blocks(text, cell)
 
 
 def example_text(text, values):
     # Only replace known fields once. Official execution remains uncompleted.
     filled = PATTERN.sub(lambda match: values.get(match.group(1), match.group(0)), text)
     filled = re.sub(r'\n\n\[(?:Set out|Address|Number|List|Identify).*?\]', '', filled)
-    return escape(filled)
+    return _render_blocks(filled, lambda s: escape(s))
 
 
 def make_pdf(slug, item):
@@ -191,11 +232,62 @@ def make_pdf(slug, item):
     style = ParagraphStyle('document', fontName='Times-Roman', fontSize=11, leading=16, spaceAfter=10)
     centre = ParagraphStyle('caption', parent=style, alignment=TA_CENTER, fontName='Times-Bold')
     warning = ParagraphStyle('warning', fontName='Helvetica', fontSize=8, leading=11, textColor=colors.HexColor('#444444'), spaceAfter=18)
+    cell_style = ParagraphStyle('cell', fontName='Times-Roman', fontSize=8, leading=10, alignment=0)
+    head_style = ParagraphStyle('cellhead', parent=cell_style, fontName='Times-Bold')
     story = [Paragraph('ILLUSTRATIVE TEMPLATE ONLY. NOT AN OFFICIAL COURT FORM OR A COMPLETED DOCUMENT. Verify current law, requirements and facts before use.', warning)]
+
+    def pdf_table(lines):
+        rows = [[c.strip() for c in line.split('|')] for line in lines]
+        width = max(len(r) for r in rows)
+        rows = [r + [''] * (width - len(r)) for r in rows]
+        header = None
+        if len(rows) >= 2 and _is_separator_row(rows[1]):
+            header = rows[0]
+            rows = rows[2:]
+        data = ([[Paragraph(escape(c), head_style) for c in header]] if header else []) + [
+            [Paragraph(escape(c), cell_style) for c in r] for r in rows]
+        avail = A4[0] - 48*mm
+        if width <= 2:
+            weights = [1.1, 3.2][:width]
+        else:
+            weights = [1] * width
+            if width == 5:
+                weights = [1.1, 0.7, 4.2, 1.7, 2.1]
+        widths = [avail * w / sum(weights) for w in weights]
+        table = Table(data, colWidths=widths, repeatRows=1 if header else 0)
+        table.setStyle(TableStyle([
+            ('GRID', (0, 0), (-1, -1), 0.5, colors.HexColor('#8a97a5')),
+            ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#edf1f5')) if header else ('GRID', (0, 0), (-1, -1), 0.5, colors.HexColor('#8a97a5')),
+            ('VALIGN', (0, 0), (-1, -1), 'TOP'),
+            ('LEFTPADDING', (0, 0), (-1, -1), 4), ('RIGHTPADDING', (0, 0), (-1, -1), 4),
+            ('TOPPADDING', (0, 0), (-1, -1), 3), ('BOTTOMPADDING', (0, 0), (-1, -1), 3),
+        ]))
+        return table
+
     for section in item['sections']:
         text = PATTERN.sub(lambda m: '[' + m.group(1) + ']', section['text'])
-        # Paragraph provides wrapped, selectable text and respects deliberate line breaks.
-        story.append(Paragraph(escape(text).replace('\n', '<br/>'), centre if section['heading'] == 'Caption' else style))
+        buf, para = [], []
+
+        def flush_para():
+            nonlocal para
+            if para:
+                story.append(Paragraph(escape('\n'.join(para)).replace('\n', '<br/>'), centre if section['heading'] == 'Caption' else style))
+                para = []
+
+        for line in text.split('\n'):
+            if '|' in line and line.strip():
+                flush_para()
+                buf.append(line)
+            else:
+                if buf:
+                    story.append(pdf_table(buf))
+                    buf = []
+                para.append(line)
+        if buf:
+            flush_para()
+            story.append(pdf_table(buf))
+        else:
+            flush_para()
         story.append(Spacer(1, 2*mm))
     doc.build(story)
 
@@ -276,7 +368,7 @@ def guide(slug, item):
     if slug == 'set-aside-non-service-submissions':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SET_ASIDE_NON_SERVICE_EXAMPLE]
     if slug == 'bill-of-costs-taxation':
-        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in BILL_OF_COSTS_TAXATION_EXAMPLE]
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{_render_blocks(text, escape)}</div>' for heading, text in BILL_OF_COSTS_TAXATION_EXAMPLE]
     if slug == 'counterclaim-strike-out-opposition':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in COUNTERCLAIM_STRIKE_OUT_OPPOSITION_EXAMPLE]
     if slug == 'set-aside-ex-parte-motion':
