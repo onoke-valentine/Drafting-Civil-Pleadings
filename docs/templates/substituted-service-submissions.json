@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.1",
+  "id": "substituted-service-submissions",
+  "title": "Written submissions: substituted service and extension of time",
+  "jurisdiction": "Uganda",
+  "purpose": "Written submissions in support of a chamber summons under Order 5 rules 1(2), 18 and 32 of the Civil Procedure Rules seeking extension of time and substituted service of summons to file a defence.",
+  "fields": [
+    "court",
+    "application number",
+    "underlying suit number",
+    "applicant",
+    "respondent",
+    "procedural basis",
+    "procedural provisions",
+    "orders sought",
+    "deponent",
+    "date of affidavit",
+    "background chronology: issue of summons, instruction of the process server, attempts at service, refusal or obstruction by the respondent, lapse of the twenty-one days, advice of the trial court and filing of the application",
+    "case law on extension of time and its application to the facts",
+    "evidence for extension",
+    "case law on substituted service and its application to the facts",
+    "evidence for substituted service",
+    "proposed mode of substituted service",
+    "remedies sought",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nMISCELLANEOUS APPLICATION NO. {{application number}}\n(ARISING FROM {{underlying suit number}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICANT’S WRITTEN SUBMISSIONS\n(Under {{procedural basis}})",
+      "fields": [
+        "court",
+        "application number",
+        "underlying suit number",
+        "applicant",
+        "respondent",
+        "procedural basis"
+      ],
+      "instruction": "Verify the court, division, application number, the underlying suit number and the procedural basis."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "This application was filed by chamber summons under {{procedural provisions}}, seeking orders that: {{orders sought}}.\n\nThe application is supported by the affidavit of {{deponent}}, the Applicant herein, sworn on {{date of affidavit}}, a copy of which is on record.",
+      "fields": [
+        "procedural provisions",
+        "orders sought",
+        "deponent",
+        "date of affidavit"
+      ],
+      "instruction": "State the application, the provisions invoked and the two or three orders sought, mirroring the chamber summons exactly."
+    },
+    {
+      "id": "section-3",
+      "heading": "Background",
+      "text": "{{background chronology: issue of summons, instruction of the process server, attempts at service, refusal or obstruction by the respondent, lapse of the twenty-one days, advice of the trial court and filing of the application}}.",
+      "fields": [
+        "background chronology: issue of summons, instruction of the process server, attempts at service, refusal or obstruction by the respondent, lapse of the twenty-one days, advice of the trial court and filing of the application"
+      ],
+      "instruction": "Reproduce only the chronology actually deponed, with dates and the process server’s attempts particularised."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issues for determination",
+      "text": "The issues for determination are:\n\n1. Whether the application raises grounds warranting extension of time within which to serve summons in {{underlying suit number}}.\n2. Whether the Applicant has proved grounds for an order to serve the summons by substituted service.\n3. What remedies are available to the parties?",
+      "fields": [
+        "underlying suit number"
+      ],
+      "instruction": "Frame the issues to mirror the orders sought."
+    },
+    {
+      "id": "section-5",
+      "heading": "The law and submissions on extension of time",
+      "text": "Service of summons under Order 5 rule 1(1) of the Civil Procedure Rules is to be effected within twenty-one days of issue; time may be extended on application made within fifteen days after expiry, showing sufficient reason. An applicant who fails to serve within the twenty-one days does not ipso facto lose the right to serve, provided the court permits for reasons stated in writing. {{case law on extension of time and its application to the facts}}.\n\nOn the evidence, {{evidence for extension}}. The Applicant has therefore proved sufficient reason for the extension of time.",
+      "fields": [
+        "case law on extension of time and its application to the facts",
+        "evidence for extension"
+      ],
+      "instruction": "Apply the extension-of-time law strictly: the application must be within fifteen days after expiry of the twenty-one days, and reasons must be sufficient and stated in writing."
+    },
+    {
+      "id": "section-6",
+      "heading": "The law and submissions on substituted service",
+      "text": "Substituted service is resorted to when personal service is not possible or practicable. Order 5 rule 18 of the Civil Procedure Rules empowers the court to order substituted service where summons cannot be served in the ordinary way, by affixing a copy at a conspicuous place in the court house and at a conspicuous part of the last known place of abode or business of the defendant, or in such other manner as the court thinks fit; substituted service ordered by the court is as effectual as personal service, and the court shall fix a time for appearance as the case may require. Personal service is required only whenever practicable. {{case law on substituted service and its application to the facts}}.\n\nOn the evidence, {{evidence for substituted service}}. The Applicant has therefore met the requirements for an order of substituted service by {{proposed mode of substituted service}}.",
+      "fields": [
+        "case law on substituted service and its application to the facts",
+        "evidence for substituted service",
+        "proposed mode of substituted service"
+      ],
+      "instruction": "Apply Order 5 rules 10, 18 and 32; cite decided cases verified against current law; particularise the attempts and resistance by the respondent."
+    },
+    {
+      "id": "section-7",
+      "heading": "Remedies",
+      "text": "Having argued as above, we pray on behalf of the Applicant for orders that: {{remedies sought}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "remedies sought",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Pray for fresh summons, extension of time, and substituted service (or such other mode as the court thinks fit), and for costs."
+    }
+  ],
+  "safety": "Verify the issue and lapse of summons, the attempts at service and any electronic service, the fifteen-day extension window, the citations and current law and procedural practice for filing submissions.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

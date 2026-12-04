@@ -1450,3 +1450,9 @@ TEMPLATES['stay-execution-submissions'] = {
     'title': 'Written submissions: stay of execution pending appeal in the Court of Appeal',
     'description': 'Written submissions in support of an application to the Court of Appeal to stay execution of a High Court judgment and decree pending determination of a pending appeal.',
     'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .substituted_service_submissions import SECTIONS as SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS
+TEMPLATES['substituted-service-submissions'] = {
+    'title': 'Written submissions: substituted service and extension of time',
+    'description': 'Written submissions in support of a chamber summons under Order 5 rules 1(2), 18 and 32 of the Civil Procedure Rules seeking extension of time and substituted service of summons to file a defence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SUBSTITUTED_SERVICE_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
