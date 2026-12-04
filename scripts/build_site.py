@@ -55,6 +55,7 @@ from civil_pleadings.reopening_opposition_affidavit import EXAMPLE as REOPENING_
 from civil_pleadings.administrator_pendente_lite_opposition import EXAMPLE as ADMINISTRATOR_PENDENTE_LITE_OPPOSITION_EXAMPLE
 from civil_pleadings.stay_proceedings_motion import EXAMPLE as STAY_PROCEEDINGS_MOTION_EXAMPLE
 from civil_pleadings.stay_leave_appeal_motion import EXAMPLE as STAY_LEAVE_APPEAL_MOTION_EXAMPLE
+from civil_pleadings.administrator_ad_litem_motion import EXAMPLE as ADMINISTRATOR_AD_LITEM_MOTION_EXAMPLE
 from civil_pleadings.security_guard_injury import EXAMPLE as SECURITY_INJURY_EXAMPLE
 from civil_pleadings.hospital_treatment_debt import EXAMPLE as HOSPITAL_DEBT_EXAMPLE
 from civil_pleadings.registrar_appointment import EXAMPLE as REGISTRAR_EXAMPLE
@@ -114,7 +115,7 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions', 'appeal-strike-out-motion', 'substituted-party-submissions', 'interim-administrators-opposition', 'respondent-reply-affidavit', 'reinstate-appeal-submissions', 'stay-execution-opposition', 'interim-escrow-submissions', 'reopening-opposition-affidavit', 'administrator-pendente-lite-opposition', 'stay-proceedings-motion', 'stay-leave-appeal-motion']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions', 'appeal-strike-out-motion', 'substituted-party-submissions', 'interim-administrators-opposition', 'respondent-reply-affidavit', 'reinstate-appeal-submissions', 'stay-execution-opposition', 'interim-escrow-submissions', 'reopening-opposition-affidavit', 'administrator-pendente-lite-opposition', 'stay-proceedings-motion', 'stay-leave-appeal-motion', 'administrator-ad-litem-motion']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -258,6 +259,8 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading == "Motion caption" else ""}">{escape(text)}</div>' for heading, text in STAY_PROCEEDINGS_MOTION_EXAMPLE]
     if slug == 'stay-leave-appeal-motion':
         example = [f'<div class="draft-section {"caption" if heading == "Motion caption" else ""}">{escape(text)}</div>' for heading, text in STAY_LEAVE_APPEAL_MOTION_EXAMPLE]
+    if slug == 'administrator-ad-litem-motion':
+        example = [f'<div class="draft-section {"caption" if heading == "Motion caption" else ""}">{escape(text)}</div>' for heading, text in ADMINISTRATOR_AD_LITEM_MOTION_EXAMPLE]
     if slug == 'set-aside-ex-parte-motion':
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption"} else ""}">{escape(text)}</div>' for heading, text in SET_ASIDE_EX_PARTE_EXAMPLE]
     if slug == 'set-aside-taxation-dismissal-motion':
