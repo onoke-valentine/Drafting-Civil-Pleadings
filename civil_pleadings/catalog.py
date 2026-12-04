@@ -1426,3 +1426,9 @@ TEMPLATES['set-aside-ex-parte-motion'] = {
     'title': 'Notice of motion: set aside an ex parte order for non-service of hearing notice',
     'description': 'Application to set aside an ex parte order and proceedings for failure to serve the hearing notice, with affidavit setting out the cause-list and ECCMIS record.',
     'fields': list(dict.fromkeys(f for _, text, _ in SET_ASIDE_EX_PARTE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .enlarge_time_defence_motion import SECTIONS as ENLARGE_TIME_DEFENCE_SECTIONS
+TEMPLATES['enlarge-time-defence-motion'] = {
+    'title': 'Notice of motion: extension of time to file a written statement of defence',
+    'description': 'Application to enlarge time to file a written statement of defence and to adopt a statement already on the record, with affidavit and summary of evidence.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ENLARGE_TIME_DEFENCE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
