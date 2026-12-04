@@ -49,6 +49,16 @@ from civil_pleadings.election_petition_appeal_strike_out_motion import EXAMPLE a
 from civil_pleadings.attachment_before_judgment_summons import EXAMPLE as ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_EXAMPLE
 from civil_pleadings.administrator_ad_litem_execution_motion import EXAMPLE as ADMINISTRATOR_AD_LITEM_EXECUTION_MOTION_EXAMPLE
 from civil_pleadings.execution_stay_reply_affidavit import EXAMPLE as EXECUTION_STAY_REPLY_AFFIDAVIT_EXAMPLE
+from civil_pleadings.taxation_bill_of_costs_submissions import EXAMPLE as TAXATION_BILL_OF_COSTS_SUBMISSIONS_EXAMPLE
+from civil_pleadings.small_claims_demand_notice import EXAMPLE as SMALL_CLAIMS_DEMAND_NOTICE_EXAMPLE
+from civil_pleadings.change_of_advocates_notice import EXAMPLE as CHANGE_OF_ADVOCATES_NOTICE_EXAMPLE
+from civil_pleadings.summary_suit_set_aside_summons import EXAMPLE as SUMMARY_SUIT_SET_ASIDE_SUMMONS_EXAMPLE
+from civil_pleadings.contempt_court_motion import EXAMPLE as CONTEMPT_COURT_MOTION_EXAMPLE
+from civil_pleadings.election_petition_po_submissions_respondent import EXAMPLE as ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_EXAMPLE
+from civil_pleadings.election_petition_po_submissions_petitioner import EXAMPLE as ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_EXAMPLE
+from civil_pleadings.execution_application_decree import EXAMPLE as EXECUTION_APPLICATION_DECREE_EXAMPLE
+from civil_pleadings.execution_show_cause_notice import EXAMPLE as EXECUTION_SHOW_CAUSE_NOTICE_EXAMPLE
+from civil_pleadings.taxation_hearing_notice import EXAMPLE as TAXATION_HEARING_NOTICE_EXAMPLE
 from civil_pleadings.substituted_party_submissions import EXAMPLE as SUBSTITUTED_PARTY_SUBMISSIONS_EXAMPLE
 from civil_pleadings.interim_administrators_opposition import EXAMPLE as INTERIM_ADMINISTRATORS_OPPOSITION_EXAMPLE
 from civil_pleadings.respondent_reply_affidavit import EXAMPLE as RESPONDENT_REPLY_AFFIDAVIT_EXAMPLE
@@ -122,7 +132,10 @@ GROUPS = [
     ('Before filing', ['notice-intention-to-sue']),
     ('Starting a civil suit', ['plaint', 'plaint-evidence', 'summons-defence', 'summary-plaint', 'verifying-affidavit', 'summary-evidence', 'summary-summons', 'originating-summons']),
     ('Vehicle purchase disputes', ['vehicle-dispute-defence', 'vehicle-dispute-reply', 'vehicle-dispute-evidence', 'unpaid-vehicle-sale-price-plaint', 'undelivered-vehicle-plaint', 'unpaid-parts-summary-plaint']),
-    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions', 'appeal-strike-out-motion', 'substituted-party-submissions', 'interim-administrators-opposition', 'respondent-reply-affidavit', 'reinstate-appeal-submissions', 'stay-execution-opposition', 'interim-escrow-submissions', 'reopening-opposition-affidavit', 'administrator-pendente-lite-opposition', 'stay-proceedings-motion', 'stay-leave-appeal-motion', 'administrator-ad-litem-motion', 'set-aside-non-service-submissions', 'bill-of-costs-taxation', 'counterclaim-strike-out-opposition', 'election-petition-appeal-strike-out-motion', 'attachment-before-judgment-summons', 'administrator-ad-litem-execution-motion', 'execution-stay-reply-affidavit']),
+    ('Execution service disputes', ['execution-service-refund-plaint', 'garnishee-chamber-summons', 'default-judgment-execution-stay', 'show-cause-substituted-service-motion', 'security-costs-chamber-summons', 'leave-to-appeal-ruling-motion', 'reinstatement-dismissed-suit-motion', 'social-media-interim-injunction-motion', 'set-aside-taxation-dismissal-motion', 'set-aside-ex-parte-motion', 'enlarge-time-defence-motion', 'security-costs-appeal-motion', 'stay-execution-appeal-motion', 'stay-execution-submissions', 'substituted-service-submissions', 'appeal-strike-out-motion', 'substituted-party-submissions', 'interim-administrators-opposition', 'respondent-reply-affidavit', 'reinstate-appeal-submissions', 'stay-execution-opposition', 'interim-escrow-submissions', 'reopening-opposition-affidavit', 'administrator-pendente-lite-opposition', 'stay-proceedings-motion', 'stay-leave-appeal-motion', 'administrator-ad-litem-motion', 'set-aside-non-service-submissions', 'bill-of-costs-taxation', 'counterclaim-strike-out-opposition', 'election-petition-appeal-strike-out-motion', 'attachment-before-judgment-summons', 'administrator-ad-litem-execution-motion', 'execution-stay-reply-affidavit', 'taxation-bill-of-costs-submissions', 'taxation-hearing-notice', 'execution-application-decree', 'execution-show-cause-notice']),
+    ('Small claims and advocate notices', ['small-claims-demand-notice', 'change-of-advocates-notice']),
+    ('Contempt and set-aside applications', ['contempt-court-motion', 'summary-suit-set-aside-summons']),
+    ('Election petitions', ['election-petition-po-submissions-respondent', 'election-petition-po-submissions-petitioner']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -346,6 +359,26 @@ def guide(slug, item):
         example = [f'<div class="draft-section {"caption" if heading in {"Motion caption", "Affidavit caption", "Summary of evidence"} else ""}">{escape(text)}</div>' for heading, text in ADMINISTRATOR_AD_LITEM_EXECUTION_MOTION_EXAMPLE]
     if slug == 'execution-stay-reply-affidavit':
         example = [f'<div class="draft-section {"caption" if heading in {"Caption", "Summary of evidence"} else ""}">{escape(text)}</div>' for heading, text in EXECUTION_STAY_REPLY_AFFIDAVIT_EXAMPLE]
+    if slug == 'taxation-bill-of-costs-submissions':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in TAXATION_BILL_OF_COSTS_SUBMISSIONS_EXAMPLE]
+    if slug == 'small-claims-demand-notice':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SMALL_CLAIMS_DEMAND_NOTICE_EXAMPLE]
+    if slug == 'change-of-advocates-notice':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in CHANGE_OF_ADVOCATES_NOTICE_EXAMPLE]
+    if slug == 'summary-suit-set-aside-summons':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SUMMARY_SUIT_SET_ASIDE_SUMMONS_EXAMPLE]
+    if slug == 'contempt-court-motion':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in CONTEMPT_COURT_MOTION_EXAMPLE]
+    if slug == 'election-petition-po-submissions-respondent':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_EXAMPLE]
+    if slug == 'election-petition-po-submissions-petitioner':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_EXAMPLE]
+    if slug == 'execution-application-decree':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in EXECUTION_APPLICATION_DECREE_EXAMPLE]
+    if slug == 'execution-show-cause-notice':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in EXECUTION_SHOW_CAUSE_NOTICE_EXAMPLE]
+    if slug == 'taxation-hearing-notice':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in TAXATION_HEARING_NOTICE_EXAMPLE]
     if slug == 'substituted-party-submissions':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in SUBSTITUTED_PARTY_SUBMISSIONS_EXAMPLE]
     if slug == 'interim-administrators-opposition':

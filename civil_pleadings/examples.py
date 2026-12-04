@@ -410,4 +410,34 @@ def example_values(slug):
     if slug == 'reinstatement-motion': values.update({'orders sought':'1. The dismissal order be set aside.\n2. The suit be reinstated for hearing.\n3. Costs be provided for', 'grounds':'1. Counsel says the hearing date was mistakenly recorded.\n2. The applicant seeks to pursue the suit', 'supporting affidavit':'the affidavit of counsel in personal conduct of the matter'})
     if slug == 'reinstatement-affidavit': values.update({'deponent':'Grace Naki of Kampala', 'capacity':'counsel in personal conduct of the fictional suit'})
     if slug == 'originating-summons': values['relief']='determination of the questions, any lawful consequential relief, and costs'
+    if slug == 'taxation-bill-of-costs-submissions':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'capacity': 'APPLICANT', 'filing details': '[FIRM] Advocates, [address withheld]', 'counsel': '[FIRM] Advocates'})
+    if slug == 'small-claims-demand-notice':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'claimant': 'AAAA', 'defendant': 'BBBB', 'claimant telephone': '[TELEPHONE]'})
+    if slug == 'change-of-advocates-notice':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'AAAA', 'defendant': 'BBBB', 'instructing party': 'Plaintiff/Respondent', 'incoming firm': '[FIRM ONE] Advocates', 'incoming firm address': '[address withheld]', 'incoming firm address2': '[address withheld]', 'former firm': '[FORMER FIRM]', 'other side firm': '[OTHER SIDE FIRM]', 'other side address': '[address withheld]', 'former firm address': '[address withheld]'})
+    if slug == 'summary-suit-set-aside-summons':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'deponent': 'AAAA', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'contempt-court-motion':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'deponent': 'AAAA', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'election-petition-po-submissions-respondent':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'petitioner': 'AAAA', 'first respondent': 'BBBB', 'second respondent': 'ELECTORAL COMMISSION', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'election-petition-po-submissions-petitioner':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'petitioner': 'AAAA', 'first respondent': 'BBBB', 'second respondent': 'ELECTORAL COMMISSION', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'execution-application-decree':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'AAAA', 'defendants': 'BBBB & CCCC', 'filing details': '[FIRM] Advocates, [address withheld]', 'counsel for the decree holder': '[FIRM] Advocates'})
+    if slug == 'execution-show-cause-notice':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'plaintiff': 'AAAA', 'defendants': 'BBBB & CCCC', 'filing details': '[FIRM] Advocates, [address withheld]'})
+    if slug == 'taxation-hearing-notice':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]'})
     return {field: values[field] for section in get_template(slug)['sections'] for field in section['fields']}

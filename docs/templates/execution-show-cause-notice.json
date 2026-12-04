@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.1",
+  "id": "execution-show-cause-notice",
+  "title": "Notice to show cause why execution should not issue (Order 22 rule 19)",
+  "jurisdiction": "Uganda",
+  "purpose": "Court-issued notice to the judgment debtor to appear on a fixed return day to show cause why execution should not be granted, where the applicant claims transfer of the decree by assignment; signed and sealed by the court; drawn and filed by the applicant's advocate.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendants",
+    "transferee",
+    "him or her",
+    "return day",
+    "month",
+    "issue date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendants}} .................................. DEFENDANTS\n\nNOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE\n(ORDER XXII RULE 19)",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendants"
+      ],
+      "instruction": "Verify the court, station, suit number and parties; confirm the decree has been assigned or transferred and that the transferee intends to execute it."
+    },
+    {
+      "id": "section-2",
+      "heading": "Show cause",
+      "text": "WHEREAS {{transferee}} has applied to this Court for execution of a Decree in CIVIL SUIT NO. {{suit number}} OF {{year}} on the allegation that the decree has been transferred to {{him or her}} by assignment, this is to give you notice that you appear before this Court on the {{return day}} day of {{month}}, {{year}} to show cause why execution should not be granted.",
+      "fields": [
+        "transferee",
+        "suit number",
+        "year",
+        "him or her",
+        "return day",
+        "month",
+        "year"
+      ],
+      "instruction": "Name the transferee/assignee precisely; identify the assignment relied on (assignment deed and date); fix a return day that allows service and attendance; the notice is court-issued, not advocate-issued."
+    },
+    {
+      "id": "section-3",
+      "heading": "Given under hand and seal",
+      "text": "GIVEN UNDER my hand and the seal of this Court this {{issue date}}.\n\n____________________________\nMAGISTRATE GRADE I",
+      "fields": [
+        "issue date"
+      ],
+      "instruction": "The notice is signed and sealed by the court; the advocate draws and files it; serve it on the judgment debtor with proof of service."
+    },
+    {
+      "id": "section-4",
+      "heading": "Drawn and filed by",
+      "text": "DRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "filing details"
+      ],
+      "instruction": "Give the drawing firm and address; attach the assignment instrument and the decree."
+    }
+  ],
+  "safety": "Verify the assignment of the decree relied on, the suit number and the return day; the notice is court-issued and must be signed and sealed by the court; serve with proof of service.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

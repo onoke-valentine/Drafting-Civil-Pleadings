@@ -36,6 +36,16 @@ from .election_petition_appeal_strike_out_motion import SECTIONS as ELECTION_PET
 from .attachment_before_judgment_summons import SECTIONS as ATTACHMENT_BEFORE_JUDGMENT_SUMMONS_SECTIONS
 from .administrator_ad_litem_execution_motion import SECTIONS as ADMINISTRATOR_AD_LITEM_EXECUTION_SECTIONS
 from .execution_stay_reply_affidavit import SECTIONS as EXECUTION_STAY_REPLY_AFFIDAVIT_SECTIONS
+from .taxation_bill_of_costs_submissions import SECTIONS as TAXATION_BILL_OF_COSTS_SUBMISSIONS_SECTIONS
+from .small_claims_demand_notice import SECTIONS as SMALL_CLAIMS_DEMAND_NOTICE_SECTIONS
+from .change_of_advocates_notice import SECTIONS as CHANGE_OF_ADVOCATES_NOTICE_SECTIONS
+from .summary_suit_set_aside_summons import SECTIONS as SUMMARY_SUIT_SET_ASIDE_SUMMONS_SECTIONS
+from .contempt_court_motion import SECTIONS as CONTEMPT_COURT_MOTION_SECTIONS
+from .election_petition_po_submissions_respondent import SECTIONS as ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_SECTIONS
+from .election_petition_po_submissions_petitioner import SECTIONS as ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_SECTIONS
+from .execution_application_decree import SECTIONS as EXECUTION_APPLICATION_DECREE_SECTIONS
+from .execution_show_cause_notice import SECTIONS as EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS
+from .taxation_hearing_notice import SECTIONS as TAXATION_HEARING_NOTICE_SECTIONS
 from .substituted_party_submissions import SECTIONS as SUBSTITUTED_PARTY_SUBMISSIONS_SECTIONS
 from .interim_administrators_opposition import SECTIONS as INTERIM_ADMINISTRATORS_OPPOSITION_SECTIONS
 from .respondent_reply_affidavit import SECTIONS as RESPONDENT_REPLY_AFFIDAVIT_SECTIONS
@@ -417,6 +427,26 @@ def _get_template(slug):
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised family investment dispute', 'scope': 'Private OCR source; verify text and labels against original.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(FAMILY_PLAINT if slug == 'family-investment-plaint' else FAMILY_EVIDENCE), 'safety': 'Illustrative only; verify current law and facts. Do not invent signatures or attachments.'}
     if slug in {'chattel-originating-summons', 'chattel-supporting-affidavit'}:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised chattel mortgage proceeding', 'scope': 'Private source; OCR dates and amounts require verification. Annexure contents are not published.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUMMONS if slug == 'chattel-originating-summons' else AFFIDAVIT), 'safety': 'Illustrative only. Verify facts, current law and procedure; do not invent signatures, seals, oaths or annexures.'}
+    if slug == 'taxation-bill-of-costs-submissions':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_BILL_OF_COSTS_SUBMISSIONS_SECTIONS), 'safety': 'Verify the taxation application and originating proceedings, the ECCMIS allocation directions, the Rule 9 Third Schedule tariff in force, the valuation basis and FX rate, the VAT certificate, the authorities cited and the current law.'}
+    if slug == 'small-claims-demand-notice':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SMALL_CLAIMS_DEMAND_NOTICE_SECTIONS), 'safety': 'Verify the small claims jurisdictional limit and current demand procedure, the claimant residence and the fourteen-day demand period against the rules in force, and keep the served notice and proof of service for the claim.'}
+    if slug == 'change-of-advocates-notice':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(CHANGE_OF_ADVOCATES_NOTICE_SECTIONS), 'safety': 'Verify the proceedings number and underlying proceedings, the exact firm name and roll status, the instructing party capacity, the service address, service on the other side and a copy to the former firm.'}
+    if slug == 'summary-suit-set-aside-summons':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(SUMMARY_SUIT_SET_ASIDE_SUMMONS_SECTIONS), 'safety': 'Verify the ex parte judgment and decree, the service failure alleged, the defence on the merits, the stay sought (execution or taxation), the amended-summons status and the citations to the Constitution, Judicature Act and Civil Procedure Rules.'}
+    if slug == 'contempt-court-motion':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(CONTEMPT_COURT_MOTION_SECTIONS), 'safety': 'Verify the subsisting order and its exact terms, service or ECCMIS knowledge, the specific acts of disobedience, the annexed ruling, the return day, the contempt jurisdiction and the citations.'}
+    if slug == 'election-petition-po-submissions-respondent':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_SECTIONS), 'safety': 'Verify the petition and the gazetting position, the fourteen-day window provision of the Local Governments Act and its mandatory nature, the cited authorities and their current standing.'}
+    if slug == 'election-petition-po-submissions-petitioner':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_SECTIONS), 'safety': 'Verify the provision governing village/parish elections and its numbering, the FDC v Electoral Commission and Wembabazi decisions, the swearing-in or clearance evidence, the conflict of provisions and the literal rule of interpretation.'}
+    if slug == 'execution-application-decree':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_APPLICATION_DECREE_SECTIONS), 'safety': 'Verify the decree, its assignability, the appeal status, adjustments and previous applications, the costs as taxed, the persons against whom execution is applied for and the mode of execution; attach the decree and taxation certificate.'}
+    if slug == 'execution-show-cause-notice':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS), 'safety': 'Verify the assignment of the decree relied on, the suit number and the return day; the notice is court-issued and must be signed and sealed by the court; serve with proof of service.'}
+    if slug == 'taxation-hearing-notice':
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(TAXATION_HEARING_NOTICE_SECTIONS), 'safety': 'Verify the taxation application number, the date, time and seat fixed by the taxing officer, the ECCMIS security code confidentiality, and service on both parties; the notice may only be issued by the court.'}
     fields = entry['fields']
     sections = []
     if 'court' in fields:

@@ -1566,3 +1566,54 @@ TEMPLATES['counterclaim-strike-out-opposition'] = {
     'title': 'Respondent written submissions in opposition to striking out a counterclaim',
     'description': 'Respondent written submissions in opposition to a motion to strike out a counterclaim as barred, frivolous, vexatious or misconceived, applying Order 8 rules 2, 7, 8, 9 and 10 CPR (identification, title, service and appearance of added parties), the Nampera Trading v Ssemwanje distinction on non-served added parties, costs under s. 27(2) CPA and the Article 126(2)(e) Constitution substantial-justice plea.',
     'fields': list(dict.fromkeys(f for _, text, _ in COUNTERCLAIM_STRIKE_OUT_OPPOSITION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .taxation_bill_of_costs_submissions import SECTIONS as TAXATION_BILL_OF_COSTS_SUBMISSIONS_SECTIONS
+from .small_claims_demand_notice import SECTIONS as SMALL_CLAIMS_DEMAND_NOTICE_SECTIONS
+from .change_of_advocates_notice import SECTIONS as CHANGE_OF_ADVOCATES_NOTICE_SECTIONS
+from .summary_suit_set_aside_summons import SECTIONS as SUMMARY_SUIT_SET_ASIDE_SUMMONS_SECTIONS
+from .contempt_court_motion import SECTIONS as CONTEMPT_COURT_MOTION_SECTIONS
+from .election_petition_po_submissions_respondent import SECTIONS as ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_SECTIONS
+from .election_petition_po_submissions_petitioner import SECTIONS as ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_SECTIONS
+from .execution_application_decree import SECTIONS as EXECUTION_APPLICATION_DECREE_SECTIONS
+from .execution_show_cause_notice import SECTIONS as EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS
+from .taxation_hearing_notice import SECTIONS as TAXATION_HEARING_NOTICE_SECTIONS
+TEMPLATES['taxation-bill-of-costs-submissions'] = {
+    'title': 'Written submissions: in support of a bill of costs at taxation',
+    'description': 'Written submissions in support of a bill of costs on taxation in the Court of Appeal civil jurisdiction, anchored in Rule 9 of the Third Schedule to the Judicature (Court of Appeal Rules) Directions, covering the value of the subject matter and the ten per cent instruction-fee band, the authorities on quantum and consistency, perusal and attendance items, VAT with certificate, disbursements and the prayer.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_BILL_OF_COSTS_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['small-claims-demand-notice'] = {
+    'title': 'Notice of demand (Small Claims Procedure)',
+    'description': 'Pre-claim notice of demand under the Small Claims Procedure demanding payment or settlement within fourteen (14) days, identifying the claimant, the sum claimed in words and figures, the nature of the debt and the consequence of failure (a claim for a decree and permitted expenses).',
+    'fields': list(dict.fromkeys(f for _, text, _ in SMALL_CLAIMS_DEMAND_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['change-of-advocates-notice'] = {
+    'title': 'Notice of change of advocates',
+    'description': 'Notice by incoming advocates that they have been instructed to take over conduct of the suit and all related matters from former advocates, fixing the service address for notices, correspondence and court process, and to be served on the other side with a copy to the former firm.',
+    'fields': list(dict.fromkeys(f for _, text, _ in CHANGE_OF_ADVOCATES_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['summary-suit-set-aside-summons'] = {
+    'title': 'Amended chamber summons: set aside ex parte judgment in a summary suit',
+    'description': 'Amended chamber summons under Article 28 and 126(2)(e) of the Constitution, s.98 CPA, s.37 Judicature Act and Orders 9, 36 and 52 CPR seeking to set aside the ex parte judgment and decree in a summary suit, grant unconditional leave to appear and defend, stay pending execution or taxation proceedings and declare service improper and ineffective.',
+    'fields': list(dict.fromkeys(f for _, text, _ in SUMMARY_SUIT_SET_ASIDE_SUMMONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['contempt-court-motion'] = {
+    'title': 'Notice of motion: contempt of court for disobedience of a court order',
+    'description': 'Notice of motion and supporting affidavit citing a respondent for contempt for disobedience of an interim injunction or other subsisting order (s.33 Judicature Act, s.98 CPA, Order 52 CPR), seeking a declaration of contempt, an order for strict compliance, personal appearance to show cause, committal and/or a fine, restoration of compliance and costs.',
+    'fields': list(dict.fromkeys(f for _, text, _ in CONTEMPT_COURT_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['election-petition-po-submissions-respondent'] = {
+    'title': 'Written submissions for the respondent: preliminary point of law (premature petition)',
+    "description": "Respondent's written submissions that the election petition is premature and must be struck out with costs: the fourteen-day window under the Local Governments Act runs from notification of results in the Gazette, the gazetting requirement is mandatory, and a premature petition is a nullity (Byakatonda v Kamahingo; Makula International v Cardinal Nsubuga; Kijjambu Sowedi v Ssebidde; Zawedde Aidah; Byarugaba Mustafa v Ampaire).",
+    'fields': list(dict.fromkeys(f for _, text, _ in ELECTION_PETITION_PO_SUBMISSIONS_RESPONDENT_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['election-petition-po-submissions-petitioner'] = {
+    'title': 'Written submissions for the petitioner in reply: preliminary point of law (gazetting not required)',
+    "description": "Petitioner's reply submissions that the preliminary point of law should be overruled: no gazetting is required for village/parish chairperson elections (FDC v Electoral Commission HCMC 234/238 of 2018), gazetting was overtaken by events where swearing-in already occurred (Wembabazi v NRM Elections Disputes Tribunal), and the Local Governments Act is a self-contained special statute to be read literally (expressum facit cessare tacitum).",
+    'fields': list(dict.fromkeys(f for _, text, _ in ELECTION_PETITION_PO_SUBMISSIONS_PETITIONER_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['execution-application-decree'] = {
+    'title': 'Application for execution of a decree (itemized form)',
+    'description': 'Application for execution of a decree (Order 22) in tabular form reciting the suit number, parties, date of decree, appeal status, payment or adjustment, previous applications, the decree or relief granted with interest particulars, costs awarded, the persons against whom execution is sought and the mode in which the court assistance is required, with counsel declaration.',
+    'fields': list(dict.fromkeys(f for _, text, _ in EXECUTION_APPLICATION_DECREE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['execution-show-cause-notice'] = {
+    'title': 'Notice to show cause why execution should not issue (Order 22 rule 19)',
+    "description": "Court-issued notice to the judgment debtor to appear on a fixed return day to show cause why execution should not be granted, where the applicant claims transfer of the decree by assignment; signed and sealed by the court; drawn and filed by the applicant's advocate.",
+    'fields': list(dict.fromkeys(f for _, text, _ in EXECUTION_SHOW_CAUSE_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['taxation-hearing-notice'] = {
+    'title': 'Taxation hearing notice (ECCMIS)',
+    'description': 'Court-issued taxation hearing notice fixing the date, time and seat of the taxation of a bill of costs, warning that an absent party may be taxed in absence, bearing the ECCMIS security code block for first-time case access and to be served on both parties.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TAXATION_HEARING_NOTICE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
