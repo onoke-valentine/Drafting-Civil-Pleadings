@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.1",
+  "id": "attorney-loan-recovery-plaint",
+  "title": "Plaint: loan recovery through an attorney",
+  "jurisdiction": "Uganda",
+  "purpose": "Loan recovery plaint brought through an appointed attorney.",
+  "fields": [
+    "court",
+    "case number",
+    "plaintiff",
+    "attorney",
+    "defendant",
+    "plaintiff and attorney details",
+    "authority annexure",
+    "service address",
+    "defendant details and service",
+    "claim",
+    "agreement and advance",
+    "agreement annexure",
+    "repayment schedule",
+    "payments and outstanding balance",
+    "breach",
+    "loss",
+    "notice",
+    "jurisdiction",
+    "principal",
+    "damages",
+    "interest",
+    "costs and other relief",
+    "place and date",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}}\nCIVIL SUIT NO. {{case number}}\n\n{{plaintiff}}\nSuing through {{attorney}} ............... PLAINTIFF\nVERSUS\n{{defendant}} ........................... DEFENDANT\n\nPLAINT",
+      "fields": [
+        "court",
+        "case number",
+        "plaintiff",
+        "attorney",
+        "defendant"
+      ],
+      "instruction": "Identify the parties, court and representative capacity."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and claim",
+      "text": "1. {{plaintiff and attorney details}}. {{authority annexure}}. The address for service is {{service address}}.\n\n2. {{defendant details and service}}.\n\n3. {{claim}}.",
+      "fields": [
+        "plaintiff and attorney details",
+        "authority annexure",
+        "service address",
+        "defendant details and service",
+        "claim"
+      ],
+      "instruction": "State the parties and establish the attorney’s authority to bring the suit."
+    },
+    {
+      "id": "section-3",
+      "heading": "Facts",
+      "text": "4. The facts constituting the cause of action are:\n\n(a) {{agreement and advance}}. {{agreement annexure}}.\n\n(b) {{repayment schedule}}.\n\n(c) {{payments and outstanding balance}}.\n\n5. {{breach}}.\n\n6. {{loss}}.",
+      "fields": [
+        "agreement and advance",
+        "agreement annexure",
+        "repayment schedule",
+        "payments and outstanding balance",
+        "breach",
+        "loss"
+      ],
+      "instruction": "Plead the agreement, dates, instalments, advances, payments, breach and resulting loss with evidence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Notice and relief",
+      "text": "7. {{notice}}.\n\n8. {{jurisdiction}}.\n\nWHEREFORE the Plaintiff prays for:\n\n(a) {{principal}}.\n(b) {{damages}}.\n(c) {{interest}}.\n(d) {{costs and other relief}}.\n\nDATED at {{place and date}}.\n\n____________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "notice",
+        "jurisdiction",
+        "principal",
+        "damages",
+        "interest",
+        "costs and other relief",
+        "place and date",
+        "filing details"
+      ],
+      "instruction": "Verify the authority, agreement, account, limitation, interest and appropriate court procedure."
+    }
+  ],
+  "safety": "Verify the attorney’s authority, agreement, payment history, limitation and current law.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

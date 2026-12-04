@@ -1342,3 +1342,9 @@ TEMPLATES['perimeter-wall-contract-plaint'] = {
     'title': 'Plaint: perimeter wall construction contract',
     'description': 'Construction debt plaint and evidence summary concerning a changed perimeter wall design.',
     'fields': list(dict.fromkeys(f for _, text, _ in PERIMETER_WALL_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+from .attorney_loan_plaint import SECTIONS as ATTORNEY_LOAN_SECTIONS
+TEMPLATES['attorney-loan-recovery-plaint'] = {
+    'title': 'Plaint: loan recovery through an attorney',
+    'description': 'Loan recovery plaint brought through an appointed attorney.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ATTORNEY_LOAN_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
