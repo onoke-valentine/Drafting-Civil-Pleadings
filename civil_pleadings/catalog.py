@@ -1727,6 +1727,7 @@ from .eviction_order_application import SECTIONS as EVICTION_ORDER_APPLICATION_S
 from .eviction_notice import SECTIONS as EVICTION_NOTICE_SECTIONS
 from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARRANT_LETTER_SECTIONS
 from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
+from .stay_execution_opposition_submissions import SECTIONS as STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS
 TEMPLATES['eviction-order-application'] = {
     'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
     'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
@@ -1743,3 +1744,7 @@ TEMPLATES['warrant-of-attachment-sale'] = {
     'title': 'Warrant of attachment and sale of movable property in execution (Order 22 rule 40)',
     'description': 'Court-issued warrant of attachment and sale of movable property in execution under Order 22 rule 40 CPR: direction to a licensed bailiff to attach the movable property in the attached schedule and sell by public auction unless the decretal sum and execution costs are paid, return command, police facilitation, 30-day notification-of-sale requirement and court authentication. Template only; the court supplies signature and seal.',
     'fields': list(dict.fromkeys(f for _, text, _ in WARRANT_OF_ATTACHMENT_SALE_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['stay-execution-opposition-submissions'] = {
+    'title': 'Written submissions in opposition to a stay of execution pending appeal',
+    'description': 'Judgment creditor’s written submissions in opposition to an application for stay of execution pending appeal: threshold point that the appeal was filed out of time (notice of appeal does not initiate an appeal; section 79 CPA, Order 43 rule 1 CPR, Acaye Jenesio v Abeditho Ventherina), non-service of the record-request letter and appeal papers (Order 49 rule 2, Order 5 rule 19(2) CPR, section 79(2) CPA, Order 43 rules 3 and 10 CPR), stay conditions under Order 43 rule 4(3) CPR not satisfied (Umeme v Rurihona; Lawrence Musiitwa v Eunice Busingye), balance of convenience and fruits of judgment, with prayer for dismissal with costs and for execution to proceed.',
+    'fields': list(dict.fromkeys(f for _, text, _ in STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
