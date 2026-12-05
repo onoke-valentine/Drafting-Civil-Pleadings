@@ -197,6 +197,16 @@ GROUPS = [
     ('Vehicle and asset custody applications', ['vehicle-seizure-release-motion']),
     ('Mental capacity applications', ['mental-health-adjudication-motion']),
     ('Registry disclosure applications', ['nira-disclosure-motion']),
+    ('ECCMIS civil corpus · Starting suits and petitions', ['eccmis-plaint', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil']),
+    ('ECCMIS civil corpus · Written submissions', ['written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service']),
+    ('ECCMIS civil corpus · Responding and preparing for hearing', ['written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional']),
+    ('ECCMIS civil corpus · Witness statements', ['witness-statement-civil']),
+    ('ECCMIS civil corpus · Applications and supporting affidavits', ['notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit']),
+    ('ECCMIS civil corpus · Execution', ['application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause']),
+    ('ECCMIS civil corpus · Taxation and costs', ['bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities']),
+    ('ECCMIS civil corpus · Judgments and orders', ['decree', 'application-for-default-judgment', 'eccmis-default-judgment', 'interlocutory-judgment', 'order-civil']),
+    ('ECCMIS civil corpus · Appeals', ['notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
+    ('ECCMIS civil corpus · Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil'])
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 

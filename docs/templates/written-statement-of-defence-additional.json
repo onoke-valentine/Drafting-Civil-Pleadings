@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.1",
+  "id": "written-statement-of-defence-additional",
+  "title": "Written statement of defence (civil corpus format)",
+  "jurisdiction": "Uganda",
+  "purpose": "Civil corpus format: written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "relief",
+    "day",
+    "month",
+    "signature",
+    "capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendant}} .................................. DEFENDANTS\n\nWRITTEN STATEMENT OF DEFENCE\n(Under Order 6 rule 1 of the Civil Procedure Rules, S.I. 71-1)",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Parties and capacity",
+      "text": "The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carrying on business at the address set out in the title, with capacity to sue in the stated capacity. The defendant is {{defendant}}, an adult Ugandan / body corporate resident/carrying on business at the address set out in the title, with capacity to be sued in the stated capacity.",
+      "fields": [
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "State the capacity and, for a body corporate, the registration; state the address for service; confirm jurisdiction and limitation before filing."
+    },
+    {
+      "id": "section-3",
+      "heading": "Statement of claim",
+      "text": "1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.\n\n2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.\n\n3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.\n\n4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.\n\nParticulars of the claim:\n\n(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;\n\n(b) the specific act, omission or breach complained of, with dates;\n\n(c) the loss, damage or liability suffered, itemised;\n\n(d) the quantum claimed, with the basis of computation;\n\n(e) the particulars of the demand served and the response (or non-response).",
+      "fields": [],
+      "instruction": "Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules."
+    },
+    {
+      "id": "section-4",
+      "heading": "Remedy prayed for",
+      "text": "The plaintiff claims from the defendant:\n\n(a) {{relief}};\n\n(b) interest on the sums found due, at the rate and from the date to be proved at the hearing;\n\n(c) costs of the suit; and\n\n(d) such further or other relief as this Honourable Court considers just and proper.",
+      "fields": [
+        "relief"
+      ],
+      "instruction": "Itemise each head of claim with the basis and the computation; interest must be specifically claimed with the rate and date; confirm the suit is within limitation and the correct court is seized of it."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; serve with proof of service as applicable."
+    }
+  ],
+  "safety": "Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

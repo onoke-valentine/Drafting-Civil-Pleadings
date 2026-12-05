@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.1",
+  "id": "submissions-on-points-of-service",
+  "title": "Submissions on points of service",
+  "jurisdiction": "Uganda",
+  "purpose": "Civil corpus format: written submissions on points of service, addressing the mode, proof and sufficiency of service and the consequences of non-service, with the applicable rules and authorities; costs prayer included. Party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "signature",
+    "capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nSUBMISSIONS ON POINTS OF SERVICE",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "Written submissions on points of service are filed addressing the mode, sufficiency and proof of service of the primary process; they are confined to the record relating to service and to the applicable rules and authorities; they are filed within the time fixed by this Honourable Court.",
+      "fields": [],
+      "instruction": "Confine these submissions to the issues fixed by this Honourable Court or to the points properly arising on the record; do not introduce new evidence; do not re-argue matters already decided."
+    },
+    {
+      "id": "section-3",
+      "heading": "Issues for determination",
+      "text": "1. Whether the primary process was served in the manner prescribed and, if not, whether service was validly effected or good service ought to be inferred/regularised.\n\n2. Whether, on the record and the authorities, the consequences of (non-)service apply, and the matter should proceed or abate accordingly, with the costs of the point.",
+      "fields": [],
+      "instruction": "State the issues precisely and in logical order; mirror the issues fixed at the scheduling/conferencing stage or framed by the court; if the opposite party frames different issues, state yours and answer theirs briefly."
+    },
+    {
+      "id": "section-4",
+      "heading": "Submissions",
+      "text": "1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.\n\n2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.\n\n3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.",
+      "fields": [],
+      "instruction": "Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law."
+    },
+    {
+      "id": "section-5",
+      "heading": "List of authorities",
+      "text": "LIST OF AUTHORITIES RELIED UPON\n\n1. [The applicable enactment, with the Cap. number and the section relied on, verified as in force.]\n\n2. [The leading decision(s) cited, with the citation paragraph and the proposition for which each is cited, verified as correctly reported and good law.]\n\n3. [The court practice directions or circulars relied on, verified as current.]\n\n(No authority may be cited unless it has been read, checked and is binding or persuasive in this jurisdiction on the proposition stated.)",
+      "fields": [],
+      "instruction": "Verify every authority cited - spelling, citation, paragraph, and whether it has been overruled, distinguished or doubted; attach copies for the court and the opposite party if directed."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer",
+      "text": "The party filing these submissions prays that this Honourable Court be pleased to determine the issues in the manner favoured by these submissions, grant the orders or relief prayed for on the application/appeal/petition, and order the costs of these proceedings to be paid by the party who does not succeed, or as this Honourable Court considers just.",
+      "fields": [],
+      "instruction": "Pray specifically for the determination sought, the orders/declaration, and costs; confirm the prayer matches the relief sought in the substantive application, notice of appeal or petition."
+    },
+    {
+      "id": "section-7",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; serve with proof of service as applicable."
+    }
+  ],
+  "safety": "Written submissions template only. Not legal advice; verify every citation and its standing and currency; the submissions must rest on the record, not on extraneous matters.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
