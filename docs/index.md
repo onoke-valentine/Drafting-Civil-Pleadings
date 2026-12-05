@@ -149,3 +149,11 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 ## Preparing for hearing
 
 - [Trial bundle document list](guides/trial-bundle-document-list.md)
+
+## Review and reopening applications
+
+- [Notice of motion for review of a decree or order](guides/review-of-decree-motion.md)
+
+## Election petitions
+
+- [Written submissions in support of an application to strike out and expunge unserved affidavits in an election petition](guides/election-petition-expunge-affidavits-submissions.md)

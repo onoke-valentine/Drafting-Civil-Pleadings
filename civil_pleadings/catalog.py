@@ -1736,6 +1736,8 @@ from .mental_health_adjudication_motion import SECTIONS as MENTAL_HEALTH_ADJUDIC
 from .nira_disclosure_motion import SECTIONS as NIRA_DISCLOSURE_MOTION_SECTIONS
 from .distress_for_rent_certificate_motion import SECTIONS as DISTRESS_FOR_RENT_CERTIFICATE_MOTION_SECTIONS
 from .tenant_lockout_re_entry_motion import SECTIONS as TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS
+from .review_of_decree_motion import SECTIONS as REVIEW_OF_DECREE_MOTION_SECTIONS
+from .election_petition_expunge_affidavits_submissions import SECTIONS as ELECTION_PETITION_EXPUNGE_AFFIDAVITS_SUBMISSIONS_SECTIONS
 TEMPLATES['eviction-order-application'] = {
     'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
     'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
@@ -1791,3 +1793,11 @@ TEMPLATES['tenant-lockout-re-entry-motion'] = {
     'title': 'Notice of motion for an order of re-entry and injunction after a landlord lockout',
     'description': 'Tenant’s notice of motion (under section 3A of the Judicature Act, Cap. 13 and section 98 of the Civil Procedure Act, Cap. 282, as printed on the application): order of re-entry into let premises locked out by the landlord without justification, and a temporary or permanent injunction restraining the landlord and agents from interfering with quiet possession, with costs. Advocate-drawn application; not court-issued.',
     'fields': list(dict.fromkeys(f for _, text, _ in TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['review-of-decree-motion'] = {
+    'title': 'Notice of motion for review of a decree or order (Order 46 CPR)',
+    'description': 'Decree-holder’s or aggrieved party’s notice of motion under section 82, 98 and 99 of the Civil Procedure Act, Cap. 282 and Order 46 rules 1, 2, 4 and 8 of the Civil Procedure Rules, S.I. 71-1: review of a decree or order (including a consent decree) on grounds of discovery of new and important evidence, a mistake or error apparent on the face of the record, or any other sufficient reason analogous thereto (as in Re Nakivubo Chemists (U) Ltd (1988) HCB 311), with supporting affidavit, applicant’s summary of evidence and a consequential-directions prayer. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in REVIEW_OF_DECREE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['election-petition-expunge-affidavits-submissions'] = {
+    'title': 'Written submissions in support of an application to strike out and expunge affidavits filed in an election petition without service or leave',
+    'description': 'Successful-party’s written submissions in support of a notice of motion seeking to strike out and expunge affidavits (and attachments) placed on the election petition record after the answers were filed, without leave of court and without service: Local Governments Act, Cap. 138, sections 150(4), 154(2) and 189; Parliamentary Elections (Election Petitions) Rules, S.I. 141-2, rules 4(8) and 17; Order 6 rule 2 CPR; Article 28 of the Constitution; Electoral Commission & Another v Bakireke [2009] UGCA 12; Mutembuli Yusuf (EP 13/2016, CA 43/2016); Isabirye Iddi (EP 9/2016); pronouncing ECCMIS upload as no substitute for service, with a deemed-closed prayer on the pleadings. Applicant-drawn submissions; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in ELECTION_PETITION_EXPUNGE_AFFIDAVITS_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
