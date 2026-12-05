@@ -1734,6 +1734,8 @@ from .caveat_removal_motion import SECTIONS as CAVEAT_REMOVAL_MOTION_SECTIONS
 from .vehicle_seizure_release_motion import SECTIONS as VEHICLE_SEIZURE_RELEASE_MOTION_SECTIONS
 from .mental_health_adjudication_motion import SECTIONS as MENTAL_HEALTH_ADJUDICATION_MOTION_SECTIONS
 from .nira_disclosure_motion import SECTIONS as NIRA_DISCLOSURE_MOTION_SECTIONS
+from .distress_for_rent_certificate_motion import SECTIONS as DISTRESS_FOR_RENT_CERTIFICATE_MOTION_SECTIONS
+from .tenant_lockout_re_entry_motion import SECTIONS as TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS
 TEMPLATES['eviction-order-application'] = {
     'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
     'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
@@ -1780,3 +1782,12 @@ TEMPLATES['nira-disclosure-motion'] = {
     'title': 'Notice of motion against NIRA for disclosure of specified national identification registration records',
     'description': 'Applicant’s notice of motion under sections 65 and 67 of the Registration of Persons Act, Cap. 332, Regulation 3(6) of the Registration of Persons (Access and Use of Information) Regulations, 2015, sections 11(2), 206(5) and 207 of the Magistrates Courts Act, Cap. 19 and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules: order directing the National Identification and Registration Authority to provide certified copies of the original national identification registration application forms of specifically identified persons (with name, NIN and date of birth), for use in specified pending proceedings. Advocate-drawn application; not court-issued.',
     'fields': list(dict.fromkeys(f for _, text, _ in NIRA_DISCLOSURE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+TEMPLATES['distress-for-rent-certificate-motion'] = {
+    'title': 'Notice of motion for a special certificate to levy distress for rent arrears',
+    'description': 'Landlord’s (or instructed bailiff/auctioneer’s) notice of motion under section 2 of the Distress for Rent (Bailiffs) Act, Cap. 76, Order 52 rules 1 and 3 of the Civil Procedure Rules and section 98 of the Civil Procedure Act, Cap. 282: order granting a special certificate authorising distress for unpaid rent arrears in respect of specified premises, with optional vacant possession and costs; ex parte only on full, frank disclosure. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in DISTRESS_FOR_RENT_CERTIFICATE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['tenant-lockout-re-entry-motion'] = {
+    'title': 'Notice of motion for an order of re-entry and injunction after a landlord lockout',
+    'description': 'Tenant’s notice of motion (under section 3A of the Judicature Act, Cap. 13 and section 98 of the Civil Procedure Act, Cap. 282, as printed on the application): order of re-entry into let premises locked out by the landlord without justification, and a temporary or permanent injunction restraining the landlord and agents from interfering with quiet possession, with costs. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

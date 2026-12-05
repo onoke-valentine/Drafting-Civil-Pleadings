@@ -69,6 +69,8 @@ from civil_pleadings.caveat_removal_motion import EXAMPLE as CAVEAT_REMOVAL_MOTI
 from civil_pleadings.vehicle_seizure_release_motion import EXAMPLE as VEHICLE_SEIZURE_RELEASE_MOTION_EXAMPLE
 from civil_pleadings.mental_health_adjudication_motion import EXAMPLE as MENTAL_HEALTH_ADJUDICATION_MOTION_EXAMPLE
 from civil_pleadings.nira_disclosure_motion import EXAMPLE as NIRA_DISCLOSURE_MOTION_EXAMPLE
+from civil_pleadings.distress_for_rent_certificate_motion import EXAMPLE as DISTRESS_FOR_RENT_CERTIFICATE_MOTION_EXAMPLE
+from civil_pleadings.tenant_lockout_re_entry_motion import EXAMPLE as TENANT_LOCKOUT_RE_ENTRY_MOTION_EXAMPLE
 from civil_pleadings.administrator_ad_litem_execution_motion import EXAMPLE as ADMINISTRATOR_AD_LITEM_EXECUTION_MOTION_EXAMPLE
 from civil_pleadings.execution_stay_reply_affidavit import EXAMPLE as EXECUTION_STAY_REPLY_AFFIDAVIT_EXAMPLE
 from civil_pleadings.taxation_bill_of_costs_submissions import EXAMPLE as TAXATION_BILL_OF_COSTS_SUBMISSIONS_EXAMPLE
@@ -192,6 +194,7 @@ GROUPS = [
     ('Drive batch 6: OCR-derived judicial review application documents', ['judicial-review-notice-motion']),
     ('Drive batch 7: OCR-derived human rights and land caveat application documents', ['human-rights-enforcement-motion', 'caveat-removal-motion']),
     ('Drive batch 8: OCR-derived police-custody release, mental-health adjudication and registry-disclosure documents', ['vehicle-seizure-release-motion', 'mental-health-adjudication-motion', 'nira-disclosure-motion']),
+    ('Drive batch 9: OCR-derived distress-for-rent arrears and tenant lockout re-entry documents', ['distress-for-rent-certificate-motion', 'tenant-lockout-re-entry-motion']),
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 
@@ -609,7 +612,7 @@ def guide(slug, item):
     plaint_first = {'wrongful-arrest-evidence': 'wrongful-arrest-plaint', 'property-rates-evidence': 'property-rates-recovery-plaint', 'vehicle-sale-fraud-evidence': 'vehicle-sale-fraud-plaint', 'two-loan-evidence': 'two-loan-summary-plaint', 'two-loan-verifying-affidavit': 'two-loan-summary-plaint'}
     if slug == 'two-loan-summary-plaint':
         item = {**item, 'title': 'Plaint: two short-term loans'}
-    if slug in {'arrest-warrant-execution','arrest-warrant-renewal-application','bailiff-recommendation-letter','garnishee-reply-affidavit-insolvency','insolvency-liquidation-petition','show-cause-government-objection-submissions','show-cause-reply-submissions-applicant','representative-action-chamber-summons','representative-action-supporting-affidavit','motor-vehicle-declaration-transfer','trial-bundle-document-list','eviction-order-application','eviction-notice','bailiff-return-of-warrant-letter','warrant-of-attachment-sale','stay-execution-opposition-submissions','judicial-review-notice-motion','human-rights-enforcement-motion','caveat-removal-motion','vehicle-seizure-release-motion','mental-health-adjudication-motion','nira-disclosure-motion'}:
+    if slug in {'arrest-warrant-execution','arrest-warrant-renewal-application','bailiff-recommendation-letter','garnishee-reply-affidavit-insolvency','insolvency-liquidation-petition','show-cause-government-objection-submissions','show-cause-reply-submissions-applicant','representative-action-chamber-summons','representative-action-supporting-affidavit','motor-vehicle-declaration-transfer','trial-bundle-document-list','eviction-order-application','eviction-notice','bailiff-return-of-warrant-letter','warrant-of-attachment-sale','stay-execution-opposition-submissions','judicial-review-notice-motion','human-rights-enforcement-motion','caveat-removal-motion','vehicle-seizure-release-motion','mental-health-adjudication-motion','nira-disclosure-motion','distress-for-rent-certificate-motion','tenant-lockout-re-entry-motion'}:
         variant = {
             'arrest-warrant-execution': ARREST_WARRANT_EXECUTION_EXAMPLE,
             'arrest-warrant-renewal-application': ARREST_WARRANT_RENEWAL_EXAMPLE,
@@ -633,6 +636,8 @@ def guide(slug, item):
             'vehicle-seizure-release-motion': VEHICLE_SEIZURE_RELEASE_MOTION_EXAMPLE,
             'mental-health-adjudication-motion': MENTAL_HEALTH_ADJUDICATION_MOTION_EXAMPLE,
             'nira-disclosure-motion': NIRA_DISCLOSURE_MOTION_EXAMPLE,
+            'distress-for-rent-certificate-motion': DISTRESS_FOR_RENT_CERTIFICATE_MOTION_EXAMPLE,
+            'tenant-lockout-re-entry-motion': TENANT_LOCKOUT_RE_ENTRY_MOTION_EXAMPLE,
         }[slug]
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
     before_draft = paired if slug in plaint_first else ''
