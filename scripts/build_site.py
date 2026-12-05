@@ -702,7 +702,7 @@ def filings_shell(prefix_body):
 filing_count = 0
 for mdf in filings_files:
     raw = mdf.read_text(encoding='utf-8')
-    body = markdown.markdown(raw, extensions=['tables', 'fenced_code'])
+    body = markdown.markdown(raw, extensions=['tables', 'fenced_code']).replace('.md">', '.html">')
     title_m = re.match(r'^#\s*(ECCMIS-P02-\d+)\s*[—–-]\s*(.*?)(?:\s*\(civil corpus register\))?\s*$', raw, re.M)
     fid = title_m.group(1) if title_m else mdf.stem.upper()
     ftype = (title_m.group(2) if title_m else 'Filing').strip()
