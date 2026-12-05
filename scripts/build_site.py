@@ -213,7 +213,7 @@ assert {s for _, group in GROUPS for s in group} == set(records)
 
 
 def layout(title, body, prefix=''):
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Illustrated drafting guides for Uganda civil proceedings."><title>{escape(title)} | Civil Pleadings Guide</title><link rel="stylesheet" href="{prefix}assets/site.css?v={CSS_VERSION}"></head><body><a class="skip" href="#content">Skip to content</a><header class="topbar"><div class="top-inner"><a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">§</span><span><strong>CIVIL PLEADINGS</strong><small>Uganda drafting guide</small></span></a><nav class="topnav" aria-label="Main navigation"><a href="{prefix}index.html#guides">Explore guides</a><a href="{prefix}corpus/index.html">Part-02 register</a><a href="{REPO}">For developers</a></nav></div></header><div class="illustrated-header" aria-hidden="true"><img src="{prefix}assets/legal-header.jpg?v={BANNER_VERSION}" alt="" width="1568" height="272"></div><main id="content">{body}</main><div class="shell"><footer class="footer"><span>Educational drafting support. Verify all law and court requirements.</span><span><a href="{REPO}">GitHub repository</a></span></footer></div></body></html>'''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Illustrated drafting guides for Uganda civil proceedings."><title>{escape(title)} | Civil Pleadings Guide</title><link rel="stylesheet" href="{prefix}assets/site.css?v={CSS_VERSION}"></head><body><a class="skip" href="#content">Skip to content</a><header class="topbar"><div class="top-inner"><a class="brand" href="{prefix}index.html"><span class="brand-mark" aria-hidden="true">§</span><span><strong>CIVIL PLEADINGS</strong><small>Uganda drafting guide</small></span></a><nav class="topnav" aria-label="Main navigation"><a href="{prefix}index.html#guides">Explore the library</a><a href="{REPO}">For developers</a></nav></div></header><div class="illustrated-header" aria-hidden="true"><img src="{prefix}assets/legal-header.jpg?v={BANNER_VERSION}" alt="" width="1568" height="272"></div><main id="content">{body}</main><div class="shell"><footer class="footer"><span>Educational drafting support. Verify all law and court requirements.</span><span><a href="{REPO}">GitHub repository</a></span></footer></div></body></html>'''
 
 
 art = '''<svg viewBox="0 0 500 260" role="img" aria-label="Line illustration of legal documents and scales"><circle cx="285" cy="130" r="115" fill="#f2f6fb"/><circle cx="283" cy="130" r="86" fill="none" stroke="#d4e2f0" stroke-width="1"/><path d="M65 212h370" stroke="#c7d9ea"/><rect x="101" y="49" width="171" height="158" rx="2" fill="#fff" stroke="#9bb7d2"/><rect x="112" y="39" width="171" height="158" rx="2" fill="#fff" stroke="#799dbf"/><path d="M139 72h76M139 90h115M139 102h115M139 114h92M139 142h115M139 154h101M139 166h73" stroke="#d1e0ee" stroke-width="2"/><path d="M229 69h24M229 76h24" stroke="#7397bc" stroke-width="2"/><path d="M356 62v126m-45-82 45-17 45 17m-45-17V74m-10-12h20m-49 44-19 43h38zm78 0-19 43h38zM330 195h52m-41-7h30" fill="none" stroke="#628db3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="356" cy="67" r="5" fill="#467db0"/><path d="M73 89h15M80 82v15M420 54h14M427 47v14M424 185h9M428.5 180v10" stroke="#729ec5"/></svg>'''
@@ -229,7 +229,21 @@ def home():
             item = records[slug]
             cards.append(f'''<a class="card" href="guides/{slug}.html" data-search="{escape((item['title'] + ' ' + item['purpose']).lower(), quote=True)}"><div class="card-top"><span class="card-icon" aria-hidden="true">▤</span><span>{count:02}</span></div><h4>{escape(item['title'])}</h4><p>{escape(item['purpose'])}</p><span class="card-bottom">VIEW GUIDE &nbsp; ↗</span></a>''')
         categories.append(f'<section class="guide-group"><div class="category"><h3>{escape(heading)}</h3></div><div class="grid">{"".join(cards)}</div></section>')
-    return f'''<div class="shell"><section class="hero"><div class="hero-copy"><span class="eyebrow">A practical resource for civil proceedings</span><h1>Clearer drafting starts<br>with a good guide.</h1><p>Explore illustrated civil pleading formats, understand what belongs in each paragraph, and build a more confident first draft.</p></div><div class="hero-art">{art}</div></section><section id="guides"><div class="section-head"><div><span class="eyebrow">The drafting library</span><h2>Find a document guide</h2><p>{len(records)} formats, from the first notice to post-judgment applications.</p></div><label><span class="skip">Search guides</span><input class="search" id="search" type="search" placeholder="Search documents..." aria-label="Search document guides"></label></div><p id="empty" class="empty" role="status">No guides match your search. Try another term.</p>{''.join(categories)}</section><aside class="notice corpus-banner"><strong>The Part-02 civil corpus: 2,041 filings, each published individually.</strong> Every civil filing from part 02 of the 2026-12-04 ECCMIS OCR checkpoint, with its full anonymised plain text and an AI-redrafting pass under way (32 of 2,041 done). <a href="corpus/index.html">Open the Part-02 register →</a></aside><aside class="notice"><strong>A note before you begin.</strong> These illustrations are educational drafting aids, not legal advice or court-approved forms. Verify current Ugandan law, procedure, deadlines and court requirements with a qualified lawyer.</aside></div><script>const input=document.querySelector('#search');input.addEventListener('input',()=>{{const q=input.value.trim().toLowerCase();let count=0;document.querySelectorAll('.guide-group').forEach(group=>{{let n=0;group.querySelectorAll('.card').forEach(card=>{{const show=card.dataset.search.includes(q);card.hidden=!show;if(show){{n++;count++}}}});group.hidden=!n}});document.querySelector('#empty').style.display=count?'none':'block'}});</script>'''
+    filing_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))
+    filing_cards = []
+    filing_re = re.compile(r'^#\s*(ECCMIS-P02-\d+)\s*[—–-]\s*(.*?)(?:\s*\(civil corpus register\))?\s*$', re.M)
+    for mf in filing_files:
+        count += 1
+        raw = mf.read_text(encoding='utf-8')
+        m = filing_re.match(raw)
+        fid = m.group(1) if m else mf.stem.upper()
+        ftype = (m.group(2) if m else 'FILING').strip()
+        title_type = ftype.title() if ftype.isupper() else ftype
+        search = f'{fid.lower()} {ftype.lower()} part 02 civil corpus anonymised filing published individually full text eccmis'
+        filing_cards.append(f'<a class="card" href="guides/{mf.stem}.html" data-search="{escape(search, quote=True)}"><div class="card-top"><span class="card-icon" aria-hidden="true">▤</span><span>{count:02}</span></div><h4>{escape(fid)} · {escape(title_type)}</h4><p>Part-02 civil corpus: anonymised filing, published individually with its full text.</p><span class="card-bottom">VIEW FILING &nbsp; ↗</span></a>')
+    categories.append(f'<section class="guide-group"><div class="category"><h3>ECCMIS part-02 civil corpus · Individual filings ({len(filing_cards)})</h3></div><div class="grid">{"".join(filing_cards)}</div></section>')
+    total_pages = len(records) + len(filing_files)
+    return f'''<div class="shell"><section class="hero"><div class="hero-copy"><span class="eyebrow">A practical resource for civil proceedings</span><h1>Clearer drafting starts<br>with a good guide.</h1><p>Explore illustrated civil pleading formats, understand what belongs in each paragraph, and build a more confident first draft.</p></div><div class="hero-art">{art}</div></section><section id="guides"><div class="section-head"><div><span class="eyebrow">The drafting library</span><h2>Find a document guide</h2><p>{total_pages} documents, from the first notice to post-judgment filings.</p></div><label><span class="skip">Search guides</span><input class="search" id="search" type="search" placeholder="Search documents..." aria-label="Search document guides"></label></div><p id="empty" class="empty" role="status">No guides match your search. Try another term.</p>{''.join(categories)}</section><aside class="notice corpus-banner"><strong>The Part-02 civil corpus: 2,041 filings, each published individually, in this one searchable library.</strong> Full anonymised plain text per filing; an AI-redrafting pass is under way (32 of 2,041 done). <a href="index.html#guides">All 2,289 documents are in the grid ↓</a></aside><aside class="notice"><strong>A note before you begin.</strong> These illustrations are educational drafting aids, not legal advice or court-approved forms. Verify current Ugandan law, procedure, deadlines and court requirements with a qualified lawyer.</aside></div><script>const input=document.querySelector('#search');input.addEventListener('input',()=>{{const q=input.value.trim().toLowerCase();let count=0;document.querySelectorAll('.guide-group').forEach(group=>{{let n=0;group.querySelectorAll('.card').forEach(card=>{{const show=card.dataset.search.includes(q);card.hidden=!show;if(show){{n++;count++}}}});group.hidden=!n}});document.querySelector('#empty').style.display=count?'none':'block'}});</script>'''
 
 
 def section_html(text, heading):
@@ -664,31 +678,9 @@ def guide(slug, item):
         item = {**item, 'title': title}
     return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#worked-example">Worked example</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../pdf/{slug}.pdf" download>Download PDF template ↓</a><a href="../templates/{slug}.json">RAG JSON template ↗</a></div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></div></header>{before_draft}<section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><section id="worked-example"><div class="preview-intro"><div><span class="eyebrow">See it in context</span><h2 class="guide-section-title">Worked example</h2><p>See how a complete draft may read, alongside the annotated structure above.</p></div><span class="preview-badge">Worked example</span></div><div class="workspace example-workspace"><div class="paper" aria-label="Worked document"><div class="paper-label">Worked example</div>{''.join(example)}</div></div></section>{paired}<div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
 
+filings_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))  # filings share the guides directory
 (target / 'index.html').write_text(layout('Home', home()), encoding='utf-8')
 
-# ---- ECCMIS 2026-12-04 part-02: individual filing register ----
-corpus_dir = source / 'corpus'
-corpus_manifest = corpus_dir / 'manifest.json'
-if corpus_dir.is_dir() and corpus_manifest.exists():
-    corpus_target = target / 'corpus'
-    corpus_target.mkdir(exist_ok=True)
-    corpus_records = json.loads(corpus_manifest.read_text(encoding='utf-8'))
-    def corpus_shell(prefix_body):
-        return ('<div class="shell guide-layout"><aside class="sidebar"><p class="label">Part-02 register</p>'
-                '<p>Every civil filing in the checkpoint, published individually.</p>'
-                '<a href="../index.html">← Home</a><hr><a href="../index.html#guides">Document guides →</a></aside>'
-                f'<article class="guide-main">{prefix_body}</article></div>')
-    corpus_count = 0
-    for mdf in sorted(corpus_dir.glob('ECCMIS-P02-*.md')):
-        raw = mdf.read_text(encoding='utf-8')
-        body = markdown.markdown(raw, extensions=['tables', 'fenced_code'])
-        body = body.replace('.md">', '.html">')
-        (corpus_target / (mdf.stem + '.html')).write_text(layout(mdf.stem + ' · ECCMIS part-02 register', corpus_shell(body), '../'), encoding='utf-8')
-        corpus_count += 1
-    raw_index = (corpus_dir / 'index.md').read_text(encoding='utf-8')
-    index_body = markdown.markdown(raw_index, extensions=['tables']).replace('.md">', '.html">')
-    (corpus_target / 'index.html').write_text(layout('ECCMIS part-02 individual filings register', corpus_shell(index_body), '../'), encoding='utf-8')
-    print('corpus pages built:', corpus_count, 'register entries:', len(corpus_records))
 (target / 'guides').mkdir()
 (target / 'pdf').mkdir()
 for slug, item in records.items():
@@ -697,3 +689,24 @@ for slug, item in records.items():
     if display_title.lower().startswith('summary plaint:') and slug in {'two-loan-summary-plaint', 'two-loan-evidence', 'two-loan-verifying-affidavit'}:
         display_title = 'Plaint:' + display_title[len('Summary plaint:'):]
     (target / 'guides' / (slug + '.html')).write_text(layout(display_title, guide(slug, item), '../'), encoding='utf-8')
+
+# ---- ECCMIS part-02 civil corpus: filings, same directory and library as the guides ----
+filings_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))
+
+def filings_shell(prefix_body):
+    return ('<div class="shell guide-layout"><aside class="sidebar"><p class="label">Part-02 civil corpus</p>'
+            '<p class="source-private">Individual filing · anonymised</p>'
+            '<a href="../index.html#guides">← The library grid</a></aside>'
+            f'<article class="guide-main">{prefix_body}</article></div>')
+
+filing_count = 0
+for mdf in filings_files:
+    raw = mdf.read_text(encoding='utf-8')
+    body = markdown.markdown(raw, extensions=['tables', 'fenced_code'])
+    title_m = re.match(r'^#\s*(ECCMIS-P02-\d+)\s*[—–-]\s*(.*?)(?:\s*\(civil corpus register\))?\s*$', raw, re.M)
+    fid = title_m.group(1) if title_m else mdf.stem.upper()
+    ftype = (title_m.group(2) if title_m else 'Filing').strip()
+    page_title = f'{fid} · {ftype.title() if ftype.isupper() else ftype}'
+    (target / 'guides' / (mdf.stem + '.html')).write_text(layout(page_title, filings_shell(body), '../'), encoding='utf-8')
+    filing_count += 1
+print('filing pages built:', filing_count)
