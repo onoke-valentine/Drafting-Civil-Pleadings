@@ -20,56 +20,32 @@ Read against the numbers above — this filing runs to ≈ 1 page with 3 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
-IN THE CHIEF MAGISTRATE COURT OF AAAA
-TAXATION NO« « « « ..OF 2026
-(ARISING FROM CIVIL [CASE-NUMBER] )
 
-K,58+85$&20081,7<:20(1¶66$&&2/7’
-:::::::::::::::::::::::::::::::::::::PLAINTIFF
+IN THE CHIEF MAGISTRATE COURT OF AAAA
+
+TAXATION [CASE-NUMBER] OF 2026
+
+(ARISING FROM CIVIL [CASE-NUMBER])
+
+[illegible line]: PLAINTIFF
 
 VERSUS
+
 1. BBBB
 2. CCCC
-3. DDDD:::::::::::::::::::::::::::::::::::::::::::::::::::::::::DEFENDANTS
+3. DDDD: DEFENDANTS
 
-3/$,17,))•6 BILL OF COSTS
+**PLAINTIFF'S BILL OF COSTS**
 
-DATE
-ITEM
-PARTICULARS
-AMOUNT
-JJJJ
-AMOUNT
-TAXED
-[NAME]
-AMOUNT
-KKKK
-30/3/
+DATE      ITEM  PARTICULARS                    AMOUNT
+30/3/2026 1     To drawing demand notice       100,000/=
+          2     To making 5 copies thereof     100,000/=
+29/5/2026 3     To instructions fees            [not legible]
 
-2026
-1
-To drawing demand
-notice
-100,000/=
-
-,,
-2
-To making 5 copies thereof
-100,000/=
-
-29/5/
-
-2026
-3
-To
-instructions
-
-fees
-```
+(The remainder of the bill — columns for JJJJ, the amount taxed and KKKK — is not legible in the OCR of this filing. No total is shown.)
 
 ## Checks before relying on this exemplar
 
