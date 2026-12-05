@@ -1,0 +1,11320 @@
+[
+ {
+  "n": 1,
+  "id": "ECCMIS-P02-0001",
+  "type": "NOTICE OF APPEAL",
+  "words": 280,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 2,
+  "id": "ECCMIS-P02-0002",
+  "type": "NOTICE OF APPEAL",
+  "words": 266,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 3,
+  "id": "ECCMIS-P02-0003",
+  "type": "NOTICE OF APPEAL",
+  "words": 824,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 4",
+    1
+   ],
+   [
+    "SECTION 27",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 4,
+  "id": "ECCMIS-P02-0004",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 312,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 5,
+  "id": "ECCMIS-P02-0005",
+  "type": "CONFERENCING NOTES",
+  "words": 1782,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 43",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block"
+  ]
+ },
+ {
+  "n": 6,
+  "id": "ECCMIS-P02-0006",
+  "type": "TRIAL BUNDLE",
+  "words": 878,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 7,
+  "id": "ECCMIS-P02-0007",
+  "type": "TRIAL BUNDLE",
+  "words": 1776,
+  "paras": 16,
+  "annex": 7,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "CAP. 238",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 8,
+  "id": "ECCMIS-P02-0008",
+  "type": "PLAINT",
+  "words": 1048,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 19",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 9,
+  "id": "ECCMIS-P02-0009",
+  "type": "NOTICE OF MOTION",
+  "words": 2868,
+  "paras": 38,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP.281",
+    2
+   ],
+   [
+    "CAP.8",
+    2
+   ],
+   [
+    "ORDER 36 RULE 4",
+    1
+   ],
+   [
+    "ORDER 52 RULE 1",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 10,
+  "id": "ECCMIS-P02-0010",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 31339,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 34",
+    35
+   ],
+   [
+    "CAP.53",
+    13
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    10
+   ],
+   [
+    "SECTION 38",
+    10
+   ],
+   [
+    "CAP 53",
+    9
+   ],
+   [
+    "SECTION 9",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "CAP53",
+    6
+   ],
+   [
+    "CAP.4",
+    6
+   ],
+   [
+    "SECTION 3",
+    5
+   ],
+   [
+    "ARTICLE 43",
+    5
+   ],
+   [
+    "SECTION 5",
+    4
+   ],
+   [
+    "ARTICLE 3",
+    4
+   ],
+   [
+    "ORDER 5 RULE 16",
+    4
+   ],
+   [
+    "SECTION 66",
+    4
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 11,
+  "id": "ECCMIS-P02-0011",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 31339,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 34",
+    35
+   ],
+   [
+    "CAP.53",
+    13
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    10
+   ],
+   [
+    "SECTION 38",
+    10
+   ],
+   [
+    "CAP 53",
+    9
+   ],
+   [
+    "SECTION 9",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "CAP53",
+    6
+   ],
+   [
+    "CAP.4",
+    6
+   ],
+   [
+    "SECTION 3",
+    5
+   ],
+   [
+    "ARTICLE 43",
+    5
+   ],
+   [
+    "SECTION 5",
+    4
+   ],
+   [
+    "ARTICLE 3",
+    4
+   ],
+   [
+    "ORDER 5 RULE 16",
+    4
+   ],
+   [
+    "SECTION 66",
+    4
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 12,
+  "id": "ECCMIS-P02-0012",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 31339,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 34",
+    35
+   ],
+   [
+    "CAP.53",
+    13
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    10
+   ],
+   [
+    "SECTION 38",
+    10
+   ],
+   [
+    "CAP 53",
+    9
+   ],
+   [
+    "SECTION 9",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "CAP53",
+    6
+   ],
+   [
+    "CAP.4",
+    6
+   ],
+   [
+    "SECTION 3",
+    5
+   ],
+   [
+    "ARTICLE 43",
+    5
+   ],
+   [
+    "SECTION 5",
+    4
+   ],
+   [
+    "ARTICLE 3",
+    4
+   ],
+   [
+    "ORDER 5 RULE 16",
+    4
+   ],
+   [
+    "SECTION 66",
+    4
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 13,
+  "id": "ECCMIS-P02-0013",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 31339,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 34",
+    35
+   ],
+   [
+    "CAP.53",
+    13
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    10
+   ],
+   [
+    "SECTION 38",
+    10
+   ],
+   [
+    "CAP 53",
+    9
+   ],
+   [
+    "SECTION 9",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "CAP53",
+    6
+   ],
+   [
+    "CAP.4",
+    6
+   ],
+   [
+    "SECTION 3",
+    5
+   ],
+   [
+    "ARTICLE 43",
+    5
+   ],
+   [
+    "SECTION 5",
+    4
+   ],
+   [
+    "ARTICLE 3",
+    4
+   ],
+   [
+    "ORDER 5 RULE 16",
+    4
+   ],
+   [
+    "SECTION 66",
+    4
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 14,
+  "id": "ECCMIS-P02-0014",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 9523,
+  "paras": 12,
+  "annex": 2,
+  "provisions": [
+   [
+    "ARTICLE 63",
+    7
+   ],
+   [
+    "CAP 177",
+    5
+   ],
+   [
+    "SECTION 28",
+    5
+   ],
+   [
+    "CAP.176",
+    5
+   ],
+   [
+    "SECTION 11",
+    4
+   ],
+   [
+    "SECTION 54",
+    3
+   ],
+   [
+    "CAP 176",
+    2
+   ],
+   [
+    "SECTION 31(1) (B)",
+    2
+   ],
+   [
+    "SECTION 28(1) (A)",
+    2
+   ],
+   [
+    "ORDER 1 RULE 10",
+    2
+   ],
+   [
+    "SECTION 26",
+    2
+   ],
+   [
+    "SECTION 29",
+    2
+   ],
+   [
+    "SECTION 79",
+    1
+   ],
+   [
+    "SECTION 80",
+    1
+   ],
+   [
+    "SECTION 15",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 15,
+  "id": "ECCMIS-P02-0015",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 9522,
+  "paras": 12,
+  "annex": 2,
+  "provisions": [
+   [
+    "ARTICLE 63",
+    7
+   ],
+   [
+    "CAP 177",
+    5
+   ],
+   [
+    "SECTION 28",
+    5
+   ],
+   [
+    "CAP.176",
+    5
+   ],
+   [
+    "SECTION 11",
+    4
+   ],
+   [
+    "SECTION 54",
+    3
+   ],
+   [
+    "CAP 176",
+    2
+   ],
+   [
+    "SECTION 31(1) (B)",
+    2
+   ],
+   [
+    "SECTION 28(1) (A)",
+    2
+   ],
+   [
+    "ORDER 1 RULE 10",
+    2
+   ],
+   [
+    "SECTION 26",
+    2
+   ],
+   [
+    "SECTION 29",
+    2
+   ],
+   [
+    "SECTION 79",
+    1
+   ],
+   [
+    "SECTION 80",
+    1
+   ],
+   [
+    "SECTION 15",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 16,
+  "id": "ECCMIS-P02-0016",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 9476,
+  "paras": 5,
+  "annex": 2,
+  "provisions": [
+   [
+    "ARTICLE 63",
+    7
+   ],
+   [
+    "CAP 177",
+    5
+   ],
+   [
+    "SECTION 28",
+    5
+   ],
+   [
+    "CAP.176",
+    5
+   ],
+   [
+    "SECTION 11",
+    4
+   ],
+   [
+    "SECTION 54",
+    3
+   ],
+   [
+    "CAP 176",
+    2
+   ],
+   [
+    "SECTION 31(1) (B)",
+    2
+   ],
+   [
+    "SECTION 28(1) (A)",
+    2
+   ],
+   [
+    "ORDER 1 RULE 10",
+    2
+   ],
+   [
+    "SECTION 26",
+    2
+   ],
+   [
+    "SECTION 29",
+    2
+   ],
+   [
+    "SECTION 79",
+    1
+   ],
+   [
+    "SECTION 80",
+    1
+   ],
+   [
+    "SECTION 15",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 17,
+  "id": "ECCMIS-P02-0017",
+  "type": "NOTICE OF MOTION",
+  "words": 1510,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 18,
+  "id": "ECCMIS-P02-0018",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 685,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 19,
+  "id": "ECCMIS-P02-0019",
+  "type": "NOTICE OF MOTION",
+  "words": 25642,
+  "paras": 144,
+  "annex": 2,
+  "provisions": [
+   [
+    "CAP.57",
+    7
+   ],
+   [
+    "CAP57",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 99(1)",
+    2
+   ],
+   [
+    "ARTICLE 3",
+    2
+   ],
+   [
+    "CAP.12",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ],
+   [
+    "ORDER 6",
+    1
+   ],
+   [
+    "ORDER 2",
+    1
+   ],
+   [
+    "ORDER 7 RULE 11",
+    1
+   ],
+   [
+    "S.I.71",
+    1
+   ],
+   [
+    "CAP54W",
+    1
+   ],
+   [
+    "CAP5Z",
+    1
+   ],
+   [
+    "SECTION 105",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 20,
+  "id": "ECCMIS-P02-0020",
+  "type": "UNCLASSIFIED FILING",
+  "words": 2084,
+  "paras": 21,
+  "annex": 2,
+  "provisions": [
+   [
+    "SECTION 37",
+    2
+   ],
+   [
+    "JUDICATURE ACT",
+    2
+   ],
+   [
+    "SECTION 98",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP. 16",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP. 4",
+    1
+   ],
+   [
+    "CAP. 5",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ],
+   [
+    "SECTION 11",
+    1
+   ],
+   [
+    "SECTION 11(3)(B)",
+    1
+   ],
+   [
+    "SECTION 2(1)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 21,
+  "id": "ECCMIS-P02-0021",
+  "type": "SUBMISSIONS ON ARBITRATION",
+  "words": 1111,
+  "paras": 40,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 5",
+    5
+   ],
+   [
+    "SECTION 67",
+    3
+   ],
+   [
+    "SECTION 69",
+    3
+   ],
+   [
+    "SECTION 70",
+    3
+   ],
+   [
+    "SECTION 71",
+    3
+   ],
+   [
+    "SECTION 72",
+    3
+   ],
+   [
+    "SECTION 73",
+    3
+   ],
+   [
+    "SECTION 74",
+    3
+   ],
+   [
+    "SECTION 75",
+    3
+   ],
+   [
+    "SECTION 76",
+    3
+   ],
+   [
+    "SECTION 77",
+    3
+   ],
+   [
+    "SECTION 78",
+    3
+   ],
+   [
+    "SECTION 79",
+    3
+   ],
+   [
+    "SECTION 80",
+    3
+   ],
+   [
+    "SECTION 81",
+    3
+   ]
+  ],
+  "structure": []
+ },
+ {
+  "n": 22,
+  "id": "ECCMIS-P02-0022",
+  "type": "SUBMISSIONS ON ARBITRATION",
+  "words": 11624,
+  "paras": 115,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 39",
+    3
+   ],
+   [
+    "SECTION 30",
+    2
+   ],
+   [
+    "ORDER 43",
+    2
+   ],
+   [
+    "SECTION 23(1)",
+    2
+   ],
+   [
+    "SECTION 31",
+    2
+   ],
+   [
+    "SECTION 35",
+    2
+   ],
+   [
+    "SECTION 45",
+    1
+   ],
+   [
+    "SECTION 12(2)",
+    1
+   ],
+   [
+    "SECTION 13",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 20(1)",
+    1
+   ],
+   [
+    "SECTION 33(5)",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "SECTION 34",
+    1
+   ],
+   [
+    "SECTION 68",
+    1
+   ]
+  ],
+  "structure": [
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 23,
+  "id": "ECCMIS-P02-0023",
+  "type": "UNCLASSIFIED FILING",
+  "words": 5738,
+  "paras": 3,
+  "annex": 2,
+  "provisions": [
+   [
+    "ORDER 12",
+    12
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    10
+   ],
+   [
+    "ORDER 12 RULE 3",
+    6
+   ],
+   [
+    "ARTICLE 126 (2) (E)",
+    6
+   ],
+   [
+    "ORDER 8 RULE 18",
+    3
+   ],
+   [
+    "ORDER 9",
+    3
+   ],
+   [
+    "ORDER 8 RULE 11",
+    2
+   ],
+   [
+    "ORDER 10",
+    2
+   ],
+   [
+    "ARTICLE 126 (B)",
+    1
+   ],
+   [
+    "ORDER 51",
+    1
+   ],
+   [
+    "ORDER 9 RULE 3",
+    1
+   ],
+   [
+    "ORDER 8 RULE 1",
+    1
+   ],
+   [
+    "ORDER 8",
+    1
+   ],
+   [
+    "ARTICLE 126 (2)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 24,
+  "id": "ECCMIS-P02-0024",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 15133,
+  "paras": 22,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 163 (4)",
+    7
+   ],
+   [
+    "JUDICATURE ACT",
+    6
+   ],
+   [
+    "SECTION 19 (3)",
+    5
+   ],
+   [
+    "ARTICLE 163",
+    4
+   ],
+   [
+    "SECTION 22",
+    4
+   ],
+   [
+    "SECTION 38",
+    3
+   ],
+   [
+    "CAP. 13",
+    3
+   ],
+   [
+    "CAP.170",
+    2
+   ],
+   [
+    "SECTION 15",
+    2
+   ],
+   [
+    "SECTION 16",
+    2
+   ],
+   [
+    "SECTION 17",
+    2
+   ],
+   [
+    "SECTION 21",
+    2
+   ],
+   [
+    "SECTION 38 (1)",
+    2
+   ],
+   [
+    "SECTION 36 (1)",
+    2
+   ],
+   [
+    "ARTICLE 163 (6)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 25,
+  "id": "ECCMIS-P02-0025",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 10546,
+  "paras": 28,
+  "annex": 22,
+  "provisions": [
+   [
+    "SECTION 82",
+    4
+   ],
+   [
+    "CAP.240",
+    3
+   ],
+   [
+    "CAP. 240",
+    2
+   ],
+   [
+    "ORDER 46 RULE 1",
+    2
+   ],
+   [
+    "ORDER 46",
+    2
+   ],
+   [
+    "CAP 32",
+    2
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION82",
+    1
+   ],
+   [
+    "SECTION 59",
+    1
+   ],
+   [
+    "SECTION 160",
+    1
+   ],
+   [
+    "ARTICLE 230(2)",
+    1
+   ],
+   [
+    "SECTION 13(6)",
+    1
+   ],
+   [
+    "ARTICLE225F",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 26,
+  "id": "ECCMIS-P02-0026",
+  "type": "COURT DIRECTIONS",
+  "words": 199,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 27,
+  "id": "ECCMIS-P02-0027",
+  "type": "NOTICE OF MOTION",
+  "words": 3840,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [
+   [
+    "LAND ACT",
+    2
+   ],
+   [
+    "ORDER9",
+    1
+   ],
+   [
+    "CAP282",
+    1
+   ],
+   [
+    "CAP 227",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "CAP 236",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 13",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 28,
+  "id": "ECCMIS-P02-0028",
+  "type": "WITNESS STATEMENT",
+  "words": 9855,
+  "paras": 38,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 29,
+  "id": "ECCMIS-P02-0029",
+  "type": "WITNESS STATEMENT",
+  "words": 1765,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 30,
+  "id": "ECCMIS-P02-0030",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 1727,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 31,
+  "id": "ECCMIS-P02-0031",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 42,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 32,
+  "id": "ECCMIS-P02-0032",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 37713,
+  "paras": 36,
+  "annex": 83,
+  "provisions": [
+   [
+    "CAP 177",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "ORDER 9 RULE 1",
+    3
+   ],
+   [
+    "SECTION 69",
+    3
+   ],
+   [
+    "SECTION 69(D)",
+    2
+   ],
+   [
+    "SECTION 80(3)",
+    1
+   ],
+   [
+    "SECTION 80(1)",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER 19 RULE 3",
+    1
+   ],
+   [
+    "SECTION 66(1)",
+    1
+   ],
+   [
+    "CAP 176",
+    1
+   ],
+   [
+    "SECTION 80(1) (A)",
+    1
+   ],
+   [
+    "CAP. 177",
+    1
+   ],
+   [
+    "SECTION 106",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 33,
+  "id": "ECCMIS-P02-0033",
+  "type": "AFFIDAVIT",
+  "words": 1608,
+  "paras": 21,
+  "annex": 2,
+  "provisions": [
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP. 177",
+    1
+   ],
+   [
+    "S.I. 141",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 34,
+  "id": "ECCMIS-P02-0034",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 1074,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 35,
+  "id": "ECCMIS-P02-0035",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1269,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION98",
+    2
+   ],
+   [
+    "ORDER10R",
+    2
+   ],
+   [
+    "ORDER 10 RULE 12",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "ORDER 10R",
+    1
+   ],
+   [
+    "SECTION37",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 36,
+  "id": "ECCMIS-P02-0036",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 546,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 37,
+  "id": "ECCMIS-P02-0037",
+  "type": "SUPPLEMENTARY AFFIDAVIT",
+  "words": 569,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 44(4)",
+    1
+   ],
+   [
+    "SECTION 44",
+    1
+   ],
+   [
+    "CAP281",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 38,
+  "id": "ECCMIS-P02-0038",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 2784,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 39,
+  "id": "ECCMIS-P02-0039",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 2754,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "SECTION 98 (SUPRA)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 40,
+  "id": "ECCMIS-P02-0040",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 246,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 41,
+  "id": "ECCMIS-P02-0041",
+  "type": "NOTICE OF INSTRUCTIONS",
+  "words": 150,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 42,
+  "id": "ECCMIS-P02-0042",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1857,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP 236",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 43,
+  "id": "ECCMIS-P02-0043",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1860,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP 236",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 44,
+  "id": "ECCMIS-P02-0044",
+  "type": "TRIAL BUNDLE",
+  "words": 1740,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER 0",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 45,
+  "id": "ECCMIS-P02-0045",
+  "type": "AFFIDAVIT IN SUPPORT",
+  "words": 1496,
+  "paras": 26,
+  "annex": 2,
+  "provisions": [
+   [
+    "LOCAL GOVERNMENTS ACT",
+    3
+   ],
+   [
+    "SECTION 183",
+    2
+   ],
+   [
+    "CAP.138",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 46,
+  "id": "ECCMIS-P02-0046",
+  "type": "NOTICE OF MOTION",
+  "words": 2307,
+  "paras": 4,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 47,
+  "id": "ECCMIS-P02-0047",
+  "type": "NOTICE OF MOTION",
+  "words": 2308,
+  "paras": 4,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 48,
+  "id": "ECCMIS-P02-0048",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 2202,
+  "paras": 25,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 4101",
+    1
+   ],
+   [
+    "SECTION 5(1)",
+    1
+   ],
+   [
+    "CAP 95",
+    1
+   ],
+   [
+    "CAP.230",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 49,
+  "id": "ECCMIS-P02-0049",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1623,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION98O",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 50,
+  "id": "ECCMIS-P02-0050",
+  "type": "NOTICE OF MOTION",
+  "words": 2467,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "CAP 13",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "SECTION 41",
+    1
+   ],
+   [
+    "SECTION 43",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 51,
+  "id": "ECCMIS-P02-0051",
+  "type": "PLAINT",
+  "words": 5435,
+  "paras": 13,
+  "annex": 3,
+  "provisions": [
+   [
+    "CAP 19",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 4",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 52,
+  "id": "ECCMIS-P02-0052",
+  "type": "SUMMONS",
+  "words": 189,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": []
+ },
+ {
+  "n": 53,
+  "id": "ECCMIS-P02-0053",
+  "type": "PLAINT",
+  "words": 1345,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 36",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "authorities"
+  ]
+ },
+ {
+  "n": 54,
+  "id": "ECCMIS-P02-0054",
+  "type": "NOTICE OF MOTION",
+  "words": 3250,
+  "paras": 31,
+  "annex": 1,
+  "provisions": [
+   [
+    "ORDER 36",
+    1
+   ],
+   [
+    "ORDER52",
+    1
+   ],
+   [
+    "SECTION 98O",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 36 RULE 1A",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 55,
+  "id": "ECCMIS-P02-0055",
+  "type": "PLAINT",
+  "words": 2981,
+  "paras": 27,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 5",
+    2
+   ],
+   [
+    "SECTION 4",
+    1
+   ],
+   [
+    "SECTION 7",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ]
+  ],
+  "structure": [
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 56,
+  "id": "ECCMIS-P02-0056",
+  "type": "SUMMONS",
+  "words": 297,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ]
+  ],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 57,
+  "id": "ECCMIS-P02-0057",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 195,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 58,
+  "id": "ECCMIS-P02-0058",
+  "type": "BILL OF COSTS",
+  "words": 511,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 59,
+  "id": "ECCMIS-P02-0059",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 607,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 60,
+  "id": "ECCMIS-P02-0060",
+  "type": "APPLICATION FOR SUBSTITUTED SERVICE",
+  "words": 1691,
+  "paras": 26,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 9",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 61,
+  "id": "ECCMIS-P02-0061",
+  "type": "CHAMBER SUMMONS",
+  "words": 1695,
+  "paras": 26,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 9",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 62,
+  "id": "ECCMIS-P02-0062",
+  "type": "NOTICE OF MOTION",
+  "words": 289,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 63,
+  "id": "ECCMIS-P02-0063",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 489,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 64,
+  "id": "ECCMIS-P02-0064",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 1621,
+  "paras": 20,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 65,
+  "id": "ECCMIS-P02-0065",
+  "type": "WITNESS STATEMENT",
+  "words": 619,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 66,
+  "id": "ECCMIS-P02-0066",
+  "type": "WITNESS STATEMENT",
+  "words": 530,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 67,
+  "id": "ECCMIS-P02-0067",
+  "type": "WITNESS STATEMENT",
+  "words": 503,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 68,
+  "id": "ECCMIS-P02-0068",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 639,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "authorities"
+  ]
+ },
+ {
+  "n": 69,
+  "id": "ECCMIS-P02-0069",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 638,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "authorities"
+  ]
+ },
+ {
+  "n": 70,
+  "id": "ECCMIS-P02-0070",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1067,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER 36",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ],
+   [
+    "SECTION 101",
+    1
+   ],
+   [
+    "SECTION 103",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 71,
+  "id": "ECCMIS-P02-0071",
+  "type": "NOTICE OF MOTION",
+  "words": 2473,
+  "paras": 18,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 71",
+    2
+   ],
+   [
+    "ARTICLE 126(2)(E)",
+    1
+   ],
+   [
+    "S.I. 141",
+    1
+   ],
+   [
+    "ORDER 52 RULE 1",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 131",
+    1
+   ],
+   [
+    "SECTION 2",
+    1
+   ],
+   [
+    "CAP 176",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 72,
+  "id": "ECCMIS-P02-0072",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 574,
+  "paras": 6,
+  "annex": 3,
+  "provisions": [
+   [
+    "ORDER 36 RULE 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 73,
+  "id": "ECCMIS-P02-0073",
+  "type": "UNCLASSIFIED FILING",
+  "words": 907,
+  "paras": 5,
+  "annex": 3,
+  "provisions": [
+   [
+    "ORDER 36 RULE 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 74,
+  "id": "ECCMIS-P02-0074",
+  "type": "FIXED FOR MENTION",
+  "words": 677,
+  "paras": 2,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 75,
+  "id": "ECCMIS-P02-0075",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 913,
+  "paras": 10,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 76,
+  "id": "ECCMIS-P02-0076",
+  "type": "FIXED FOR MENTION",
+  "words": 920,
+  "paras": 10,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 77,
+  "id": "ECCMIS-P02-0077",
+  "type": "FIXED FOR MENTION",
+  "words": 721,
+  "paras": 2,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 78,
+  "id": "ECCMIS-P02-0078",
+  "type": "CONSENT",
+  "words": 1329,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 79,
+  "id": "ECCMIS-P02-0079",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1046,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP. 135",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 80,
+  "id": "ECCMIS-P02-0080",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1045,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP. 135",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 81,
+  "id": "ECCMIS-P02-0081",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 1233,
+  "paras": 36,
+  "annex": 2,
+  "provisions": [
+   [
+    "LAND ACT",
+    2
+   ],
+   [
+    "CAP 236",
+    2
+   ],
+   [
+    "CAP 8",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "CAP 5",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 82,
+  "id": "ECCMIS-P02-0082",
+  "type": "NOTICE OF INSTRUCTIONS",
+  "words": 193,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 83,
+  "id": "ECCMIS-P02-0083",
+  "type": "JOINT SCHEDULING MEMORANDUM",
+  "words": 1020,
+  "paras": 21,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP.138",
+    1
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 84,
+  "id": "ECCMIS-P02-0084",
+  "type": "PLAINT",
+  "words": 1079,
+  "paras": 20,
+  "annex": 1,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 85,
+  "id": "ECCMIS-P02-0085",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 249,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 86,
+  "id": "ECCMIS-P02-0086",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 6675,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 137",
+    5
+   ],
+   [
+    "SECTION 168",
+    4
+   ],
+   [
+    "ORDER 6",
+    2
+   ],
+   [
+    "SECTION 98",
+    2
+   ],
+   [
+    "SECTION 138(4)",
+    2
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "ORDER 6 RULE 3",
+    1
+   ],
+   [
+    "SECTION 170",
+    1
+   ],
+   [
+    "SECTION 128",
+    1
+   ],
+   [
+    "ARTICLE 28",
+    1
+   ],
+   [
+    "SECTION 36",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "SECTION 116",
+    1
+   ],
+   [
+    "SECTION 158",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 87,
+  "id": "ECCMIS-P02-0087",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3295,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 36",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    5
+   ],
+   [
+    "ORDER 1R",
+    2
+   ],
+   [
+    "ORDER 1 RULE 12",
+    2
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER36R",
+    1
+   ],
+   [
+    "SECTION 8",
+    1
+   ],
+   [
+    "ORDER 36R",
+    1
+   ],
+   [
+    "ORDER36",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 88,
+  "id": "ECCMIS-P02-0088",
+  "type": "PLAINT",
+  "words": 1731,
+  "paras": 24,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 89,
+  "id": "ECCMIS-P02-0089",
+  "type": "RECORD OF APPEAL",
+  "words": 66194,
+  "paras": 280,
+  "annex": 1,
+  "provisions": [
+   [
+    "SECTION 278",
+    3
+   ],
+   [
+    "CAP. 162",
+    3
+   ],
+   [
+    "CAP 162",
+    2
+   ],
+   [
+    "SECTION 62",
+    2
+   ],
+   [
+    "SECTION 64",
+    2
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CAP 13",
+    1
+   ],
+   [
+    "SECTION 10",
+    1
+   ],
+   [
+    "SECTION 66",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "SECTION 43",
+    1
+   ],
+   [
+    "SECTION 30",
+    1
+   ],
+   [
+    "SECTION 50",
+    1
+   ],
+   [
+    "CAP 157",
+    1
+   ],
+   [
+    "CAP. 1S",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 90,
+  "id": "ECCMIS-P02-0090",
+  "type": "RECORD OF APPEAL",
+  "words": 85232,
+  "paras": 420,
+  "annex": 1,
+  "provisions": [
+   [
+    "SECTION 50",
+    4
+   ],
+   [
+    "SECTION 57",
+    3
+   ],
+   [
+    "SECTION 92",
+    3
+   ],
+   [
+    "SECTION 66",
+    2
+   ],
+   [
+    "CAP. 6",
+    2
+   ],
+   [
+    "SECTION 36",
+    2
+   ],
+   [
+    "SECTION 48",
+    2
+   ],
+   [
+    "SECTION 64",
+    2
+   ],
+   [
+    "SECTION 74",
+    2
+   ],
+   [
+    "SECTION 27O",
+    2
+   ],
+   [
+    "CAP 230",
+    1
+   ],
+   [
+    "SECTION 2Z",
+    1
+   ],
+   [
+    "CAP. 172",
+    1
+   ],
+   [
+    "SECTION 22 (5)",
+    1
+   ],
+   [
+    "CAP 73",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 91,
+  "id": "ECCMIS-P02-0091",
+  "type": "RECORD OF APPEAL",
+  "words": 66195,
+  "paras": 280,
+  "annex": 1,
+  "provisions": [
+   [
+    "SECTION 278",
+    3
+   ],
+   [
+    "CAP. 162",
+    3
+   ],
+   [
+    "CAP 162",
+    2
+   ],
+   [
+    "SECTION 62",
+    2
+   ],
+   [
+    "SECTION 64",
+    2
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CAP 13",
+    1
+   ],
+   [
+    "SECTION 10",
+    1
+   ],
+   [
+    "SECTION 66",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "SECTION 43",
+    1
+   ],
+   [
+    "SECTION 30",
+    1
+   ],
+   [
+    "SECTION 50",
+    1
+   ],
+   [
+    "CAP 157",
+    1
+   ],
+   [
+    "CAP. 1S",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 92,
+  "id": "ECCMIS-P02-0092",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 2354,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 93,
+  "id": "ECCMIS-P02-0093",
+  "type": "SPECIALLY ENDORSED PLAINT",
+  "words": 3893,
+  "paras": 31,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 2",
+    1
+   ],
+   [
+    "SECTION 27A",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 94,
+  "id": "ECCMIS-P02-0094",
+  "type": "PETITION",
+  "words": 4156,
+  "paras": 40,
+  "annex": 14,
+  "provisions": [
+   [
+    "LOCAL GOVERNMENTS ACT",
+    8
+   ],
+   [
+    "CAP.138",
+    5
+   ],
+   [
+    "SECTION 183",
+    4
+   ],
+   [
+    "ARTICLE 60",
+    1
+   ],
+   [
+    "SECTION 112",
+    1
+   ],
+   [
+    "SECTION 123(2)",
+    1
+   ],
+   [
+    "SECTION 145",
+    1
+   ],
+   [
+    "SECTION 128",
+    1
+   ],
+   [
+    "ARTICLE 61(1XD)",
+    1
+   ],
+   [
+    "CAP 13S",
+    1
+   ],
+   [
+    "CAP138",
+    1
+   ],
+   [
+    "ARTICLE 61 (1) (D)",
+    1
+   ],
+   [
+    "CAP.140",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 95,
+  "id": "ECCMIS-P02-0095",
+  "type": "UNCLASSIFIED FILING",
+  "words": 3774,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 137",
+    5
+   ],
+   [
+    "SECTION 168",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "SECTION 138(4)",
+    2
+   ],
+   [
+    "ARTICLE 28",
+    1
+   ],
+   [
+    "SECTION 36",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 116",
+    1
+   ],
+   [
+    "SECTION 158",
+    1
+   ],
+   [
+    "SECTION 128 (1)",
+    1
+   ],
+   [
+    "SECTION 137(1)",
+    1
+   ],
+   [
+    "SECTION 163 (1)",
+    1
+   ],
+   [
+    "SECTION 137 (1)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 96,
+  "id": "ECCMIS-P02-0096",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 8565,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 14C",
+    6
+   ],
+   [
+    "SECTION 68",
+    5
+   ],
+   [
+    "SECTION 13",
+    5
+   ],
+   [
+    "SECTION 14(1)",
+    4
+   ],
+   [
+    "SECTION 2",
+    4
+   ],
+   [
+    "SECTION 10",
+    4
+   ],
+   [
+    "SECTION 1401",
+    2
+   ],
+   [
+    "SECTION 14I",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION2",
+    2
+   ],
+   [
+    "SECTION 14",
+    2
+   ],
+   [
+    "SECTION 141",
+    2
+   ],
+   [
+    "CAP 138",
+    1
+   ],
+   [
+    "CAP 140",
+    1
+   ],
+   [
+    "SECTION 10O",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 97,
+  "id": "ECCMIS-P02-0097",
+  "type": "AFFIDAVIT IN SUPPORT",
+  "words": 980,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 98,
+  "id": "ECCMIS-P02-0098",
+  "type": "CHAMBER SUMMONS",
+  "words": 731,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 99,
+  "id": "ECCMIS-P02-0099",
+  "type": "SUMMONS",
+  "words": 734,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 100,
+  "id": "ECCMIS-P02-0100",
+  "type": "JOINT SCHEDULING MEMORANDUM",
+  "words": 2645,
+  "paras": 17,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "CAP. 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 101,
+  "id": "ECCMIS-P02-0101",
+  "type": "TRIAL BUNDLE",
+  "words": 17407,
+  "paras": 37,
+  "annex": 4,
+  "provisions": [
+   [
+    "CAP.230",
+    2
+   ],
+   [
+    "CAP.240",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 102,
+  "id": "ECCMIS-P02-0102",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 4127,
+  "paras": 70,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 71",
+    2
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 103,
+  "id": "ECCMIS-P02-0103",
+  "type": "PLAINT",
+  "words": 223,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 104,
+  "id": "ECCMIS-P02-0104",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1239,
+  "paras": 1,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 8",
+    1
+   ],
+   [
+    "ORDER49",
+    1
+   ],
+   [
+    "SECTION 96",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 105,
+  "id": "ECCMIS-P02-0105",
+  "type": "PLAINT",
+  "words": 1341,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP.282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP. 8",
+    1
+   ],
+   [
+    "CAP.284",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 106,
+  "id": "ECCMIS-P02-0106",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 438,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 107,
+  "id": "ECCMIS-P02-0107",
+  "type": "PLAINT",
+  "words": 3287,
+  "paras": 23,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 268",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP.235",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 268",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 108,
+  "id": "ECCMIS-P02-0108",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 4424,
+  "paras": 34,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP162",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 109,
+  "id": "ECCMIS-P02-0109",
+  "type": "PLAINT",
+  "words": 2174,
+  "paras": 5,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 9 RULE 1",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 110,
+  "id": "ECCMIS-P02-0110",
+  "type": "NOTICE",
+  "words": 220,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 111,
+  "id": "ECCMIS-P02-0111",
+  "type": "NOTICE OF APPEAL",
+  "words": 222,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 112,
+  "id": "ECCMIS-P02-0112",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 2149,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 26",
+    3
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 27O",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 16",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 113,
+  "id": "ECCMIS-P02-0113",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 9950,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    5
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    4
+   ],
+   [
+    "SECTION 150 (4)",
+    3
+   ],
+   [
+    "CAP 176",
+    1
+   ],
+   [
+    "SECTION 150(4)",
+    1
+   ],
+   [
+    "SECTION 138 (4)",
+    1
+   ],
+   [
+    "CAP 243",
+    1
+   ],
+   [
+    "SECTION 66(2)(B)",
+    1
+   ],
+   [
+    "ORDER 5L R. 6",
+    1
+   ],
+   [
+    "ORDER 511",
+    1
+   ],
+   [
+    "SECTION 5O",
+    1
+   ],
+   [
+    "SECTION 8O",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 114,
+  "id": "ECCMIS-P02-0114",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 4740,
+  "paras": 19,
+  "annex": 3,
+  "provisions": [
+   [
+    "ORDER52",
+    2
+   ],
+   [
+    "SECTION1",
+    2
+   ],
+   [
+    "SECTION 98O",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "ORDER6",
+    1
+   ],
+   [
+    "ORDER7R",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER5R",
+    1
+   ],
+   [
+    "ORDER5 RULE5",
+    1
+   ],
+   [
+    "SECTION3(I)(A)",
+    1
+   ],
+   [
+    "ARTICLE 126",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "ORDER42",
+    1
+   ],
+   [
+    "ORDER 2",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 115,
+  "id": "ECCMIS-P02-0115",
+  "type": "NOTICE OF MOTION",
+  "words": 2145,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP.282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CAP 130",
+    1
+   ],
+   [
+    "CAP 138",
+    1
+   ],
+   [
+    "ARTICLE 61 (1) (D)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 116,
+  "id": "ECCMIS-P02-0116",
+  "type": "CHAMBER SUMMONS",
+  "words": 2106,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    2
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP.282",
+    1
+   ],
+   [
+    "ORDER 41 RULE 2",
+    1
+   ],
+   [
+    "ARTICLE 51",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 117,
+  "id": "ECCMIS-P02-0117",
+  "type": "AFFIDAVIT IN SUPPORT",
+  "words": 2872,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP138",
+    2
+   ],
+   [
+    "SECTION 175",
+    1
+   ],
+   [
+    "CAP 138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 118,
+  "id": "ECCMIS-P02-0118",
+  "type": "NOTICE OF MOTION",
+  "words": 911,
+  "paras": 22,
+  "annex": 0,
+  "provisions": [
+   [
+    "JUDICATURE ACT",
+    2
+   ],
+   [
+    "CAP 13",
+    2
+   ],
+   [
+    "SECTION 36",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP. 227",
+    1
+   ],
+   [
+    "CAP. 230",
+    1
+   ],
+   [
+    "CAP. 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 119,
+  "id": "ECCMIS-P02-0119",
+  "type": "PETITION",
+  "words": 734,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    1
+   ],
+   [
+    "SECTION 150",
+    1
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "ARTICLE 60",
+    1
+   ],
+   [
+    "CAP 176",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 120,
+  "id": "ECCMIS-P02-0120",
+  "type": "UNCLASSIFIED FILING",
+  "words": 734,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 138",
+    1
+   ],
+   [
+    "SECTION 150",
+    1
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "ARTICLE 60",
+    1
+   ],
+   [
+    "CAP 176",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 121,
+  "id": "ECCMIS-P02-0121",
+  "type": "AMENDED PLAINT",
+  "words": 573,
+  "paras": 7,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 122,
+  "id": "ECCMIS-P02-0122",
+  "type": "TRIAL BUNDLE",
+  "words": 2408,
+  "paras": 18,
+  "annex": 1,
+  "provisions": [
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "ORDER 36R",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 123,
+  "id": "ECCMIS-P02-0123",
+  "type": "NOTICE OF MOTION",
+  "words": 1779,
+  "paras": 30,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 16",
+    1
+   ],
+   [
+    "ORDER 51 RULE 6",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CAP. 284",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 124,
+  "id": "ECCMIS-P02-0124",
+  "type": "NOTICE OF MOTION",
+  "words": 1778,
+  "paras": 30,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 16",
+    1
+   ],
+   [
+    "ORDER 51 RULE 6",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CAP. 284",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 125,
+  "id": "ECCMIS-P02-0125",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 361,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 126,
+  "id": "ECCMIS-P02-0126",
+  "type": "PLAINT",
+  "words": 3020,
+  "paras": 23,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "ORDER 36 RULE 2",
+    2
+   ],
+   [
+    "SECTION 1813",
+    1
+   ],
+   [
+    "SECTION 192(4)",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 127,
+  "id": "ECCMIS-P02-0127",
+  "type": "WRITTEN PRELIMINARY OBJECTION",
+  "words": 4394,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    5
+   ],
+   [
+    "SECTION 153",
+    4
+   ],
+   [
+    "CAP 138",
+    3
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "CAP 176",
+    1
+   ],
+   [
+    "SECTION 189",
+    1
+   ],
+   [
+    "ORDER5 RULE 8",
+    1
+   ],
+   [
+    "ORDER 15 RULE2O",
+    1
+   ],
+   [
+    "SECTION 141",
+    1
+   ],
+   [
+    "SECTION 138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 128,
+  "id": "ECCMIS-P02-0128",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 385,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 36 RULE 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 129,
+  "id": "ECCMIS-P02-0129",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 2641,
+  "paras": 18,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    6
+   ],
+   [
+    "ORDER 36",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    2
+   ],
+   [
+    "ORDER 36 RULE 301",
+    1
+   ],
+   [
+    "ORDER 36 RULE 1",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 130,
+  "id": "ECCMIS-P02-0130",
+  "type": "PLAINT",
+  "words": 1397,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "signature block"
+  ]
+ },
+ {
+  "n": 131,
+  "id": "ECCMIS-P02-0131",
+  "type": "PLAINT",
+  "words": 1135,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "prayer/orders sought",
+   "signature block"
+  ]
+ },
+ {
+  "n": 132,
+  "id": "ECCMIS-P02-0132",
+  "type": "PLAINT",
+  "words": 3811,
+  "paras": 17,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 133,
+  "id": "ECCMIS-P02-0133",
+  "type": "PLAINT",
+  "words": 3879,
+  "paras": 17,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 134,
+  "id": "ECCMIS-P02-0134",
+  "type": "PLAINT",
+  "words": 4569,
+  "paras": 18,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 135,
+  "id": "ECCMIS-P02-0135",
+  "type": "PETITION",
+  "words": 277,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP.138",
+    2
+   ],
+   [
+    "CAP140A",
+    1
+   ],
+   [
+    "CAP.15",
+    1
+   ]
+  ],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 136,
+  "id": "ECCMIS-P02-0136",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 319,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 137,
+  "id": "ECCMIS-P02-0137",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 547,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 138,
+  "id": "ECCMIS-P02-0138",
+  "type": "NOTICE OF MOTION",
+  "words": 1936,
+  "paras": 25,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "SECTION 96",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER 36",
+    1
+   ],
+   [
+    "ORDER 51",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 73",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 139,
+  "id": "ECCMIS-P02-0139",
+  "type": "BILL OF COSTS",
+  "words": 488,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 140,
+  "id": "ECCMIS-P02-0140",
+  "type": "BILL OF COSTS",
+  "words": 487,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 141,
+  "id": "ECCMIS-P02-0141",
+  "type": "PLAINT",
+  "words": 40,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 142,
+  "id": "ECCMIS-P02-0142",
+  "type": "NOTICE OF MOTION",
+  "words": 932,
+  "paras": 17,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP.71",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 143,
+  "id": "ECCMIS-P02-0143",
+  "type": "NOTICE OF MOTION",
+  "words": 852,
+  "paras": 19,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 7L",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 144,
+  "id": "ECCMIS-P02-0144",
+  "type": "AFFIDAVIT IN REPLY",
+  "words": 3148,
+  "paras": 23,
+  "annex": 1,
+  "provisions": [
+   [
+    "SECTION 82",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER 46",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures"
+  ]
+ },
+ {
+  "n": 145,
+  "id": "ECCMIS-P02-0145",
+  "type": "PLAINT",
+  "words": 883,
+  "paras": 19,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 146,
+  "id": "ECCMIS-P02-0146",
+  "type": "PLAINT",
+  "words": 893,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 147,
+  "id": "ECCMIS-P02-0147",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 42,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 148,
+  "id": "ECCMIS-P02-0148",
+  "type": "CHAMBER SUMMONS",
+  "words": 1203,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 149,
+  "id": "ECCMIS-P02-0149",
+  "type": "CHAMBER SUMMONS",
+  "words": 1219,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 150,
+  "id": "ECCMIS-P02-0150",
+  "type": "NOTICE OF MOTION",
+  "words": 728,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 24",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 31",
+    1
+   ],
+   [
+    "CAP 24L",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 151,
+  "id": "ECCMIS-P02-0151",
+  "type": "NOTICE OF MOTION",
+  "words": 799,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 24",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 31",
+    1
+   ],
+   [
+    "CAP 24L",
+    1
+   ],
+   [
+    "SECTION 13(4)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 152,
+  "id": "ECCMIS-P02-0152",
+  "type": "NOTICE OF MOTION",
+  "words": 803,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 24",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 31",
+    1
+   ],
+   [
+    "CAP24",
+    1
+   ],
+   [
+    "SECTION 13(4)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 153,
+  "id": "ECCMIS-P02-0153",
+  "type": "NOTICE OF MOTION",
+  "words": 912,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 24",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 31",
+    1
+   ],
+   [
+    "CAP 24L",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 154,
+  "id": "ECCMIS-P02-0154",
+  "type": "NOTICE OF MOTION",
+  "words": 867,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 155,
+  "id": "ECCMIS-P02-0155",
+  "type": "NOTICE OF MOTION",
+  "words": 1096,
+  "paras": 37,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 2I",
+    1
+   ],
+   [
+    "CAP 24",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 156,
+  "id": "ECCMIS-P02-0156",
+  "type": "NOTICE OF MOTION",
+  "words": 992,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 2I",
+    1
+   ],
+   [
+    "CAP 24",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 157,
+  "id": "ECCMIS-P02-0157",
+  "type": "NOTICE OF MOTION",
+  "words": 792,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 21",
+    1
+   ],
+   [
+    "CAP 24",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 158,
+  "id": "ECCMIS-P02-0158",
+  "type": "NOTICE OF MOTION",
+  "words": 756,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 21",
+    1
+   ],
+   [
+    "CAP 24",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 159,
+  "id": "ECCMIS-P02-0159",
+  "type": "NOTICE OF MOTION",
+  "words": 739,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "grounds"
+  ]
+ },
+ {
+  "n": 160,
+  "id": "ECCMIS-P02-0160",
+  "type": "NOTICE OF MOTION",
+  "words": 805,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 52R",
+    1
+   ],
+   [
+    "CAP71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 161,
+  "id": "ECCMIS-P02-0161",
+  "type": "NOTICE OF MOTION",
+  "words": 1749,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 59",
+    3
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP.282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 162,
+  "id": "ECCMIS-P02-0162",
+  "type": "NOTICE OF MOTION",
+  "words": 799,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 21",
+    1
+   ],
+   [
+    "CAP 24",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 163,
+  "id": "ECCMIS-P02-0163",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 919,
+  "paras": 0,
+  "annex": 5,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 164,
+  "id": "ECCMIS-P02-0164",
+  "type": "DEFAULT JUDGMENT",
+  "words": 261,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 165,
+  "id": "ECCMIS-P02-0165",
+  "type": "PLAINT",
+  "words": 886,
+  "paras": 23,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 166,
+  "id": "ECCMIS-P02-0166",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 395,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 167,
+  "id": "ECCMIS-P02-0167",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 397,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 168,
+  "id": "ECCMIS-P02-0168",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 448,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 169,
+  "id": "ECCMIS-P02-0169",
+  "type": "CHAMBER SUMMONS",
+  "words": 861,
+  "paras": 21,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 170,
+  "id": "ECCMIS-P02-0170",
+  "type": "NOTICE OF MOTION",
+  "words": 1649,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 8",
+    1
+   ],
+   [
+    "ORDER 9",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 171,
+  "id": "ECCMIS-P02-0171",
+  "type": "NOTICE OF MOTION",
+  "words": 1253,
+  "paras": 35,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP.282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 172,
+  "id": "ECCMIS-P02-0172",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 831,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block"
+  ]
+ },
+ {
+  "n": 173,
+  "id": "ECCMIS-P02-0173",
+  "type": "WITNESS STATEMENT",
+  "words": 1588,
+  "paras": 19,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 174,
+  "id": "ECCMIS-P02-0174",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3977,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 26(1)",
+    1
+   ],
+   [
+    "ARTICLE 237 (L)",
+    1
+   ],
+   [
+    "SECTION 2",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP 236",
+    1
+   ],
+   [
+    "SECTION 59",
+    1
+   ],
+   [
+    "CAP 23O",
+    1
+   ],
+   [
+    "CAP 24O",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 175,
+  "id": "ECCMIS-P02-0175",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 1336,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 10",
+    1
+   ],
+   [
+    "SECTION 9(2)",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "CAP. 284",
+    1
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "CAP 292",
+    1
+   ],
+   [
+    "SECTION 117",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "SECTION 121",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 176,
+  "id": "ECCMIS-P02-0176",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 1115,
+  "paras": 9,
+  "annex": 1,
+  "provisions": [
+   [
+    "ORDER 6 RULE 26",
+    1
+   ],
+   [
+    "ORDER 9 RULE 1",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 9",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 177,
+  "id": "ECCMIS-P02-0177",
+  "type": "PLAINT",
+  "words": 936,
+  "paras": 20,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "MAGISTRATES COURTS ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 178,
+  "id": "ECCMIS-P02-0178",
+  "type": "UNCLASSIFIED FILING",
+  "words": 848,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 179,
+  "id": "ECCMIS-P02-0179",
+  "type": "NOTICE OF MOTION",
+  "words": 1341,
+  "paras": 22,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 71",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "SECTION 5",
+    1
+   ],
+   [
+    "CAP 9",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 180,
+  "id": "ECCMIS-P02-0180",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 1018,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 0",
+    1
+   ],
+   [
+    "ORDER 9",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 181,
+  "id": "ECCMIS-P02-0181",
+  "type": "UNCLASSIFIED FILING",
+  "words": 1603,
+  "paras": 10,
+  "annex": 1,
+  "provisions": [
+   [
+    "ORDER 4",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 182,
+  "id": "ECCMIS-P02-0182",
+  "type": "SPECIALLY ENDORSED PLAINT",
+  "words": 3149,
+  "paras": 31,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "ORDER 35 RULE 2",
+    1
+   ],
+   [
+    "ORDER 36 RULE 2",
+    1
+   ],
+   [
+    "SECTION 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 183,
+  "id": "ECCMIS-P02-0183",
+  "type": "PETITION",
+  "words": 2190,
+  "paras": 25,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP138A",
+    2
+   ],
+   [
+    "CAP 138",
+    2
+   ],
+   [
+    "CAP138",
+    2
+   ],
+   [
+    "ARTICLE 61 (1)(D)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 184,
+  "id": "ECCMIS-P02-0184",
+  "type": "UNCLASSIFIED FILING",
+  "words": 2192,
+  "paras": 25,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP138A",
+    2
+   ],
+   [
+    "CAP 138",
+    2
+   ],
+   [
+    "CAP138",
+    2
+   ],
+   [
+    "ARTICLE 61 (1)(D)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 185,
+  "id": "ECCMIS-P02-0185",
+  "type": "AMENDED PLAINT",
+  "words": 808,
+  "paras": 17,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "authorities"
+  ]
+ },
+ {
+  "n": 186,
+  "id": "ECCMIS-P02-0186",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 2252,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 41",
+    1
+   ],
+   [
+    "ARTICLE 37",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds"
+  ]
+ },
+ {
+  "n": 187,
+  "id": "ECCMIS-P02-0187",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 354,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 188,
+  "id": "ECCMIS-P02-0188",
+  "type": "LIST OF AUTHORITIES",
+  "words": 14027,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    7
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "SECTION 82",
+    5
+   ],
+   [
+    "ORDER 46",
+    2
+   ],
+   [
+    "SECTION 15",
+    2
+   ],
+   [
+    "SECTION 2",
+    2
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "ORDER 46 RULE 1",
+    1
+   ],
+   [
+    "CAP65",
+    1
+   ],
+   [
+    "CAP.205",
+    1
+   ],
+   [
+    "SECTION 184",
+    1
+   ],
+   [
+    "SECTION174H",
+    1
+   ],
+   [
+    "SECTION 1",
+    1
+   ],
+   [
+    "ARTICLE 132(2)",
+    1
+   ],
+   [
+    "ARTICLE 12602",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 189,
+  "id": "ECCMIS-P02-0189",
+  "type": "LIST OF AUTHORITIES",
+  "words": 147537,
+  "paras": 259,
+  "annex": 2,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    22
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    18
+   ],
+   [
+    "ORDER 42",
+    12
+   ],
+   [
+    "SECTION 83",
+    11
+   ],
+   [
+    "SECTION 17",
+    11
+   ],
+   [
+    "JUDICATURE ACT",
+    6
+   ],
+   [
+    "INSOLVENCY ACT",
+    6
+   ],
+   [
+    "SECTION 82",
+    5
+   ],
+   [
+    "ORDER 46",
+    5
+   ],
+   [
+    "ARTICLE 28",
+    5
+   ],
+   [
+    "ORDER 47",
+    4
+   ],
+   [
+    "SECTION 2",
+    4
+   ],
+   [
+    "SECTION 57",
+    4
+   ],
+   [
+    "ORDER 9",
+    3
+   ],
+   [
+    "SECTION 101",
+    3
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 190,
+  "id": "ECCMIS-P02-0190",
+  "type": "NOTICE OF APPEAL",
+  "words": 229,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 191,
+  "id": "ECCMIS-P02-0191",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 45,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 192,
+  "id": "ECCMIS-P02-0192",
+  "type": "APPLICATION FOR REVISION",
+  "words": 3607,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 48",
+    1
+   ],
+   [
+    "CAP 122",
+    1
+   ],
+   [
+    "SECTION 37O",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 16",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 193,
+  "id": "ECCMIS-P02-0193",
+  "type": "PLAINT",
+  "words": 5907,
+  "paras": 30,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 9",
+    4
+   ],
+   [
+    "ORDER 36",
+    2
+   ],
+   [
+    "SECTION 12",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 36 RULE 1",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 262",
+    1
+   ],
+   [
+    "SECTION 8",
+    1
+   ],
+   [
+    "SECTION 5",
+    1
+   ],
+   [
+    "SECTION2",
+    1
+   ],
+   [
+    "ARTICLE 42",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 194,
+  "id": "ECCMIS-P02-0194",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 4027,
+  "paras": 0,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    4
+   ],
+   [
+    "ORDER 10",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 82C",
+    1
+   ],
+   [
+    "SECTION 4",
+    1
+   ],
+   [
+    "SECTION 69(1)(C)",
+    1
+   ],
+   [
+    "SECTION 72(1)",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 195,
+  "id": "ECCMIS-P02-0195",
+  "type": "UNCLASSIFIED FILING",
+  "words": 10607,
+  "paras": 23,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 15",
+    11
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    8
+   ],
+   [
+    "ORDER 6 RULE 20",
+    7
+   ],
+   [
+    "SECTION 61",
+    7
+   ],
+   [
+    "ARTICLE 126(2)(E)",
+    4
+   ],
+   [
+    "SECTION 55",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    3
+   ],
+   [
+    "SECTION 60",
+    3
+   ],
+   [
+    "SECTION 58",
+    3
+   ],
+   [
+    "ORDER 52 RULE 3",
+    2
+   ],
+   [
+    "ORDER 6 RULE 22",
+    2
+   ],
+   [
+    "ARTICLE 61(F)",
+    2
+   ],
+   [
+    "SECTION 61 (1)",
+    2
+   ],
+   [
+    "SECTION 59",
+    2
+   ],
+   [
+    "SECTION 95",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 196,
+  "id": "ECCMIS-P02-0196",
+  "type": "UNCLASSIFIED FILING",
+  "words": 3394,
+  "paras": 19,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 15",
+    5
+   ],
+   [
+    "ARTICLE 61",
+    3
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 16",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ARTICLE 139(1)",
+    1
+   ],
+   [
+    "ARTICLE 42",
+    1
+   ],
+   [
+    "ARTICLE 20",
+    1
+   ],
+   [
+    "ARTICLE 60",
+    1
+   ],
+   [
+    "ARTICLE 139",
+    1
+   ],
+   [
+    "ARTICLE 61(F)",
+    1
+   ],
+   [
+    "ARTICLE 64 (1)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 197,
+  "id": "ECCMIS-P02-0197",
+  "type": "UNCLASSIFIED FILING",
+  "words": 1859,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 140",
+    4
+   ],
+   [
+    "CAP. 243",
+    2
+   ],
+   [
+    "SECTION 15",
+    2
+   ],
+   [
+    "SECTION 8",
+    2
+   ],
+   [
+    "SECTION 8 (SUPRA)",
+    1
+   ],
+   [
+    "ARTICLE 61 (F)",
+    1
+   ],
+   [
+    "ARTICLE 64",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 198,
+  "id": "ECCMIS-P02-0198",
+  "type": "UNCLASSIFIED FILING",
+  "words": 4028,
+  "paras": 0,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    4
+   ],
+   [
+    "ORDER 10",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 82C",
+    1
+   ],
+   [
+    "SECTION 4",
+    1
+   ],
+   [
+    "SECTION 69(1)(C)",
+    1
+   ],
+   [
+    "SECTION 72(1)",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 199,
+  "id": "ECCMIS-P02-0199",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3169,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    8
+   ],
+   [
+    "ORDER 43 RULE 4",
+    5
+   ],
+   [
+    "JUDICATURE ACT",
+    3
+   ],
+   [
+    "CAP 16",
+    2
+   ],
+   [
+    "ORDER 22 RULE 23",
+    2
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "SECTION 61",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "SECTION 4(1)",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "ORDER 3 RULE 1",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 200,
+  "id": "ECCMIS-P02-0200",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 523,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 201,
+  "id": "ECCMIS-P02-0201",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 6367,
+  "paras": 18,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP172",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 162",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 202,
+  "id": "ECCMIS-P02-0202",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3757,
+  "paras": 41,
+  "annex": 6,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    8
+   ],
+   [
+    "ORDER 32",
+    8
+   ],
+   [
+    "SECTION 82",
+    4
+   ],
+   [
+    "CAP. 282",
+    4
+   ],
+   [
+    "ORDER 9 RULE 27",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "CAP. 308",
+    3
+   ],
+   [
+    "ORDER 46",
+    2
+   ],
+   [
+    "ORDER 46 RULE 1",
+    2
+   ],
+   [
+    "SECTION 98",
+    2
+   ],
+   [
+    "ORDER 32 RULE 15",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "S.I. 71",
+    1
+   ],
+   [
+    "CAP. 284",
+    1
+   ],
+   [
+    "SECTION 7",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 203,
+  "id": "ECCMIS-P02-0203",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1794,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 5 RULE 1",
+    4
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    3
+   ],
+   [
+    "SECTION 153",
+    2
+   ],
+   [
+    "CAP. 138",
+    2
+   ],
+   [
+    "ORDER 5",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 5 RULE 18",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP. 16",
+    1
+   ],
+   [
+    "S.I. 141",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 204,
+  "id": "ECCMIS-P02-0204",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 1096,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "LOCAL GOVERNMENTS ACT",
+    1
+   ],
+   [
+    "CAP. 138",
+    1
+   ],
+   [
+    "CAP. 177",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 205,
+  "id": "ECCMIS-P02-0205",
+  "type": "AFFIDAVIT IN REJOINDER",
+  "words": 882,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 206,
+  "id": "ECCMIS-P02-0206",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3350,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 15",
+    3
+   ],
+   [
+    "SECTION 61",
+    3
+   ],
+   [
+    "SECTION 153",
+    2
+   ],
+   [
+    "SECTION 15(A)",
+    2
+   ],
+   [
+    "SECTION 151",
+    2
+   ],
+   [
+    "ARTICLE 61 (1)(F)",
+    1
+   ],
+   [
+    "SECTION 15(1)",
+    1
+   ],
+   [
+    "CAP. 176",
+    1
+   ],
+   [
+    "CAP 138",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER 52 RULE 1",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 61(1)(A)",
+    1
+   ],
+   [
+    "SECTION 4(2)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 207,
+  "id": "ECCMIS-P02-0207",
+  "type": "AFFIDAVIT",
+  "words": 1216,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 208,
+  "id": "ECCMIS-P02-0208",
+  "type": "LIST OF AUTHORITIES",
+  "words": 72434,
+  "paras": 39,
+  "annex": 23,
+  "provisions": [
+   [
+    "ARTICLE 62",
+    8
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    7
+   ],
+   [
+    "JUDICATURE ACT",
+    4
+   ],
+   [
+    "ARTICLE 6L",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    3
+   ],
+   [
+    "SECTION 58 (3) (C)",
+    3
+   ],
+   [
+    "SECTION 50 (3)",
+    3
+   ],
+   [
+    "SECTION 57 (L)",
+    3
+   ],
+   [
+    "SECTION 67",
+    3
+   ],
+   [
+    "SECTION 66",
+    3
+   ],
+   [
+    "SECTION 98",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "ORDER 50 RULE 8",
+    2
+   ],
+   [
+    "SECTION 57 (3)",
+    2
+   ],
+   [
+    "SECTION 55 (2)",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 209,
+  "id": "ECCMIS-P02-0209",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 9101,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 119(3)",
+    8
+   ],
+   [
+    "ARTICLE 128(3)",
+    8
+   ],
+   [
+    "ARTICLE 119",
+    7
+   ],
+   [
+    "ARTICLE 230(2)",
+    5
+   ],
+   [
+    "JUDICATURE ACT",
+    3
+   ],
+   [
+    "CAP.16",
+    2
+   ],
+   [
+    "ARTICLE 227",
+    2
+   ],
+   [
+    "ARTICLE 126 (2)(E)",
+    1
+   ],
+   [
+    "ARTICLE 119(5)",
+    1
+   ],
+   [
+    "ARTICLE 225(1)",
+    1
+   ],
+   [
+    "SECTION 13(6)",
+    1
+   ],
+   [
+    "CAP. 32",
+    1
+   ],
+   [
+    "SECTION 11(3)",
+    1
+   ],
+   [
+    "CAP 171",
+    1
+   ],
+   [
+    "SECTION 160",
+    1
+   ]
+  ],
+  "structure": [
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 210,
+  "id": "ECCMIS-P02-0210",
+  "type": "NOTICE OF MOTION",
+  "words": 5920,
+  "paras": 21,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 62",
+    6
+   ],
+   [
+    "CAP 12",
+    2
+   ],
+   [
+    "ARTICLE 24",
+    2
+   ],
+   [
+    "SECTION 4(1)(G)",
+    2
+   ],
+   [
+    "SECTION 4",
+    2
+   ],
+   [
+    "ARTICLE 5",
+    2
+   ],
+   [
+    "CAP.282",
+    1
+   ],
+   [
+    "SECTION 3(1)",
+    1
+   ],
+   [
+    "SECTION 98O",
+    1
+   ],
+   [
+    "ARTICLE 8A",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 211,
+  "id": "ECCMIS-P02-0211",
+  "type": "CHAMBER SUMMONS",
+  "words": 987,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 138 (1)",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 19264",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 212,
+  "id": "ECCMIS-P02-0212",
+  "type": "SUMMONS",
+  "words": 988,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 138 (1)",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 19264",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 213,
+  "id": "ECCMIS-P02-0213",
+  "type": "APPLICATION TO ADD PARTIES",
+  "words": 2068,
+  "paras": 8,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER1 RULE 10",
+    1
+   ],
+   [
+    "ORDER6 RULE 19",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 214,
+  "id": "ECCMIS-P02-0214",
+  "type": "NOTICE",
+  "words": 2069,
+  "paras": 8,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER1 RULE 10",
+    1
+   ],
+   [
+    "ORDER6 RULE 19",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.16",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 215,
+  "id": "ECCMIS-P02-0215",
+  "type": "CHAMBER SUMMONS",
+  "words": 915,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 138(1)",
+    1
+   ],
+   [
+    "SECTION 284",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 216,
+  "id": "ECCMIS-P02-0216",
+  "type": "SUMMONS",
+  "words": 916,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "SECTION 138(1)",
+    1
+   ],
+   [
+    "SECTION 284",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 217,
+  "id": "ECCMIS-P02-0217",
+  "type": "UNCLASSIFIED FILING",
+  "words": 1083,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 218,
+  "id": "ECCMIS-P02-0218",
+  "type": "NOTICE OF MOTION",
+  "words": 1077,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 106",
+    1
+   ],
+   [
+    "ORDER 38 RULE 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 219,
+  "id": "ECCMIS-P02-0219",
+  "type": "WITNESS STATEMENT",
+  "words": 957,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 220,
+  "id": "ECCMIS-P02-0220",
+  "type": "TRIAL BUNDLE",
+  "words": 4615,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "LAND ACT",
+    2
+   ],
+   [
+    "CAP162",
+    1
+   ],
+   [
+    "CAP 230",
+    1
+   ],
+   [
+    "SECTION 10O",
+    1
+   ],
+   [
+    "CAP.72",
+    1
+   ],
+   [
+    "SECTION 28",
+    1
+   ],
+   [
+    "CAP324",
+    1
+   ],
+   [
+    "SECTION 28(1)(A)",
+    1
+   ],
+   [
+    "CAP 324A",
+    1
+   ],
+   [
+    "CAP. 230",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 221,
+  "id": "ECCMIS-P02-0221",
+  "type": "UNCLASSIFIED FILING",
+  "words": 837,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block"
+  ]
+ },
+ {
+  "n": 222,
+  "id": "ECCMIS-P02-0222",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 543,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 223,
+  "id": "ECCMIS-P02-0223",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 30794,
+  "paras": 51,
+  "annex": 20,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    21
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    10
+   ],
+   [
+    "SECTION 5",
+    5
+   ],
+   [
+    "ARTICLE 126",
+    4
+   ],
+   [
+    "SECTION 64",
+    4
+   ],
+   [
+    "SECTION 64(1)(A)",
+    4
+   ],
+   [
+    "ORDER 16",
+    3
+   ],
+   [
+    "SECTION 98",
+    3
+   ],
+   [
+    "ARTICLE 126(2)",
+    3
+   ],
+   [
+    "SECTION 6",
+    3
+   ],
+   [
+    "SECTION 64 (1) (A)",
+    3
+   ],
+   [
+    "ARTICLE 126(2)(E)",
+    2
+   ],
+   [
+    "JUDICATURE ACT",
+    2
+   ],
+   [
+    "CAP 13",
+    2
+   ],
+   [
+    "SECTION 15",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 224,
+  "id": "ECCMIS-P02-0224",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 12663,
+  "paras": 169,
+  "annex": 3,
+  "provisions": [
+   [
+    "SECTION 92(1)",
+    11
+   ],
+   [
+    "CAP.177",
+    7
+   ],
+   [
+    "CAP 177",
+    6
+   ],
+   [
+    "CAP. 177",
+    5
+   ],
+   [
+    "SECTION 41(1)",
+    5
+   ],
+   [
+    "SECTION 80(1)",
+    4
+   ],
+   [
+    "CAP 99",
+    3
+   ],
+   [
+    "SECTION 8(4)",
+    3
+   ],
+   [
+    "SECTION 8",
+    3
+   ],
+   [
+    "SECTION 92 (1)",
+    2
+   ],
+   [
+    "SECTION 41 (1)",
+    2
+   ],
+   [
+    "SECTION 92",
+    2
+   ],
+   [
+    "SECTION 80(1)(C)",
+    2
+   ],
+   [
+    "SECTION 41",
+    2
+   ],
+   [
+    "SECTION 8(2)",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 225,
+  "id": "ECCMIS-P02-0225",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 720,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 150(4)",
+    1
+   ],
+   [
+    "CAP.138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 226,
+  "id": "ECCMIS-P02-0226",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1302,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP138",
+    1
+   ],
+   [
+    "CAP 177",
+    1
+   ],
+   [
+    "SECTION 150(4)",
+    1
+   ],
+   [
+    "CAP 138",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 227,
+  "id": "ECCMIS-P02-0227",
+  "type": "AFFIDAVIT IN REPLY",
+  "words": 1587,
+  "paras": 19,
+  "annex": 2,
+  "provisions": [
+   [
+    "CAP. 8",
+    1
+   ]
+  ],
+  "structure": [
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 228,
+  "id": "ECCMIS-P02-0228",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 13726,
+  "paras": 24,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    8
+   ],
+   [
+    "ORDER 5 RULE 16",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "ORDER 36",
+    1
+   ],
+   [
+    "ORDER 7",
+    1
+   ],
+   [
+    "SECTION 34",
+    1
+   ],
+   [
+    "CAP 3",
+    1
+   ],
+   [
+    "ORDER 19 RULE 3",
+    1
+   ],
+   [
+    "ORDER 36 RULE 5",
+    1
+   ],
+   [
+    "SECTION 66 (3)",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "SECTION 61(3)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 229,
+  "id": "ECCMIS-P02-0229",
+  "type": "AMENDED PLAINT",
+  "words": 6955,
+  "paras": 12,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP.230",
+    2
+   ],
+   [
+    "CAP162",
+    1
+   ],
+   [
+    "CAP268",
+    1
+   ],
+   [
+    "CAP 230",
+    1
+   ],
+   [
+    "CAP0",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ],
+   [
+    "CAP. 236",
+    1
+   ],
+   [
+    "CAP. 240",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 230,
+  "id": "ECCMIS-P02-0230",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 459,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 36 RULE 4",
+    1
+   ],
+   [
+    "ORDER 36 RULE4",
+    1
+   ]
+  ],
+  "structure": [
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 231,
+  "id": "ECCMIS-P02-0231",
+  "type": "UNCLASSIFIED FILING",
+  "words": 1529,
+  "paras": 17,
+  "annex": 3,
+  "provisions": [
+   [
+    "SECTION 1 (3)",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 232,
+  "id": "ECCMIS-P02-0232",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1530,
+  "paras": 17,
+  "annex": 3,
+  "provisions": [
+   [
+    "SECTION 1 (3)",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 233,
+  "id": "ECCMIS-P02-0233",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 549,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ],
+   [
+    "ORDER 36 RULE 32",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 234,
+  "id": "ECCMIS-P02-0234",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 1125,
+  "paras": 9,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures"
+  ]
+ },
+ {
+  "n": 235,
+  "id": "ECCMIS-P02-0235",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 266,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 236,
+  "id": "ECCMIS-P02-0236",
+  "type": "NOTICE OF MOTION",
+  "words": 1034,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 237,
+  "id": "ECCMIS-P02-0237",
+  "type": "NOTICE OF MOTION",
+  "words": 1034,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 238,
+  "id": "ECCMIS-P02-0238",
+  "type": "MEDIATION SUMMARY",
+  "words": 747,
+  "paras": 23,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 239,
+  "id": "ECCMIS-P02-0239",
+  "type": "PLAINT",
+  "words": 3275,
+  "paras": 10,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 240,
+  "id": "ECCMIS-P02-0240",
+  "type": "PLAINT",
+  "words": 3542,
+  "paras": 16,
+  "annex": 6,
+  "provisions": [
+   [
+    "CAP 61",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 241,
+  "id": "ECCMIS-P02-0241",
+  "type": "PLAINT",
+  "words": 40,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 242,
+  "id": "ECCMIS-P02-0242",
+  "type": "UNCLASSIFIED FILING",
+  "words": 701,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "ORDER 51R",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 243,
+  "id": "ECCMIS-P02-0243",
+  "type": "UNCLASSIFIED FILING",
+  "words": 41,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "signature block"
+  ]
+ },
+ {
+  "n": 244,
+  "id": "ECCMIS-P02-0244",
+  "type": "NOTICE OF MOTION",
+  "words": 1451,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 245,
+  "id": "ECCMIS-P02-0245",
+  "type": "NOTICE OF MOTION",
+  "words": 1457,
+  "paras": 10,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 246,
+  "id": "ECCMIS-P02-0246",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 242,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 22 RULE 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 247,
+  "id": "ECCMIS-P02-0247",
+  "type": "WARRANT OF ARREST",
+  "words": 315,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 248,
+  "id": "ECCMIS-P02-0248",
+  "type": "APPLICATION FOR EXECUTION",
+  "words": 254,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 44(1)",
+    1
+   ],
+   [
+    "ORDER 22 RULE 8",
+    1
+   ],
+   [
+    "ORDER 18T",
+    1
+   ]
+  ],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 249,
+  "id": "ECCMIS-P02-0249",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1139,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 36 RULE 4",
+    2
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 250,
+  "id": "ECCMIS-P02-0250",
+  "type": "WITNESS STATEMENT",
+  "words": 1296,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 251,
+  "id": "ECCMIS-P02-0251",
+  "type": "WITNESS STATEMENT",
+  "words": 1384,
+  "paras": 19,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 252,
+  "id": "ECCMIS-P02-0252",
+  "type": "WITNESS STATEMENT",
+  "words": 635,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 253,
+  "id": "ECCMIS-P02-0253",
+  "type": "WITNESS STATEMENT",
+  "words": 803,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 254,
+  "id": "ECCMIS-P02-0254",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 276,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 255,
+  "id": "ECCMIS-P02-0255",
+  "type": "AMENDED PLAINT",
+  "words": 3128,
+  "paras": 16,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 256,
+  "id": "ECCMIS-P02-0256",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 8517,
+  "paras": 50,
+  "annex": 15,
+  "provisions": [
+   [
+    "SECTION 38",
+    1
+   ],
+   [
+    "CAP. 238",
+    1
+   ],
+   [
+    "CAP.238",
+    1
+   ],
+   [
+    "CAP 295",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 257,
+  "id": "ECCMIS-P02-0257",
+  "type": "UNCLASSIFIED FILING",
+  "words": 8513,
+  "paras": 50,
+  "annex": 15,
+  "provisions": [
+   [
+    "SECTION 38",
+    1
+   ],
+   [
+    "CAP. 238",
+    1
+   ],
+   [
+    "CAP.238",
+    1
+   ],
+   [
+    "CAP 295",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 258,
+  "id": "ECCMIS-P02-0258",
+  "type": "WITNESS STATEMENT",
+  "words": 492,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 259,
+  "id": "ECCMIS-P02-0259",
+  "type": "SPECIALLY ENDORSED PLAINT",
+  "words": 2301,
+  "paras": 24,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 2",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 282",
+    1
+   ],
+   [
+    "CAP 284",
+    1
+   ],
+   [
+    "CAP.238",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 260,
+  "id": "ECCMIS-P02-0260",
+  "type": "PLAINT",
+  "words": 4320,
+  "paras": 18,
+  "annex": 6,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "ORDER 36",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP.7L",
+    1
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 261,
+  "id": "ECCMIS-P02-0261",
+  "type": "UNCLASSIFIED FILING",
+  "words": 4320,
+  "paras": 18,
+  "annex": 6,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "ORDER 36",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP.7L",
+    1
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 262,
+  "id": "ECCMIS-P02-0262",
+  "type": "PLAINT",
+  "words": 1982,
+  "paras": 18,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 263,
+  "id": "ECCMIS-P02-0263",
+  "type": "UNCLASSIFIED FILING",
+  "words": 1987,
+  "paras": 18,
+  "annex": 1,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 264,
+  "id": "ECCMIS-P02-0264",
+  "type": "PLAINT",
+  "words": 985,
+  "paras": 15,
+  "annex": 1,
+  "provisions": [
+   [
+    "ORDER 4 R.1",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 265,
+  "id": "ECCMIS-P02-0265",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3351,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 284",
+    2
+   ],
+   [
+    "SECTION 91",
+    2
+   ],
+   [
+    "ORDER 5 RULE 18",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP. 8",
+    1
+   ],
+   [
+    "SECTION 8",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ],
+   [
+    "SECTION 67",
+    1
+   ],
+   [
+    "SECTION 69",
+    1
+   ],
+   [
+    "SECTION 70",
+    1
+   ],
+   [
+    "SECTION 16",
+    1
+   ],
+   [
+    "SECTION 17",
+    1
+   ],
+   [
+    "ORDER 9 RULE 10",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "SECTION 32",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 266,
+  "id": "ECCMIS-P02-0266",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 895,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 267,
+  "id": "ECCMIS-P02-0267",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 891,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 268,
+  "id": "ECCMIS-P02-0268",
+  "type": "NOTICE OF MOTION",
+  "words": 2314,
+  "paras": 33,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "CAP 16",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "ORDER 4",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 269,
+  "id": "ECCMIS-P02-0269",
+  "type": "UNCLASSIFIED FILING",
+  "words": 2309,
+  "paras": 33,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "CAP 16",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "ORDER 4",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 270,
+  "id": "ECCMIS-P02-0270",
+  "type": "CHAMBER SUMMONS",
+  "words": 892,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 271,
+  "id": "ECCMIS-P02-0271",
+  "type": "SUMMONS",
+  "words": 896,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 272,
+  "id": "ECCMIS-P02-0272",
+  "type": "APPLICATION FOR TAXATION",
+  "words": 170,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 273,
+  "id": "ECCMIS-P02-0273",
+  "type": "BILL OF COSTS",
+  "words": 321,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 274,
+  "id": "ECCMIS-P02-0274",
+  "type": "UNCLASSIFIED FILING",
+  "words": 174,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "signature block"
+  ]
+ },
+ {
+  "n": 275,
+  "id": "ECCMIS-P02-0275",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 276,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block"
+  ]
+ },
+ {
+  "n": 276,
+  "id": "ECCMIS-P02-0276",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 215,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 277,
+  "id": "ECCMIS-P02-0277",
+  "type": "UNCLASSIFIED FILING",
+  "words": 75,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 278,
+  "id": "ECCMIS-P02-0278",
+  "type": "AGREEMENT",
+  "words": 812,
+  "paras": 3,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 279,
+  "id": "ECCMIS-P02-0279",
+  "type": "PLAINT",
+  "words": 40,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 280,
+  "id": "ECCMIS-P02-0280",
+  "type": "PLAINT",
+  "words": 1504,
+  "paras": 15,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER36",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "MAGISTRATES COURTS ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 281,
+  "id": "ECCMIS-P02-0281",
+  "type": "BILL OF COSTS",
+  "words": 440,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 282,
+  "id": "ECCMIS-P02-0282",
+  "type": "CERTIFICATE OF TAXATION",
+  "words": 132,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 283,
+  "id": "ECCMIS-P02-0283",
+  "type": "LETTER",
+  "words": 259,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption"
+  ]
+ },
+ {
+  "n": 284,
+  "id": "ECCMIS-P02-0284",
+  "type": "TAXED BILL OF COSTS",
+  "words": 462,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 285,
+  "id": "ECCMIS-P02-0285",
+  "type": "BILL OF COSTS",
+  "words": 372,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 286,
+  "id": "ECCMIS-P02-0286",
+  "type": "TAXED BILL OF COSTS",
+  "words": 173,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 287,
+  "id": "ECCMIS-P02-0287",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1019,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 138",
+    3
+   ],
+   [
+    "SECTION 15",
+    3
+   ],
+   [
+    "LOCAL GOVERNMENTS ACT",
+    2
+   ],
+   [
+    "ARTICLE 64(1)",
+    2
+   ],
+   [
+    "SECTION 151",
+    2
+   ],
+   [
+    "ARTICLE 61(1)(F)",
+    1
+   ],
+   [
+    "SECTION 15(1)",
+    1
+   ],
+   [
+    "CAP. 176",
+    1
+   ],
+   [
+    "SECTION 185",
+    1
+   ],
+   [
+    "SECTION 15(2)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block"
+  ]
+ },
+ {
+  "n": 288,
+  "id": "ECCMIS-P02-0288",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 929,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 289,
+  "id": "ECCMIS-P02-0289",
+  "type": "SUBMISSIONS IN REJOINDER",
+  "words": 930,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 290,
+  "id": "ECCMIS-P02-0290",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 1407,
+  "paras": 5,
+  "annex": 3,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ORDER 36 RULE 3",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 291,
+  "id": "ECCMIS-P02-0291",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 444,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "ORDER 9 RULE 6",
+    2
+   ],
+   [
+    "ORDER 25",
+    1
+   ]
+  ],
+  "structure": [
+   "jurat/affidavit",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 292,
+  "id": "ECCMIS-P02-0292",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 946,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 4",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 293,
+  "id": "ECCMIS-P02-0293",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 945,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP 4",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 294,
+  "id": "ECCMIS-P02-0294",
+  "type": "TRIAL BUNDLE",
+  "words": 2463,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 295,
+  "id": "ECCMIS-P02-0295",
+  "type": "WITNESS STATEMENT",
+  "words": 2618,
+  "paras": 5,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 296,
+  "id": "ECCMIS-P02-0296",
+  "type": "PLAINT",
+  "words": 2008,
+  "paras": 28,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "authorities"
+  ]
+ },
+ {
+  "n": 297,
+  "id": "ECCMIS-P02-0297",
+  "type": "PLAINT",
+  "words": 2011,
+  "paras": 28,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "LAND ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 298,
+  "id": "ECCMIS-P02-0298",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 572,
+  "paras": 11,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 299,
+  "id": "ECCMIS-P02-0299",
+  "type": "NOTICE OF MOTION",
+  "words": 8691,
+  "paras": 134,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    2
+   ],
+   [
+    "ARTICLE 126(2)",
+    1
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "ORDER 46",
+    1
+   ],
+   [
+    "ORDER 9 RULE 23",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 300,
+  "id": "ECCMIS-P02-0300",
+  "type": "NOTICE OF MOTION",
+  "words": 1268,
+  "paras": 21,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    3
+   ],
+   [
+    "CAP 73",
+    3
+   ],
+   [
+    "ORDER 52",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 301,
+  "id": "ECCMIS-P02-0301",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1798,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    4
+   ],
+   [
+    "SECTION 82",
+    3
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "ORDER 46 RULE 1",
+    2
+   ],
+   [
+    "ORDER 46",
+    1
+   ],
+   [
+    "SECTION 261",
+    1
+   ],
+   [
+    "SECTION82",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block"
+  ]
+ },
+ {
+  "n": 302,
+  "id": "ECCMIS-P02-0302",
+  "type": "TRIAL BUNDLE",
+  "words": 885,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 230",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 303,
+  "id": "ECCMIS-P02-0303",
+  "type": "JOINT SCHEDULING MEMORANDUM",
+  "words": 43,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 304,
+  "id": "ECCMIS-P02-0304",
+  "type": "BILL OF COSTS",
+  "words": 818,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 305,
+  "id": "ECCMIS-P02-0305",
+  "type": "NOTICE OF APPEAL",
+  "words": 310,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 306,
+  "id": "ECCMIS-P02-0306",
+  "type": "UNCLASSIFIED FILING",
+  "words": 2147,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 1",
+    1
+   ],
+   [
+    "ARTICLE 5",
+    1
+   ],
+   [
+    "ARTICLE 3",
+    1
+   ],
+   [
+    "ARTICLE 4",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block"
+  ]
+ },
+ {
+  "n": 307,
+  "id": "ECCMIS-P02-0307",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 1403,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "grounds"
+  ]
+ },
+ {
+  "n": 308,
+  "id": "ECCMIS-P02-0308",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 2155,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 34",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "SECTION 2",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 309,
+  "id": "ECCMIS-P02-0309",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 1505,
+  "paras": 24,
+  "annex": 1,
+  "provisions": [
+   [
+    "CAP. 61",
+    2
+   ],
+   [
+    "SECTION 63(L)",
+    1
+   ],
+   [
+    "CAP. 281",
+    1
+   ],
+   [
+    "ORDER 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "CAP.79",
+    1
+   ],
+   [
+    "CAP.28L",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ],
+   [
+    "CAP.43",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "annexures",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 310,
+  "id": "ECCMIS-P02-0310",
+  "type": "PLAINT",
+  "words": 922,
+  "paras": 17,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CAP 6",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 311,
+  "id": "ECCMIS-P02-0311",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 17360,
+  "paras": 6,
+  "annex": 0,
+  "provisions": [
+   [
+    "LOCAL GOVERNMENTS ACT",
+    4
+   ],
+   [
+    "SECTION 75",
+    3
+   ],
+   [
+    "CAP 138",
+    2
+   ],
+   [
+    "SECTION 151A",
+    2
+   ],
+   [
+    "SECTION 6",
+    2
+   ],
+   [
+    "SECTION 61",
+    2
+   ],
+   [
+    "SECTION 42",
+    2
+   ],
+   [
+    "SECTION 1C",
+    2
+   ],
+   [
+    "CAP 243",
+    1
+   ],
+   [
+    "CAP 140",
+    1
+   ],
+   [
+    "CAP. 6",
+    1
+   ],
+   [
+    "SECTION 145 (1)",
+    1
+   ],
+   [
+    "CAP 138V",
+    1
+   ],
+   [
+    "SECTION 147(1)",
+    1
+   ],
+   [
+    "SECTION147(1)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 312,
+  "id": "ECCMIS-P02-0312",
+  "type": "CHAMBER SUMMONS",
+  "words": 1294,
+  "paras": 16,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP 71",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 313,
+  "id": "ECCMIS-P02-0313",
+  "type": "WITNESS STATEMENT",
+  "words": 634,
+  "paras": 8,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 314,
+  "id": "ECCMIS-P02-0314",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 3589,
+  "paras": 6,
+  "annex": 1,
+  "provisions": [
+   [
+    "CAP 282",
+    7
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    4
+   ],
+   [
+    "ORDER 44",
+    3
+   ],
+   [
+    "CAP 16",
+    2
+   ],
+   [
+    "SECTION 98",
+    2
+   ],
+   [
+    "SECTION 79",
+    2
+   ],
+   [
+    "ARTICLE 126(2)(E)",
+    2
+   ],
+   [
+    "ORDER 51 RULE 6",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "ORDER 44 RULE 2O",
+    1
+   ],
+   [
+    "ARTICLE 42",
+    1
+   ],
+   [
+    "CAP282",
+    1
+   ],
+   [
+    "ORDER 19",
+    1
+   ],
+   [
+    "SECTION 791X(A)",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 315,
+  "id": "ECCMIS-P02-0315",
+  "type": "APPLICATION FOR DEFAULT JUDGMENT",
+  "words": 275,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 8",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 316,
+  "id": "ECCMIS-P02-0316",
+  "type": "NOTICE OF MOTION",
+  "words": 2620,
+  "paras": 35,
+  "annex": 4,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 291",
+    1
+   ],
+   [
+    "ORDER 5 RULE 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 317,
+  "id": "ECCMIS-P02-0317",
+  "type": "NOTICE OF MOTION",
+  "words": 2630,
+  "paras": 35,
+  "annex": 4,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "CAP 291",
+    1
+   ],
+   [
+    "ORDER 5 RULE 3",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 71",
+    1
+   ],
+   [
+    "CAP 8",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 318,
+  "id": "ECCMIS-P02-0318",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 7807,
+  "paras": 7,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 8",
+    1
+   ],
+   [
+    "ARTICLE 28",
+    1
+   ],
+   [
+    "SECTION 26",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ },
+ {
+  "n": 319,
+  "id": "ECCMIS-P02-0319",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 341,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 8",
+    1
+   ],
+   [
+    "CAP. 210",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 320,
+  "id": "ECCMIS-P02-0320",
+  "type": "NOTICE OF APPEAL",
+  "words": 332,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block"
+  ]
+ },
+ {
+  "n": 321,
+  "id": "ECCMIS-P02-0321",
+  "type": "NOTICE OF WITHDRAWAL OF APPEAL",
+  "words": 792,
+  "paras": 9,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 322,
+  "id": "ECCMIS-P02-0322",
+  "type": "NOTICE OF MOTION",
+  "words": 1671,
+  "paras": 14,
+  "annex": 0,
+  "provisions": [
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 323,
+  "id": "ECCMIS-P02-0323",
+  "type": "UNCLASSIFIED FILING",
+  "words": 46,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 324,
+  "id": "ECCMIS-P02-0324",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 2110,
+  "paras": 13,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP. 284",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "CAP. 219",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 325,
+  "id": "ECCMIS-P02-0325",
+  "type": "WRITTEN SUBMISSIONS",
+  "words": 409,
+  "paras": 2,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit"
+  ]
+ },
+ {
+  "n": 326,
+  "id": "ECCMIS-P02-0326",
+  "type": "UNCLASSIFIED FILING",
+  "words": 5027,
+  "paras": 34,
+  "annex": 0,
+  "provisions": [
+   [
+    "ARTICLE 26(2)",
+    2
+   ],
+   [
+    "ARTICLE 42",
+    2
+   ],
+   [
+    "ARTICLE 27",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block"
+  ]
+ },
+ {
+  "n": 327,
+  "id": "ECCMIS-P02-0327",
+  "type": "TAXED BILL OF COSTS",
+  "words": 4750,
+  "paras": 87,
+  "annex": 0,
+  "provisions": [
+   [
+    "SECTION 4(A)",
+    2
+   ],
+   [
+    "CAP. 344",
+    2
+   ],
+   [
+    "CAP. 267",
+    2
+   ],
+   [
+    "SECTION 11(1)(A)",
+    1
+   ],
+   [
+    "SECTION 18",
+    1
+   ],
+   [
+    "ORDER 5 RULE 1",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "ORDER 5 RULE 18",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 328,
+  "id": "ECCMIS-P02-0328",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 321,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 329,
+  "id": "ECCMIS-P02-0329",
+  "type": "UNCLASSIFIED FILING",
+  "words": 323,
+  "paras": 4,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "prayer/orders sought",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 330,
+  "id": "ECCMIS-P02-0330",
+  "type": "WRITTEN STATEMENT OF DEFENCE",
+  "words": 45,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 331,
+  "id": "ECCMIS-P02-0331",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 16344,
+  "paras": 32,
+  "annex": 12,
+  "provisions": [
+   [
+    "CAP.324",
+    4
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    3
+   ],
+   [
+    "CAP 324",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "SECTION 3",
+    1
+   ],
+   [
+    "CAP.116",
+    1
+   ],
+   [
+    "SECTION 23",
+    1
+   ],
+   [
+    "SECTION 28",
+    1
+   ],
+   [
+    "SECTION 45A",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ],
+   [
+    "CAP 0B",
+    1
+   ],
+   [
+    "SECTION 17(3)",
+    1
+   ],
+   [
+    "CAP.8",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 332,
+  "id": "ECCMIS-P02-0332",
+  "type": "UNCLASSIFIED FILING",
+  "words": 2325,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "ORDER 40",
+    9
+   ],
+   [
+    "ORDER 40 RULE 1",
+    5
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    4
+   ],
+   [
+    "ORDER 40 RULE 2",
+    2
+   ],
+   [
+    "ORDER 23",
+    1
+   ],
+   [
+    "SECTION 4",
+    1
+   ],
+   [
+    "ORDER 4 RULE 2",
+    1
+   ],
+   [
+    "ORDER 23 RULE 1",
+    1
+   ],
+   [
+    "ORDER 44",
+    1
+   ],
+   [
+    "SECTION 43",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    1
+   ]
+  ],
+  "structure": [
+   "grounds"
+  ]
+ },
+ {
+  "n": 333,
+  "id": "ECCMIS-P02-0333",
+  "type": "NOTICE OF MOTION",
+  "words": 1722,
+  "paras": 16,
+  "annex": 2,
+  "provisions": [
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "SECTION 37",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "ORDER 15",
+    1
+   ],
+   [
+    "ORDER 17",
+    1
+   ],
+   [
+    "ORDER 18",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "jurat/affidavit",
+   "annexures"
+  ]
+ },
+ {
+  "n": 334,
+  "id": "ECCMIS-P02-0334",
+  "type": "NOTICE OF MOTION",
+  "words": 40,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": []
+ },
+ {
+  "n": 335,
+  "id": "ECCMIS-P02-0335",
+  "type": "NOTICE OF MOTION",
+  "words": 5102,
+  "paras": 31,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 128",
+    4
+   ],
+   [
+    "SECTION 156",
+    2
+   ],
+   [
+    "SECTION 1O",
+    2
+   ],
+   [
+    "SECTION 155",
+    2
+   ],
+   [
+    "CAP. 19",
+    1
+   ],
+   [
+    "SECTION 211",
+    1
+   ],
+   [
+    "SECTION 42",
+    1
+   ],
+   [
+    "SECTION 211(F)",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 336,
+  "id": "ECCMIS-P02-0336",
+  "type": "NOTICE OF MOTION",
+  "words": 5107,
+  "paras": 31,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 128",
+    4
+   ],
+   [
+    "SECTION 156",
+    2
+   ],
+   [
+    "SECTION 1O",
+    2
+   ],
+   [
+    "SECTION 155",
+    2
+   ],
+   [
+    "CAP. 19",
+    1
+   ],
+   [
+    "SECTION 211",
+    1
+   ],
+   [
+    "SECTION 42",
+    1
+   ],
+   [
+    "SECTION 211(F)",
+    1
+   ],
+   [
+    "SECTION 9",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "signature block",
+   "ECCMIS/registry marker",
+   "authorities"
+  ]
+ },
+ {
+  "n": 337,
+  "id": "ECCMIS-P02-0337",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 580,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "ECCMIS/registry marker"
+  ]
+ },
+ {
+  "n": 338,
+  "id": "ECCMIS-P02-0338",
+  "type": "NOTICE OF INSTRUCTIONS",
+  "words": 179,
+  "paras": 0,
+  "annex": 0,
+  "provisions": [],
+  "structure": [
+   "caption",
+   "signature block"
+  ]
+ },
+ {
+  "n": 339,
+  "id": "ECCMIS-P02-0339",
+  "type": "REPLY TO WRITTEN STATEMENT OF DEFENCE",
+  "words": 9287,
+  "paras": 51,
+  "annex": 26,
+  "provisions": [
+   [
+    "CAP. 230",
+    8
+   ],
+   [
+    "SECTION 33",
+    1
+   ],
+   [
+    "JUDICATURE ACT",
+    1
+   ],
+   [
+    "SECTION 98",
+    1
+   ],
+   [
+    "CAP. 282",
+    1
+   ],
+   [
+    "ORDER 41",
+    1
+   ],
+   [
+    "ORDER 52",
+    1
+   ],
+   [
+    "CIVIL PROCEDURE RULES",
+    1
+   ],
+   [
+    "S.I. 282",
+    1
+   ]
+  ],
+  "structure": [
+   "caption",
+   "prayer/orders sought",
+   "grounds",
+   "jurat/affidavit",
+   "annexures",
+   "signature block"
+  ]
+ },
+ {
+  "n": 340,
+  "id": "ECCMIS-P02-0340",
+  "type": "MEMORANDUM OF APPEAL",
+  "words": 1396,
+  "paras": 1,
+  "annex": 0,
+  "provisions": [
+   [
+    "CAP 8",
+    2
+   ],
+   [
+    "CIVIL PROCEDURE ACT",
+    2
+   ],
+   [
+    "CAP 282",
+    2
+   ],
+   [
+    "CAP 230",
+    2
+   ],
+   [
+    "CAP 284",
+    2
+   ]
+  ],
+  "structure": [
+   "caption",
+   "grounds",
+   "signature block",
+   "authorities"
+  ]
+ }
+]
