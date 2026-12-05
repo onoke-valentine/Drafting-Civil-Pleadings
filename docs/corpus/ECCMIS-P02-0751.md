@@ -20,59 +20,43 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
-HIGH COURT
-FORT PORTAL
+HIGH COURT, FORT PORTAL
+
 THE REPUBLIC OF UGANDA
-17SEP2025
-IN THE HIGH COURT OF UGANDA AT FORT
-DDDD
-EEEE
-FFFF
-CIVIL[CASE-NUMBER]
+
+IN THE HIGH COURT OF UGANDA AT FORT PORTAL
+
+DDDD EEEE FFFF
+
+CIVIL [CASE-NUMBER]
+
 (ARISING FROM CIVIL [CASE-NUMBER])
-AAAA
-APPELLANT
+
+AAAA: APPELLANT
+
 VERSUS
-[NAME] JJJJ(suing through her lawful attorney
-[NAME]).
-RESPONDENT
-NOTICE OFAPPEAL
-[NAME] the[NAME] being dissatistedwit the udgment and Decree
-lelivered by CCCC [NAME]
-Uganda Holden at Fort portal on the 7 day of [NAME] 2026 intends toappealto
-the Court ofAppeal against the whole [NAME]
-The address of service for the Appellant i [LAW-FIRM].[NAME] complex.3=icorKampala[PHONE]
-DATED at Kampala this..
-1m
-dayof..
-[NAME]
-2026
-[NAME]
-FOR:[LAW-FIRM]
-(COUNSEL FOR THE APPELLANT
+
+[NAME] JJJJ (suing through her lawful attorney [NAME]): RESPONDENT
+
+**NOTICE OF APPEAL**
+
+TAKE NOTICE that the [NAME], being dissatisfied with the Judgment and Decree delivered by CCCC [NAME], High Court of Uganda Holden at Fort Portal on the 7 day of … 2026, intends to appeal to the Court of Appeal against the whole [NAME].
+
+The address of service for the Appellant is [LAW-FIRM], [NAME] Complex, Kampala, [PHONE].
+
+DATED at Kampala this … day of … 2026.
+
+FOR [LAW-FIRM]
+
+(COUNSEL FOR THE APPELLANT)
+
 [SEAL]
-C
-Lodged ar the Registry af thiy [NAME].Co
-orthl
-cayof
-2028
-DEPUTYREGISTRAR
-[NAME] to:
-1.The Respondent
-2.[NAME] of[NAME] gonda
-KKKK.
-[NAME]
-[NAME]0
-[SEAL]
-m
-LLLL
-K
-a1050a
-RECEIVED
-```
+
+Lodged at the Registry of this Court on the … day of … 2028 (sic).
+
+DEPUTY REGISTRAR
 
 ## Checks before relying on this exemplar
 
