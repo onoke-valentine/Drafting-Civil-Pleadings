@@ -158,6 +158,10 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 
 - [Written submissions in support of an application to strike out and expunge unserved affidavits in an election petition](guides/election-petition-expunge-affidavits-submissions.md)
 
+## ECCMIS part-02 individual filings register (2026-12-04 checkpoint)
+
+[**ECCMIS 2026-12-04 part-02 civil corpus — individual filings register**](corpus/index.md): every civil filing identified in part 02 (6,994 documents; **2,041 civil (-CV-) matters**), each published as its own anonymised catalogue entry with its own structural and citation drafting profile. No filing is screened out, deduplicated or merged into a family. Identifiers (parties, docket numbers, dates, stations, filenames) are withheld; each entry carries a sequential `ECCMIS-P02-` reference only. Publication proceeds incrementally; the register lists every entry published to date. Parts 01 and 03 are not present on the connected Drive.
+
 ## ECCMIS civil corpus (2026)
 
 Anonymised exemplars for the civil document families identified in the 2026-12-04 ECCMIS pleadings OCR checkpoint, covering the complete civil population of **part 02 of 3** (6,994 documents, **2,041 civil (-CV-) matters**; criminal and other matters are outside this library). Every filing type identified is published here - nothing is screened out for being a duplicate. OCR-garbled, single-word or untyped filenames (124 civil filings) are covered by the catch-all guide above, and otherwise by the nearest archetype; each guide records the checkpoint tally and the most-cited provisions for its family under 'Corpus practice notes'. Parts 01 and 03 of the checkpoint are not present in the connected Google Drive and cannot be processed; part 02 is complete and final.
