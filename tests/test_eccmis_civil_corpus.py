@@ -41,6 +41,7 @@ class EcucmisCivilCorpusTest(unittest.TestCase):
                     self.assertIn(section['text'], guide)
                     self.assertIn(section['instruction'], guide)
                 self.assertIn('ECCMIS corpus profile', guide)
+                self.assertIn('Corpus practice notes', guide)
                 self.assertIn('## Drafting directions', guide)
                 self.assertIn('## Working checklist', guide)
                 self.assertIn('## Review before filing or service', guide)

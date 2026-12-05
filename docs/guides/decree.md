@@ -4,6 +4,10 @@
 
 Approximately 9 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
 
+## Corpus practice notes
+
+In the 2026-12-04 checkpoint (part 02 of 3), 9 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (5), CAP 106 (4), ORDER 3 (4), ORDER 2 (2), ARTICLE 69 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+
 ## Drafting directions
 
 - This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.

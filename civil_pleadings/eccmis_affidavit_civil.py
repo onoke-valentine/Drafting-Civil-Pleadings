@@ -1,6 +1,6 @@
 """ECCMIS civil corpus: Affidavit (civil corpus format).
 
-Observed approximately 6 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
+Observed approximately 7 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
 Anonymised AAAA/BBBB exemplar; no private party, advocate, firm or judge names or facts are reproduced.
 affidavit archetype; part of the ECCMIS civil corpus batch merged for 2026.
 """

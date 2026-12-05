@@ -4,6 +4,10 @@
 
 Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
 
+## Corpus practice notes
+
+In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+
 ## Drafting directions
 
 - Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.

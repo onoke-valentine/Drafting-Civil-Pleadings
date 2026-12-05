@@ -2,7 +2,11 @@
 
 ## ECCMIS corpus profile
 
-Approximately 224 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
+Approximately 230 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
+
+## Corpus practice notes
+
+In the 2026-12-04 checkpoint (part 02 of 3), 230 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (224), CIVIL PROCEDURE ACT (190), CAP 282 (71), ORDER 36 (68), CAP 8 (47). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
 
 ## Drafting directions
 

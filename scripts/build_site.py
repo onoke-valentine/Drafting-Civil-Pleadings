@@ -206,7 +206,8 @@ GROUPS = [
     ('ECCMIS civil corpus · Taxation and costs', ['bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities']),
     ('ECCMIS civil corpus · Judgments and orders', ['decree', 'application-for-default-judgment', 'eccmis-default-judgment', 'interlocutory-judgment', 'order-civil']),
     ('ECCMIS civil corpus · Appeals', ['notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
-    ('ECCMIS civil corpus · Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil'])
+    ('ECCMIS civil corpus · Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil']),
+    ('ECCMIS civil corpus · Untyped / OCR-garbled filings', ['unclassified-filing'])
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 

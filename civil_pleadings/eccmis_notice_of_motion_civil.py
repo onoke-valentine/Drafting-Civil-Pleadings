@@ -1,6 +1,6 @@
 """ECCMIS civil corpus: Notice of motion (civil corpus format).
 
-Observed approximately 255 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
+Observed approximately 254 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
 Anonymised AAAA/BBBB exemplar; no private party, advocate, firm or judge names or facts are reproduced.
 motion archetype; part of the ECCMIS civil corpus batch merged for 2026.
 """
