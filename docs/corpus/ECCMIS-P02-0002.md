@@ -20,56 +20,50 @@ Read against the numbers above — this filing runs to ≈ 1 page with 3 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE HIGH COURT OF UGANDA HOLDEN AT KAMPALA
+
 AAAA
+
 MISC [CASE-NUMBER]
+
 BBBB [CASE-NUMBER]
-1.CCCC
+
+1. CCCC
 2. DDDD
-3.EEEE:APPLICANTS
+3. EEEE: APPLICANTS
+
 VERSUS
-BANK OF AFRICA UGANDA LIMITED:RESPONDENT
-NOTICE OF APPEAL
-TAKE NOTICE that the Applicants being dissatisfied and aggrieved with
-the Ruling and orders of the FFFF
-delivered at the High Court of Uganda holden at Kampala on the 30th day
-of July, 2026, via Eccmis intend to Appeal to the Court of Appeal of
-Uganda against the whole Ruling and orders.
-The address for service of the VVVV Appellants is GGGG &c [LAW-FIRM] HHHH; Plot [ADDRESS]
-IIII, P.O. Box [NUMBER],KAMPALA
-UGANDA
-DATED at KAMPALA this·.2..day of..
-2
+
+BANK OF AFRICA UGANDA LIMITED: RESPONDENT
+
+**NOTICE OF APPEAL**
+
+TAKE NOTICE that the Applicants, being dissatisfied and aggrieved with the Ruling and orders of the FFFF delivered at the High Court of Uganda holden at Kampala on the 30th day of July, 2026, via ECCMIS, intend to Appeal to the Court of Appeal of Uganda against the whole Ruling and orders.
+
+The address for service of the VVVV Appellants is GGGG &c [LAW-FIRM] HHHH, Plot [ADDRESS], IIII, P.O. Box [NUMBER], KAMPALA, UGANDA.
+
+DATED at KAMPALA this 2nd day of … 2026.
+
 [NAME]
-·.2026
-[NAME]
-[NAME]/UUUU &c [LAW-FIRM]
-JJJJ
-Lodged in the High Court
-Registry
-at Kampala this .2lst.day
-of.....optem....
-·..2026
+
+[NAME] / UUUU &c [LAW-FIRM]
+
 [SEAL]
+
+Lodged in the High Court Registry at Kampala this 21st day of … 2026.
+
 D/REGISTRAR
-To be served on
-Scanned with
-[NAME]
+
+To be served on:
 
 1. The Registrar of Court of Appeal of Uganda
 2. Bank of Africa Uganda Limited
-Drawn & filed by
-Messrs [NAME] & [LAW-FIRM],
-Plot [ADDRESS]
-HHHH Road.
-P.O. Box [NUMBER],[NAME]
-Scanned with
-C CamScanner
-```
+
+Drawn & filed by: Messrs [NAME] & [LAW-FIRM], Plot [ADDRESS], HHHH Road, P.O. Box [NUMBER], [NAME]
 
 ## Checks before relying on this exemplar
 
