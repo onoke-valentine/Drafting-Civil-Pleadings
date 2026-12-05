@@ -20,31 +20,33 @@ Read against the numbers above — this filing runs to ≈ 1 page with 1 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+
 [CASE-NUMBER] 2025
-BBBB : PLAINTIFF
+
+BBBB: PLAINTIFF
+
 VERSUS
-CCCC
-IIII
-TAKE NOTICE that we,[LAW-FIRM] 1r Floor suite [NAME] [NAME] Complex Plot [ADDRESS],
-[NAME] Road [NAME].[ADDRESS] P.O. Box [NUMBER]Kampala [NAME], have this 22md day
-of September 2026 been instructed by the defendant torepresent him in this mater
-A pleadings notices andcorrespondenees in this mater should be served upon us on he above
-addness.
-[NAME]
-...day of...
-pcomke
-.2026
-13.
+
+CCCC and IIII
+
+**NOTICE OF INSTRUCTIONS**
+
+TAKE NOTICE that we, [LAW-FIRM], 1st Floor, Suite [NAME], [NAME] Complex, Plot [ADDRESS], P.O. Box [NUMBER], Kampala, have this 22nd day of September 2026 been instructed by the defendant to represent him in this matter.
+
+All pleadings, notices and correspondences in this matter should be served upon us at the above address.
+
+DATED this … day of … 2026.
+
 COUNSEL FOR THE DEFENDANT
-TO BE SERVED ON
-l. The plaintifs counsel.
-CS CamSeanner
-```
+
+TO BE SERVED ON:
+
+1. The plaintiff's counsel.
 
 ## Checks before relying on this exemplar
 

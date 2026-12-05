@@ -20,45 +20,36 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 [NAME]
-GGGG
-BANK
-TRUST
-GGGG Trust Bank epayment receipt
+
+GGGG BANK TRUST
+
+GGGG Trust Bank e-payment receipt
+
 HHHH
-Date:20/10/2026
-Q
-AAAA:
-[NAME]:
-BBBB
-[ACCOUNT-NUMBER]
+
+Date: 20/10/2026
+
+AAAA: [NAME] BBBB  [ACCOUNT-NUMBER]
+
+CCCC: DDDD
+
+Date: 20/10/2026, 3:22:13pm
+Bank branch: MMMM EEEE  [ACCOUNT-NUMBER]
+
+OOOO: CASH
+
 [SEAL]
-CCCC:
-DDDD:
-20/10/2026
-3:22:13pm
-8
-BANK BRANCH:
-MMMM:
-EEEE
-[ACCOUNT-NUMBER]
-skobsig147
-[ACCOUNT-NUMBER]
-OOOO:
-CASH
-PPPP
-?
-QQQQ
-1.500
-RRRR:2.300
-FFFF:[NAME] Thousand tie tadeed [NAME] nd [NAME]
-[NAME] t[NAME]
-[NAME] you for being our valued customer
-[NAME]2,000/=,15%[NAME]300l=[NAME]2,300/=
-```
+
+QQQQ: 1,500 (sic)   RRRR: 2,300
+
+FFFF: [amount in words — not legible]
+
+[NAME], thank you for being our valued customer.
+
+You paid 2,000/=; 15% charge 300/=; total 2,300/=.
 
 ## Checks before relying on this exemplar
 

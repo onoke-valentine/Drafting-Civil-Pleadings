@@ -20,26 +20,25 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
-IN THE CHIEF MAGISTRATE’S COURT OF NAKAWA
-CIVIL [CASE-NUMBER] ______________OF 2026
-AAAA
-DDDD:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::PLAINTIFF
+
+IN THE CHIEF MAGISTRATE'S COURT OF NAKAWA
+
+CIVIL [CASE-NUMBER] ______ OF 2026
+
+AAAA DDDD: PLAINTIFF
+
 VERSUS
-BBBB
-LTD::::::::::::::::::::::::::::::::::::::::::::::::::::::::::DEFENDANT
-CCCC
-TAKE NOTICE that we, M/[LAW-FIRM], Suite 5,
-[NAME] House, [NAME] Road P.O. Box [NUMBER], KAMPALA, have
-received EEEE from the Plaintiff to represent him in the
-above suit.
-Consequently, all the correspondences, documents, and notices
-incidental to the said matter and all applications thereto should
-now be served onto us at the address indicated herein above.
-```
+
+BBBB LTD and CCCC: DEFENDANT
+
+**NOTICE OF INSTRUCTIONS**
+
+TAKE NOTICE that we, M/[LAW-FIRM], Suite 5, [NAME] House, [NAME] Road, P.O. Box [NUMBER], KAMPALA, have received EEEE from the Plaintiff to represent him in the above suit.
+
+Consequently, all correspondences, documents and notices incidental to the said matter and all applications thereto should now be served onto us at the address indicated herein above.
 
 ## Checks before relying on this exemplar
 

@@ -20,33 +20,35 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
-IN THE CHIEF MAGISTRATE·S AAAA
-KIRUHURA
-MISCELLANEOUS [CASE-NUMBER]
-(Arising from Miscellaneous [CASE-NUMBER]
-0021-2026)
-(Arising from [CASE-NUMBER])
-BBBB ........................................ APPLICANT
-VERSUS
-CCCC ............................... RESPONDENT
-DDDD
-(Under Order 25 rule 1(1) of the Civil Procedure Rules)
-TAKE NOTICE that the Applicant hereby wholly withdraws
-Miscellaneous [CASE-NUMBER]
-Dated at Mbarara this 22nd day of October, 2026
 
-«««««««««««««««««««««««««««««.
-FOR M/[LAW-FIRM] &
-SOLICITORS
-Drawn and Filled by;
-M/s [NAME] & Solicitors
-2nd Floor, [ADDRESS], High Street,
-P.O. Box [NUMBER], Mbarara City.
-```
+IN THE CHIEF MAGISTRATE'S AAAA KIRUHURA
+
+MISCELLANEOUS [CASE-NUMBER]
+
+(Arising from Miscellaneous [CASE-NUMBER] 0021-2026)
+
+(Arising from [CASE-NUMBER])
+
+BBBB: APPLICANT
+
+VERSUS
+
+CCCC: RESPONDENT
+
+**NOTICE OF WITHDRAWAL**
+
+(Under Order 25 rule 1(1) of the Civil Procedure Rules)
+
+TAKE NOTICE that the Applicant hereby wholly withdraws Miscellaneous [CASE-NUMBER].
+
+Dated at Mbarara this 22nd day of October, 2026.
+
+FOR M/[LAW-FIRM] & SOLICITORS
+
+Drawn and filed by: M/s [NAME] & Solicitors, 2nd Floor, [ADDRESS], High Street, P.O. Box [NUMBER], Mbarara City.
 
 ## Checks before relying on this exemplar
 

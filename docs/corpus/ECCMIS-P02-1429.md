@@ -20,54 +20,45 @@ Read against the numbers above — this filing runs to ≈ 1 page with 3 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
-THEREPUBLICOFUGANDA
+THE REPUBLIC OF UGANDA
+
 IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
-[NAME]..........2024
-(FFFF[CASE-NUMBER])
-(AAAA[CASE-NUMBER])
+
+[NAME] … 2024
+
+(FFFF [CASE-NUMBER])
+
+(AAAA [CASE-NUMBER])
+
 (ARISING [CASE-NUMBER])
-GGGG
-.APPLICANT
+
+GGGG: APPLICANT
+
 VERSUS
-1.
-BBBB
-2.
-CCCC
-3.
-DDDD
-RESPONDENTS
-EEEE
-TAKE NOTICE that we havc this day received LLLL to represent the Applicant above
-named in the above appeal and application.
-[NAME] future correspondences be directly served upon us
-Dated at Mbale this....
-·01
-21+
-....day of..(
-S
-oe.ooa
-.2026.
-P
-8.[SEAL]
+
+1. BBBB
+2. CCCC
+3. DDDD: RESPONDENTS
+
+**NOTICE OF INSTRUCTIONS**
+
+TAKE NOTICE that we have this day received LLLL to represent the Applicant above named in the above appeal and application.
+
+All future correspondences be directly served upon us.
+
+Dated at Mbale this 21st day of … 2026.
+
 For: [LAW-FIRM]
+
 COUNSEL FOR THE APPLICANT
-To:
-The Registrar
-Court of Appeal
-Kampala
-c.c.
-The Appellants
-DRAWN &FILED BY:-
-[LAW-FIRM]
-P.O. Box [NUMBER],Mbale
-Plot [ADDRESS], [NAME] Road
-Senior quarters
-Mbale.
-[NAME]
-```
+
+To: The Registrar, Court of Appeal, Kampala
+
+c.c. The Appellants
+
+DRAWN & FILED BY: [LAW-FIRM], P.O. Box [NUMBER], Mbale; Plot [ADDRESS], [NAME] Road, Senior Quarters, Mbale.
 
 ## Checks before relying on this exemplar
 

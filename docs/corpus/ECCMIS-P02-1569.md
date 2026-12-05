@@ -20,37 +20,33 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE CHIEF MAGISTRATES COURT OF ENTEBBE AT ENTEBBE
-MISCELLANEOUS [CASE-NUMBER]
-..OF2026
+
+MISCELLANEOUS [CASE-NUMBER] … OF 2026
+
 ARISING FROM CIVIL [CASE-NUMBER]
-AAAA:
-DDDD
+
+AAAA DDDD: PLAINTIFF/RESPONDENT
+
 VERSUS
-BBBB:
-[LAW-FIRM]
-TAKE NOTICE that we M/[LAW-FIRM] C/o M/s [NAME] & [LAW-FIRM]. Plot [ADDRESS], P.O. Box [NUMBER],Kampala
-Uganda have been instructed by the Plaintiff/Respondent herein to take over from
-M/s [NAME] the conduct of this suit and all related matters.
-so
-Any noticecorrespondence andl or court process in this matter should be served on
-DATED at KAMPALA this.....
-[SEAL]6
-doyof.[NAME]
-...2026.
-4
+
+BBBB: [LAW-FIRM]
+
+**NOTICE OF CHANGE OF ADVOCATES**
+
+TAKE NOTICE that we, M/[LAW-FIRM], C/o M/s [NAME] & [LAW-FIRM], Plot [ADDRESS], P.O. Box [NUMBER], Kampala, Uganda, have been instructed by the Plaintiff/Respondent herein to take over from M/s [NAME] the conduct of this suit and all related matters.
+
+Any notice, correspondence and/or court process in this matter should be served on …
+
+DATED at KAMPALA this … day of … 2026.
+
 M/[LAW-FIRM]
-To be served on
-M/s [NAME] & [LAW-FIRM].
-Plot [ADDRESS].
-[NAME] [NAME] Road after [NAME]
-P.O. Box [NUMBER],
-KAMPALA.
-```
+
+To be served on: M/s [NAME] & [LAW-FIRM], Plot [ADDRESS], [NAME] [NAME] Road, P.O. Box [NUMBER], KAMPALA.
 
 ## Checks before relying on this exemplar
 

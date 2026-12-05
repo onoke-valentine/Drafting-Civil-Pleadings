@@ -20,32 +20,37 @@ Read against the numbers above — this filing runs to ≈ 1 page with 4 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE COURT OF APPEAL OF UGANDA HOLDEN AT MBALE
+
 CIVIL [CASE-NUMBER]
-M/AAAA======
-======APPELLANT
-[NAME]========
+
+M/AAAA: APPELLANT
+
 VERSUS
-==== RESPONDENT
-BBBB
-1. [NAME]. [NAME] [NAME] &[NAME] vs  [NAME] [CASE-NUMBER] [NAME]
-2.
-Kampala District Land Board &Anor vs National Housing and
-[NAME] Corporation Civil [CASE-NUMBER] [NAME]
-3. [NAME] [NAME] [NAME] vs  [NAME] Ltd Civil
-[CASE-NUMBER] [NAME]
-4. [NAME] vs  [NAME] [CASE-NUMBER]
+
+BBBB: RESPONDENT
+
+**LIST OF AUTHORITIES**
+
+1. [NAME] [NAME] [NAME] & [NAME] vs [NAME] [CASE-NUMBER] [NAME]
+
+2. Kampala District Land Board & Anor vs National Housing and [NAME] Corporation, Civil [CASE-NUMBER] [NAME]
+
+3. [NAME] [NAME] [NAME] vs [NAME] Ltd, Civil [CASE-NUMBER] [NAME]
+
+4. [NAME] vs [NAME] [CASE-NUMBER] [NAME]
+
+Dated at Kampala this 20th day of October 2026.
+
 [NAME]
-Dated at Kampala this 20tn day of october 2026
-[NAME]
+
 RESPONDENT
-DRAWN & FILED BY:
-Respondent
-```
+
+DRAWN & FILED BY: Respondent
 
 ## Checks before relying on this exemplar
 

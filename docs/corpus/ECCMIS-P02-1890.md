@@ -20,44 +20,41 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE CHIEF MAGISTRATE'S COURT OF MBARARA AT MBARARA
-AAAA.....
-...OF2026
+
+[CASE-NUMBER] … OF 2026
+
 CIVIL [CASE-NUMBER]
-BBBB
-AND CREDIT SOCIETY LIMITED........
-PLAINTIFF
+
+BBBB AND CREDIT SOCIETY LIMITED: PLAINTIFF
+
 VERSUS
-1.CCCC
-2.DDDD
-3.JJJJ
-4.EEEE:
-DEFENDANTS
-TAXATION HEARING NOTICE:
+
+1. CCCC
+2. DDDD
+3. JJJJ
+4. EEEE: DEFENDANTS
+
+**TAXATION HEARING NOTICE**
+
 TO:
-1.MMMM
-2.NNNN
-3.JJJJ
-4.EEEE
-TAKENOTICE thatthetaxation of this matter has been fixedon the
-..day
-Of..
-2026at..
-..0'clock in the fore/afternoon or soon thereafter
-asthe case may be in this Court.
-[NAME] appearance is made on your behalf by yourself or your counsel or by
-someone by law authorized to act for you the taxation may be done in your
-absence.
-Given undermyhand and seal ofthe[NAME]
-dayof
-2026.
+
+1. MMMM
+2. NNNN
+3. JJJJ
+4. EEEE
+
+TAKE NOTICE that the taxation of this matter has been fixed on the … day of … 2026 at … o'clock in the fore/afternoon or soon thereafter as the case may be in this Court.
+
+If no appearance is made on your behalf by yourself or your counsel or by someone by law authorized to act for you, the taxation may be done in your absence.
+
+GIVEN under my hand and seal of the Court this … day of … 2026.
+
 MAGISTRATE
-CS CamScanner
-```
 
 ## Checks before relying on this exemplar
 
