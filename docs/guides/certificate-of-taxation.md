@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- The certificate follows actual taxation; verify against the allocatur and the bill; no certificate before taxation is held.
+- Attach/file the bill as taxed and the allocatur; enforcement is on the certificate, not the original claim.
+- VAT and disbursements follow proof; items disallowed are not payable.
+- Objections/references within the prescribed time; diary the deadline.
+- The certificate is executable as a judgment sum; no fresh suit is required.
 - Civil corpus format: certificate of taxation recording the items allowed on taxation and the total taxed costs; may only be issued, signed and sealed by the taxing officer of the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Taxation held before certificate issued.
+- [ ] Allocator figures reconciled.
+- [ ] Items disallowed/remarks noted.
+- [ ] Objection/reference time diarized.
+- [ ] Enforcement route on certificate known.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,12 +53,27 @@ CERTIFICATE OF TAXATION
 ### 2. Instrument and directions
 
 ```text
-1. The bill of costs lodged in the above matter was taxed before the Taxing Officer on the date shown in this certificate, and the items were allowed or taxed down as set out in the schedule attached to this certificate.
+1. CERTIFICATE OF TAXATION
+SUIT / APPEAL NO. {{suit number}} OF {{year}}
 
-2. The party certified to be entitled to the costs taxed herein is to be paid the sums stated or to apply for execution of this certificate in accordance with the rules of this Honourable Court.
+WHEREAS costs are payable by [party] to [party] under the [judgment/decree dated [date] / order dated [date] / agreement], and a bill of costs has been lodged for taxation,
+
+2. I HEREBY CERTIFY that the said bill of costs was taxed before me on [date], and that the amount allowed is: instruction fee UGX [amount]; attendances UGX [amount]; disbursements UGX [amount]; VAT UGX [amount]; TOTAL UGX [amount] (the allocatur).
+
+3. Items disallowed are: [list, or “none”].
+Remarks: [if any].
+
+4. This certificate is sealed and signed by me as Taxing Officer of this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+TAXING OFFICER
+
+5. The party paying costs shall pay the taxed sum within [x] days of this certificate, failing which the decree-holder may apply for execution (Order 22 CPR) of the certificate as a judgment sum.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Given under hand and seal
 

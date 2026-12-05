@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An interlocutory injunction restraining the respondent from [the specific act: selling/transferring/mortgaging/letting/possessing/disclosing] the [property/documents/rights identified], pending the hearing and determination of this suit.\n\n2. An interim order in the same terms with immediate effect, returnable on [date], granted ex parte if necessary, upon the applicant’s undertaking as to damages.\n\n3. An order directing the respondent to preserve the property/documents/status quo and to do nothing inconsistent therewith pending the hearing.\n\n4. An order that the costs of this application be provided for and follow the event of the suit.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. There is a serious question to be tried on the merits of the suit (the plaintiff’s right of [ownership/possession/contractual performance] is in issue), as shown by the annexed title/agreement/correspondence (annexures “A”-“C”).\n\n2. The balance of convenience favours the applicant: irreparable harm (loss of the property/right, which damages cannot compensate) would follow if the injunction were refused; the respondent can be adequately compensated in damages if it succeeds (per the applicant’s undertaking, annexed).\n\n3. The status quo should be preserved; the respondent’s own conduct shows [the imminent act - sale/transfer/registration].\n\n4. Damages are not an adequate remedy for the applicant; conversely any injustice to the respondent is compensable.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

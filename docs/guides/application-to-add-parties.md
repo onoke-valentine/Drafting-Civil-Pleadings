@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Identify the proposed party by full name, address and capacity; state the interest (necessary vs proper party) precisely.
+- Explain (i) why the party is necessary for complete determination, or (ii) why joinder is proper to avoid multiplicity.
+- Attach the evidence of the interest (title deed, contract, resolution, death certificate, letters of administration).
+- State whether joinder is before or after the hearing begins; after hearing begins leave is required and rarer.
+- Propose the directions consequent on joinder (amendment timeline, service, defence filing).
+- Serve the proposed party and all existing parties; hear them on the application if required.
 - Civil corpus format: application to add, join or substitute parties, under the Civil Procedure Rules, showing the interest of the party to be added and the prejudice or convenience served by the order; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Proposed party identified fully; interest evidenced.
+- [ ] Necessary/proper party ground articulated.
+- [ ] Delay/stage stated (before hearing).
+- [ ] Consequential directions proposed.
+- [ ] All existing parties served; hearing noted.
+- [ ] Costs addressed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,11 @@ APPLICATION TO ADD PARTIES
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order that [the proposed party, full names and address] be added/joined as [plaintiff/defendant/respondent] in the above suit/appeal, and be served with the pleadings/process within [x] days.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that the pleadings be amended accordingly (or that the time for the added party to file a defence be enlarged to [date]).
 
-3. That the costs of this application be provided for.
+3. An order that the costs of this application and of the consequent amendments be provided for as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +69,13 @@ APPLICATION TO ADD PARTIES
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The proposed party is a necessary/proper party: the relief sought cannot be completely and effectually determined without the proposed party (e.g. [the owner of the property; the contracting party; the beneficiary]).
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The proposed party claims an interest in the subject matter of the suit/appeal, or is directly interested in the relief/stay sought.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. No prejudice that cannot be compensated in costs is occasioned by the joinder; the application is made without unreasonable delay and before the hearing.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Joinder avoids multiplicity of proceedings and injustice; the interest of justice requires the joinder.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

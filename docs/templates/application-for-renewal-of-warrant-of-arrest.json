@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order renewing the warrant of arrest dated [date] issued against the judgment-debtor [name] for a further period of [x] days, the warrant not having been executed within its validity period.\n\n2. An order that the renewed warrant be executed by the sheriff/bailiff, with police assistance if required, and that the executing officer file a return within [x] days.\n\n3. An order that the judgment-debtor produce himself/herself before this Honourable Court on [date] and disclose means and property, in default of which [arrest/committal may follow].\n\n4. An order that the costs of this application and of execution be recoverable as part of the decretal sum/execution costs.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The warrant dated [date] has expired unexecuted; the judgment-debtor has absconded/is evading service/has concealed property or whereabouts, as shown by the returns of [dates].\n\n2. The judgment debt remains wholly/in part unsatisfied; the decree-holder has exhausted ordinary execution modes or they are impracticable, as shown by annexures.\n\n3. Renewal is necessary and proportionate to secure execution of a valid decree; no equally effective less-coercive mode is available.\n\n4. The application is made without undue delay from the expiry/return; reasons for any delay are stated.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

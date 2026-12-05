@@ -10,21 +10,21 @@ In the 2026-12-04 checkpoint (part 02 of 3), 9 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- The decree must mirror the judgment exactly: amounts, interest rate/period, costs, any stays; quote the judgment verbatim where appropriate.
+- Verify arithmetic (principal + interest computation if stated) before lodging for settlement.
+- Costs to be taxed: the decree carries the right to taxation; the certificate follows the taxation.
+- The decree is the executional document; no execution lies on the judgment alone.
+- Extract, seal and file the decree; check the seal and signature before applying for execution.
 - Civil corpus format: formal decree drawn from the judgment, setting out the parties, the subject matter, the orders and the directions as to costs; may only be signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Decretal orders match judgment exactly.
+- [ ] Interest rate/period stated correctly.
+- [ ] Costs clause included.
+- [ ] Arithmetic verified (if computed).
+- [ ] Sealed/signed; extraction filed.
+- [ ] Execution lies only on the decree.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +54,25 @@ DECREE
 ### 2. Instrument and directions
 
 ```text
-1. This court’s judgment in the above suit, delivered on the date shown in the record of the proceedings, orders that the reliefs and directions specified in this decree be given effect in accordance with the judgment and the law.
+1. DECREE
+CIVIL SUIT / APPEAL NO. {{suit number}} OF {{year}}
 
-2. The parties are bound by this decree, and all officers of this Honourable Court are to give effect to it in accordance with the law and the rules of this Honourable Court.
+WHEREAS in the above matter, this Honourable Court delivered its judgment on [date] in the suit between {{plaintiff}} and {{defendant}},
 
-3. A copy of this decree is to be served on the parties; execution may issue on the application of the decree-holder in accordance with Order 22 of the Civil Procedure Rules.
+2. IT IS HEREBY ORDERED, ADJUDGED AND DECREED that:
+1. [The decretal orders exactly as in the judgment, e.g. judgment for the plaintiff for UGX [amount] with interest at [rate]% p.a. from [date] to payment, and costs of the suit to be taxed if not agreed.]
+2. [Any further orders.]
+3. The costs of this suit are to be taxed/agreed; the decretal amount carries interest until payment.
+
+3. THIS DECREE is drafted pursuant to the judgment and signed by this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+REGISTRAR / MAGISTRATE / JUDGE
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Given under hand and seal
 

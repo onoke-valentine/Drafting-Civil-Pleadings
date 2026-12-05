@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- The order must give effect to the ruling precisely; check each limb against the judgment/ruling before lodging.
+- Imperative terms; the order is operative, not declaratory prose; state obligations, parties, deadlines.
+- Costs clause; if silent, the parties may dispute it later.
+- Only the authorised officer signs and seals; the drawing party lodges for approval with notice to the other side if directed.
+- Obtain a sealed copy; enforcement requires the sealed order; file proof of service.
 - Civil corpus format: formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Order limbs match the ruling.
+- [ ] Imperative terms; parties/deadlines stated.
+- [ ] Costs clause included.
+- [ ] Sealed/signed; copy obtained.
+- [ ] Proof of service filed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +53,26 @@ ORDER
 ### 2. Instrument and directions
 
 ```text
-1. Upon the application before this Honourable Court and upon hearing the parties (or after considering the record, as applicable), THIS COURT DIRECTS as follows:
+1. ORDER
+CIVIL SUIT / APPLICATION NO. {{suit number}} OF {{year}}
 
-2. [The operative orders and directions are recorded here in full, and they bind all persons named herein in accordance with the law and the rules of this Honourable Court.]
+WHEREAS the above application/matter came on for hearing before [this court] on [date], upon hearing [counsel] for the applicant and [counsel] for the respondent, and upon perusing the affidavit/evidence on the record,
 
-3. The costs of this application are as ordered by this Honourable Court.
+2. THIS COURT HEREBY ORDERS AS FOLLOWS:
+1. [Order 1, in imperative terms]
+2. [Order 2]
+3. Costs: [costs of the application are costs in the cause / provided for as ordered]
+4. [Any consequential directions: service, filing, next date]
+
+3. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+REGISTRAR / MAGISTRATE / JUDGE
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Given under hand and seal
 

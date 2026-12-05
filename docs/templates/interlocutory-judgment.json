@@ -33,8 +33,15 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. WHEREAS the defendant is in default / upon formal proof where the pleadings admit or do not dispute the matter (delete as inapplicable), THIS COURT HEREBY ENTERS judgment on the issue or step specified in the pleadings, subject to the assessment of damages or the further steps directed by this Honourable Court.\n\n2. The further proceedings shall be as directed by this Honourable Court on the application of the parties.",
-      "fields": [],
+      "text": "1. INTERLOCUTORY JUDGMENT\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nWHEREAS the defendant, {{defendant}}, has admitted [the claim/the debt/the liability] / has failed to plead to [the specific paragraph], and the plaintiff has applied for judgment upon the admission/default on the interlocutory issue,\n\n2. THIS COURT DOES HEREBY ORDER AND JUDGE that judgment be entered for the plaintiff against the defendant for [the admitted sum / on the issue of [issue] / for the assessment of damages before [this Honourable Court/a registrar]], with costs.\n\n3. The assessment/trial (if any) shall proceed [on [date] / on dates to be fixed by the registrar], and the parties shall attend as directed.\n\n4. This judgment is an interlocutory judgment; the final decree shall issue in accordance with the outcome of the assessment/further proceedings.\n\n5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "fields": [
+        "suit number",
+        "year",
+        "defendant",
+        "day",
+        "month",
+        "year"
+      ],
       "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
     },
     {

@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Ex parte relief is exceptional; lead with the specific imminent step and attach proof (sale notice, auction listing, transfer documentation, deadline letter).
+- Disclose EVERY material fact fully and frankly, including facts adverse to the applicant; non-disclosure is fatal and may discharge the order with costs.
+- Undertaking as to damages: state it expressly (or explain why it is not required) in the affidavit.
+- Set the inter partes return date in the order; do not allow the ex parte order to run indefinitely.
+- Serve forthwith upon filing/grant; diarize the return date; be ready to argue on the return date with the record.
+- If the order is granted, comply strictly with its terms; enforcement requires the court’s aid.
 - Civil corpus format: ex parte notice of motion founded on urgency or statutory ex parte jurisdiction, with a duty of full and frank disclosure and a short return date; never to be obtained by suppression of material facts. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Imminent step identified with proof attached.
+- [ ] Serious question + strong prima facie case shown.
+- [ ] Full and frank disclosure made (all adverse facts).
+- [ ] Undertaking as to damages stated or explained.
+- [ ] Return date fixed; served forthwith.
+- [ ] Costs position stated.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ NOTICE OF MOTION (EX PARTE)
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order, ex parte and forthwith upon filing if necessary, restraining [respondent] from [the specific imminent act: disposition, removal, transfer, disclosure, publication] pending the hearing inter partes of this application and further order of this Honourable Court.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order fixing the return date as [date], with the respondent to file an affidavit in reply within [x] days of service, and the matter to be heard on that date.
 
-3. That the costs of this application be provided for.
+3. An order that the applicant’s undertaking as to damages (if required) be recorded, or that the order be made subject to such conditions as this Honourable Court deems just.
+
+4. An order that the costs of the ex parte application be provided for and follow the event of the inter partes hearing.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ NOTICE OF MOTION (EX PARTE)
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. Urgency is manifest: [the specific imminent step - e.g. a sale/auction fixed for [date], a transfer of registration, an enforcement step], and an inter partes hearing would defeat the object of the application.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The applicant shows a serious question to be tried and a strong prima facie case on the annexed documents (annexures “A” to “D”).
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The balance of convenience favours the applicant; irreparable harm would follow if the order were not made; the respondent will not suffer irreparable harm if it is made.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Full and frank disclosure: the applicant discloses that [all material facts adverse to the applicant - e.g. any prior application, any communications, any delay], which is set out honestly in the affidavit in support.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

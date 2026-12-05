@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Show genuine, exhausting efforts at ordinary service first (visits with dates/times, inquiries, letters returned); attach the affidavits/returns.
+- State the last known whereabouts and the source of the information; the court must be satisfied the order will reach the respondent.
+- Propose the least invasive effective mode (publication in a suitable paper; affixing; service on agent/ECCMIS); state the dates/publication.
+- Draft the proposed order for the court’s approval; comply strictly with any conditions fixed (dates, papers, proof).
+- File affidavit of service; diarize the mention date to confirm compliance.
+- Substituted service does not validate defective process; confirm the process itself is valid before seeking substituted service.
 - Civil corpus format: application for substituted service where ordinary service is impossible, impracticable or has failed, adducing evidence of diligent efforts to serve and praying for the mode of service proposed. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Ordinary-service efforts shown with dates.
+- [ ] Last known whereabouts + source stated.
+- [ ] Least-invasive effective mode proposed.
+- [ ] Draft order lodged for approval.
+- [ ] Affidavit of service filed; mention diarized.
+- [ ] Underlying process valid.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ APPLICATION FOR SUBSTITUTED SERVICE
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order that service of the [process identified] be deemed good service upon [method: publication in a newspaper of national circulation on [x] dates / affixing on the property at [address] / service on the last known agent / ECCMIS/electronic service on [address]], in lieu of personal service.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that service by the said mode be effected within [x] days and that affidavit of service be filed within [x] days thereafter.
 
-3. That the costs of this application be provided for.
+3. An order that the matter be mentioned on [date] to confirm compliance with the substituted service directions.
+
+4. An order that the costs of this application be costs in the cause / as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ APPLICATION FOR SUBSTITUTED SERVICE
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. Ordinary service has proved impracticable: [the steps taken - visits on [dates], inquiries at [place], communications - with the affidavit(s) annexed], and the respondent cannot be found or is evading service.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The respondent’s last known address/occupation is [address/occupation], as confirmed by [source], and service there is reasonably likely to reach the respondent or come to their knowledge.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The proposed substituted mode (publication/affixing/agent/ECCMIS) is the best available alternative and is likely to bring the matter to the respondent’s knowledge; it complies with the rules on substituted service.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is made in good faith and without undue delay.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

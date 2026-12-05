@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order that [the proposed party, full names and address] be added/joined as [plaintiff/defendant/respondent] in the above suit/appeal, and be served with the pleadings/process within [x] days.\n\n2. An order that the pleadings be amended accordingly (or that the time for the added party to file a defence be enlarged to [date]).\n\n3. An order that the costs of this application and of the consequent amendments be provided for as this Honourable Court considers just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The proposed party is a necessary/proper party: the relief sought cannot be completely and effectually determined without the proposed party (e.g. [the owner of the property; the contracting party; the beneficiary]).\n\n2. The proposed party claims an interest in the subject matter of the suit/appeal, or is directly interested in the relief/stay sought.\n\n3. No prejudice that cannot be compensated in costs is occasioned by the joinder; the application is made without unreasonable delay and before the hearing.\n\n4. Joinder avoids multiplicity of proceedings and injustice; the interest of justice requires the joinder.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

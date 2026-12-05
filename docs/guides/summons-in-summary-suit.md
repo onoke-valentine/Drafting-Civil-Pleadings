@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- Summary suit summons may issue only in a properly endorsed liquidated-demand plaint with a verifying affidavit; verify before presenting.
+- State the return date and the time for the defendant’s leave application; diarize both.
+- Service together with plaint and affidavit is mandatory; defective service invalidates the summons.
+- If the defendant applies for leave, the court fixes terms; if none, judgment enters at the hearing.
+- The return date is not a trial date; the court determines leave, or enters judgment if no leave.
+- File the affidavit of service before the return date.
 - Civil corpus format: court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Endorsed summary plaint + verifying affidavit on file.
+- [ ] Correct docket, parties, return date/time.
+- [ ] Leave-application deadline stated.
+- [ ] Served with plaint + affidavit.
+- [ ] Proof of service filed.
+- [ ] Return date diarized.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,18 @@ SUMMONS IN SUMMARY SUIT
 ### 2. Instrument and directions
 
 ```text
-1. WHEREAS the plaintiff has instituted a suit under the summary procedure for a claim that appears to be for a debt or liquidated demand in money, supported by the affidavit verifying the cause of action,
+1. WHEREAS the plaintiff, {{plaintiff}}, has instituted this summary suit against the defendant, {{defendant}}, for the recovery of a liquidated debt arising on [the instrument/agreement], and the plaint is endorsed under the summary procedure rules and supported by a verifying affidavit,
 
-2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on the date fixed in this summons, and to show cause why the plaintiff should not obtain judgment in the claim, or why you should be granted leave to enter appearance and defend.
+2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] and to SHOW CAUSE why judgment should not be entered against you for the sum of UGX [amount], together with interest and costs.
 
-3. Within the time fixed by this summons the defendant is to file either an application for leave to appear and defend supported by an affidavit in the prescribed form, or to give such security as this Honourable Court may direct.
+3. If you wish to defend, you shall on or before [date] file an affidavit disclosing the triable issues and the grounds of defence, and apply for leave to appear and defend, failing which your defence shall not be heard and judgment shall be entered against you at the hearing.
+
+4. Service of this summons shall be effected together with the plaint and verifying affidavit.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 3. Given under hand and seal
 

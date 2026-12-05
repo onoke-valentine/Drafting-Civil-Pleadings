@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order granting leave to appeal to the [appellate court] against the [ruling/order/decree] of [court below] dated [date] in [matter No.], on the ground(s) that [the point of law/arguable issue].\n\n2. An order enlarging the time for lodging the notice of appeal/memorandum by [x] days (if applicable), time being enlarged from [date].\n\n3. An order that the costs of this application be costs in the appeal / as this Honourable Court considers just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The point(s) sought to be appealed raise(s) substantial/arguable questions of law or public importance warranting appellate consideration.\n\n2. The court below erred in law/misdirected itself/exceeded its jurisdiction, as particularised in the annexed draft memorandum of appeal (annexure “A”).\n\n3. There is a reasonable prospect of success; the appeal is not hopeless or brought for delay.\n\n4. Any procedural step required (timelines, notice, security) is complied with, or enlargement is sought and justified by [reason].",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Identify precisely what is to be inspected (property/documents/premises), where, when and by whom; vague applications fail.
+- State the issue(s) to which the evidence goes; tie the inspection to the pleadings.
+- Explain why no alternative (copies, schedules, affidavits) suffices.
+- Propose concrete conditions (confidentiality, time limits, presence) proportionate to the hardship.
+- Serve both parties; inspection rights are rarely granted ex parte.
+- File the inspection report/photos (if taken) with proof; use only for the proceedings.
 - Civil corpus format: application for inspection of property or documents, identifying the property or documents, the ground of inspection and the time and manner proposed; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Inspection scope defined (what/where/when/who).
+- [ ] Tied to a pleaded issue.
+- [ ] No adequate alternative stated.
+- [ ] Conditions proposed (confidentiality/time).
+- [ ] Prompt application; parties served.
+- [ ] Report filed for the record.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ APPLICATION FOR INSPECTION
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order granting the applicant leave to inspect [the property/documents/premises identified], namely [description], at [place], on [date(s)/times], in the presence of [the parties/the court representative] as may be directed.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order directing the party in possession to produce/allow access and to provide copies of [the documents] within [x] days, at the applicant’s cost.
 
-3. That the costs of this application be provided for.
+3. An order that the inspection be conducted subject to [confidentiality/limited use] conditions as this Honourable Court deems just.
+
+4. An order that the costs of this application follow the event of the suit / as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ APPLICATION FOR INSPECTION
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The inspection is necessary for the fair disposal of the matter/appeal and to save costs; the documents/property are directly relevant to the issues (identify the issue).
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The applicant cannot fairly prepare or prove its case without it; no less invasive means are available.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. Inspection will not cause disproportionate inconvenience or prejudice to the party in possession; the conditions proposed protect any legitimate interest (confidentiality/competition).
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is made promptly, before trial, and inspection is limited in scope and time.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

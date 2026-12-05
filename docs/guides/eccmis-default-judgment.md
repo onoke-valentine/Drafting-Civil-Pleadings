@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- Default judgment enters only on proof of service and proved default; verify both before presenting.
+- If the claim is unliquidated, judgment cannot enter for a sum; an assessment of damages must be ordered instead.
+- Check the registry: no WSD filed/appearance entered before presenting.
+- Award interest as the rules/court direct; state the rate and date.
+- The defendant may apply to set aside the default judgment promptly with a defence showing merit; diarize and respond.
+- Extract the decree from this judgment; execution lies on the decree.
 - Civil corpus format: default judgment entered upon default, liquidated or unliquidated as appropriate, recording the default and the decree to follow; may only be entered and signed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Proof of service filed and verified.
+- [ ] Registry confirms no appearance/WSD.
+- [ ] Claim liquidated (or damages ordered for assessment).
+- [ ] Interest rate/date stated.
+- [ ] Draft presented for signature; decree extraction diarized.
+- [ ] Set-aside application risk noted.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,26 @@ DEFAULT JUDGMENT
 ### 2. Instrument and directions
 
 ```text
-1. WHEREAS the defendant was duly served with the summons and the plaint on the date shown in the proof of service lodged in this court, and has neither entered an appearance nor filed a written statement of defence within the period fixed by this Honourable Court,
+1. DEFAULT JUDGMENT
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
-2. AND WHEREAS the claim is for a liquidated sum or for unliquidated damages (delete as inapplicable), THIS COURT HEREBY ENTERS judgment against the defendant for the sums claimed, with interest and costs, in accordance with the rules of this Honourable Court.
+WHEREAS the plaintiff, {{plaintiff}}, instituted the above suit against the defendant, {{defendant}}, by plaint filed on [date], and the defendant was duly served with the summons and plaint on [date] (proof of service filed),
 
-3. Taxation of the costs and (if the claim is for an unliquidated sum) assessment of the damages shall be as directed by this court on the application of the parties.
+2. AND WHEREAS the defendant has failed/refused to enter appearance or to file the written statement of defence within the time fixed by the summons/court/rules,
+
+3. THIS COURT DOES HEREBY ENTER JUDGMENT for the plaintiff against the defendant for the sum of UGX [amount] with interest at [rate] per centum per annum from [date], together with the costs of this suit to be taxed if not agreed.
+
+4. This judgment is entered upon proof of service and the default appearing of record; the decretal amount carries interest from the date of judgment until payment.
+
+5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+REGISTRAR / MAGISTRATE / JUDGE
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Given under hand and seal
 

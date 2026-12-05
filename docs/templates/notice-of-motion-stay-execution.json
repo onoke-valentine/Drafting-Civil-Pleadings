@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order staying execution of the judgment/decree dated [date] in favour of the decree-holder, pending the determination of the appeal [Appeal No. [number] of [year]] (or pending the occurrence of the event: [event]).\n\n2. An order that any attachment/sale/process already issued be suspended and that no further execution step be taken before the disposal of this application inter partes.\n\n3. An order that the stay be granted subject to such conditions as this Honourable Court deems just, including [security / payment into court / an undertaking] in the sum of UGX [amount], or as this Honourable Court may order.\n\n4. An order that the costs of this application be costs in the appeal / provided for as this Honourable Court considers just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The appeal has been duly filed/ lodged and is arguable; the judgment is not yet final as between the parties for enforcement purposes.\n\n2. Execution would render the appeal nugatory: the decretal sum/property cannot be restored (e.g. [money paid over; property disposed of; possession surrendered]) if the appeal succeeds.\n\n3. Substantial loss is likely to result; the application is brought without unreasonable delay; there is no undue prejudice to the decree-holder that cannot be compensated by security/costs.\n\n4. Security for the decretal sum is offered or an undertaking as to damages is given, so the respondent is protected fully.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

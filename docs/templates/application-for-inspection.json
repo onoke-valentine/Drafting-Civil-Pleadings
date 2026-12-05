@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order granting the applicant leave to inspect [the property/documents/premises identified], namely [description], at [place], on [date(s)/times], in the presence of [the parties/the court representative] as may be directed.\n\n2. An order directing the party in possession to produce/allow access and to provide copies of [the documents] within [x] days, at the applicant’s cost.\n\n3. An order that the inspection be conducted subject to [confidentiality/limited use] conditions as this Honourable Court deems just.\n\n4. An order that the costs of this application follow the event of the suit / as this Honourable Court considers just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The inspection is necessary for the fair disposal of the matter/appeal and to save costs; the documents/property are directly relevant to the issues (identify the issue).\n\n2. The applicant cannot fairly prepare or prove its case without it; no less invasive means are available.\n\n3. Inspection will not cause disproportionate inconvenience or prejudice to the party in possession; the conditions proposed protect any legitimate interest (confidentiality/competition).\n\n4. The application is made promptly, before trial, and inspection is limited in scope and time.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },
