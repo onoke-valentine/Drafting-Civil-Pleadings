@@ -109,6 +109,12 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 - [Notice of motion for enforcement of fundamental human rights and freedoms](guides/human-rights-enforcement-motion.md)
 - [Notice of motion to remove a caveat from a certificate of title](guides/caveat-removal-motion.md)
 
+## Drive batch 8: OCR-derived police-custody release, mental-health adjudication and registry-disclosure documents
+
+- [Ex parte notice of motion for release of a motor vehicle held by the police](guides/vehicle-seizure-release-motion.md)
+- [Notice of motion for adjudication of a person as a person of unsound mind and appointment of a manager](guides/mental-health-adjudication-motion.md)
+- [Notice of motion against NIRA for disclosure of specified national identification registration records](guides/nira-disclosure-motion.md)
+
 ## Drive batch 4: OCR-derived eviction and attachment-execution documents
 
 - [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)

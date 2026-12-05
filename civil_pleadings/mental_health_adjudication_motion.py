@@ -1,0 +1,36 @@
+"""Notice of motion for adjudication of a person as a person of unsound mind and manager of his or her estate."""
+
+CAPTION_TEMPLATE = '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA
+HOLDEN AT {{station}}
+MISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}
+
+IN THE MATTER OF {{patient}} (A PERSON PRESUMED TO BE OF UNSOUND MIND)
+AND
+IN THE MATTER OF AN APPLICATION BY {{applicant}} (AN INFORMANT) FOR ADJUDICATION OF {{patient}} AS A PERSON OF UNSOUND MIND
+
+{{applicant}} .................................. APPLICANT
+
+'''
+SECTIONS = [
+ ('Caption', CAPTION_TEMPLATE + 'NOTICE OF MOTION\n(Brought under section 60 of the Mental Health Act, Cap. 308; section 98 of the Civil Procedure Act, Cap. 282; and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules)', 'Verify the court, station and cause number; the patient must be named as he or she was treated in the medical records and notices; the applicant must identify the relationship to the patient and the applicant’s capacity as informant; this is not an inter partes claim for damages.'),
+ ('Application and orders sought', 'TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} day of {{hearing month}}, {{year}} at {{hearing time}} or soon thereafter as counsel for the applicant can be heard on the application for the following orders:\n\n1. That {{patient}} be adjudged a person of unsound mind under the Mental Health Act, Cap. 308.\n\n2. That an order be made vesting the management of the affairs and estate of {{patient}} in {{manager}} until {{condition or event}}.\n\n3. No orders as to costs.', 'The court adjudicates mental status on evidence; the appointment of a manager is discretionary; the proposed manager must be identified and shown to be a fit and proper person with no adverse interest; costs orders are usually not made against a patient; do not use this jurisdiction to obtain control of property for collateral purposes.'),
+ ('Grounds', 'TAKE FURTHER NOTICE that the grounds of this application are contained in the affidavit of {{deponent}}, which shall be read and relied upon at the hearing, but briefly are that:\n\n1. That {{patient}}, aged {{age}} years, is {{relationship and capacity}}.\n\n2. That {{patient}} was diagnosed with a mental health condition at {{facility}} following {{cause or onset}} and is currently receiving {{treatment status}} at {{facility}}.\n\n3. That {{patient}}’s condition is characterised by {{clinical features}}.\n\n4. That {{patient}} owns or is entitled to property, assets or interests including {{property description}}.\n\n5. That unless a manager is appointed, the estate and any dependants of {{patient}} are likely to be wasted through {{exploitation described in the affidavit}}.\n\n6. That the donor of the power or any substitute manager has declined or is unable to act, and the applicant is fit and willing to act as manager.\n\n7. That it is just and in the best interests of {{patient}} and any dependants that the orders sought issue.', 'Anchor every ground to the medical evidence annexed: outpatient cards, prescription records, diagnostic reports, hospital summaries; state the age, diagnosis, treatment, assets, assets at risk, incapacity and the proposed manager’s fitness; attach any police reports, consents or family agreements relied on; do not exaggerate or speculate; disclose any adverse interest of the applicant; the court may order further medical examination or an enquiry before making an order.'),
+ ('Evidence and hearing', 'This application is supported by the affidavit of {{deponent}}, which shall be read and relied upon at the hearing.\n\nThe Applicant relies on {{annexures}}.\n\nTAKE FURTHER NOTICE that this application shall be served on {{patient}} at {{service details}} and on such other persons as the court may direct, and shall be heard at {{hearing details}} or as soon thereafter as counsel for the applicant can be heard.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nTHE APPLICANT\n\nDrawn and filed by:\n{{filing details}}', 'Annex up-to-date medical reports (not older than six months where practicable), hospital summaries, diagnostic scans, treatment records and any supporting next-of-kin consent; serve the patient personally and any other person the court directs; ensure the jurat is completed before an authorised officer; a manager has no authority to deal with the estate before the appointment is made; the order may provide for periodic review of the appointment.')]
+CAPTION = '''THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA
+HOLDEN AT [STATION]
+MISCELLANEOUS CAUSE NO. [NUMBER] OF 20[YEAR]
+
+IN THE MATTER OF [PATIENT] (A PERSON PRESUMED TO BE OF UNSOUND MIND)
+AND
+IN THE MATTER OF AN APPLICATION BY [APPLICANT] (AN INFORMANT) FOR ADJUDICATION OF [PATIENT] AS A PERSON OF UNSOUND MIND
+
+AAAA .................................. APPLICANT
+
+'''
+EXAMPLE = [
+ ('Caption', CAPTION + 'NOTICE OF MOTION\n(Brought under section 60 of the Mental Health Act, Cap. 308; section 98 of the Civil Procedure Act, Cap. 282; and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules)'),
+ ('Application and orders sought', 'TAKE NOTICE that this Honourable Court shall be moved on the [day] day of [month], 20[year] at [time] or soon thereafter as counsel for the applicant can be heard on the application for the following orders:\n\n1. That [PATIENT] be adjudged a person of unsound mind under the Mental Health Act, Cap. 308.\n\n2. That an order be made vesting the management of the affairs and estate of [PATIENT] in [MANAGER] until [CONDITION OR EVENT].\n\n3. No orders as to costs.'),
+ ('Grounds', 'TAKE FURTHER NOTICE that the grounds of this application are contained in the affidavit of [DEPONENT], which shall be read and relied upon at the hearing, but briefly are that:\n\n1. That [PATIENT], aged [AGE] years, is [RELATIONSHIP AND CAPACITY].\n\n2. That [PATIENT] was diagnosed with a mental health condition at [FACILITY] following [CAUSE OR ONSET] and is currently receiving [TREATMENT STATUS] at [FACILITY].\n\n3. That [PATIENT]’s condition is characterised by [CLINICAL FEATURES].\n\n4. That [PATIENT] owns or is entitled to property, assets or interests including [PROPERTY DESCRIPTION].\n\n5. That unless a manager is appointed, the estate and any dependants of [PATIENT] are likely to be wasted through [EXPLOITATION DESCRIBED IN THE AFFIDAVIT].\n\n6. That the donor of the power or any substitute manager has declined or is unable to act, and the applicant is fit and willing to act as manager.\n\n7. That it is just and in the best interests of [PATIENT] and any dependants that the orders sought issue.'),
+ ('Evidence and hearing', 'This application is supported by the affidavit of [DEPONENT], which shall be read and relied upon at the hearing.\n\nThe Applicant relies on [ANNEXURES].\n\nTAKE FURTHER NOTICE that this application shall be served on [PATIENT] at [SERVICE DETAILS] and on such other persons as the court may direct, and shall be heard at [HEARING DETAILS] or as soon thereafter as counsel for the applicant can be heard.\n\nDATED at [PLACE] this [day] day of [month], 20[year].\n\n____________________________\nTHE APPLICANT\n\nDrawn and filed by:\n[FIRM] Advocates, [address withheld]')]
