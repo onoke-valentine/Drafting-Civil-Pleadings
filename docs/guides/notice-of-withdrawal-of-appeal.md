@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Identify the appeal precisely; a notice with the wrong appeal number is ineffective.
+- State whether the withdrawal is whole or partial, with costs position.
+- Confirm compliance with any court directions on withdrawal (consent, certificate, leave).
+- Serve on all parties and the registry; follow up for the formal withdrawal order/certificate.
+- Withdrawal takes effect per the rules (on filing/notice, or on order); verify no hearing is pending without application.
 - Civil corpus format: notice of withdrawal of an appeal under the withdrawal provisions of the appellate rules, identifying the appeal and praying for the appeal to be withdrawn subject to any order as to costs. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Appeal number/parties identified.
+- [ ] Whole or partial withdrawal stated.
+- [ ] Costs position stated.
+- [ ] Service and filing proof retained.
+- [ ] Withdrawal order/certificate obtained.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +37,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +48,22 @@ NOTICE OF WITHDRAWAL OF APPEAL
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Notice of withdrawal of appeal
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TAKE NOTICE that the appellant, having considered the decision appealed from and the advice received, hereby gives notice of the withdrawal of this appeal, namely [Appeal No. {{appeal number}} of {{year}}], which is withdrawn:
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+(a) wholly, on the merits, subject to any order as to costs as this Honourable Court considers just; and
+(b) with liberty to the appellant to pay the costs taxed or agreed, and to the respondent to enforce any such order.
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+Please acknowledge receipt and take necessary steps to have the matter struck out/notice recorded as withdrawn on the record.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** Identify the appeal by number, parties and the decision below; state whether withdrawal is wholly or in part; state the position on costs; serve on all parties and the appellate registry; obtain acknowledgment or proof of filing.
+
+→ **Placeholders:** `{{appeal number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

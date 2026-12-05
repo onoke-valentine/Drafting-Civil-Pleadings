@@ -10,22 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
+- Identify the contract and the measurement basis (SMM/contract measurement rules) before any figure.
+- Every item must be quantified from measurement records; unmeasured items are not due.
+- Variations require orders/instructions; attach them; without an instruction the rate may not be paid.
+- Retention is deducted per the contract; state the retention figure and release conditions.
+- Certify the bill (signed QS/engineer); enforcement is on certification/judgment as applicable.
 - Civil corpus format: bill of quantities itemising units, measurements and rates for construction or valuation-related relief or costs, prepared and signed by the author; commonly an annexure to expert evidence. Party/expert-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Contract identified; measurement basis stated.
+- [ ] Items measured from records; total correct.
+- [ ] Variations/instructions attached.
+- [ ] Retention and release conditions stated.
+- [ ] Certificate signed; enforcement route identified.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -39,8 +37,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -51,16 +48,18 @@ BILL OF QUANTITIES
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
 ### 2. Schedule of documents
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+1. The bill of quantities for [project/contract], referenced to the contract/agreement and the measured work; item numbers as per the contract measurement rules.
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+2. The priced bill (rates and amounts per item), the summary of trades, and the total tender sum: UGX [amount].
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+3. The measurement records, site instructions and variations relied on (annexed).
+
+4. The certificate of measurement (if any) signed by [QS/engineer], and the retention/variation computations.
 ```
 
 → **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.

@@ -10,26 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were 
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- Identify every amendment precisely (delete/substitute/add), showing the before and after text; bulk substitution without identification is impermissible.
+- Confirm whether leave of court is required (amendments after defence filed generally require leave); attach the order or the rule permitting amendment of right.
+- Underline or otherwise mark the amendments as directed by the court; file a clean copy separately if directed.
+- Amendments after expiry of limitation are only allowed if they arise out of the same or substantially the same facts; check the limitation position before seeking leave.
+- Re-verify every particular and computation against the amendments; update annexures and re-label if necessary.
+- Serve the amended plaint on all parties; on amendment of right, service renders the amendment operative from the date of the original plaint for limitation purposes.
 - Civil corpus format: amended plaint superseding the pleading originally filed, with the proposed amendments identified and leave (where required) alleged; grounding the procedural basis for amendment by the court or by leave. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Each amendment identified (delete/substitute/add).
+- [ ] Leave order attached or right confirmed.
+- [ ] Amendments underlined; clean copy filed if directed.
+- [ ] Limitation re-checked against amended pleading.
+- [ ] Particulars and quantum re-verified.
+- [ ] Amended plaint served on all parties.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -84,25 +80,25 @@ The amended plaint supersedes the pleading originally filed, save to the extent 
 ### 4. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That by this amended plaint the plaintiff amends paragraph [x] of the plaint originally filed on [date] to now read: [the amended allegation, fully set out].
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That the amendments arise out of facts which came to the plaintiff’s knowledge after the filing of the original plaint, namely [brief factual basis], and are sought with the leave of this Honourable Court granted on [date] (or: of right, being made before the defence is filed).
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That the proposed amendments are identified in this amended plaint by underlining in the manner directed, and the amendments concern the following matters: [list the amendments].
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That the amended plaint supersedes the plaint originally filed, save to the extent expressly preserved, and the cause of action remains within limitation.
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the paragraphs of the original plaint proposed to be deleted, substituted or added, each identified;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the factual basis for each amendment and the date it came to the plaintiff’s knowledge;
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the order granting leave (if leave is required), or the provision permitting amendment of right;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the effect of each amendment on the particulars, quantum and relief claimed;
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) confirmation that the amended cause of action is not out of time, with accrual dates.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

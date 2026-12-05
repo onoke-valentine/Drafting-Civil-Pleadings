@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nJOINT SCHEDULING MEMORANDUM",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nJOINT SCHEDULING MEMORANDUM",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,10 +34,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Joint scheduling memorandum",
+      "text": "JOINT SCHEDULING MEMORANDUM\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nPARTIES: AAAA (Plaintiff) and BBBB (Defendant).\nDATE OF SIGNING: [date].\n\n1. AGREED ISSUES OF LAW:\n   1.1 [Issue 1]\n   1.2 [Issue 2]\n\n2. AGREED ISSUES OF FACT:\n   2.1 [Issue 1]\n   2.2 [Issue 2]\n\n3. ISSUES IN DISPUTE:\n   3.1 [Issue] - the parties’ positions: [plaintiff says; defendant says]\n\n4. WITNESSES:\n   4.1 Plaintiff: [names/number]\n   4.2 Defendant: [names/number]\n\n5. ESTIMATED HEARING DAYS: [number]\n6. DOCUMENTS: agreed bundle / filed documents list attached (annexure “A”)\n7. OTHER: [disclosure completed / outstanding; ADR attempted/agreed]",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Both parties sign; the memo binds the parties and the court for case management; list ALL issues, agreed and disputed; attach the agreed/filed documents list; state the hearing days estimate the court will fix from."
     },
     {
       "id": "section-3",

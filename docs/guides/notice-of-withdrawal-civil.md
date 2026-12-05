@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 12 civil filings of this type were 
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Identify the suit/application/appeal/pleading to be withdrawn, by docket number.
+- Confirm whether withdrawal is available as of right or requires leave (post-hearing, post-judgment, or part-withdrawal generally require leave).
+- State the costs position expressly; withdrawal without costs terms invites dispute.
+- Serve on all parties; file proof; obtain the order/certificate where leave was required.
+- Withdrawal of a pleading does not necessarily end the suit; confirm the effect on the matter.
 - Civil corpus format: notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Instrument identified by docket number.
+- [ ] Right vs leave position confirmed.
+- [ ] Costs position stated.
+- [ ] Service/filing proof retained.
+- [ ] Order/certificate obtained (if leave required).
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +37,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +48,22 @@ NOTICE OF WITHDRAWAL
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Notice of withdrawal
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TAKE NOTICE that the [party], having considered the matter, hereby gives notice of the withdrawal of [the suit / application / appeal / pleading], namely [CIVIL SUIT NO. {{suit number}} OF {{year}}], which is withdrawn:
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+(a) wholly/in part [as applicable], subject to any order as to costs as this Honourable Court considers just;
+(b) with liberty to the opposite party to apply for such consequential orders as are just.
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+TAKE FURTHER NOTICE that where withdrawal requires leave of this Honourable Court (e.g. after hearing has begun or after a judgment), the party shall apply for leave in the prescribed manner.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** Identify the instrument and the party withdrawing; state whether withdrawal is of right or with leave; state the costs position; serve on all parties; file proof and the order/certificate where leave is required.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

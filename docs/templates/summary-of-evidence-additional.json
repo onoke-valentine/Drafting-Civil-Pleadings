@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nSUMMARY OF EVIDENCE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nSUMMARY OF EVIDENCE",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,10 +34,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Summary of evidence",
+      "text": "SUMMARY OF EVIDENCE OF [WITNESS/PARTY]\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nWITNESS: [name], [capacity/relationship]\nORDER: [order of testimony]\n\nISSUES AND EVIDENCE\nISSUE 1: [issue]\n   Evidence: (a) [fact + document/page reference]; (b) [fact + reference]\n   Documents: [annexure letters / tab numbers]\nISSUE 2: [issue]\n   Evidence: (a) [fact + reference]\n   Documents: [references]\n\nCROSS-EXAMINATION NEEDS (if any): [key documents]\n\n(This summary is a case-management document; it is not evidence and is not substituted for the witness statement/affidavit.)",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "The summary maps evidence to issues for the court’s case management; it does not replace the witness statement; cite documents by annexure letter or bundle tab and page; state the order of testimony."
     },
     {
       "id": "section-3",

@@ -10,22 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were 
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
+- Obtain the trial court file or certified copies; do not compile from memory.
+- Chronological order; consecutive pagination; one copy per party and for the appellate court.
+- Include: pleadings; applications; affidavits; rulings; hearing notes; admitted exhibits; judgment/order; certificate.
+- Identify and list exclusions (irrelevant, privileged, duplicate) with reasons in the certificate.
+- Lodge within the appellate rules’ time; serve on all parties; file proof of service with the record.
+- The memorandum of appeal is lodged together with, or within the time fixed after, the record; check the rules.
 - Civil corpus format: record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Trial file obtained/certified copies used.
+- [ ] Chronological; consecutive pagination.
+- [ ] All documents the appeal turns on included.
+- [ ] Exclusions listed with reasons.
+- [ ] Certificate signed; lodge+serve in time.
+- [ ] Memorandum/record time-lines verified.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -39,8 +39,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -51,21 +50,47 @@ RECORD OF APPEAL
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Record of appeal
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+RECORD OF APPEAL
+APPEAL NO. {{appeal number}} OF {{year}}
+(FROM [court below])
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+INDEX
+1. The application/notice of appeal (with proof of service)
+2. The pleadings (plaint; WSD; reply)
+3. The applications and affidavits (and the rulings/orders thereon)
+4. The judgment/decree appealed from
+5. The proceedings/notes at the hearing below
+6. The documents admitted in evidence (with exhibit numbers)
+7. The certificate of the trial court / the reproduced record, as required
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+(Compiled in chronological order, paginated, with a certificate identifying the documents reproduced and those excluded.)
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** Compile the record chronologically; paginate consecutively; include every document the appeal turns on (pleadings, evidence, judgment, orders); certify what is excluded and why; serve on all parties within the time fixed.
 
-### 3. Execution and filing
+→ **Placeholders:** `{{appeal number}}`, `{{year}}`.
+
+### 3. Certificate
+
+```text
+I certify that this record reproduces the proceedings in the above matter as they appear in the court file below, that no document on which either party wishes to rely has been omitted, and that any document excluded is listed below with the reason for exclusion.
+
+EXCLUSIONS (if any): [list]
+
+Signed: ____________________________
+DATE: {{day}} {{month}} 20{{year}}
+```
+
+→ **Fill / review:** The certificate identifies omissions and reasons; an incomplete or misleading record may be struck out or the appeal may be deemed withdrawn; verify against the court file below before lodging.
+
+→ **Placeholders:** `{{day}}`, `{{month}}`, `{{year}}`.
+
+### 4. Execution and filing
 
 ```text
 DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.

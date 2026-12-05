@@ -10,24 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 10 civil filings of this type were 
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- A preliminary objection is a point of law on the pleadings/record; it must be capable of disposal without fact-finding; frame it as such, or it will be treated as evidence in disguise.
+- Raise each objection as a distinct point, in sequence, each capable of disposing of the matter or a defined part.
+- Lead with the authorities; do not argue the merits; the court must be able to decide the objection from the pleadings alone.
+- State the consequence sought (struck out / dismissed / stayed / costs).
+- Objections to jurisdiction and limitation are never waived by delay in the same way; still raise them in limine.
+- If the objection fails, note that and state readiness to proceed on the merits.
 - Civil corpus format: written submissions on preliminary objections (e.g. jurisdiction, competence, res judicata, prematureness, or abuse of process), arguing points of law capable of disposing of the matter without fact-finding. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Each objection a distinct point of law on the pleadings.
+- [ ] No fact-finding invited on the objection.
+- [ ] Authorities verified and cited with pin-points.
+- [ ] Consequence stated (strike out/dismiss/stay/costs).
+- [ ] Objections raised in limine.
+- [ ] Readiness to proceed on the merits stated.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +74,24 @@ Written submissions on preliminary objections are filed on the objections raised
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. PRELIMINARY OBJECTIONS are raised on the following grounds, each of which, if upheld, is dispositive of the matter (or of the part identified):
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+POINT 1 - [jurisdiction/limitation/competence/abuse of process/locus]: [one sentence - the legal point].
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+2. POINT 2 - [the second objection]: [one sentence].
+POINT 3 - [the third objection]: [one sentence].
+
+These objections are points of law arising on the pleadings and the record; they require no trial of fact and are raised at the threshold.
+
+3. POINT 1: [the authority] establishes that [principle]; applying it to the pleadings: [application]; the result is that [consequence - matter/part liable to be struck out/dismissed].
+
+4. POINT 2: [the authority] and [the authority] establish that [principle]; the pleadings in this matter [show/do not show] [the element]; the objection is accordingly made out.
+
+5. POINT 3: [application of the principle]; [the consequence].
+
+An objection not taken at the earliest opportunity may be treated as waived; these are taken in limine, for the reasons in the first preliminary objection.
+
+6. If this Honourable Court upholds the objections, the [suit/application/appeal] is liable to be [struck out/dismissed/stayed] with costs; if not, the matter proceeds to the hearing on its merits.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

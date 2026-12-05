@@ -10,22 +10,21 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
+- Map every issue to specific evidence and specific documents; an issue with no evidence identified will not be tried.
+- Reference documents by bundle tab/page or annexure letter; do not cite loosely.
+- State the order and estimated length of the testimony of each witness.
+- Flag documents likely to be disputed; this informs trial management and any commissioner requests.
+- Both parties file; compare in a joint session where directed.
+- Update the summary if the pleadings or evidence change; it is filed for case management and binding for trial order purposes.
 - Civil corpus format: concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Every issue mapped to evidence and documents.
+- [ ] References by tab/page or annexure letter.
+- [ ] Witness order and time stated.
+- [ ] Disputed documents flagged.
+- [ ] Filed by both parties; joint comparison if directed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -39,8 +38,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -51,19 +49,33 @@ SUMMARY OF EVIDENCE
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Summary of evidence
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+SUMMARY OF EVIDENCE OF [WITNESS/PARTY]
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+WITNESS: [name], [capacity/relationship]
+ORDER: [order of testimony]
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+ISSUES AND EVIDENCE
+ISSUE 1: [issue]
+   Evidence: (a) [fact + document/page reference]; (b) [fact + reference]
+   Documents: [annexure letters / tab numbers]
+ISSUE 2: [issue]
+   Evidence: (a) [fact + reference]
+   Documents: [references]
+
+CROSS-EXAMINATION NEEDS (if any): [key documents]
+
+(This summary is a case-management document; it is not evidence and is not substituted for the witness statement/affidavit.)
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** The summary maps evidence to issues for the court’s case management; it does not replace the witness statement; cite documents by annexure letter or bundle tab and page; state the order of testimony.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

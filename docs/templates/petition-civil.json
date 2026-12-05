@@ -46,14 +46,17 @@
     {
       "id": "section-3",
       "heading": "Material facts and grounds",
-      "text": "1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.\n\n2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.\n\n3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.\n\n4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.",
-      "fields": [],
+      "text": "1. That the petitioner is {{plaintiff}}, the person entitled to present this petition under [the enabling enactment], having the capacity and standing particularised below; the respondent is {{defendant}}, the person whose conduct/office is the subject of this petition.\n\n2. That on [date], [the impugned act/decision/conduct occurred], and the petitioner [took the steps required: notice/demand/objection/exhaustion of remedies], as shown by annexure “A”.\n\n3. That the impugned act/decision is unlawful/invalid/irrational/procedurally improper in that [the grounds, chronologically].\n\n4. That the petitioner has suffered and continues to suffer loss and prejudice, and no equally convenient, beneficial and effective alternative remedy is available or has yielded relief.\n\n5. That the petition is presented within the prescribed time from the impugned act/decision, or upon [extension/leave granted on [date]].",
+      "fields": [
+        "plaintiff",
+        "defendant"
+      ],
       "instruction": "Plead the material facts specifically and chronologically; identify the dates, documents and acts complained of; information whose source is not stated is to be verily believed."
     },
     {
       "id": "section-4",
       "heading": "Particulars of the petition",
-      "text": "The petitioner provides the following particulars:\n\n(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;\n\n(b) the specific act, omission or breach complained of, with dates;\n\n(c) the loss, damage or liability suffered, itemised;\n\n(d) the quantum claimed, with the basis of computation;\n\n(e) the particulars of the demand served and the response (or non-response).",
+      "text": "The petitioner provides the following particulars:\n\n(a) the enabling provision conferring the right to petition and the standing/capacity relied on;\n\n(b) the impugned decision/conduct, with dates, instruments and authorities involved;\n\n(c) the grounds of challenge, each with its factual basis and its legal limb;\n\n(d) the pre-filing steps taken (notice, demand, objection, exhaustion), with dates and annexures;\n\n(e) the relief sought and its statutory basis; the limitation position with accrual/expiry dates.",
       "fields": [],
       "instruction": "Attach documentary proof: the declaration, the result, the returns, the certificates or the records relied on; each annexure must be genuine and labelled consistently."
     },

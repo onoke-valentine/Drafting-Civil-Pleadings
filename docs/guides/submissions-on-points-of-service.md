@@ -10,24 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- Identify the exact process, the date, the mode and the person served; attach the affidavit of service/return.
+- Confine the submissions to service; do not argue the merits.
+- Address substituted service orders separately and attach the order.
+- Answer any objection to service squarely (wrong person, wrong address, wrong mode, lack of proof).
+- If regularization is sought, ground it in a specific rule/inherent jurisdiction and state the reason.
+- Pray for costs of the point.
 - Civil corpus format: written submissions on points of service, addressing the mode, proof and sufficiency of service and the consequences of non-service, with the applicable rules and authorities; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Process/date/mode/person identified.
+- [ ] Affidavit of service/return annexed.
+- [ ] Substituted-service order attached (if any).
+- [ ] Objections to service answered.
+- [ ] Regularization grounded in a rule/inherent power.
+- [ ] Costs prayer included.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +74,15 @@ Written submissions on points of service are filed addressing the mode, sufficie
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. THESE SUBMISSIONS ON POINTS OF SERVICE address the mode, sufficiency and proof of service of the [process/application/order] in the above matter; they are confined to the record relating to service and the applicable rules and authorities.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. ISSUE 1 - MODE OF SERVICE: the [process] was served on [date] at [place] by [mode: personal service / substituted service / service on office / service on the advocate]. The mode employed complies with [Order 5 of the Civil Procedure Rules, S.I. 71-1 / the applicable rule]; the affidavit of service/return of the server annexed demonstrates it.
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. ISSUE 2 - SUFFICIENCY AND PROOF: the service was effected on [the party/authorised agent]; the affidavit of service (annexure “A”) states the time, place and manner and identifies the person served; under the rules, affidavit of service is prima facie proof; no contrary evidence is on the record.
+
+4. ISSUE 3 - REGULARISATION (if any): if this Honourable Court finds the service defective, (a) substituted service was ordered/directed on [date] (annexure “B”) and was duly effected; or (b) the defect is not substantive, goes to form, and is cured under [the rule] or waived by the party’s conduct; or (c) service should be regularised to prevent injustice; for the reasons in [authority].
+
+5. CONCLUSION: service was validly effected; alternatively, it is regularised; the party prays that this Honourable Court so hold and proceed with the matter, with costs of this point to the party who succeeds.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

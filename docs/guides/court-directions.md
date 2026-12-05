@@ -10,21 +10,19 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Directions are orders; record them accurately; if the recording is wrong, correct it immediately with the registrar.
+- Diary every deadline fixed; the burden of compliance falls on the party, not the court.
+- Non-compliance may lead to striking out, costs, or proceeding in absence; diarize and comply or apply for variation in time.
+- Obtain a certified/electronic copy of the directions from the registry for the file.
+- If directions conflict with the rules, move promptly for clarification/variation.
 - Civil corpus format: directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Directions recorded accurately; copy obtained.
+- [ ] All deadlines diarized.
+- [ ] Compliance or timely variation application.
+- [ ] File updated with the directions copy.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +36,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +47,28 @@ COURT DIRECTIONS
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Directions of the court
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+DIRECTIONS OF THIS HONOURABLE COURT
+CIVIL SUIT NO. {{suit number}} OF {{year}}
+DIRECTIONS GIVEN ON [date] AT [place]
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+BEFORE: [Registrar/Judge]
+PARTIES PRESENT: [names/advocates]
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+1. [Directions as recorded, numbered, e.g. WSD to be filed and served by [date]; reply by [date]; mediation by [date]; hearing fixed for [date].]
+2. [Further directions]
+3. [Costs of today: ...]
+
+(These directions are recorded on the record; compliance is mandatory; non-compliance may attract sanctions including strike-out or costs.)
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** Directions are recorded by the court; the party/advocate confirms accuracy before adoption; obtain a copy from the registry; diarize every deadline fixed; apply promptly for any variation with reasons.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

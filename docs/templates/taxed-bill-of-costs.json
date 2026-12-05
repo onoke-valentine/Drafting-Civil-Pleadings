@@ -38,7 +38,7 @@
     {
       "id": "section-2",
       "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
+      "text": "1. The taxed bill of costs of [party] against [party], taxed on [date] by [Taxing Officer], identified by the allocatur.\n\n2. The allocatur (certificate of the taxed amount) dated [date], sealed and signed by the taxing officer.\n\n3. The statement of taxed costs and the allocatur bearing the totals allowed: instruction fee UGX [amount]; attendances UGX [amount]; disbursements UGX [amount]; VAT UGX [amount]; TOTAL UGX [amount].\n\n4. Any remarks of the taxing officer on specific items disallowed or reduced.",
       "fields": [],
       "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
     },

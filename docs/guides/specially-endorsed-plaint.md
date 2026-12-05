@@ -10,26 +10,24 @@ In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were 
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- A specially endorsed plaint is for a debt or liquidated demand; it must be endorsed with a concise statement of claim and supported by a verifying affidavit (serve both together).
+- Particularise the debt to the shilling with schedule "A"; attach the invoices, statement of account and demands; never claim an unliquidated head under this route.
+- State that the plaintiff believes there is no defence (or no defence except as to [quantified part]); a knowingly false belief statement is fatal.
+- Check that the summary procedure route (and not the ordinary route) is appropriate; if in doubt, plead the ordinary route instead.
+- Endorse the plaint as required by the summary procedure rules before lodging; the endorsement must match the claim exactly.
+- File the verifying affidavit with the plaint; serve both within the time fixed; diarize the 14/15-day window for the defendant’s leave-to-defend application.
 - Civil corpus format: specially endorsed plaint for a debt or liquidated demand, endorsed with a concise statement of claim and the summary-procedure basis; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Liquidated demand only; no unliquidated heads.
+- [ ] Statement of claim endorsed with concise endorsement.
+- [ ] Verifying affidavit sworn and filed with the plaint.
+- [ ] Schedule "A" itemises the debt; totals verified.
+- [ ] Demands and non-response annexed.
+- [ ] Belief-no-defence paragraph included and true.
+- [ ] Summary route confirmed appropriate.
+- [ ] Service timeline diary set.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,25 +68,25 @@ The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carry
 ### 3. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That at all material times AAAA (the plaintiff) supplied goods to BBBB (the defendant) on the terms set out in the annexed invoices and statement of account.
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That the defendant has failed, refused or neglected to pay the sum of UGX [amount] due and owing on the said invoices, despite written demands dated [dates].
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That the sum claimed is a liquidated demand for a debt arising on an agreement/instrument within the meaning of the summary procedure rules; the plaint is endorsed with a concise statement of claim and is supported by a verifying affidavit.
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That there is no other plain equitable cross-claim or set-off known to the plaintiff, and the plaintiff believes the defendant has no defence to the whole of the claim (save possibly as to a small admitted sum, if any).
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the invoice numbers, dates, item descriptions and amounts, itemised in schedule "A";
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the statement of account evidencing the running balance to [date];
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the agreement or trading terms (price, credit period, payment terms) relied on;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the demands served, with dates and the defendant’s responses (or non-response);
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the rate and basis of contractual or statutory interest claimed and the date from which it runs.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Obtain written client authority (signed letter/warrant) before filing; change without authority is ineffective and may breach professional obligations.
+- State the former advocate’s name and the date of the change; give the new address for service.
+- Serve: the former advocate, the client, the opposite party and the court file.
+- Outstanding fees/lien issues between client and former advocate do not delay the change; they are a separate matter.
+- Update ECCMIS/the record; confirm the record reflects the change before any further steps.
 - Civil corpus format: notice of change of advocates, stating the incoming advocate’s name and address for service and revoking the former advocate, as required by the rules on change and retirement of advocates. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Client authority letter obtained.
+- [ ] Former advocate identified and served.
+- [ ] Address for service stated.
+- [ ] Court file updated.
+- [ ] Opposite party and client served.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +37,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +48,29 @@ NOTICE OF CHANGE OF ADVOCATES
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Notice of change of advocates
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TAKE NOTICE that the undersigned, [name], Advocate of the High Court of Uganda, hereby notifies you that he/she has been instructed to act for the [party] in the above-referenced matter in place of [former advocate name], who ceased to act on [date].
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+TAKE FURTHER NOTICE that:
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+1. All service and communications in this matter are to be effected on/to the undersigned at the address below.
+2. The [party] confirms the change and the undersigned holds the original file.
+3. Costs of any work until date of change are a matter between the [party] and the former advocate.
+
+DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+INCOMING ADVOCATE
+[Address for service]
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** Confirm the client’s signed authority for the change; serve the former advocate, the client, the opposite party and the court; confirm the file position; comply with the rules on change and retirement of advocates.
+
+→ **Placeholders:** `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

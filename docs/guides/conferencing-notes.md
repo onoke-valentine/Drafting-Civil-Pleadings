@@ -10,22 +10,21 @@ In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were 
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
+- Record the attendance, the authority of those present, and the purpose of the conference.
+- Separate agreed from disputed matters; assign action points to named persons with deadlines.
+- Note settlement discussions distinctly and mark them privileged if they formed part of a genuine negotiation.
+- Circulate the notes to all present; corrections in writing within [x] days; the notes bind only with all consent.
+- If the notes are to be filed (e.g. for case management), confirm with all parties and with the court’s directions.
 - Civil corpus format: counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Attendance and authority recorded.
+- [ ] Agreed vs disputed separated.
+- [ ] Action points with deadlines assigned.
+- [ ] Settlement discussions marked (if any).
+- [ ] Notes circulated for correction.
+- [ ] Filing authority confirmed (if for the record).
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -39,8 +38,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -51,19 +49,35 @@ CONFERENCING NOTES
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Conferencing notes
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+CONFERENCING NOTES
+CIVIL SUIT NO. {{suit number}} OF {{year}}
+COUNSEL CONFERENCE HELD ON [date] AT [place]
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+Present: [names and capacities - with clients’ authority]
+Purpose: [case management / settlement assessment / hearing preparation]
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+1. MATTERS AGREED:
+   1.1 [agreed point 1]
+   1.2 [agreed point 2]
+
+2. MATTERS DISPUTED AND HOW TO BE RESOLVED:
+   2.1 [disputed point - position of each side]
+
+3. ACTION POINTS AND TIMELINES:
+   3.1 [who does what by when]
+
+4. SETTLEMENT: [not discussed / discussed - position of each party]
+5. NEXT STEP: [filing / inspection / pre-trial conference / hearing]
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** These are counsel’s working notes for the advocate’s file and, where intended, for the record with the parties’ consent; record attendance and authority; do not record without the client’s authority what the client instructed in confidence.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

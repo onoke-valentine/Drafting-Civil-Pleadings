@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Only request once pleadings are closed and interlocutory steps are complete; attach proof.
+- State a realistic estimate of hearing days; over- or under-estimation delays listing.
+- Provide advocate availability windows; allow for the court’s list.
+- If mediation/ADR was directed, attach the certificate/outcome.
+- Serve the request on all parties; file with proof.
+- A request is not a fixation; obtain the letter/date before relying on a date.
 - Civil corpus format: written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Pleadings closed; attach dates.
+- [ ] Readiness statement signed.
+- [ ] Realistic days estimate stated.
+- [ ] Availability windows provided.
+- [ ] Mediation/ADR certificate attached (if directed).
+- [ ] Proof of service filed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +39,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +50,28 @@ REQUEST FOR HEARING DATE
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Request for hearing date
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TO: THE REGISTRAR / THE TRIAL JUDGE
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+The parties request that a date be fixed for the hearing of the above-referenced matter.
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+1. The pleadings are closed (WSD/reply filed on [dates]) and the matter is ready for hearing.
+2. The parties estimate [x] days for the hearing.
+3. The parties’ advocates’ availability: [state available periods].
+4. The matters fixed concurrently: [none / state].
+5. Any outstanding step: [mediation certificate filed on [date] / discovery completed / witness statements filed].
+
+The parties request that a hearing date be fixed and communicated to all parties.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** State closure of pleadings, readiness, time estimate, advocate availability and any pending step; attach the supporting record extracts; sign for all parties or for the requesting party with copy to the opposite party.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

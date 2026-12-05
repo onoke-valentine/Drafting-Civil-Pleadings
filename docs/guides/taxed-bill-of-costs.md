@@ -10,22 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 8 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
+- The taxed bill and allocatur, not the original bill, prove the sum due; attach both.
+- Verify the taxed figures against the allocatur; the allocatur prevails over the bill on any inconsistency.
+- Enforce the taxed costs as a judgment debt/decree in the usual manner (Order 22 CPR); the certificate is the executional document.
+- Objections to taxation must be taken within the time prescribed (reference to the judge); diary it.
+- VAT and disbursements follow the allowance; do not claim more than the allocatur.
 - Civil corpus format: taxed bill of costs recording the taxing officer’s allowance on each item and the final certified amount, furnished with the allocatur for enforcement; reference to the certificate of taxation. Advocate-drawn; taxed by the court.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Taxed bill and allocatur attached.
+- [ ] Amounts reconciled to the allocatur.
+- [ ] Taxing officer’s remarks noted.
+- [ ] Objection/reference time diarized.
+- [ ] Enforcement route identified.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -56,11 +54,13 @@ TAXED BILL OF COSTS
 ### 2. Schedule of documents
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+1. The taxed bill of costs of [party] against [party], taxed on [date] by [Taxing Officer], identified by the allocatur.
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+2. The allocatur (certificate of the taxed amount) dated [date], sealed and signed by the taxing officer.
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+3. The statement of taxed costs and the allocatur bearing the totals allowed: instruction fee UGX [amount]; attendances UGX [amount]; disbursements UGX [amount]; VAT UGX [amount]; TOTAL UGX [amount].
+
+4. Any remarks of the taxing officer on specific items disallowed or reduced.
 ```
 
 → **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.

@@ -10,24 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- These submissions travel with the application; they must mirror the orders sought, the grounds stated and the affidavit evidence filed.
+- Structure: position → law with authorities → application to the record → answer to the opposite party → relief; do not argue outside the application.
+- Every factual proposition points to the affidavit/annexure; every proposition of law carries a verified citation.
+- If the application is urgent, lead with the urgency facts and the irremediable step; attach the proof.
+- Pray for costs of the application and of these submissions.
+- File within the time fixed by the court; respect page limits; serve with proof.
 - Civil corpus format: written submissions in support of an application, setting out the grounds, the supporting evidence and the authorities for the orders prayed for, with the costs prayer. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Submissions mirror the orders sought and grounds.
+- [ ] Law supported by verified citations.
+- [ ] Every fact tied to the affidavit/annexures.
+- [ ] Opposite party’s anticipated/filed submissions answered.
+- [ ] Urgency led with proof (if applicable).
+- [ ] Costs prayer included; filed and served in time.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +74,15 @@ Written submissions in support of the application are filed on behalf of the app
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. THESE ARE THE SUBMISSIONS IN SUPPORT of the application filed on [date], by which the applicant seeks [the orders sought in the application]. The grounds are (i) [ground 1], (ii) [ground 2], (iii) [ground 3]; they are developed below.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. LAW: the governing principles are (i) [principle 1 with authority], (ii) [principle 2 with authority], and (iii) [principle 3 with authority]; each authority cited is current and binding or persuasive on the point.
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. FACTS: on the uncontroverted affidavit record, (i) [fact 1 - annexure reference], (ii) [fact 2 - affidavit paragraph], (iii) [fact 3 - document on the record]. These facts satisfy each element of the governing principles.
+
+4. ANSWER TO THE OPPOSITE PARTY: the submissions anticipated from the opposite party (or filed in reply) are answered as follows: (i) [answer 1]; (ii) [answer 2]; the authorities relied on by the opposite party are distinguishable on the ratio because [distinction].
+
+5. RELIEF: in the premises the applicant prays that this Honourable Court be pleased to grant the orders sought in the application, together with costs, or such order as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

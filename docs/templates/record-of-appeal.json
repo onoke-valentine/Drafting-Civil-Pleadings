@@ -7,11 +7,11 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
+    "appeal number",
     "day",
     "month",
     "signature",
@@ -22,12 +22,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nRECORD OF APPEAL",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nRECORD OF APPEAL",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,13 +35,27 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Record of appeal",
+      "text": "RECORD OF APPEAL\nAPPEAL NO. {{appeal number}} OF {{year}}\n(FROM [court below])\n\nINDEX\n1. The application/notice of appeal (with proof of service)\n2. The pleadings (plaint; WSD; reply)\n3. The applications and affidavits (and the rulings/orders thereon)\n4. The judgment/decree appealed from\n5. The proceedings/notes at the hearing below\n6. The documents admitted in evidence (with exhibit numbers)\n7. The certificate of the trial court / the reproduced record, as required\n\n(Compiled in chronological order, paginated, with a certificate identifying the documents reproduced and those excluded.)",
+      "fields": [
+        "appeal number",
+        "year"
+      ],
+      "instruction": "Compile the record chronologically; paginate consecutively; include every document the appeal turns on (pleadings, evidence, judgment, orders); certify what is excluded and why; serve on all parties within the time fixed."
     },
     {
       "id": "section-3",
+      "heading": "Certificate",
+      "text": "I certify that this record reproduces the proceedings in the above matter as they appear in the court file below, that no document on which either party wishes to rely has been omitted, and that any document excluded is listed below with the reason for exclusion.\n\nEXCLUSIONS (if any): [list]\n\nSigned: ____________________________\nDATE: {{day}} {{month}} 20{{year}}",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The certificate identifies omissions and reasons; an incomplete or misleading record may be struck out or the appeal may be deemed withdrawn; verify against the court file below before lodging."
+    },
+    {
+      "id": "section-4",
       "heading": "Execution and filing",
       "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [

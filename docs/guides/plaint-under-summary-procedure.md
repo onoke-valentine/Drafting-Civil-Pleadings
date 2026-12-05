@@ -10,26 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were 
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- Confirm eligibility for summary procedure (liquidated debt on agreement/instrument/statutory demand) before electing this route; election is irrevocable without leave.
+- Annex the instrument and the demand; the court will not go outside them at the summary stage.
+- Swear the verifying affidavit yourself or through an authorised deponent; it must state personal knowledge and belief that there is no defence.
+- State precisely any admitted sum or defence to part, and quantify it; do not overstate.
+- File and serve the plaint, verifying affidavit and annexures together; diarize the leave-to-defend window and be ready to respond to the affidavit in reply.
+- If the defendant obtains leave to defend, the matter proceeds as an ordinary suit; prepare the case on the pleadings as filed.
 - Civil corpus format: plaint under summary procedure, incorporating a verifying affidavit and the grounds for summary disposal; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Summary route eligibility confirmed.
+- [ ] Instrument and demand annexed.
+- [ ] Verifying affidavit sworn with personal knowledge.
+- [ ] Any admitted part quantified.
+- [ ] Interest computed and rate stated.
+- [ ] Service effected; leave-to-defend diary set.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,25 +66,25 @@ The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carry
 ### 3. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That AAAA (the plaintiff) is entitled to the immediate payment by BBBB (the defendant) of the liquidated sum of UGX [amount] arising under [the agreement/instrument dated [date]], a copy whereof is annexed as annexure "A".
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That the defendant has failed or refused to pay on demand served on [date] (annexure "B"), and the plaintiff is and remains entitled to the full sum together with interest at [rate] per centum per annum from [date].
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That this plaint is brought under the summary procedure route and is supported by a verifying affidavit identifying the particulars of the debt and the basis of the plaintiff’s belief that there is no defence to the claim.
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That the cause of action accrued on [date] and these proceedings are commenced within the prescribed limitation period.
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the agreement/instrument and its operative payment clause;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the sum due, computed with interest to [date];
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the demand made, the date of service and the non-response/refusal;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the basis of the plaintiff’s belief that there is no defence (or no defence except as to a quantified part);
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the rate, period and basis of the interest claimed.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

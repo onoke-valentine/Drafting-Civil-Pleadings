@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nTRIAL BUNDLE",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nTRIAL BUNDLE",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,13 +34,27 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Index and pagination",
+      "text": "TRIAL BUNDLE - INDEX\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nTAB  DESCRIPTION                                    PAGE\n1    Pleadings (plaint; WSD; reply)            1-20\n2    Applications and affidavits              21-60\n3    The principal documents relied on         61-150\n4    Witness statements                        151-220\n5    Authorities (if directed)                221-280\n6    Other (consent orders; directions)        281-end\n\n(Each document is paginated consecutively; annexures keep their letters; originals are available for inspection.)",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Index every document with a tab number and consecutive page range; paginate throughout; key the bundle to the pleadings and the witness statements; bind one copy for the court and one per party."
     },
     {
       "id": "section-3",
+      "heading": "Certificate of completeness",
+      "text": "CERTIFICATE OF COMPLETENESS\nI certify that this bundle contains the documents filed and served in the above matter up to [date] (or: up to and including the close of pleadings/the date of the pre-trial conference), and that no document included is illegible, incomplete or a duplicate.\n\nSigned: ____________________________\nDATE: {{day}} {{month}} 20{{year}}",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The filing party signs this certificate; an incomplete or bloated bundle prejudices both parties; the court may strike out the bundle or refuse to read it."
+    },
+    {
+      "id": "section-4",
       "heading": "Execution and filing",
       "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
