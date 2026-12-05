@@ -71,6 +71,8 @@ from civil_pleadings.mental_health_adjudication_motion import EXAMPLE as MENTAL_
 from civil_pleadings.nira_disclosure_motion import EXAMPLE as NIRA_DISCLOSURE_MOTION_EXAMPLE
 from civil_pleadings.distress_for_rent_certificate_motion import EXAMPLE as DISTRESS_FOR_RENT_CERTIFICATE_MOTION_EXAMPLE
 from civil_pleadings.tenant_lockout_re_entry_motion import EXAMPLE as TENANT_LOCKOUT_RE_ENTRY_MOTION_EXAMPLE
+from civil_pleadings.review_of_decree_motion import EXAMPLE as REVIEW_OF_DECREE_MOTION_EXAMPLE
+from civil_pleadings.election_petition_expunge_affidavits_submissions import EXAMPLE as ELECTION_PETITION_EXPUNGE_AFFIDAVITS_SUBMISSIONS_EXAMPLE
 from civil_pleadings.administrator_ad_litem_execution_motion import EXAMPLE as ADMINISTRATOR_AD_LITEM_EXECUTION_MOTION_EXAMPLE
 from civil_pleadings.execution_stay_reply_affidavit import EXAMPLE as EXECUTION_STAY_REPLY_AFFIDAVIT_EXAMPLE
 from civil_pleadings.taxation_bill_of_costs_submissions import EXAMPLE as TAXATION_BILL_OF_COSTS_SUBMISSIONS_EXAMPLE
@@ -169,7 +171,7 @@ GROUPS = [
     ('Taxation and constitutional proceedings', ['notice-of-withdrawal', 'taxation-application', 'taxation-opposition-submissions', 'taxation-rejoinder-submissions', 'preliminary-points-of-law-submissions', 'constitutional-notice-of-presentation']),
     ('Small claims and advocate notices', ['small-claims-demand-notice', 'change-of-advocates-notice']),
     ('Contempt and set-aside applications', ['contempt-court-motion', 'summary-suit-set-aside-summons']),
-    ('Election petitions', ['election-petition-po-submissions-respondent', 'election-petition-po-submissions-petitioner']),
+    ('Election petitions', ['election-petition-po-submissions-respondent', 'election-petition-po-submissions-petitioner', 'election-petition-expunge-affidavits-submissions']),
     ('Insurance disputes', ['insurance-premium-summary-plaint']),
     ('Utility disputes', ['utility-billing-detention-plaint']),
     ('Project management disputes', ['project-funds-mismanagement-defence']),
@@ -188,7 +190,7 @@ GROUPS = [
     ('Responding and preparing for hearing', ['defence', 'defence-evidence', 'hearing-notice', 'amend-plaint-chamber-summons', 'trial-bundle-document-list']),
     ('Witness statements', ['land-witness-statement', 'land-neighbour-witness', 'land-community-witness']),
     ('Service of court process', ['electronic-service-affidavit', 'affidavit-service', 'substituted-service-motion', 'failed-service-affidavit', 'execution-substituted-service-summons']),
-    ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit']),
+    ('Applications and supporting affidavits', ['leave-defend-motion', 'leave-defend-affidavit', 'default-judgment', 'summary-suit-default-application', 'set-aside-motion', 'set-aside-affidavit', 'reinstatement-motion', 'reinstatement-affidavit', 'review-of-decree-motion']),
     ('Rent, eviction and distress applications', ['eviction-order-application', 'eviction-notice', 'distress-for-rent-certificate-motion', 'tenant-lockout-re-entry-motion']),
     ('Judicial review and human rights proceedings', ['judicial-review-notice-motion', 'human-rights-enforcement-motion']),
     ('Land and caveat applications', ['caveat-removal-motion']),
@@ -612,7 +614,7 @@ def guide(slug, item):
     plaint_first = {'wrongful-arrest-evidence': 'wrongful-arrest-plaint', 'property-rates-evidence': 'property-rates-recovery-plaint', 'vehicle-sale-fraud-evidence': 'vehicle-sale-fraud-plaint', 'two-loan-evidence': 'two-loan-summary-plaint', 'two-loan-verifying-affidavit': 'two-loan-summary-plaint'}
     if slug == 'two-loan-summary-plaint':
         item = {**item, 'title': 'Plaint: two short-term loans'}
-    if slug in {'arrest-warrant-execution','arrest-warrant-renewal-application','bailiff-recommendation-letter','garnishee-reply-affidavit-insolvency','insolvency-liquidation-petition','show-cause-government-objection-submissions','show-cause-reply-submissions-applicant','representative-action-chamber-summons','representative-action-supporting-affidavit','motor-vehicle-declaration-transfer','trial-bundle-document-list','eviction-order-application','eviction-notice','bailiff-return-of-warrant-letter','warrant-of-attachment-sale','stay-execution-opposition-submissions','judicial-review-notice-motion','human-rights-enforcement-motion','caveat-removal-motion','vehicle-seizure-release-motion','mental-health-adjudication-motion','nira-disclosure-motion','distress-for-rent-certificate-motion','tenant-lockout-re-entry-motion'}:
+    if slug in {'arrest-warrant-execution','arrest-warrant-renewal-application','bailiff-recommendation-letter','garnishee-reply-affidavit-insolvency','insolvency-liquidation-petition','show-cause-government-objection-submissions','show-cause-reply-submissions-applicant','representative-action-chamber-summons','representative-action-supporting-affidavit','motor-vehicle-declaration-transfer','trial-bundle-document-list','eviction-order-application','eviction-notice','bailiff-return-of-warrant-letter','warrant-of-attachment-sale','stay-execution-opposition-submissions','judicial-review-notice-motion','human-rights-enforcement-motion','caveat-removal-motion','vehicle-seizure-release-motion','mental-health-adjudication-motion','nira-disclosure-motion','distress-for-rent-certificate-motion','tenant-lockout-re-entry-motion','review-of-decree-motion','election-petition-expunge-affidavits-submissions'}:
         variant = {
             'arrest-warrant-execution': ARREST_WARRANT_EXECUTION_EXAMPLE,
             'arrest-warrant-renewal-application': ARREST_WARRANT_RENEWAL_EXAMPLE,
@@ -638,6 +640,8 @@ def guide(slug, item):
             'nira-disclosure-motion': NIRA_DISCLOSURE_MOTION_EXAMPLE,
             'distress-for-rent-certificate-motion': DISTRESS_FOR_RENT_CERTIFICATE_MOTION_EXAMPLE,
             'tenant-lockout-re-entry-motion': TENANT_LOCKOUT_RE_ENTRY_MOTION_EXAMPLE,
+            'review-of-decree-motion': REVIEW_OF_DECREE_MOTION_EXAMPLE,
+            'election-petition-expunge-affidavits-submissions': ELECTION_PETITION_EXPUNGE_AFFIDAVITS_SUBMISSIONS_EXAMPLE,
         }[slug]
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in variant]
     before_draft = paired if slug in plaint_first else ''

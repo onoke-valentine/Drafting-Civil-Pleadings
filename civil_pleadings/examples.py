@@ -458,6 +458,12 @@ def example_values(slug):
     if slug == 'constitutional-notice-of-presentation':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'petitioner': 'AAAA', 'respondent': 'ATTORNEY GENERAL', 'respondent title': 'ATTORNEY GENERAL OF THE REPUBLIC OF UGANDA'})
+    if slug == 'review-of-decree-motion':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'court': 'THE CHIEF MAGISTRATE’S COURT OF [STATION] AT [PLACE]', 'station': '[STATION]', 'application number': '[NUMBER]', 'year': '20[YEAR]', 'suit reference': 'CIVIL SUIT NO. [NUMBER] OF 20[year]', 'applicant': 'AAAA', 'respondent': 'BBBB', 'deponent': 'AAAA', 'filing details': '[FIRM] Advocates, [address withheld]', 'place and date': '[place] [day] [month] 20[year]', 'issue date': '[day] [month] 20[year]', 'jurat place': '[place]', 'jurat date': '[day] [month] 20[year]'})
+    if slug == 'election-petition-expunge-affidavits-submissions':
+        values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
+        values.update({'court': 'IN THE HIGH COURT OF UGANDA HOLDEN AT [STATION] AT [PLACE]', 'station': '[STATION]', 'application number': '[NUMBER]', 'year': '20[YEAR]', 'petition reference': 'ELECTION PETITION NO. [NUMBER] OF 20[year]', 'applicants': '1. AAAA\n2. ELECTORAL COMMISSION', 'respondent': 'BBBB', 'applicant deponents': 'AAAA and CCCC', 'number': '28', 'dates filed': '24 August 20[year], 29 August 20[year] and 3 September 20[year]', 'impugned filing dates': '24 August 20[year], 29 August 20[year] and 3 September 20[year]', 'filing details': '[FIRM] Advocates, [address withheld]', 'place and date': '[place] [day] [month] 20[year]'})
     if slug == 'consent-judgment-execution-application':
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'applicant': 'AAAA', 'respondent': 'BBBB & CCCC', 'filing details': '[FIRM] Advocates, [address withheld]', 'counsel': '[FIRM] Advocates'})
