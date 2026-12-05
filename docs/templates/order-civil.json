@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1",
+  "id": "order-civil",
+  "title": "Order (civil corpus format)",
+  "jurisdiction": "Uganda",
+  "purpose": "Civil corpus format: formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendant}} .................................. DEFENDANTS\n\nORDER",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Instrument and directions",
+      "text": "1. Upon the application before this Honourable Court and upon hearing the parties (or after considering the record, as applicable), THIS COURT DIRECTS as follows:\n\n2. [The operative orders and directions are recorded here in full, and they bind all persons named herein in accordance with the law and the rules of this Honourable Court.]\n\n3. The costs of this application are as ordered by this Honourable Court.",
+      "fields": [],
+      "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
+    },
+    {
+      "id": "section-3",
+      "heading": "Given under hand and seal",
+      "text": "GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The instrument may only be signed, sealed and issued by the authorised officer of this Court; the advocate or party draws it and lodges it for approval; never sign, seal, or pre-date it; service is effected with proof of service by the sheriff, bailiff or otherwise as directed."
+    },
+    {
+      "id": "section-4",
+      "heading": "Drawn and filed by",
+      "text": "DRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "filing details"
+      ],
+      "instruction": "Identify the advocate or party lodging the instrument and attach the underlying judgment, decree or application on which it rests."
+    }
+  ],
+  "safety": "Court-issued/court-entered instrument template only. Never sign, seal or issue it; the authorised officer of the court does so. Verify the underlying judgment, decree or order, the current rules and the registry practice before applying for issue or execution.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

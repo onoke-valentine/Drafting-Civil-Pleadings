@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1",
+  "id": "summons-in-summary-suit",
+  "title": "Summons in summary suit",
+  "jurisdiction": "Uganda",
+  "purpose": "Civil corpus format: court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendant}} .................................. DEFENDANTS\n\nSUMMONS IN SUMMARY SUIT",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Instrument and directions",
+      "text": "1. WHEREAS the plaintiff has instituted a suit under the summary procedure for a claim that appears to be for a debt or liquidated demand in money, supported by the affidavit verifying the cause of action,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on the date fixed in this summons, and to show cause why the plaintiff should not obtain judgment in the claim, or why you should be granted leave to enter appearance and defend.\n\n3. Within the time fixed by this summons the defendant is to file either an application for leave to appear and defend supported by an affidavit in the prescribed form, or to give such security as this Honourable Court may direct.",
+      "fields": [],
+      "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
+    },
+    {
+      "id": "section-3",
+      "heading": "Given under hand and seal",
+      "text": "GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The instrument may only be signed, sealed and issued by the authorised officer of this Court; the advocate or party draws it and lodges it for approval; never sign, seal, or pre-date it; service is effected with proof of service by the sheriff, bailiff or otherwise as directed."
+    },
+    {
+      "id": "section-4",
+      "heading": "Drawn and filed by",
+      "text": "DRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "filing details"
+      ],
+      "instruction": "Identify the advocate or party lodging the instrument and attach the underlying judgment, decree or application on which it rests."
+    }
+  ],
+  "safety": "Court-issued/court-entered instrument template only. Never sign, seal or issue it; the authorised officer of the court does so. Verify the underlying judgment, decree or order, the current rules and the registry practice before applying for issue or execution.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

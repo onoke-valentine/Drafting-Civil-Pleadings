@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.1",
+  "id": "application-for-substituted-service",
+  "title": "Application for substituted service",
+  "jurisdiction": "Uganda",
+  "purpose": "Civil corpus format: application for substituted service where ordinary service is impossible, impracticable or has failed, adducing evidence of diligent efforts to serve and praying for the mode of service proposed. Advocate-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "deponent",
+    "day",
+    "month",
+    "signature",
+    "capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICATION FOR SUBSTITUTED SERVICE\n(Under section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1 and 3 of the Civil Procedure Rules, S.I. 71-1, or such other basis as is stated in the application)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "fields": [],
+      "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "fields": [],
+      "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence",
+      "text": "This application is supported by the affidavit of {{deponent}} annexed hereto, which shall be read and relied upon at the hearing, together with the documents annexed thereto.\n\nTAKE FURTHER NOTICE that the respondent may file an affidavit in reply within the time fixed by this Honourable Court.",
+      "fields": [
+        "deponent"
+      ],
+      "instruction": "File the affidavit in support in the time and form directed by the court; identify every annexure; serve the application and the affidavit with proof of service."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; serve with proof of service as applicable."
+    }
+  ],
+  "safety": "Advocate/party-drawn application template only. Not legal advice and not a filed document; verify the procedural basis, the jurisdiction, the time limits and the cited authorities before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
