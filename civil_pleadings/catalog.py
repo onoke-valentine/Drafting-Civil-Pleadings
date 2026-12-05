@@ -1731,6 +1731,9 @@ from .stay_execution_opposition_submissions import SECTIONS as STAY_EXECUTION_OP
 from .judicial_review_notice_motion import SECTIONS as JUDICIAL_REVIEW_NOTICE_MOTION_SECTIONS
 from .human_rights_enforcement_motion import SECTIONS as HUMAN_RIGHTS_ENFORCEMENT_MOTION_SECTIONS
 from .caveat_removal_motion import SECTIONS as CAVEAT_REMOVAL_MOTION_SECTIONS
+from .vehicle_seizure_release_motion import SECTIONS as VEHICLE_SEIZURE_RELEASE_MOTION_SECTIONS
+from .mental_health_adjudication_motion import SECTIONS as MENTAL_HEALTH_ADJUDICATION_MOTION_SECTIONS
+from .nira_disclosure_motion import SECTIONS as NIRA_DISCLOSURE_MOTION_SECTIONS
 TEMPLATES['eviction-order-application'] = {
     'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
     'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
@@ -1764,3 +1767,16 @@ TEMPLATES['caveat-removal-motion'] = {
     'title': 'Notice of motion to remove a caveat from a certificate of title',
     'description': 'Purchaser/registered proprietor’s notice of motion under sections 123, 124, 126, 129, 161 and 172 of the Registration of Titles Act, Cap. 240, section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1 to 3 of the Civil Procedure Rules: vacate/remove the caveat lodged by the caveator, consequential order directing the Commissioner Land Registration to effect the removal in the register, compensation for a caveat lodged without reasonable cause, and costs. Advocate-drawn application; not court-issued.',
     'fields': list(dict.fromkeys(f for _, text, _ in CAVEAT_REMOVAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+TEMPLATES['vehicle-seizure-release-motion'] = {
+    'title': 'Ex parte notice of motion for release of a motor vehicle held by the police',
+    'description': 'Asset-finance or registered-owner applicant’s ex parte notice of motion under section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1 to 3 of the Civil Procedure Rules: order directing the police to release and hand over a motor vehicle (registration and chassis number) to the applicant’s authorised agent, with costs in the cause. Advocate-/agent-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in VEHICLE_SEIZURE_RELEASE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['mental-health-adjudication-motion'] = {
+    'title': 'Notice of motion for adjudication of a person as a person of unsound mind and appointment of a manager of his or her estate',
+    'description': 'Informant/relative’s notice of motion under section 60 of the Mental Health Act, Cap. 308, section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules: order adjudging a person of unsound mind and vesting management of his or her affairs and estate in a named manager until a stated condition or event, with no orders as to costs. Advocate-/applicant-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in MENTAL_HEALTH_ADJUDICATION_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['nira-disclosure-motion'] = {
+    'title': 'Notice of motion against NIRA for disclosure of specified national identification registration records',
+    'description': 'Applicant’s notice of motion under sections 65 and 67 of the Registration of Persons Act, Cap. 332, Regulation 3(6) of the Registration of Persons (Access and Use of Information) Regulations, 2015, sections 11(2), 206(5) and 207 of the Magistrates Courts Act, Cap. 19 and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules: order directing the National Identification and Registration Authority to provide certified copies of the original national identification registration application forms of specifically identified persons (with name, NIN and date of birth), for use in specified pending proceedings. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in NIRA_DISCLOSURE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
