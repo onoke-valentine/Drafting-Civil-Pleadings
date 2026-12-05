@@ -10,25 +10,24 @@ In the 2026-12-04 checkpoint (part 02 of 3), 64 civil filings of this type were 
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Attach the proof of service of the summons (affidavit of service, or the court’s return); an unsupported assertion of service is not proof of service.
+- State the date of service and the expiry of the time for filing the WSD; if further time was granted, attach the order.
+- State whether the claim is liquidated (judgment for the sum) or unliquidated (assessment of damages); if unliquidated, say how damages are to be assessed.
+- Attach the instrument establishing the sum due (agreement, invoice, statement of account, certificate) certified true.
+- Confirm no WSD has been filed (registry search) and annex the search result or state the registry confirmation.
+- Draft the proposed decree/judgment and lodge it for settlement with notice to the opposite party if directed.
 - Civil corpus format: application for default judgment upon failure to file a defence or appearance, adducing proof of service and praying for the judgment appropriate to the nature of the claim; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Proof of service annexed (affidavit/return).
+- [ ] Date of service and expiry of WSD time stated.
+- [ ] Registry confirmation that no WSD is filed.
+- [ ] Liquidated vs unliquidated claim identified.
+- [ ] Instrument establishing the sum annexed and certified.
+- [ ] Proposed judgment/decree lodged in approved form.
+- [ ] Costs and interest prayers included.
+- [ ] Service of this application on the respondent shown or excused.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +59,11 @@ APPLICATION FOR DEFAULT JUDGMENT
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order that judgment be entered for the [plaintiff/applicant] against the [defendant/respondent] in default of [appearance / filing the written statement of defence], for the sum particularised in the plaint [or for the assessed damages], with interest and costs.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order fixing the rate and date from which interest shall run, and directing that the decretal amount carry interest until payment in full.
 
-3. That the costs of this application be provided for.
+3. Such further orders as to taxation of costs and consequential directions as this Honourable Court may deem just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ APPLICATION FOR DEFAULT JUDGMENT
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The defendant, having been duly served with the summons and the plaint (proof of service annexed), has failed/refused to enter appearance or to file the written statement of defence within the time fixed by the court or the rules.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The claim is one in respect of which default judgment may be entered without trial under the applicable rule (Order 9 rule 6 / Order 36 rule 3 of the Civil Procedure Rules, S.I. 71-1, or such other basis as is stated in the application).
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The sum/liquidated demand claimed is particularised in the plaint and supported by the annexed invoices/agreement/statement of account; in the alternative, damages are to be assessed by this Honourable Court.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is not made after unreasonable delay and no ground is shown for setting aside the default as of right.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

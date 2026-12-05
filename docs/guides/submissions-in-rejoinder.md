@@ -10,24 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 81 civil filings of this type were 
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- Identify the written submissions in reply and confine the rejoinder to the new points taken in it; do not re-argue the main submissions.
+- Introduce no new issues, no new evidence and no new authorities without leave.
+- Answer each new point in turn with a record reference and, where useful, one authority.
+- Distinguish carefully any new authority introduced in reply; state its ratio and why it does not apply.
+- File within the time fixed by the court; if time has lapsed, apply to enlarge time first.
+- Pray for costs of the rejoinder or state the basis on which costs should follow the event.
 - Civil corpus format: written submissions in rejoinder, confined to answering matters raised in reply, introducing no new case, and replying on both law and fact with the authorities restated; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] New points in reply identified one by one.
+- [ ] No new issues/evidence/authorities introduced.
+- [ ] Each new point answered with record references.
+- [ ] New authorities properly distinguished.
+- [ ] Prayer for costs of the rejoinder included.
+- [ ] Filed in time; served on all parties.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +74,15 @@ Rejoinder written submissions are filed answering the written submissions in rep
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. REJOINDER: these submissions in rejoinder are confined to the new points taken in the written submissions in reply of the opposite party; no new issues are raised and no evidence outside the record is introduced.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. POINT 1: the reply suggests that [new point 1]. That submission is answered by the record: [record reference], and by the principle in [authority]: [one-line proposition]. The distinction drawn in reply is no distinction because [reason].
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. POINT 2: the reply takes issue with [new point 2]. The pleading/affidavit the reply refers to at paragraph [x] in fact establishes [correct proposition], as confirmed by [record reference].
+
+4. POINT 3: the authorities cited in reply are inapposite: [authority] decides [what it decided] and is distinguishable on [ground]; [authority] was decided before [statute/rule] and is no longer good law on the point.
+
+5. CONCLUSION: having answered the new points, the rejoinder is that the issues previously identified remain dispositive, that the orders prayed for on the application/appeal be granted, and that costs of the rejoinder be provided for as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

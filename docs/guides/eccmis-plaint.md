@@ -10,26 +10,26 @@ In the 2026-12-04 checkpoint (part 02 of 3), 230 civil filings of this type were
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- Identify the court with pecuniary, territorial and subject-matter jurisdiction, and state the docket number exactly as allocated; never guess a file number.
+- Plead chronologically: the relationship, performance by the plaintiff, acceptance by the defendant, default, demand, loss; one fact per paragraph.
+- Attach the invoices, delivery notes, statements of account and demands as annexures, labelled consistently and cross-referenced in the body.
+- Quantify the claim precisely and show the computation; if interest is claimed, state the rate, the date from which it runs and the basis.
+- Plead limitation expressly and any pre-condition to suit (demand, notice, mediation) and how it was satisfied.
+- Pray for judgment for the particularised sum, interest, and costs; ensure the prayer matches every head of claim.
+- Confirm the capacity and authority of the signatory; for a company, confirm the resolution or board authority and the signer’s designation.
+- Verify the current rules and practice directions on page limits before lodging, and file any verifying affidavit required.
 - Civil corpus format: ordinary plaint commencing a civil suit, pleading the parties, the facts and cause of action, particulars and the relief claimed; an additional worked format alongside the ordinary plaint guide. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Court and jurisdiction verified; docket number confirmed.
+- [ ] Parties fully named with addresses and capacities.
+- [ ] Chronological statement of claim; one fact per numbered paragraph.
+- [ ] Every annexure attached, legible, labelled and cross-referenced.
+- [ ] Quantum particularised and arithmetically verified.
+- [ ] Interest claimed with rate, date and basis.
+- [ ] Limitation and pre-conditions addressed.
+- [ ] Prayer matches the claim in full; signature and capacity verified.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,25 +70,25 @@ The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carry
 ### 3. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That at all material times AAAA (the plaintiff) supplied goods and rendered services to BBBB (the defendant) in the ordinary course of their respective businesses, on the terms recorded in the invoices, delivery notes and correspondence annexed hereto.
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That on various dates between January and December 2025 the plaintiff supplied the goods and services particularised in the particulars below, all of which were accepted by the defendant without objection as to quantity, quality or price.
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That the defendant has failed, refused or neglected to pay the sums due notwithstanding repeated written demand, the last demand being dated [day] [month] 2025, and the plaintiff has thereby suffered loss and damage in the particularised sum.
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That these proceedings are commenced within the period prescribed by the Limitation Act, Cap. 80, and no other court of competent jurisdiction has been or is seized of the same cause of action.
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the invoice numbers, dates and amounts, itemised with the goods or services supplied under each;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the delivery notes or other proof of acceptance, with dates;
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the sums unpaid, with the running and total balance claimed;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the rate and basis of any interest claimed (agreement, statute or the court’s discretion) and the date from which it runs;
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the particulars of each demand served, its date, and the response or non-response.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

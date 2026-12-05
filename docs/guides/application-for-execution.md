@@ -10,25 +10,24 @@ In the 2026-12-04 checkpoint (part 02 of 3), 59 civil filings of this type were 
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Attach the extracted, sealed decree and, if costs were taxed, the certificate of taxation; an application to execute a decree that does not exist will be struck out.
+- State the decretal sum, the payments made (if any), and the balance due, arithmetically; do not claim more than the balance.
+- Identify the mode of execution by reference to Order 22 of the Civil Procedure Rules, S.I. 71-1, and the property/persons to be executed against.
+- Confirm no stay of execution is in force (check ECCMIS/the record); if one existed and expired, say so.
+- Confirm execution lies at this stage and in this form (final decree; interest running; no appeal pending or stay granted).
+- Include the costs of the application and of execution itself; bailiff/sheriff fees are disbursements, not instruction fees.
+- Serve the application and the warrant/writ (when issued) as directed; file a return of execution.
 - Civil corpus format: application for execution of a decree by the appropriate mode (attachment, arrest, delivery, possession, or prohibitory orders), adducing the decree sought to be executed and the certificate of costs; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Decree extracted, sealed and annexed.
+- [ ] Certificate of taxation annexed (if costs taxed).
+- [ ] Decretal balance arithmetically verified (sum - payments).
+- [ ] Mode of execution stated (Order 22 CPR).
+- [ ] No stay in force; confirmed on the record.
+- [ ] Costs of execution prayed for.
+- [ ] Writ/warrant lodged for issue; return to be filed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +59,11 @@ APPLICATION FOR EXECUTION OF DECREE
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order that the judgment/decree of this Honourable Court dated [date] be executed against the judgment-debtor by [mode of execution sought: fieri facias / attachment and sale / arrest / delivery of possession / garnishee] for the recovery of the decretal sum of UGX [amount], together with interest and costs, less any payments made.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order directing the issue of the corresponding warrant/writ, and directing the sale of the attached property (if any) and the disbursement of the proceeds to the decree-holder, the balance to be accounted for to this Honourable Court.
 
-3. That the costs of this application be provided for.
+3. An order that the judgment-debtor pay the costs of and incidental to this application and of the execution proceedings, including the bailiff’s/sheriff’s fees.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ APPLICATION FOR EXECUTION OF DECREE
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The judgment/decree dated [date] is final, extracted and unsatisfied in whole or in part, as shown by the annexed decree and the certificate of taxation (if any).
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The time fixed by the judgment for payment (if any) has elapsed, and the decree remains unsatisfied despite written demand made on [date].
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The mode of execution sought is the appropriate and proportionate means of enforcing the decree, having regard to the nature of the subject matter and the property of the judgment-debtor known to the decree-holder.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. No stay of execution is in force, and no application is pending that would justify withholding execution; the application is brought within the period prescribed by the rules.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

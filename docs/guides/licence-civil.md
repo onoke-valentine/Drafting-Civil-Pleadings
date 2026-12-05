@@ -1,4 +1,4 @@
-# Licence (general civil corpus format)
+# Licence relied on in the proceedings (civil corpus format)
 
 ## ECCMIS corpus profile
 
@@ -10,22 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
-- Civil corpus format: licence or permit relevant to the subject matter (occupation, use, practice), filed as evidence of the parties’ rights and obligations; produced as annexure or exhibit as directed. Party-drawn; not court-issued.
+- Identify the licence by number, issuer, issue date, validity and renewal history; verify it against the issuing authority’s register where possible.
+- State what it authorises and on what conditions; do not characterise its scope beyond its terms.
+- Identify why the licence is on the record (annexure, exhibit, basis of right, licence to occupy); file it in that role, not as a mere copy.
+- Attach complete copies (front and conditions); redact personal identifiers where the issuing authority restricts publication.
+- If the licence has lapsed or is disputed, state the true position; a lapsed licence supports no right.
+- Cross-examine: be ready to prove issuance (issuing authority’s confirmation) and compliance (inspection reports, receipts, renewals).
+- Civil corpus format: licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Licence identified by number/issuer/dates.
+- [ ] Scope and conditions stated exactly.
+- [ ] Procedural role identified (annexure/exhibit/right).
+- [ ] Complete copy attached; data redacted where required.
+- [ ] Validity/renewal position stated accurately.
+- [ ] Compliance evidence available for trial.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -46,24 +46,34 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 VERSUS
 {{respondent}} .................................. RESPONDENT
 
-LICENCE (GENERAL CIVIL CORPUS FORMAT)
+LICENCE RELIED ON IN THE PROCEEDINGS
 ```
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
 → **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Licence relied on
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+THIS IS TO CERTIFY that the attached [licence/permit/authorisation] was lawfully issued by [issuing authority] to AAAA (“the licence-holder”) on [date] and remains valid up to [date] (or: expired on [date] and was renewed on [date]).
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+The licence authorises the following activities in the following premises:
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+(a) [activity 1, e.g. retail sale of specified goods];
+(b) [activity 2];
+subject to the following conditions:
+
+1. [condition 1, e.g. capacity, hours, safety compliance]
+2. [condition 2]
+3. [condition 3]
+
+This licence is produced in these proceedings as [an annexure to the affidavit of [deponent] / written evidence of the rights in issue / the basis of the injunction sought].
+
+The licence-holder confirms compliance with all conditions as at the date of this filing.
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** Identify the licence by number, issuing authority, date and validity; state precisely what it authorises and its conditions; identify its procedural role (evidence, basis of right, annexure); confirm compliance as at the date of filing; attach the licence in full (all pages).
 
 ### 3. Execution and filing
 

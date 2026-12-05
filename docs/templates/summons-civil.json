@@ -3,7 +3,7 @@
   "id": "summons-civil",
   "title": "Summons (civil corpus format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: generic court-issued summons in a civil matter, directing the named party to appear and answer the claim within the prescribed time; may only be signed and sealed by the court.",
+  "purpose": "Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

@@ -10,24 +10,24 @@ In the 2026-12-04 checkpoint (part 02 of 3), 253 civil filings of this type were
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- Mirror the structure fixed by the court (issue-by-issue) or, failing that, use: position → law → application to facts → answer to the opposite party → relief.
+- Every proposition of law carries a verified citation (party, volume, page/paragraph); never cite a decision you have not read; confirm it is binding or persuasive and has not been overruled or doubted.
+- Every factual proposition points to the record: affidavit paragraph, annexure or page of the record; do not assert facts that are not on the record.
+- Distinguish, head-on, the authorities relied on by the opposite party; do not ignore them.
+- Do not introduce new evidence or new issues; the submissions argue the record as it exists.
+- Respect page limits/word counts in the rules or the court’s directions; number paragraphs; provide copies for the court and the opposite party.
+- Pray for costs of the application/appeal and of these submissions, or state the basis on which costs should (not) follow the event.
 - Civil corpus format: party-drawn written submissions addressed to the court on the issues fixed for argument, marshalled chronologically and by ground, with a costs prayer; furtherance of the right to be heard under Article 28 of the Constitution. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Issues identified; structure mirrors the court’s directions.
+- [ ] Every citation read, verified, current and correctly cited.
+- [ ] Every factual proposition tied to the record (para/annexure/page).
+- [ ] Opposite party’s authorities distinguished.
+- [ ] List of authorities complete; copies filed if directed.
+- [ ] Page/time limits respected; paragraphs numbered.
+- [ ] Prayer matches the substantive relief and includes costs.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +76,15 @@ These written submissions are filed in this matter in support of the application
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. PART A - POSITION OF THE PARTY: the party seeks [the order/relief in the substantive application]. The grounds are that (i) [ground 1 in one sentence], (ii) [ground 2], (iii) [ground 3]. These are developed below; the authorities cited in respect of each ground are listed in the list of authorities and are good law.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. PART B - LAW: the applicable principles are settled: (i) a litigant who invokes the jurisdiction of this Honourable Court must establish the legal and factual basis for the relief sought on the requisite standard; (ii) this Honourable Court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and the prevention of abuse of process (section 98, Civil Procedure Act, Cap. 282); and (iii) costs follow the event unless the court otherwise orders for good reason. Citation [Authorities, verified] establishes each principle.
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. PART C - APPLICATION TO THE FACTS: on the unchallenged documentary record (the annexures to the affidavit/the record of appeal): (i) [fact established by Annexure A]; (ii) [fact established by paragraph X of the affidavit]; (iii) [fact established by the record]. These facts satisfy each element of the governing principle and distinguish the authorities relied on by the opposite party.
+
+4. PART D - ANSWER TO THE OPPOSITE PARTY: the submissions filed on behalf of the opposite party suggest that [their case in one sentence]. That submission is misconceived because [answer 1], is answered by [answer 2 with authority], and ignores [answer 3]. The authority they rely on is distinguishable on the ratio because [distinction].
+
+5. PART E - RELIEF: in all the circumstances, the submission is that this Honourable Court be pleased to grant the orders prayed for, with costs to the party who succeeds, or, in the alternative, such order as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

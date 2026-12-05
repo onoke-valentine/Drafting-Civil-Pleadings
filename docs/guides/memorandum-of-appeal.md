@@ -10,26 +10,24 @@ In the 2026-12-04 checkpoint (part 02 of 3), 73 civil filings of this type were 
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- State each ground as a distinct, arguable proposition tied to the record (page/paragraph) and the law; do not argue evidence in the grounds.
+- Tie every ground to an error: misdirection on law, failure to evaluate evidence, wrongful admission/exclusion, want/excess of jurisdiction, material irregularity.
+- Do not raise a ground not taken on the record or in the notice of appeal; amendments require leave.
+- The prayer must match the grounds and the record: set aside/vary the decision, substitute the correct finding/order, costs of the appeal and the proceedings below.
+- Confirm the appeal lies as of right or by leave; if leave is required, attach the leave order.
+- Verify the appellate rules on lodging the record, the time-lines and the form of the memorandum before filing.
+- Attach the record of appeal or confirm its lodging simultaneously, as directed.
 - Civil corpus format: memorandum of appeal setting out the grounds of appeal in numbered propositions with the orders sought, the parties and the decision below; appeals not called for and heard on a point of law saved from the memorandum alone. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Each ground a distinct, arguable proposition tied to the record.
+- [ ] Every ground supports the orders sought.
+- [ ] No ground of law not taken below, without leave.
+- [ ] Prayer matches the grounds and the record.
+- [ ] Leave order attached (if leave required).
+- [ ] Record lodged or lodging confirmed.
+- [ ] Appellate rules time-lines verified.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,15 +68,15 @@ The appellant is {{plaintiff}}, the party aggrieved by the decision appealed fro
 ### 3. Grounds of appeal
 
 ```text
-1. That the court below erred in law and in fact in the decision appealed from, and the judgment ought to be set aside.
+1. The learned [magistrate/judge] erred in law and in fact when, having found that [finding of the court below], [the court below] failed to [the consequential step the court below ought to have taken], and thereby occasioned a miscarriage of justice.
 
-2. That the court below misdirected itself on the applicable law and burden of proof, and the misdirection occasioned a miscarriage of justice.
+2. The learned [magistrate/judge] misdirected himself/herself on the applicable law, namely [the provision/rule], in holding that [the proposition held below], whereas the correct position is [the correct proposition].
 
-3. That the decision is against the weight of the evidence, and the reasons given do not support the orders made.
+3. The decision is against the weight of the evidence, in that [the critical evidence ignored or misapprehended], for which there was no rational basis in the record.
 
-4. That the court below acted without or in excess of jurisdiction, or committed a material irregularity apparent on the record.
+4. The learned [magistrate/judge] wrongly admitted/excluded [the evidence], and the wrongful admission/exclusion was material to the decision, there being no basis for the ruling in law.
 
-5. That the decision is unjust and untenable in law, and it is in the interests of justice that the appeal be allowed with costs.
+5. The decision is unjust, untenable and against the justice of the case, and it is in the interests of justice that this appeal be allowed and the decision below be set aside.
 ```
 
 → **Fill / review:** State each ground as a distinct, arguable proposition tied to the record and the applicable law; do not argue evidence; every ground must support the orders sought; grounds not taken are generally not argued.

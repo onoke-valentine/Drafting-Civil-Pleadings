@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 55 civil filings of this type were 
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
-- Civil corpus format: generic notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the grounds of appeal and the orders sought; an additional worked format. Advocate-drawn; not court-issued.
+- Identify the decision appealed from by court, date, parties and docket number; appeal the whole decision or identify precisely the parts appealed against.
+- Confirm the appeal lies as of right or by leave (section 76/77 Civil Procedure Act, Cap. 282, and the appellate rules); if leave is required, apply for and obtain leave first.
+- File within the prescribed time from the date of the decision; if time has lapsed, apply for leave to enlarge time and state the reasons.
+- Serve on every party to the proceedings below; proof of service accompanies the record.
+- State the appellate court and the relief prayed for (set aside/vary/restore), and confirm the costs prayer.
+- Verify the appellate rules on the memorandum and record (form, copies, lodging) before filing this notice.
+- Civil corpus format: notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the whole or part appealed against, and the appellate court; party/advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Court below, date, parties, docket identified precisely.
+- [ ] Appeal lies as of right / leave attached.
+- [ ] Whole decision or specific paragraphs appealed - stated.
+- [ ] Appellate court identified; relief prayed stated.
+- [ ] Filed within time, or enlargement sought.
+- [ ] Served on all parties; proof retained.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -52,19 +53,33 @@ NOTICE OF APPEAL
 
 → **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Notice of appeal
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TAKE NOTICE that the [appellant], being dissatisfied with the judgment/decision/order of [court below] delivered on [date] in [civil suit/ appeal No. {{suit number}} of {{year}}], hereby gives notice of its intention to appeal to the [appellate court] on the grounds that the decision is wrong in law, against the weight of the evidence, and otherwise unsustainable, as particularised in the memorandum of appeal to be lodged within the time fixed by the rules.
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+TAKE FURTHER NOTICE that:
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+1. The appellant appeals against the whole decision/order [or: against paragraphs (a) to (d) of the order].
+
+2. The grounds of appeal, so far as they are known, are set out in the memorandum of appeal to be filed together with the record of appeal.
+
+3. The appellant prays that the appeal be allowed and that the decision below be set aside/varied with costs, and that the costs of this notice be provided for as the court considers just.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** State (i) the court below, (ii) the date of the decision, (iii) the part appealed against (whole or in part), and (iv) the appellate court; never appeal to the wrong court; if leave is required, obtain and attach it before filing.
 
-### 3. Execution and filing
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
+
+### 3. Service and record
+
+```text
+This notice shall be served on every party directly affected by the appeal within the time fixed by the applicable appellate rules, and the record of appeal shall be lodged within the time fixed thereafter. The appellant shall file proof of service of this notice and of the record on all parties.
+```
+
+→ **Fill / review:** Serve on every party named in the decision appealed from; confirm the time for lodging the record; non-compliance may be fatal to the appeal or lead to its being struck out.
+
+### 4. Execution and filing
 
 ```text
 DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.

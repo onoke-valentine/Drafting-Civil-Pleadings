@@ -287,7 +287,7 @@ ECCMIS_TEMPLATES = {
     },
     'summons-civil': {
         'title': 'Summons (civil corpus format)',
-        'description': 'Civil corpus format: generic court-issued summons in a civil matter, directing the named party to appear and answer the claim within the prescribed time; may only be signed and sealed by the court.',
+        'description': 'Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.',
         'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'filing details'],
     },
     'petition-civil': {
@@ -338,12 +338,12 @@ ECCMIS_TEMPLATES = {
     'written-statement-of-defence-additional': {
         'title': 'Written statement of defence (civil corpus format)',
         'description': 'Civil corpus format: written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'relief', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'reply-to-written-statement-of-defence': {
         'title': 'Reply to written statement of defence',
         'description': 'Civil corpus format: reply to written statement of defence, confined to answering new matter raised in the defence and not re-pleading the plaint, with the particulars of the reply and the confirmation of the claim. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'relief', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'reply-to-counterclaim': {
         'title': 'Reply to counterclaim',
@@ -388,11 +388,11 @@ ECCMIS_TEMPLATES = {
     'witness-statement-civil': {
         'title': 'Witness statement (civil corpus format)',
         'description': 'Civil corpus format: witness statement of the facts within the witness’s own knowledge, in numbered paragraphs, signed and dated as directed by the court, standing as evidence in chief at the hearing; service in accordance with the timelines directed by the court. Witness-signed; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'facts', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-motion-civil': {
         'title': 'Notice of motion (civil corpus format)',
-        'description': 'Civil corpus format: generic notice of motion for interlocutory relief, with orders sought, grounds and evidence directions; an additional worked format to the specific motion guides. Advocate-drawn; not court-issued.',
+        'description': 'Civil corpus format: notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-motion-ex-parte': {
@@ -407,7 +407,7 @@ ECCMIS_TEMPLATES = {
     },
     'chamber-summons-civil': {
         'title': 'Chamber summons (civil corpus format)',
-        'description': 'Civil corpus format: generic chamber summons for orders in chambers, identifying the application, the orders sought and the supporting evidence; an additional worked format to the specific summons guides. Advocate-drawn; not court-issued.',
+        'description': 'Civil corpus format: chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'interim-injunction': {
@@ -457,12 +457,12 @@ ECCMIS_TEMPLATES = {
     },
     'affidavit-in-support': {
         'title': 'Affidavit in support',
-        'description': 'Civil corpus format: generic affidavit in support of a motion or application, deposing to the material facts within the deponent’s own knowledge and annexing supporting documents in the prescribed manner. Advocate-drawn; not court-issued.',
+        'description': 'Civil corpus format: affidavit in support of a motion or application, deposing to the material facts relied on and annexing supporting documents in the prescribed manner; an additional worked format to the specific supporting affidavits. Advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'facts', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'affidavit-civil': {
         'title': 'Affidavit (civil corpus format)',
-        'description': 'Civil corpus format: generic affidavit in a civil matter, sworn before an authorised commissioner for oaths, in numbered paragraphs with the annexure schedule completed and the jurat duly executed. Deponent-sworn; not court-issued.',
+        'description': 'Civil corpus format: affidavit in a civil matter whose subject is not caught by the specific affidavit guides (support, reply, rejoinder, supplementary), sworn before an authorised commissioner; an additional worked format. Deponent-sworn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'deponent', 'facts', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'supplementary-affidavit': {
@@ -557,7 +557,7 @@ ECCMIS_TEMPLATES = {
     },
     'notice-of-appeal-civil': {
         'title': 'Notice of appeal (civil corpus format)',
-        'description': 'Civil corpus format: generic notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the grounds of appeal and the orders sought; an additional worked format. Advocate-drawn; not court-issued.',
+        'description': 'Civil corpus format: notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the whole or part appealed against, and the appellate court; party/advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'memorandum-of-appeal': {
@@ -611,28 +611,28 @@ ECCMIS_TEMPLATES = {
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-civil': {
-        'title': 'Notice (general civil corpus format)',
-        'description': 'Civil corpus format: generic notice in a civil matter (service of pleadings, hearing, interlocutory or completion steps), identifying the matter and the action required of the recipient; an additional worked format. Party/advocate-drawn; not court-issued.',
+        'title': 'Notice of hearing and service (civil corpus format)',
+        'description': 'Civil corpus format: notice in a civil matter stating the fixed hearing date, time and place and the documents served with proof of service; requires attendance; does not enlarge or shorten time. Party/advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'letter-civil': {
-        'title': 'Letter (general civil corpus format)',
-        'description': 'Civil corpus format: general correspondence from advocate to the court or the opposite party concerning the matter (compliance, copies, request for updates); may be put on the record when so ordered. Advocate-drawn; not court-issued.',
+        'title': 'Letter to the court on the conduct of the matter (civil corpus format)',
+        'description': 'Civil corpus format: one-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'agreement-civil': {
-        'title': 'Agreement (general civil corpus format)',
-        'description': 'Civil corpus format: agreement signed or referred to in the proceedings (settlement, consent, compromise or term), filed for adoption or to be taken into account in the disposal of the matter; execution formalities observed. Party-drawn; not court-issued.',
+        'title': 'Agreement in settlement filed in the proceedings (civil corpus format)',
+        'description': 'Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'consent-civil': {
-        'title': 'Consent (general civil corpus format)',
-        'description': 'Civil corpus format: filed consent recording the parties’ agreed order or settlement, signed by or on behalf of all parties and their advocates as appropriate, to be adopted by the court as a consent order/judgment. Party-drawn; adopted by the court.',
+        'title': 'Consent for adoption as consent order (civil corpus format)',
+        'description': 'Civil corpus format: signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'licence-civil': {
-        'title': 'Licence (general civil corpus format)',
-        'description': 'Civil corpus format: licence or permit relevant to the subject matter (occupation, use, practice), filed as evidence of the parties’ rights and obligations; produced as annexure or exhibit as directed. Party-drawn; not court-issued.',
+        'title': 'Licence relied on in the proceedings (civil corpus format)',
+        'description': 'Civil corpus format: licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'unclassified-filing': {

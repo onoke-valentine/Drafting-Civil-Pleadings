@@ -1,4 +1,4 @@
-# Consent (general civil corpus format)
+# Consent for adoption as consent order (civil corpus format)
 
 ## ECCMIS corpus profile
 
@@ -10,22 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
-- Civil corpus format: filed consent recording the parties’ agreed order or settlement, signed by or on behalf of all parties and their advocates as appropriate, to be adopted by the court as a consent order/judgment. Party-drawn; adopted by the court.
+- The consent must be signed by or for ALL parties; a consent signed by one side is not a consent; verify authority of each signatory.
+- State the operative order in imperative terms; attach the settlement agreement it incorporates; do not incorporate vague terms.
+- State the default consequence and the enforcement route expressly (execution / fresh application).
+- State the costs term expressly; consent orders without a costs clause invite satellite litigation.
+- File the consent together with a draft settled by both parties (or registry-settled if required); obtain a sealed copy; enforcement requires the sealed order.
+- After adoption, update ECCMIS and serve the sealed copy as directed; do not enforce an unadopted consent.
+- Civil corpus format: signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Signed by/for ALL parties; authority verified.
+- [ ] Operative order in imperative terms; settlement agreement attached.
+- [ ] Default consequence and enforcement route stated.
+- [ ] Costs clause express.
+- [ ] Draft order lodged for adoption; sealed copy obtained.
+- [ ] Parties notified; record updated.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -46,24 +46,35 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 VERSUS
 {{respondent}} .................................. RESPONDENT
 
-CONSENT (GENERAL CIVIL CORPUS FORMAT)
+CONSENT FOR ADOPTION AS CONSENT ORDER
 ```
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
 → **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Consent for adoption as consent order
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+BY CONSENT of the parties, and without any admission of liability by any party, the parties hereby consent to this Honourable Court making the following order in the above-referenced matter:
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+1. The matter be and is hereby settled/compromised on the terms set out in the attached agreement dated [date], which terms are incorporated in this order.
+2. The [defendant] shall pay [the sum of UGX [amount] by [date] / do the act described], whereupon [the corresponding obligation] shall be treated as satisfied.
+3. In default of compliance by [date], the [party] is at liberty to apply to this Honourable Court for execution of this consent order, or for any other order as may be just.
+4. The costs of the proceedings are [borne by each party / paid by the defendant/plaintiff on the [scale] basis].
+5. The proceedings be and are hereby marked “Settled by consent” and struck out/withdrawn, save for enforcement of this order.
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+Advocate for the plaintiff/applicant
+____________________________
+Advocate for the defendant/respondent
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** Both parties (and their advocates, where represented) sign before filing; the consent must be unequivocal and final; it cannot be conditional on an event whose occurrence is uncertain unless spelt out; file together with a draft drawn order for the court’s adoption.
+
+→ **Placeholders:** `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

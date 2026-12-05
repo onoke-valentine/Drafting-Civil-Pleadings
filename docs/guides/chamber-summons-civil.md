@@ -10,25 +10,23 @@ In the 2026-12-04 checkpoint (part 02 of 3), 53 civil filings of this type were 
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
-- Civil corpus format: generic chamber summons for orders in chambers, identifying the application, the orders sought and the supporting evidence; an additional worked format to the specific summons guides. Advocate-drawn; not court-issued.
+- State in the application exactly what directions are sought; a chamber summons seeking “directions” without particulars cannot be granted or served.
+- Identify the current state of the record (pleadings filed, discovery outstanding, mediation held) and why directions are needed now.
+- Attach proof of the current position (registry print-out, ECCMIS extract, correspondence) as annexures to the supporting affidavit.
+- Propose realistic timelines in the draft order; an unworkable timetable is worse than none.
+- Serve all parties; chamber summonses may be heard ex parte only where the rules allow it - generally they require service.
+- Bring a chamber summons, not a notice of motion, where the order sought is procedural/directions in nature; reserve motions to contested interlocutory relief.
+- Civil corpus format: chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
+- [ ] Precise directions sought, stated at the head of the application.
+- [ ] Current state of the record identified and proved.
+- [ ] Realistic timetable proposed; party responsible named.
+- [ ] Default consequence stated (if any).
+- [ ] All parties served; proof retained.
+- [ ] Draft order lodged in approved form.
 - [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +58,11 @@ CHAMBER SUMMONS
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order that [the directions sought: e.g. the pleadings be closed / the matter be fixed for hearing / discovery be completed by [date] / the plaintiff amend the plaint by [date]] as this Honourable Court may deem fit.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that in default of compliance with the directions so fixed by [date], [the consequence provided for by the rules or fixed by this Honourable Court] shall apply.
 
-3. That the costs of this application be provided for.
+3. An order that the costs of this chamber summons be provided for as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +70,13 @@ CHAMBER SUMMONS
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The matter is pending before this Honourable Court and is not set down for hearing; directions from this Honourable Court are necessary for the just, expeditious and proportionate determination of the suit.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The directions now sought (closure of pleadings / fixing the hearing / discovery) are consequential upon the pleadings on file and the current state of the record, as shown by the affidavit in support and the annexures.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. Compliance with the directions sought will curtail multiplicity of applications and preparation time and will not prejudice either party.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Any party may apply to vary the directions so fixed, upon good cause shown; the order is a step in the cause, not a final determination of the merits.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.
