@@ -20,47 +20,40 @@ Read against the numbers above — this filing runs to ≈ 1 page with 1 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE CHIEF MAGISTRATES COURT OF KAMPALA AT MENGO
+
 CIVIL [CASE-NUMBER]
-====PLAINTIFF
-AAAA =====
+
+AAAA: PLAINTIFF
+
 VERSUS
+
 1. BBBB
-====DEFENDANTS
-2.JJJJ========
-3.CCCC
-4.ATTORNEY GENERAL
-DDDD
-discontinued the said suitandeach party shallbear their own costs
-TAKE NOTICE that the [NAME] the above-named suit has wholly withdrawn and/or
-Dated at Kampala this 26
+2. JJJJ
+3. CCCC
+4. ATTORNEY GENERAL: DEFENDANTS
+
+**NOTICE OF WITHDRAWAL**
+
+TAKE NOTICE that the [NAME] the above-named suit has wholly withdrawn and/or discontinued the said suit and each party shall bear their own costs.
+
+Dated at Kampala this 26 day of October 2026.
+
 [SEAL]
-day of oddber 2026
+
 [LAW-FIRM]
-P.O. Box [NUMBER],KAMPALA
-★
-[NAME]
-SEP
-077
-39334
-[SEAL]E
-★
-Tel:*[PHONE]
-wabs/[WEBSITE]
-[EMAIL]
-COUNSEL FOR THE 1ST AND 2nd DEFENDANTS
-EEEE 4TH DEFENDANTS
-2m·
-[NAME]
-Lodged and sealed in thc Registry this
-day of
-2026.
+P.O. Box [NUMBER], KAMPALA
+Tel: [PHONE]   wabs/[WEBSITE]   [EMAIL]
+
+COUNSEL FOR THE 1ST AND 2ND DEFENDANTS (EEEE, 4TH DEFENDANTS)
+
+Lodged and sealed in the Registry this … day of … 2026.
+
 CHIEF MAGISTRATE
-```
 
 ## Checks before relying on this exemplar
 
