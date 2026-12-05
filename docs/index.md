@@ -104,6 +104,11 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 
 - [Notice of motion for judicial review (prerogative orders)](guides/judicial-review-notice-motion.md)
 
+## Drive batch 7: OCR-derived human rights and land caveat application documents
+
+- [Notice of motion for enforcement of fundamental human rights and freedoms](guides/human-rights-enforcement-motion.md)
+- [Notice of motion to remove a caveat from a certificate of title](guides/caveat-removal-motion.md)
+
 ## Drive batch 4: OCR-derived eviction and attachment-execution documents
 
 - [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)

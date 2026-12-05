@@ -1729,6 +1729,8 @@ from .bailiff_return_of_warrant_letter import SECTIONS as BAILIFF_RETURN_OF_WARR
 from .warrant_of_attachment_sale import SECTIONS as WARRANT_OF_ATTACHMENT_SALE_SECTIONS
 from .stay_execution_opposition_submissions import SECTIONS as STAY_EXECUTION_OPPOSITION_SUBMISSIONS_SECTIONS
 from .judicial_review_notice_motion import SECTIONS as JUDICIAL_REVIEW_NOTICE_MOTION_SECTIONS
+from .human_rights_enforcement_motion import SECTIONS as HUMAN_RIGHTS_ENFORCEMENT_MOTION_SECTIONS
+from .caveat_removal_motion import SECTIONS as CAVEAT_REMOVAL_MOTION_SECTIONS
 TEMPLATES['eviction-order-application'] = {
     'title': 'Application for eviction order (Land Evictions Practice Directions, 2021)',
     'description': 'Judgment creditor’s application under the Constitution (Land Evictions) (Practice) Directions, 2021 for an eviction order against specifically identified persons occupying the land in breach of the judgment: interest by registered title, judgment relied on, 60-day voluntary vacation prayer, prescribed Form A order, prescribed notice, warrant of eviction and court-bailiff execution with return of eviction.',
@@ -1753,3 +1755,12 @@ TEMPLATES['judicial-review-notice-motion'] = {
     'title': 'Notice of motion for judicial review (prerogative orders)',
     'description': 'Applicant’s notice of motion for judicial review in the High Court (Civil Division) under section 37 of the Judicature Act, Cap. 16, section 98 of the Civil Procedure Act, Cap. 282 and the Judicature (Judicial Review) Rules, 2009 as amended: caption identifying the public body and the impugned decision(s), orders sought (declaration of illegality, ultra vires; declarations on natural justice and irrationality; certiorari quashing the decision; prohibition and injunction restraining implementation; general damages; costs), grounds (public authority amenable to review, excess of jurisdiction, breach of the audi alteram partem rule and duty to act fairly, legitimate expectation, irrationality, exhaustion of remedies, absence of unreasonable delay), and evidence and hearing directions. Advocate-drawn application; not court-issued.',
     'fields': list(dict.fromkeys(f for _, text, _ in JUDICIAL_REVIEW_NOTICE_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+
+TEMPLATES['human-rights-enforcement-motion'] = {
+    'title': 'Notice of motion for enforcement of fundamental human rights and freedoms',
+    'description': 'Applicant’s notice of motion under Article 50 of the 1995 Constitution, the Human Rights (Enforcement) Act, section 33 of the Judicature Act, Cap. 16 and section 98 of the Civil Procedure Act, Cap. 282: declarations of violation of specified rights by state agents, responsibility and/or vicarious liability of the respondent, general/exemplary/aggravated damages, interest, a permanent injunction against repetitive unlawful conduct, and costs. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in HUMAN_RIGHTS_ENFORCEMENT_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
+TEMPLATES['caveat-removal-motion'] = {
+    'title': 'Notice of motion to remove a caveat from a certificate of title',
+    'description': 'Purchaser/registered proprietor’s notice of motion under sections 123, 124, 126, 129, 161 and 172 of the Registration of Titles Act, Cap. 240, section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1 to 3 of the Civil Procedure Rules: vacate/remove the caveat lodged by the caveator, consequential order directing the Commissioner Land Registration to effect the removal in the register, compensation for a caveat lodged without reasonable cause, and costs. Advocate-drawn application; not court-issued.',
+    'fields': list(dict.fromkeys(f for _, text, _ in CAVEAT_REMOVAL_MOTION_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}

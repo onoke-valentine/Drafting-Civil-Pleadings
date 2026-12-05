@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "id": "caveat-removal-motion",
+  "title": "Notice of motion to remove a caveat from a certificate of title",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Purchaser/registered proprietor’s notice of motion under sections 123, 124, 126, 129, 161 and 172 of the Registration of Titles Act, Cap. 240, section 98 of the Civil Procedure Act, Cap. 282 and Order 52 rules 1 to 3 of the Civil Procedure Rules: vacate/remove the caveat lodged by the caveator, consequential order directing the Commissioner Land Registration to effect the removal in the register, compensation for a caveat lodged without reasonable cause, and costs. Advocate-drawn application; not court-issued.",
+  "fields": [
+    "station",
+    "cause number",
+    "year",
+    "title description",
+    "caveator",
+    "applicants",
+    "other respondents",
+    "hearing day",
+    "hearing month",
+    "hearing time",
+    "deponent",
+    "search instruments",
+    "purchase date",
+    "consideration",
+    "promised period",
+    "search efforts",
+    "annexures",
+    "service details",
+    "hearing details",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n\nIN THE MATTER OF LAND COMPRISED IN {{title description}}\nAND\nIN THE MATTER OF A CAVEAT LODGED BY {{caveator}}\n\n{{applicants}} .................................. APPLICANTS\nVERSUS\n1. {{caveator}}\n2. {{other respondents}} .................................. RESPONDENTS\n\nNOTICE OF MOTION\n(Brought under sections 123, 124, 126, 129, 161 and 172 of the Registration of Titles Act, Cap. 240; section 98 of the Civil Procedure Act, Cap. 282; and Order 52 rules 1 to 3 of the Civil Procedure Rules)",
+      "fields": [
+        "station",
+        "cause number",
+        "year",
+        "title description",
+        "caveator",
+        "applicants",
+        "caveator",
+        "other respondents"
+      ],
+      "instruction": "Verify the court, station and cause number; identify the land exactly as it appears in the register volume/folio; identify the caveator and every other party with a registered interest; the caveat lodged by the caveator must be identified by instrument and transaction numbers from a recent search."
+    },
+    {
+      "id": "section-2",
+      "heading": "Application and orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} day of {{hearing month}}, {{year}} at {{hearing time}} or soon thereafter as Counsel for the Applicants can be heard in this application for orders that:\n\n1. The caveat lodged by {{caveator}} on the certificate of title for land comprised in {{title description}} be vacated and/or removed.\n\n2. A consequential order be issued directing the Commissioner Land Registration to vacate and/or remove the said caveat and to effect the corresponding changes in the register book.\n\n3. The {{caveator}} pays compensation to the Applicants for lodging the caveat without lawful or reasonable cause.\n\n4. The costs of this application be awarded to the Applicants.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "caveator",
+        "title description",
+        "caveator"
+      ],
+      "instruction": "Verify the actual ground on which vacation is sought (no sufficient interest, interest satisfied, waiver/estoppel, bad faith) and plead it expressly; do not seek compensation unless loss from the caveat is quantified or quantifiable; the consequential order must name the Commissioner Land Registration; costs follow the event."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are supported by the affidavit of {{deponent}}, which shall be read and relied upon at the hearing, but briefly are that:\n\n1. That the {{caveator}} is the registered proprietor of land comprised in {{title description}} and is/was the registered proprietor at the time the caveat, instrument number {{search instruments}}, was lodged.\n\n2. That by an agreement dated {{purchase date}}, the {{caveator}} sold the said land to the Applicants for UGX {{consideration}}/=, and a copy of the sale agreement is annexed.\n\n3. That before the purchase, the Applicants conducted due diligence including an official search of the register, which confirmed the ownership and the existence of the caveat lodged by {{caveator}} under instrument number {{search instruments}}.\n\n4. That the {{caveator}} received the purchase price, promised to remove the caveat within {{promised period}}, and failed or refused to do so.\n\n5. That all reasonable efforts by the Applicants to locate the {{caveator}} to remove the caveat have not been fruitful, including {{search efforts}}.\n\n6. That the continued existence of the caveat on the land is unjustified, unlawful and prejudicial, and greatly affects the proprietary rights of the Applicants as the beneficial owners.\n\n7. That the {{caveator}} has no sufficient interest in the land to maintain the caveat, or the interest has been satisfied, or the caveat was lodged in bad faith to frustrate a legitimate transaction.\n\n8. That it is in the best interest of justice that the caveat be vacated to enable the Applicants enjoy the unimpeded ownership of the land.",
+      "fields": [
+        "deponent",
+        "caveator",
+        "title description",
+        "search instruments",
+        "purchase date",
+        "caveator",
+        "consideration",
+        "caveator",
+        "search instruments",
+        "caveator",
+        "promised period",
+        "caveator",
+        "search efforts",
+        "caveator"
+      ],
+      "instruction": "Anchor every ground to the annexed sale agreement, titles, searches, transfer forms and correspondence; state honestly the search efforts and the response (or none) from the caveator; do not invent non-receipt of notices; plead the specific statutory ground for vacation; the commissioner must not be accused of wrongdoing."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence and hearing",
+      "text": "This application is supported by the affidavit of {{deponent}}, which shall be read and relied upon at the hearing.\n\nThe Applicants rely on {{annexures}}.\n\nThis application shall be served on {{service details}} and shall be heard at {{hearing details}} or as soon thereafter as counsel for the Applicants can be heard.\n\nTAKE FURTHER NOTICE that where any co-owner consents to a joint application, the consent or authority to swear the affidavit shall be annexed.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "annexures",
+        "service details",
+        "hearing details",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Annex the land sale agreement, the certificates of title or freehold/leasehold register extracts, the official searches with instrument and transaction numbers, the signed transfer forms, the consent/authority of any joint owner, and the correspondence or proof of attempts to locate the caveator; verify service on the Commissioner Land Registration (and the caveator if locatable) and ECCMIS availability; the signature block must match the advocate on the record."
+    }
+  ],
+  "safety": "Caveat vacation template. Verify the land and the register (volume/folio, instrument and transaction numbers from an up-to-date search), the statutory ground for vacation (no sufficient interest, interest satisfied, waiver/estoppel, bad faith), the purchase, due diligence and search history, the efforts to locate the caveator, and that any co-owner’s authority or consent is attached; consequential orders must name the Commissioner Land Registration; compensation requires loss flowing from the caveat."
+}
