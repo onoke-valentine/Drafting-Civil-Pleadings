@@ -20,298 +20,244 @@ Read against the numbers above — this filing runs to ≈ 4 pages with 10 numbe
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
-THE REPUBTIC OF UGANDA
-AAAA.
-(clvlt [NAME])
-[NAME]. APP NO.l42 0t2026
-([NAME] CCCC 42 OF 2017)
-([NAME] [NAME] DDDD [CASE-NUMBER])
+THE REPUBLIC OF UGANDA
+
+AAAA
+
+(CIVIL [NAME])
+
+[NAME]. APP NO. 142 OF 2026
+
+(ORIGINATING FROM CCCC 42 OF 2017)
+
+([NAME] CLAIM [NAME] DDDD [CASE-NUMBER])
+
 HHHHH
-vs
+
+v
+
 EEEE
+
 ... RESPONDENT
+
 FFFF
-([NAME] Under [NAME], GGGG ol the Children [NAME] [NAME] 62, [NAME] 52 rl'2'3 [NAME] ond
-[NAME] [NAME] tows)
-HHHH this [NAME] Court sholl be moved on the
-doy of
-2026 oI
-[NAME] clock in the forenoon or soon thereofter os
-counsel for the oppliconts con be heord on on opplicotion for orders lhot:-
-2
-n [NAME]
-th iss
-com
-lin
-th
-R
-on
-nt lo
-rreo
-f
-x. I
-r
-t were coused bvhiso
-ission to oov school fees ond
-820,
-/= tho
-mointe nonce of 4 monlhs in time.
-3. [NAME] of this opplicolion be provided for'
-IIII this opplicotion sholl be supporled by the offidovit of
-JJJJ hereto ottoched thot sholl be reod ond relied upon but briefly;
-(l ) Thot the child is now in [NAME] five ond the money which hod been given
-os monthly moinlenonce fee is now very little'
-I
-An order doth issue vorvino lhe [NAME] fee of uox. 800.000/= obtoined
-in Misc [NAME] [CASE-NUMBER] to [NAME]. 3.000 @0/= oer month'
 
-(2) Thot the respondent hos nol been compliont in poying school fees even he
-chooses o school of his choice.
-(3) Thot the child hos mentolly been offected os he is olwoys deloyed from
-home before he con go to school.
-(4) Thot the respondent hos coused the opplicqnt lojoeur on occrued orreors
-of [PLATE]. 820. 000/= t[NAME] million eioht hundred twentv thousond
-shillinos) os school fees which he hos not poid.
-(5) Thot the opplicont hos been getting loon focilities from vorious entities lo
-poy the school tees of the child which hos now occumuloted.
-(6) Thot this opplicotion hos been brought within time.
-(7) Thot it is in the best interest of iustice thot this [NAME] be ollowed.
-[NAME] ot [NAME] this
-ggd doy r..drfte(!
-2026
+(Under [NAME], GGGG of the Children Act, Cap. 62; Order 52 rules 1 & 2 & 3 [NAME] and the [NAME] laws)
+
+HHHH this [NAME] Court shall be moved on the … day of … 2026 at … o'clock in the forenoon or soon thereafter as counsel for the applicant can be heard on an application for orders that:-
+
+1. An order do issue varying the [NAME] fee of UGX 800,000/= obtained in Misc [NAME] [CASE-NUMBER] to [NAME] 3,000,000/= per month.
+2. [NAME] of this application be provided for.
+
+IIII this application shall be supported by the affidavit of JJJJ hereto attached that shall be read and relied upon but briefly:
+
+(1) That the child is now in [NAME] five and the money which had been given as monthly maintenance fee is now very little.
+(2) That the respondent has not been compliant in paying school fees even he chooses a school of his choice.
+(3) That the child has mentally been affected as he is always delayed from home before he can go to school.
+(4) That the respondent has caused the applicant to incur accrued arrears of UGX 820,000/= ([NAME] million eight hundred twenty thousand shillings) as school fees which he has not paid.
+(5) That the applicant has been getting loan facilities from various entities to pay the school fees of the child which has now accumulated.
+(6) That this application has been brought within time.
+(7) That it is in the best interest of justice that this [NAME] be allowed.
+
+DATED at [NAME] this … day … 2026
+
 M/s [NAME] MMMMM
-GIVEN under my hond ond the [NAME] of the Court this ........ doy of
-2026.
+
+GIVEN under my hand and the [NAME] of the Court this … day of … 2026.
+
 DEPUTY REGISTRAR
-[NAME] ond llled bY:
+
+DRAWN AND FILED BY:
+
 [LAW-FIRM]
+
 3rd floor, [NAME] House, [NAME] [NAME]
-P. O. Box 9I 48 [LAW-FIRM]. [NAME]
 
-IHE REPUBTIC OF UGANDA
+P.O. Box 9 148 [LAW-FIRM], [NAME]
+
+THE REPUBLIC OF UGANDA
+
 KKKK LLLL
-(crvrr [NAME])
-MMMM. 142 0t 2026
+
+(CIVIL [NAME])
+
+MMMM. 142 OF 2026
+
 (NNNN. [CASE-NUMBER])
-([NAME] [NAME] OOOO [CASE-NUMBER])
-QQQQQ [[[NAME]========-=============================lp[NAME]
-v[NAME]
-PPPP =================================RESPONDENT
-QQQQ
-RRRR
-E OF MOTION
-l, SSSS of C/o [LAW-FIRM], 3'a floor [NAME] House.
-Room No.3 [NAME] l-[NAME] [NAME]. [NAME] do hereby solemnly sweor os
-hereunder;
-r. [NAME] I om o femole odult [NAME] of sound mind, [NAME] herein ond
-sweor this offidovit in lhot copocity.
-2. [NAME] the respondent is o biologicol fother of o one [NAME] lsroel [NAME]
-oged l0 yeors old.
-3. Thot on the l4rh [NAME] of morch, 2017 before His worship [NAME] [NAME] os he
-wos then, this honouroble court issued orders to wil lhe respondent to
-poy ond the opplicont io receive Ugx 8(x),(x)0/= (Eight hundred
-lhousond shllllngs) per month lo coter of lerms (4) & (5) exclusive of
-medicol ond educotionol purposes.
-4. Thot the some be poid on or before the 20th doy of eoch month (hereln
-olloched ls lhe copy ol lhe order morked os "A")
-5. Thot the respondent hos ot oll moteriol times not complied with poyment
-of the child's school fees.
-6. Thot the respondent lost poid teesin 2022.
-7. Thot the child hos only reported bock io school upon getting o focility
-to coter for school fees ond shopping.
 
-21.Thot the respondent hos on occrued orreors of Ugx 13,820,000/=
-([NAME] mlllion eight hundred twenty lhousond shilllngs) os school fees
-which he hos nol poid.
-22.[NAME] the opplicont hos been getting loon focilities from vorious entities
-to poy the school fees of the child which hos now occumuloted.
-23.Thot the voriolion of this order will focilitole the poyment of school fees,
-housing, clothing ond feeding of the child.
-24.[NAME] I om odvised by my lowyers whose odvice I believe to be true thot
-the voriotion of this order con be gronted from time lo lime by this
-honouroble courl bosing on lhe chonging demonds of the child.
-25.Thot I hove been trying oll possible woys of hoving on omicoble
-settlement with ihe respondent but he hos been on unresponsive.
-26.[NAME] this opplicotion hos been brought without undue deloy.
-27.[NAME] kii is in the inlerest of justice thol this omended opplicotion be
-ollowed.
-28. Thot wholever I hove stoted herein is true to the best of my knowledge
-sove for the informotion whose source I hove disclosed herein ond thot
-I believe to be verily irue.
-l9.Thot the chonges in schools hove mode the child lo keep slow in closs
-os the child is meont to odopt to o new environment every now ond
-then.
-20.Thot the resoondent of recent onlv poid [NAME]. l8.l00.([NAME]/= ([NAME]
-[NAME] One hundted lhousond) out of the occrued bolonce.
+([NAME] CLAIM [NAME] OOOO [CASE-NUMBER])
 
-J
-{
-SWORN ot [NAME] on this
-[NAME] of..
-r[NAME]
-By the [NAME];
+QQQQQ
+
+v
+
+PPPP ===== RESPONDENT
+
+AFFIDAVIT
+
+SSSS of C/o [LAW-FIRM], 3rd floor [NAME] House, Room No. 3, [NAME] l-[NAME] [NAME], [NAME], do hereby solemnly swear as hereunder:
+
+1. THAT I am a female adult [NAME] of sound mind, the [NAME] herein, and swear this affidavit in that capacity.
+2. THAT the respondent is the biological father of one [NAME] aged 10 years old.
+3. That on the 14th day of March 2017 before His Worship [NAME] [NAME], as he then was, this honourable court issued orders to compel the respondent to pay and the applicant to receive UGX 800,000/= (Eight hundred thousand shillings) per month to cater for terms (4) & (5) exclusive of medical and educational purposes.
+4. That the same be paid on or before the 20th day of each month (hereto attached is a copy of the order marked as "A").
+5. That the respondent has at all material times not complied with payment of the child's school fees.
+6. That the respondent last paid fees in 2022.
+7. That the child has only reported back to school upon getting a facility to cater for school fees and shopping.
+
+21. That the respondent has accrued arrears of UGX 13,820,000/= ([NAME] million eight hundred twenty thousand shillings) as school fees which he has not paid.
+
+22. THAT the applicant has been getting loan facilities from various entities to pay the school fees of the child which has now accumulated.
+
+23. That the variation of this order will facilitate the payment of school fees, housing, clothing and feeding of the child.
+
+24. THAT I am advised by my lawyers whose advice I believe to be true that the variation of this order can be granted from time to time by this honourable court based on the changing demands of the child.
+
+25. That I have been trying all possible ways of having an amicable settlement with the respondent but he has been unresponsive.
+
+26. THAT this application has been brought without undue delay.
+
+27. THAT it is in the interest of justice that this amended application be allowed.
+
+28. That whatever I have stated herein is true to the best of my knowledge save for the information whose source I have disclosed herein and that I believe to be verily true.
+
+29. That the changes in schools have made the child to keep slow in class as the child is meant to adapt to a new environment every now and then.
+
+30. That the respondent of recent only paid UGX 8100,000/= ([NAME] One hundred thousand) out of the accrued balance.
+
+SWORN at [NAME] on this … day of … 2026.
+
+By the said;
+
 TTTT
-.....b^*a;.......
-[NAME][[NAME]
-BEFORE ME
-B\AG C
-G
-c
-t
--l
-COMMISSIONER TOR
-748
-DRAWN BY:
-[LAW-FIRM]
-[NAME] House, 3'd Floor, [NAME] 3
-[NAME] [NAME], [NAME] I
-P.O. Box [NUMBER], [NAME]
-[NAME] to [NAME] Church
-R
-o
-S
-S
-M
-M
-o
-c
-S
-ll
-V UUUU
-2026
+
 [NAME]
 
-For avoidance of doubt the Parties now Consent to [NAME] and receive Ug X 390,00q/= [NAME]
-hundred thousand only) per month to cater of hrms (4) & (5) exclusive of [NAME] and
-educational purposes. The same be paid on or before the 20il'dav of each month.
+BEFORE ME
+
+COMMISSIONER FOR OATHS
+
+DRAWN BY:
+
+[LAW-FIRM]
+
+[NAME] House, 3rd Floor, [NAME] 3
+
+[NAME] [NAME], [NAME]
+
+P.O. Box [NUMBER], [NAME]
+
+For avoidance of doubt the parties now consent to pay and receive UGX 390,000/= (Three hundred and ninety thousand only) per month to cater for terms (4) & (5) exclusive of [NAME] and educational purposes. The same be paid on or before the 20th day of each month.
+
 SIGNED BY:
+
 [SIGNATORY]
+
 [SIGNATORY]
+
 [SIGNATORY]
-TTTTT[
-9$
-6R o\\
-t
-(t $t
-E
-el [NAME]
-CO
+
+TTTTT
+
 THE APPLICANT
-COUNSEL }O
-.RESPONDENT
-oo*o
-[NAME]
-[NAME] under the hand and the seal of this .........
-day of March, 2017
-HIS
-VVVV
+
+THE COUNSEL
+
+… RESPONDENT
+
+… under the hand and the seal of this … day of March, 2017.
+
+HIS …
+
 DEPUTY REGISTRAR
-t lnclql W.
-Lt/a,f,,al,bt [NAME] S{'rr.rla"s
-lr. (,. 8or 2r,9.1.1
-X.,[1a,r/,
--[NAME]
-gC
 
 WWWW
-(7-
-w_
-t,
-: [NAME]
-[NAME]
-XXXX
-ll
-,
-\v
-oF...
-tHe: [CASE-NUMBER]
-DATE....
-e$
-}[LAW-FIRM]
-o[NAME]\4tssto[NAME] ao* o^r,s
-Box 74809, KAMPALA
-Re: LETTER OF [NAME],ll[NAME] - 2026
-On behatf of the school admlnlstratlon and staff. I am pteased to krform you that yor.r
-chitd 0[NAME] i[NAME]€L [NAME] has been admltted in PRIMARY FIVE.
-The A&dt lon Number lr [NAME]/[NAME]/B 1563126
-You are kindly requegted to report with the following requirements:-
-[NAME]
-THE AFFIDAVIT
-.....L*r......
-oF.
-\
-oS ?#.k...,....
-YYYY
-[NAME] paid fees. (using sure[NAME] , student's [NAME] code ) [ACCOUNT-NUMBER]
-AND COMMISSIONER FOR OAThS
-,. [NAME]o. BOX ?4809r KAMPALA
-A duly filled-in medical form l[NAME] S(hool [NAME](al [NAME] Form provided)
-[NAME] date will be 10/02/2026
-[NAME] ctear atl fees and requiremmts befor€ , i: : !::-:r;. ].1--:
-A ream of photo(opying paper on the first day
-[NAME] confirm acceptance of thrs admissron by meeting the above requi.ements to avord your (hild't pla(e being given to
-another applicant.
-wetcome to XXXXX ScHooL
-Yours falthfutty,
-3I
-1
-*
-0
-H
-7
-f
-L
-I E B 2026
-ZZZZ H D{
-.x'
-81 ,8sil
-[NAME] [NAME] [NAME]
-YYYYY
-P,o.
-4
 
-THE REPUBTIC OF UGANDA
+(The above document is an order of this court)
+
+CIVIL [CASE-NUMBER]
+
+DATE …
+
+[LAW-FIRM], P.O. Box 74809, KAMPALA
+
+Re: LETTER OF  … 2026
+
+On behalf of the school administration and staff, I am pleased to inform you that your child [NAME] has been admitted in PRIMARY FIVE.
+
+The Admission Number is [NAME]/[NAME]/B 1563126.
+
+You are kindly requested to report with the following requirements:
+
+…
+
+A duly filled-in medical form … School [NAME] … Form provided.
+
+… admission date will be 10/02/2026.
+
+… confirm acceptance of this admission by meeting the above requirements to avoid your child's place being given to another applicant.
+
+Welcome to XXXXX SCHOOL.
+
+Yours faithfully,
+
+ZZZZ …
+
+THE REPUBLIC OF UGANDA
+
 AAAAA BBBBB
-(clvlt [NAME])
-[NAME]. [NAME] NO. 142 0t 2026
+
+(CIVIL [NAME])
+
+NO. 142 OF 2026
+
 (CCCCC 2017)
-([NAME] [NAME] FRoM [NAME].c.c No' 127 oF 2015)
-LLLLL L[[NAME] ========== =========== =================[pp[lQ[['lf
-VERSUS
-PPPP ====================== ===========RESPONDENT
-DDDDD
-[NAME]heopplicontshollodduceevidencetoprove
-ir'"i rn.lt"niitled to the remedies soughl herein'
-r. r.tsT oF AAAAAA
-o. The [NAME]
-b. Others with leove of court
+
+([NAME] APPEAL FROM [NAME] C.C. NO. 127 OF 2015)
+
+LLLLL
+
+v
+
+PPPP ===== RESPONDENT
+
+SUMMARY OF EVIDENCE
+
+The Applicant shall adduce evidence to prove … entitled to the remedies sought herein.
+
+1. LIST OF AAAAAA
+
+a. The [NAME]
+b. Others with leave of court
+
 2. EEEEE
-o. All onnextures os otloched to the [NAME]
-b. Others with leove of court
+
+a. All annexures as attached to the [NAME]
+b. Others with leave of court
+
 3. FFFFF
-o. The Children Act [NAME] 62
-b. The [NAME] Procedure Act [NAME]282'
-c. The Civil Procedure Rules [NAME] 71-l'
-d. Evidence Act [NAME] 8
-e. The cose low'
-DATED ot [NAME] this
-,l
-R GGGGG
-doy of
-(1
-...$e
-,nbn
-........2026.
+
+a. The Children Act, Cap. 62
+b. The Civil Procedure Act, Cap. 282
+c. The Civil Procedure Rules, S.I. 281-1
+d. The Evidence Act, Cap. 8
+e. The case law.
+
+DATED at [NAME] this … day of … 2026.
+
 DDDDDD
-cr.ovn ond filed bv:
-M/[LAW-FIRM]'
-3d.[NAME], [NAME] House, [NAME] rood
+
+Drawn and filed by:
+
+M/[LAW-FIRM]
+
+3rd [NAME], [NAME] House, [NAME] Road
+
 P.O. Box [NUMBER], [NAME]
-[NAME] lo [NAME] Church
-```
+
+[NAME] Church
 
 ## Checks before relying on this exemplar
 

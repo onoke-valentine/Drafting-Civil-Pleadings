@@ -20,107 +20,101 @@ Read against the numbers above — this filing runs to ≈ 2 pages with 6 number
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 THE REPUBLIC OF UGANDA
+
 IN THE HIGH COURT OF UGANDA HOLDEN AT KAMPALA
-MISCELLANEOUS APPLICATION NO: 8370F 2026
+
+MISCELLANEOUS APPLICATION NO: 8370 OF 2026
+
 (ARISING FROM ELECTION [CASE-NUMBER])
-1.AAAA
-2.THE ELECTORAL COMMISSION:APPLICANTS
+
+1. AAAA
+
+2. THE ELECTORAL COMMISSION … APPLICANTS
+
 VERSUS
+
 BBBB
+
 RESPONDENT'S AFFIDAVIT IN REPLY TO THE NOTICE OF MOTION
-L CCCC of C/o Ms [NAME] S Co,[NAME], Plot [ADDRESS],[NAME]
-[NAME] MMMM [NAME] [NAME] [NAME] P.O. Box [NUMBER][NAME] Kampala, hereby solemnly affirm and state as follows
-1. THAT Iam a male adult Ugandan of sound mind the Respondent herein
-well knowledgeable about the facts of this case and [NAME] this affidavit in
-that capacity.
-2. [NAME] with my lawyers ofM/s [LAW-FIRM] the
-Notice of Motion together with the affidavit in support of the Notice of
-Motion sworn by DDDD dated the 16th September 2025,
-and [NAME] thereto as hereunder.
-3. [NAME] been advised by my [NAME] of M/s [NAME] & [LAW-FIRM]
-which advice [NAME] believe to be true that this Application is frivolous
-vexatious and an abuse of Court process and Court shall be moved at a
-preliminary stage to strike it out with Costs for being unmeritorious
-incompetent and also being brought in bad faith in that
-D
-The Application does not disclose the grounds for the grantof
-the Orders sought.
-I
-The application before this Honourable Court is an abuse of
-court process and brought in bad faith and intended to annoy
-the Respondent and the efficient and effective administration
-ofjustice.
-4. THAT it is right and just that this Honourable Court dismisses this
-Application for being brought in bad faith
-5.THAT the above notwithstanding in the alternative and without
-prejudice to the foregoings the Respondent notes the contents of
-paraphs1-4.
-CS CamScanner
 
-6.[NAME] to paragraphs[ACCOUNT-NUMBER],15and16
-of the affidavit in support of the notice of motion on the advice of
-my lawyers of M/s [NAME] & [LAW-FIRM] which advice I verily
-believe to bc true [NAME] as follows
-i. That on the 14u day of September 2026, the matter came for
-mention and not hearing.
-ii. That the contents thcre in a true to the extent that I filed
-further affidavits in support of the petition on the 24h and
-29u days of August 2026 and 3rd September 2026.
-ii The said affidavits are not affidavits in reply as alleged by
-the Applicants as their heading is clear and they are named
-as affidavits in support of the petition
-iv. That filing the affidavits on the ECCMIS system under
-affidavits in reply does not make them affidavits in reply.
-v. The said affidavits were filed before scheduling conference
-is conducted and no prejudice would be occasioned to the
-Respondents.
-vi. The Respondents can still file their reply to the 28 contested
-affidavits as the matfer has not yet been scheduled.
-vii. The Respondents being [NAME] to the case on ECCMIS
-transmission of the court process with a hyperlink to the
-electronic document constitutes service of the filed
-document.
-vi That my right to produce witnesses cannot be taken away
-simply because [NAME] to include their names in the list of
-witnesses in the summary of evidence.
-7. THAT it is in the interest of justice that this Honourable Court
-dismisses this Application.
-8[NAME] this [NAME] opposition of the Orders soughtby
-the Applicants in Misc.[CASE-NUMBER]
-9. [NAME] statedhereinis trueandcorrect to the bestofour
-knowledge and belief save for information whose source is herein
-disclosed which I also believe to be true.
-1
-CS CamScanner
+L CCCC of C/o Ms [NAME] S Co, [NAME], Plot [ADDRESS], [NAME], [NAME] MMMM [NAME] [NAME] [NAME], P.O. Box [NUMBER], Kampala, hereby solemnly affirm and state as follows:
 
-SWORN at KAMPALA by the saidl
+1. THAT I am a male adult Ugandan of sound mind, the Respondent herein, well knowledgeable about the facts of this case and [NAME] this affidavit in that capacity.
+
+2. [NAME] with my lawyers of M/s [LAW-FIRM] the Notice of Motion together with the affidavit in support of the Notice of Motion sworn by DDDD dated the 16th September 2025, and [NAME] thereto as hereunder.
+
+3. [NAME] been advised by my [NAME] of M/s [NAME] & [LAW-FIRM]which advice [NAME] believe to be true, that this Application is frivolous, vexatious and an abuse of Court process, and Court shall be moved at a preliminary stage to strike it out with costs for being unmeritorious, incompetent and also being brought in bad faith in that:
+
+D. The Application does not disclose the grounds for the grant of the Orders sought.
+
+I. The application before this Honourable Court is an abuse of court process and brought in bad faith and intended to annoy the Respondent and the efficient and effective administration of justice.
+
+4. THAT it is right and just that this Honourable Court dismisses this Application for being brought in bad faith.
+
+5. THAT the above notwithstanding in the alternative and without prejudice to the foregoing, the Respondent notes the contents of paragraphs 1-4.
+
+6. [NAME] to paragraphs [ACCOUNT-NUMBER], 15 and 16 of the affidavit in support of the Notice of Motion on the advice of my lawyers of M/s [NAME] & [LAW-FIRM], which advice I verily believe to be true, [NAME] as follows:
+
+i. That on the 14th day of September 2026, the matter came for mention and not hearing.
+
+ii. That the contents therein are true to the extent that I filed further affidavits in support of the petition on the 24th and 29th days of August 2026 and 3rd September 2026.
+
+iii. The said affidavits are not affidavits in reply as alleged by the Applicants as their heading is clear and they are named as affidavits in support of the petition.
+
+iv. That filing the affidavits on the ECCMIS system under affidavits in reply does not make them affidavits in reply.
+
+v. The said affidavits were filed before the scheduling conference is conducted and no prejudice would be occasioned to the Respondents.
+
+vi. The Respondents can still file their reply to the 28 contested affidavits as the matter has not yet been scheduled.
+
+vii. The Respondents being [NAME] to the case on ECCMIS, transmission of the court process with a hyperlink to the electronic document constitutes service of the filed document.
+
+vi. That my right to produce witnesses cannot be taken away simply because [NAME] to include their names in the list of witnesses in the summary of evidence.
+
+7. THAT it is in the interest of justice that this Honourable Court dismisses this Application.
+
+8. [NAME] this [NAME] opposition of the Orders sought by the Applicants in Misc. [CASE-NUMBER].
+
+9. [NAME] stated herein is true and correct to the best of our knowledge and belief save for information whose source is herein disclosed which I also believe to be true.
+
+SWORN at KAMPALA by the said;
+
 CCCC
+
 [NAME]
-This.
-[SEAL]
-1
-day of
-[NAME]
-HHHH.
+
+This … day of …
+
+HHHH
+
 DEPONENT
+
 IIII:
-w8
+
 JJJJ
+
 [NAME]
+
 [ACCOUNT-NUMBER]
-KKKK.
+
+KKKK
+
 [WEBSITE]
+
 A EEEE
-[NAME] and Filed by
-M/s [NAME] [ADDRESS]
+
+Drawn and Filed by
+
+M/s [NAME], [ADDRESS]
+
 MMMM
-P.O. Box [NUMBER],KAMPALA.
+
+P.O. Box [NUMBER], KAMPALA
+
 [NAME]
-```
 
 ## Checks before relying on this exemplar
 
