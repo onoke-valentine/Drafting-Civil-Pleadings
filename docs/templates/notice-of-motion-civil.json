@@ -3,7 +3,7 @@
   "id": "notice-of-motion-civil",
   "title": "Notice of motion (civil corpus format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: generic notice of motion for interlocutory relief, with orders sought, grounds and evidence directions; an additional worked format to the specific motion guides. Advocate-drawn; not court-issued.",
+  "purpose": "Civil corpus format: notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",
@@ -39,15 +39,17 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order of this Honourable Court granting [the substantive interlocutory order sought, e.g. enlargement of time / stay / variation of directions / setting aside] as particularised in the supporting affidavit and its annexures.\n\n2. An order that the respondent (or the applicant, as the case may be) bears the costs of this application, or such order as to costs as this Honourable Court considers just.\n\n3. Such consequential or further orders as this Honourable Court may deem just for the effective and complete determination of this application.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
-      "fields": [],
+      "text": "1. The applicant is a proper party as the plaintiff/defendant/appellant herein and the orders sought are ancillary to the substantive suit pending before this Honourable Court.\n\n2. The facts on which the application is founded are set out in the affidavit of {{deponent}} filed together with this application, which shall be read and relied upon at the hearing, and the documents annexed thereto.\n\n3. Sufficient cause is shown for the orders sought within the inherent jurisdiction of this Honourable Court (section 98, Civil Procedure Act, Cap. 282) and the governing rules, and it is just and equitable that they be granted.\n\n4. The application is brought without unreasonable delay, and the respondent will suffer no injustice that cannot be compensated in costs.",
+      "fields": [
+        "deponent"
+      ],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },
     {

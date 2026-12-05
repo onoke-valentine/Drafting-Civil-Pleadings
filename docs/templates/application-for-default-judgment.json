@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order that judgment be entered for the [plaintiff/applicant] against the [defendant/respondent] in default of [appearance / filing the written statement of defence], for the sum particularised in the plaint [or for the assessed damages], with interest and costs.\n\n2. An order fixing the rate and date from which interest shall run, and directing that the decretal amount carry interest until payment in full.\n\n3. Such further orders as to taxation of costs and consequential directions as this Honourable Court may deem just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The defendant, having been duly served with the summons and the plaint (proof of service annexed), has failed/refused to enter appearance or to file the written statement of defence within the time fixed by the court or the rules.\n\n2. The claim is one in respect of which default judgment may be entered without trial under the applicable rule (Order 9 rule 6 / Order 36 rule 3 of the Civil Procedure Rules, S.I. 71-1, or such other basis as is stated in the application).\n\n3. The sum/liquidated demand claimed is particularised in the plaint and supported by the annexed invoices/agreement/statement of account; in the alternative, damages are to be assessed by this Honourable Court.\n\n4. The application is not made after unreasonable delay and no ground is shown for setting aside the default as of right.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

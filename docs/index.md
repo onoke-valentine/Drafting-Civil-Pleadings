@@ -263,11 +263,11 @@ Anonymised exemplars for the civil document families identified in the 2026-12-0
 - [Court directions](guides/court-directions.md) | Directions for the conduct of the matter.
 - [Notice of instructions](guides/notice-of-instructions.md) | Advocate’s notice of instructions to act/cease.
 - [Notice of change of advocates](guides/notice-of-change-of-advocates.md) | Notice of change of advocates.
-- [Notice (general civil corpus format)](guides/notice-civil.md) | General civil-matter notice.
-- [Letter (general civil corpus format)](guides/letter-civil.md) | General correspondence on the record.
-- [Agreement (general civil corpus format)](guides/agreement-civil.md) | Agreement/settlement/term filed in the matter.
-- [Consent (general civil corpus format)](guides/consent-civil.md) | Filed consent for adoption as a consent order.
-- [Licence (general civil corpus format)](guides/licence-civil.md) | Licence/permit filed as evidence of rights.
+- [Notice of hearing and service (civil corpus format)](guides/notice-civil.md) | Fixed hearing date/time/place and documents served.
+- [Letter to the court on the conduct of the matter (civil corpus format)](guides/letter-civil.md) | One-purpose letter placing a fact or compliance on record.
+- [Agreement in settlement filed in the proceedings (civil corpus format)](guides/agreement-civil.md) | Settlement with payment terms, releases, costs, enforcement.
+- [Consent for adoption as consent order (civil corpus format)](guides/consent-civil.md) | All-party consent in imperative terms with default and costs clause.
+- [Licence relied on in the proceedings (civil corpus format)](guides/licence-civil.md) | Licence/permit as evidence: issuer, term, scope, conditions.
 
 ### Untyped / OCR-garbled filings
 

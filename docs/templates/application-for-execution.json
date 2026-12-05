@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order that the judgment/decree of this Honourable Court dated [date] be executed against the judgment-debtor by [mode of execution sought: fieri facias / attachment and sale / arrest / delivery of possession / garnishee] for the recovery of the decretal sum of UGX [amount], together with interest and costs, less any payments made.\n\n2. An order directing the issue of the corresponding warrant/writ, and directing the sale of the attached property (if any) and the disbursement of the proceeds to the decree-holder, the balance to be accounted for to this Honourable Court.\n\n3. An order that the judgment-debtor pay the costs of and incidental to this application and of the execution proceedings, including the bailiff’s/sheriff’s fees.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The judgment/decree dated [date] is final, extracted and unsatisfied in whole or in part, as shown by the annexed decree and the certificate of taxation (if any).\n\n2. The time fixed by the judgment for payment (if any) has elapsed, and the decree remains unsatisfied despite written demand made on [date].\n\n3. The mode of execution sought is the appropriate and proportionate means of enforcing the decree, having regard to the nature of the subject matter and the property of the judgment-debtor known to the decree-holder.\n\n4. No stay of execution is in force, and no application is pending that would justify withholding execution; the application is brought within the period prescribed by the rules.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

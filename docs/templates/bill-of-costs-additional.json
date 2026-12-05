@@ -37,13 +37,28 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Bill of costs",
+      "text": "BILL OF COSTS OF [PARTY] AGAINST [PARTY]\nSUIT / APPEAL NO. {{suit number}} OF {{year}}\n\nINSTRUCTIONS AND FEES\n\n1. Instructions to [advocate]: particularised in annexure “A” .......... UGX [amount]\n2. Drawing and lodging the pleadings/applications .......... UGX [amount]\n3. Attendances in court on [dates] .......... UGX [amount]\n\nDISBURSEMENTS\n\n4. ECCMIS filing and service fees (receipts annexed “B”) .......... UGX [amount]\n5. Commissioning and certification fees .......... UGX [amount]\n6. Typing and photocopying (pages @ rate) .......... UGX [amount]\n7. Transport and incidental disbursements (vouchers annexed “C”) .......... UGX [amount]\n\nTOTAL: UGX [amount]\n\n(The taxing officer shall allow items properly incurred and reasonable in amount; items not proved by receipts shall be disallowed.)",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Itemise every instruction fee and disbursement; attach receipts and vouchers for each disbursement; claim only costs of the matter to which this bill relates; VAT, if claimed, must be separately stated."
     },
     {
       "id": "section-3",
+      "heading": "Certificate",
+      "text": "I certify that the above is a true and correct bill of the costs properly incurred by [party] in the above matter, and that no disbursement included therein has been allowed in any other bill of costs. Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The certifying advocate signs and dates the bill; double recovery across bills is not permitted; the bill must reconcile to the receipts (annexure “B”) to the shilling."
+    },
+    {
+      "id": "section-4",
       "heading": "Execution and filing",
       "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [

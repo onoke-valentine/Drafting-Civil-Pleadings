@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "agreement-civil",
-  "title": "Agreement (general civil corpus format)",
+  "title": "Agreement in settlement filed in the proceedings (civil corpus format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: agreement signed or referred to in the proceedings (settlement, consent, compromise or term), filed for adoption or to be taken into account in the disposal of the matter; execution formalities observed. Party-drawn; not court-issued.",
+  "purpose": "Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.",
   "fields": [
     "court",
     "station",
@@ -22,7 +22,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAGREEMENT (GENERAL CIVIL CORPUS FORMAT)",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAGREEMENT IN SETTLEMENT FILED IN THE PROCEEDINGS",
       "fields": [
         "court",
         "station",
@@ -37,10 +37,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Agreement in settlement",
+      "text": "THIS AGREEMENT is made on [date] between AAAA (“the first party”) and BBBB (“the second party”), being the parties to the above-referenced proceedings.\n\nBACKGROUND\n\nA. The above-referenced proceedings are pending before this Honourable Court (CIVIL SUIT NO. {{suit number}} OF {{year}}).\nB. The parties have agreed to resolve the dispute on the terms below.\n\nTERMS\n\n1. The second party shall pay the first party the sum of UGX [amount] by [date] in cleared funds to [account details withheld].\n2. The first party shall, upon payment, withdraw/not proceed with the proceedings and any execution thereunder.\n3. Each party bears its own costs, or [costs term as agreed].\n4. This agreement shall be adopted by this Honourable Court as a consent judgment/order upon filing, and a breach shall be enforceable accordingly.\n\nSIGNED:\n____________________________ ____________________________\nAAAA                                  BBBB\nFIRST PARTY                        SECOND PARTY",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Identify the proceedings by docket number; state the payment terms with a date certain; identify what each party gives up; state the costs term; state whether the agreement is to be adopted as a consent order (if so, file it together with a draft consent order); attach identity/authority of the signatories."
     },
     {
       "id": "section-3",

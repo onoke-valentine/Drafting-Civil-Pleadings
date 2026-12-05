@@ -1,4 +1,4 @@
-# Agreement (general civil corpus format)
+# Agreement in settlement filed in the proceedings (civil corpus format)
 
 ## ECCMIS corpus profile
 
@@ -10,22 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Index and paginate the schedule if it forms part of a record or bundle; describe each item with its date and a short description.
-- Attach only documents properly on the record; verify the court’s directions on pagination, exhibit marks and copies for the hearing.
-- Copies must be clear and complete and identical to the originals filed or produced.
-- Confidential or personal data must be redacted where the law restricts publication.
-- Cross-check the schedule against the pleadings and the affidavit annexures for consistency of labels and letters.
-- State the purpose of the document (record, evidence, authorities) and the party lodging it.
-- Civil corpus format: agreement signed or referred to in the proceedings (settlement, consent, compromise or term), filed for adoption or to be taken into account in the disposal of the matter; execution formalities observed. Party-drawn; not court-issued.
+- Identify the proceedings by docket number and the stage at which they stand; the agreement settles that dispute, not any other.
+- State the payment/performance terms with dates certain and the mode of performance; attach annexures for computations.
+- State the costs term expressly (each own / agreed sum / as taxed); silence on costs is a common source of execution disputes.
+- State the enforcement mechanism: adoption as a consent order (if intended) or withdrawal of proceedings; do not leave the parties to argue about what they meant later.
+- Verify the authority of the signatories (resolution for a company; letter of authority otherwise) and attach it.
+- If the agreement is privileged, confirm the basis and label it accordingly; if it is to be adopted, file it for the record.
+- Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.
 
 ## Working checklist
 
-- [ ] Index, pagination and descriptions complete.
-- [ ] Copies complete and identical to originals.
-- [ ] Court’s bundle/record directions complied with.
-- [ ] Personal data redacted where required.
-- [ ] Labels consistent with pleadings and affidavits.
-- [ ] Filed and served within the directed time.
+- [ ] Proceedings identified by docket number and stage.
+- [ ] Performance terms stated with dates certain.
+- [ ] Consideration and mutual releases identified.
+- [ ] Costs term express.
+- [ ] Signatories’ authority verified and attached.
+- [ ] Consent order draft attached (if for adoption).
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -46,24 +46,39 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 VERSUS
 {{respondent}} .................................. RESPONDENT
 
-AGREEMENT (GENERAL CIVIL CORPUS FORMAT)
+AGREEMENT IN SETTLEMENT FILED IN THE PROCEEDINGS
 ```
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
 → **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Schedule of documents
+### 2. Agreement in settlement
 
 ```text
-1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.
+THIS AGREEMENT is made on [date] between AAAA (“the first party”) and BBBB (“the second party”), being the parties to the above-referenced proceedings.
 
-2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.
+BACKGROUND
 
-3. All authorities relied upon, together with copies provided to the court and to the opposite party.
+A. The above-referenced proceedings are pending before this Honourable Court (CIVIL SUIT NO. {{suit number}} OF {{year}}).
+B. The parties have agreed to resolve the dispute on the terms below.
+
+TERMS
+
+1. The second party shall pay the first party the sum of UGX [amount] by [date] in cleared funds to [account details withheld].
+2. The first party shall, upon payment, withdraw/not proceed with the proceedings and any execution thereunder.
+3. Each party bears its own costs, or [costs term as agreed].
+4. This agreement shall be adopted by this Honourable Court as a consent judgment/order upon filing, and a breach shall be enforceable accordingly.
+
+SIGNED:
+____________________________ ____________________________
+AAAA                                  BBBB
+FIRST PARTY                        SECOND PARTY
 ```
 
-→ **Fill / review:** Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required.
+→ **Fill / review:** Identify the proceedings by docket number; state the payment terms with a date certain; identify what each party gives up; state the costs term; state whether the agreement is to be adopted as a consent order (if so, file it together with a draft consent order); attach identity/authority of the signatories.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

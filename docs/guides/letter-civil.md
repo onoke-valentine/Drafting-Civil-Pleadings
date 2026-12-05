@@ -1,4 +1,4 @@
-# Letter (general civil corpus format)
+# Letter to the court on the conduct of the matter (civil corpus format)
 
 ## ECCMIS corpus profile
 
@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
-- Civil corpus format: general correspondence from advocate to the court or the opposite party concerning the matter (compliance, copies, request for updates); may be put on the record when so ordered. Advocate-drawn; not court-issued.
+- Write one letter, one purpose: confirm compliance, transmit documents, request an administrative act, or update the court as directed.
+- Identify the matter, the parties and the stage; address the letter to the Registrar/Judge in Chambers, never to an opposing advocate copied as if to the court.
+- State facts with dates and enclose the supporting document; do not make submissions in a letter where the court has called for formal submissions.
+- If the letter requests an order, move by application instead; a letter cannot found an order.
+- Send by the mode directed (ECCMIS / filing / email to the registry) and retain the proof of sending/filing.
+- Copy to the opposite party, or state why not (e.g. directions of the court).
+- Civil corpus format: one-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] One purpose; identified by docket number.
+- [ ] Addressed to the correct officer (Registrar/Judge).
+- [ ] Facts with dates; documents enclosed.
+- [ ] No order sought by letter (application used instead).
+- [ ] Mode of sending verified; proof retained.
+- [ ] Copy to the opposite party (or reason stated).
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -45,24 +46,30 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 VERSUS
 {{respondent}} .................................. RESPONDENT
 
-LETTER (GENERAL CIVIL CORPUS FORMAT)
+LETTER TO THE COURT ON THE CONDUCT OF THE MATTER
 ```
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
 → **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Letter to the court
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+The party writes to this Honourable Court in the above-referenced matter to place the following on record:
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
+(a) [the fact to be placed on record, e.g. service effected on [date] / compliance with the order dated [date] / the parties’ agreed hearing dates / the update requested by this Honourable Court];
 
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+(b) [the request made of the court, if any, e.g. confirmation of the filing fee / a date for the delivery of the ruling / leave to lodge further documents].
+
+The party respectfully asks that this letter be placed on the court record and read as part of the proceedings herein.
+
+Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** State the single purpose of the letter; identify the matter by docket number; request the specific action sought; keep the letter to one page where possible; the letter is advocacy on paper only where the court has invited it.
+
+→ **Placeholders:** `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Execution and filing
 

@@ -10,25 +10,26 @@ In the 2026-12-04 checkpoint (part 02 of 3), 254 civil filings of this type were
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
-- Civil corpus format: generic notice of motion for interlocutory relief, with orders sought, grounds and evidence directions; an additional worked format to the specific motion guides. Advocate-drawn; not court-issued.
+- State the precise interlocutory order sought at the head of the application; an application that is vague cannot be granted or served.
+- Invoke the correct procedural basis (the specific rule, section 98 CPA, or the enabling enactment); show it in the heading and in the first paragraph of the grounds.
+- File the affidavit in support on the same day or before; the notice of motion without it is a shell.
+- Show service on the respondent, or the entitlement to proceed ex parte, with proof retained on file.
+- If urgency is claimed, address it expressly in the first paragraph and attach proof (deadline, irremediable step).
+- Number the orders sought; include the order as to costs; pray only for what this court can grant on the basis invoked.
+- Confirm the return/hearing date, the record, and serve all parties before the hearing.
+- Any need for leave to enlarge time, amend, or adduce further evidence must be grounded in a specific rule; cite it.
+- Civil corpus format: notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
+- [ ] Precise order sought at the head of the application.
+- [ ] Procedural basis correctly invoked and stated in the heading.
+- [ ] Affidavit in support filed with annexures labelled.
+- [ ] Service effected or ex parte basis set out; proof retained.
 - [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Orders numbered, distinct, including costs.
+- [ ] Filing fees paid; hearing date confirmed.
+- [ ] All parties served before the hearing.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +61,11 @@ NOTICE OF MOTION
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order of this Honourable Court granting [the substantive interlocutory order sought, e.g. enlargement of time / stay / variation of directions / setting aside] as particularised in the supporting affidavit and its annexures.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that the respondent (or the applicant, as the case may be) bears the costs of this application, or such order as to costs as this Honourable Court considers just.
 
-3. That the costs of this application be provided for.
+3. Such consequential or further orders as this Honourable Court may deem just for the effective and complete determination of this application.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,16 +73,18 @@ NOTICE OF MOTION
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The applicant is a proper party as the plaintiff/defendant/appellant herein and the orders sought are ancillary to the substantive suit pending before this Honourable Court.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The facts on which the application is founded are set out in the affidavit of {{deponent}} filed together with this application, which shall be read and relied upon at the hearing, and the documents annexed thereto.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. Sufficient cause is shown for the orders sought within the inherent jurisdiction of this Honourable Court (section 98, Civil Procedure Act, Cap. 282) and the governing rules, and it is just and equitable that they be granted.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is brought without unreasonable delay, and the respondent will suffer no injustice that cannot be compensated in costs.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.
+
+→ **Placeholders:** `{{deponent}}`.
 
 ### 4. Evidence
 

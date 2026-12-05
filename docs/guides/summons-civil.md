@@ -16,7 +16,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were 
 - Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
 - Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
 - Do not enforce against persons or property outside the scope of the decree or the warrant.
-- Civil corpus format: generic court-issued summons in a civil matter, directing the named party to appear and answer the claim within the prescribed time; may only be signed and sealed by the court.
+- Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.
 
 ## Working checklist
 
