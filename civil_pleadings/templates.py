@@ -131,6 +131,8 @@ from .caveat_removal_motion import SECTIONS as CAVEAT_REMOVAL_MOTION_SECTIONS
 from .vehicle_seizure_release_motion import SECTIONS as VEHICLE_SEIZURE_RELEASE_MOTION_SECTIONS
 from .mental_health_adjudication_motion import SECTIONS as MENTAL_HEALTH_ADJUDICATION_MOTION_SECTIONS
 from .nira_disclosure_motion import SECTIONS as NIRA_DISCLOSURE_MOTION_SECTIONS
+from .distress_for_rent_certificate_motion import SECTIONS as DISTRESS_FOR_RENT_CERTIFICATE_MOTION_SECTIONS
+from .tenant_lockout_re_entry_motion import SECTIONS as TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS
 
 SOURCE = 'https://judiciary.go.ug/files/downloads/Civil%20Proceedings.pdf'
 PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
@@ -296,6 +298,8 @@ def _get_template(slug):
         'vehicle-seizure-release-motion': (VEHICLE_SEIZURE_RELEASE_MOTION_SECTIONS, 'Ex parte release template. Verify the vehicle and chassis numbers against the logbook, the police case reference and the stage of the criminal proceedings, the applicant’s registered title, the lease and recovery history, the authority of the authorised taker, and full and frank disclosure of material facts; obtain confirmation of release and return to the registry after the order is executed; do not use the order to prejudice a genuine investigation or to dispose of the vehicle.'),
         'mental-health-adjudication-motion': (MENTAL_HEALTH_ADJUDICATION_MOTION_SECTIONS, 'Mental Health Act adjudication template. Verify the medical evidence (current diagnosis, treatment, capacity), the relationship and informed consent of the proposed manager, the assets at risk, any admission or cognitive assessment, and service on the patient and any person the court directs; appointment is discretionary and subject to periodic review; do not use proceedings of this kind to obtain control of property for collateral advantage.'),
         'nira-disclosure-motion': (NIRA_DISCLOSURE_MOTION_SECTIONS, 'NIRA disclosure template. Verify the records sought and the persons they concern (names, national identification numbers, dates of birth), the purpose and the pending proceedings (summons/cause number and hearing date) in which they will be used, the confidentiality and data-protection safeguards, and the designated office for service on the National Identification and Registration Authority; the order must not authorise retention or use beyond the stated purpose; privacy and fair-hearing rights must be balanced.'),
+        'distress-for-rent-certificate-motion': (DISTRESS_FOR_RENT_CERTIFICATE_MOTION_SECTIONS, 'Distress for rent template. Verify the title, the tenancy and the rent ledger; the arrears and their exact months; demands and service; the goods and premises liable and exempt; that the distress is for rent only and not other debts; that the bailiff/auctioneer instructed is lawfully authorised; execute strictly within the certificate; a special certificate expires and must be returned if unexecuted.'),
+        'tenant-lockout-re-entry-motion': (TENANT_LOCKOUT_RE_ENTRY_MOTION_SECTIONS, 'Tenant re-entry template. Verify the tenancy and payment history, the lockout date and circumstances, continuity of occupation, any parallel eviction or tribunal proceedings, the respondent’s capacity, irreparable damage and the status quo sought to be preserved; do not re-enter forcibly; the order does not determine the merits of the landlord’s claim; comply with any undertaking as to damages.'),
     }
     if slug in source_modules:
         sections, safety = source_modules[slug]

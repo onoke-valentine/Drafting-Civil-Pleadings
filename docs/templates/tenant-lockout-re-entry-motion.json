@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.1",
+  "id": "tenant-lockout-re-entry-motion",
+  "title": "Notice of motion for an order of re-entry and injunction after a landlord lockout",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Tenant’s notice of motion (under section 3A of the Judicature Act, Cap. 13 and section 98 of the Civil Procedure Act, Cap. 282, as printed on the application): order of re-entry into let premises locked out by the landlord without justification, and a temporary or permanent injunction restraining the landlord and agents from interfering with quiet possession, with costs. Advocate-drawn application; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "cause number",
+    "year",
+    "applicant",
+    "respondent",
+    "hearing day",
+    "hearing month",
+    "hearing time",
+    "premises description",
+    "tenancy date",
+    "monthly rent",
+    "payment annexures",
+    "lockout date",
+    "lockout annexures",
+    "deponent",
+    "annexures",
+    "hearing details",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION\n(Brought under section 3A of the Judicature Act, Cap. 13, and section 98 of the Civil Procedure Act, Cap. 282)",
+      "fields": [
+        "court",
+        "station",
+        "cause number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, station and cause number; the applicants are the tenant(s) locked out of the let premises (they may be individuals carrying on business as an unincorporated association, cooperative society or registered company); name the respondent(s) as the landlord(s); section 3A of the Judicature Act is cited as printed on the application (several filings print it as Cap. 73 in the pre-consolidation numbering) ; confirm the current provision and the current Cap. number before filing; this is the tenant’s protective application, not an eviction application by the landlord."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} day of {{hearing month}}, {{year}} at {{hearing time}} or soon thereafter as counsel for the applicant can be heard, for the following orders:\n\n1. That an order of re-entry be issued allowing the applicant to access and re-enter the premises situate at {{premises description}}.\n\n2. That a temporary or permanent injunction do issue restraining the respondent and his or her agents from further interfering with the applicant’s quiet possession of the said premises.\n\n3. That the costs of this application be provided for.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "premises description"
+      ],
+      "instruction": "Pray for re-entry and the injunction only; the court is not asked to try title, the balance of rent accounts, or damages here; the injunction preserves the status quo pending a substantive suit or tribunal, if any; frame “quiet possession” narrowly to the let premises actually occupied."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the detailed grounds of this application are set out in the affidavit(s) of the applicant’s authorised officer(s), which shall be read and relied upon at the hearing, but briefly are that:\n\n1. That the applicant rented the respondent’s premises situate at {{premises description}} on {{tenancy date}}.\n\n2. That the applicant promptly paid the monthly rent of UGX {{monthly rent}} (as per {{payment annexures}}).\n\n3. That the respondent, in or around {{lockout date}}, locked up the applicant’s premises without any justifiable reason (as per {{lockout annexures}}).\n\n4. That as a result, the applicant has not been able to carry out the activities for which the premises were rented and has lost business and income.\n\n5. That efforts to have the respondent open the premises have proved futile.\n\n6. That the applicant will suffer irreparable damage if the respondent is not ordered to permit re-entry.\n\n7. That it is in the interest of justice that a temporary injunction be granted to preserve the status quo.",
+      "fields": [
+        "premises description",
+        "tenancy date",
+        "monthly rent",
+        "payment annexures",
+        "lockout date",
+        "lockout annexures"
+      ],
+      "instruction": "Anchor every fact to the supporting affidavit and annexures (tenancy agreement/receipts, rent ledger, proof of the lockout ; photographs, LC1 intervention, police report if any ; and evidence of lost income); do not allege a disputed sum as undisputed; disclose any parallel proceedings (eviction application before LC tribunals, Rent Control, or court); identify the respondent by correct legal capacity (registered owner vs agent/caretaker)."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence and hearing",
+      "text": "This application is supported by the affidavit of {{deponent}}, which shall be read and relied upon at the hearing.\n\nThe Applicant relies on {{annexures}}.\n\nThis application shall be heard at {{hearing details}} or as soon thereafter as counsel for the applicant can be heard.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "annexures",
+        "hearing details",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Serve the respondent personally unless the facts justify dispensing with service; an injunction takes effect from service or as the court directs; comply strictly with any undertaking as to damages; do not re-enter forcibly pending the application; once re-entered, keep the premises and pay rent as it falls due; the order does not determine the merits of the landlord’s claim of non-payment."
+    }
+  ],
+  "safety": "Tenant re-entry template. Verify the tenancy and payment history, the lockout date and circumstances, continuity of occupation, any parallel eviction or tribunal proceedings, the respondent’s capacity, irreparable damage and the status quo sought to be preserved; do not re-enter forcibly; the order does not determine the merits of the landlord’s claim; comply with any undertaking as to damages."
+}

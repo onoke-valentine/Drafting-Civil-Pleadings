@@ -115,6 +115,11 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 - [Notice of motion for adjudication of a person as a person of unsound mind and appointment of a manager](guides/mental-health-adjudication-motion.md)
 - [Notice of motion against NIRA for disclosure of specified national identification registration records](guides/nira-disclosure-motion.md)
 
+## Drive batch 9: OCR-derived distress-for-rent arrears and tenant lockout re-entry documents
+
+- [Notice of motion for a special certificate to levy distress for rent arrears](guides/distress-for-rent-certificate-motion.md)
+- [Notice of motion for an order of re-entry and injunction after a landlord lockout](guides/tenant-lockout-re-entry-motion.md)
+
 ## Drive batch 4: OCR-derived eviction and attachment-execution documents
 
 - [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)

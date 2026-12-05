@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.1",
+  "id": "distress-for-rent-certificate-motion",
+  "title": "Notice of motion for a special certificate to levy distress for rent arrears",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Landlord’s (or instructed bailiff/auctioneer’s) notice of motion under section 2 of the Distress for Rent (Bailiffs) Act, Cap. 76, Order 52 rules 1 and 3 of the Civil Procedure Rules and section 98 of the Civil Procedure Act, Cap. 282: order granting a special certificate authorising distress for unpaid rent arrears in respect of specified premises, with optional vacant possession and costs; ex parte only on full, frank disclosure. Advocate-drawn application; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "cause number",
+    "year",
+    "applicant",
+    "respondent",
+    "hearing day",
+    "hearing month",
+    "hearing time",
+    "premises description",
+    "title description",
+    "title annexure",
+    "tenancy date",
+    "monthly rent",
+    "default months",
+    "arrears amount",
+    "acknowledgment annexure",
+    "demand annexures",
+    "auctioneer or bailiff",
+    "instruction annexure",
+    "deponent",
+    "annexures",
+    "hearing details",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n\nIN THE MATTER OF THE DISTRESS FOR RENT (BAILIFFS) ACT, CAP. 76\nAND\nIN THE MATTER OF A SPECIAL CERTIFICATE TO LEVY DISTRESS FOR RENT (AND ALL OTHER ENABLING LAWS)\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION (EX PARTE)\n(Brought under section 2 of the Distress for Rent (Bailiffs) Act, Cap. 76; Order 52 rules 1 and 3 of the Civil Procedure Rules; and section 98 of the Civil Procedure Act, Cap. 282)",
+      "fields": [
+        "court",
+        "station",
+        "cause number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, station and cause number; name the applicant as the landlord (or the bailiff/auctioneer expressly instructed on the landlord’s behalf) and the respondent as the tenant; the Distress for Rent (Bailiffs) Act is cap. 76 as commonly printed in practice, but confirm the current section number (some filings cite section 3) and the current Cap number before filing; omit “EX PARTE” where the application is made on notice; distress is a remedy for rent, not for other sums."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} day of {{hearing month}}, {{year}} at {{hearing time}} or soon thereafter as the applicant can be heard, for the following orders:\n\n1. That the applicant (the landlord) be granted a special certificate to levy distress for the unpaid rent arrears owed by the respondent in respect of {{premises description}}.\n\n2. That vacant possession of {{premises description}} be delivered to the applicant, if so sought.\n\n3. That costs of this application be provided for.\n\n4. That this Honourable Court grant such other relief as it deems fit.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "premises description",
+        "premises description"
+      ],
+      "instruction": "Pray for the special certificate; add vacant possession only where the tenancy has been terminated or the landlord is seeking forfeiture/possession and the Land Evictions Practice Directions are complied with; do not bundle in claims for damages, mesne profits or set-offs; the certificate authorises distress (seizure and sale of the tenant’s movable property on the premises), not general recovery of debt."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the detailed grounds of this application are set out in the affidavit in support of this motion, which shall be read and relied upon at the hearing, but briefly are that:\n\n1. That the applicant is the owner and registered proprietor of the property comprised in {{title description}} as per the certificate of title (annexed as {{title annexure}}).\n\n2. That the applicant let {{premises description}} to the respondent on {{tenancy date}} at an agreed monthly rent of UGX {{monthly rent}}.\n\n3. That the respondent defaulted on payment of rent from {{default months}}, accruing arrears of UGX {{arrears amount}}, as acknowledged or particularised by {{acknowledgment annexure}}.\n\n4. That the applicant repeatedly demanded payment (as per {{demand annexures}}), and the respondent refused and/or neglected to pay.\n\n5. That the respondent continues to occupy the premises and continues to accrue rent.\n\n6. That the applicant instructed {{auctioneer or bailiff}} to levy distress for the outstanding rent of UGX {{arrears amount}} for the months of {{default months}}, as per {{instruction annexure}}.\n\n7. That it is just and equitable that a special certificate to levy distress be granted.",
+      "fields": [
+        "title description",
+        "title annexure",
+        "premises description",
+        "tenancy date",
+        "monthly rent",
+        "default months",
+        "arrears amount",
+        "acknowledgment annexure",
+        "demand annexures",
+        "auctioneer or bailiff",
+        "arrears amount",
+        "default months",
+        "instruction annexure"
+      ],
+      "instruction": "Anchor every fact to the supporting affidavit and annexures (certificate of title, tenancy agreement/acknowledgment, rent ledger, demand notices and proof of service, instructions to the court bailiff/auctioneer, any partial-payment receipts); quote the exact arrears and the default months; name the instructed bailiff/auctioneer precisely; do not levy distress over goods/premises not liable, or distress for other debts; verify rent figures against the ledger before filing."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence and hearing",
+      "text": "This application is supported by the affidavit of {{deponent}}, which shall be read and relied upon at the hearing.\n\nThe Applicant relies on {{annexures}}.\n\nThis application shall be heard at {{hearing details}} or as soon thereafter as the applicant’s counsel or agent can be heard.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nTHE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "deponent",
+        "annexures",
+        "hearing details",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Annex the certificate of title, the tenancy agreement/acknowledgment, demands and proof of service, the instructions to the bailiff/auctioneer and any partial payments; serve the respondent unless the application is properly ex parte; execute the distress strictly under the certificate and within statutory limits; return the certificate to the registry if it expires unexecuted; do not seize goods exempt from distress or goods of third parties without court leave."
+    }
+  ],
+  "safety": "Distress for rent template. Verify the title, the tenancy and the rent ledger; the arrears and their exact months; demands and service; the goods and premises liable and exempt; that the distress is for rent only and not other debts; that the bailiff/auctioneer instructed is lawfully authorised; execute strictly within the certificate; a special certificate expires and must be returned if unexecuted."
+}
