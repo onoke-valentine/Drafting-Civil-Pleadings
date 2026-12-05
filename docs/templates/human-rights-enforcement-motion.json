@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.1",
+  "id": "human-rights-enforcement-motion",
+  "title": "Notice of motion for enforcement of fundamental human rights and freedoms",
+  "jurisdiction": "Uganda",
+  "source": {
+    "title": "Civil pleading template"
+  },
+  "purpose": "Applicant’s notice of motion under Article 50 of the 1995 Constitution, the Human Rights (Enforcement) Act, section 33 of the Judicature Act, Cap. 16 and section 98 of the Civil Procedure Act, Cap. 282: declarations of violation of specified rights by state agents, responsibility and/or vicarious liability of the respondent, general/exemplary/aggravated damages, interest, a permanent injunction against repetitive unlawful conduct, and costs. Advocate-drawn application; not court-issued.",
+  "fields": [
+    "station",
+    "cause number",
+    "year",
+    "respondents",
+    "incident summary",
+    "applicants",
+    "hearing day",
+    "hearing month",
+    "hearing time",
+    "violated rights",
+    "articles relied on",
+    "general damages",
+    "exemplary damages",
+    "restrained conduct",
+    "applicants capacity",
+    "date of incident",
+    "lawful activity",
+    "impugned conduct",
+    "custody or post-incident treatment",
+    "annexures",
+    "service details",
+    "hearing details",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\n(CIVIL DIVISION)\nMISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n\nIN THE MATTER OF AN APPLICATION FOR ENFORCEMENT OF FUNDAMENTAL HUMAN RIGHTS AND FREEDOMS UNDER ARTICLE 50 OF THE CONSTITUTION OF THE REPUBLIC OF UGANDA, 1995\nAND\nIN THE MATTER OF ACTIONS AND OMISSIONS OF {{respondents}} DURING {{incident summary}}\n\n{{applicants}} .................................. APPLICANTS\nVERSUS\n{{respondents}} .................................. RESPONDENTS\n\nNOTICE OF MOTION\n(Brought under Articles 20, 23, 24, 26, 27, 29, 33(1), 38(2), 44 and 50 of the 1995 Constitution of the Republic of Uganda as amended; the Human Rights (Enforcement) Act; section 33 of the Judicature Act, Cap. 16; and section 98 of the Civil Procedure Act, Cap. 282)",
+      "fields": [
+        "station",
+        "cause number",
+        "year",
+        "respondents",
+        "incident summary",
+        "applicants",
+        "respondents"
+      ],
+      "instruction": "Verify the court, station and cause number; identify the impugned actions and omissions and the agents who committed them; Article 50 enforcement reaches any person, authority or body that contravenes fundamental rights, but the respondent and the capacity of the agents must be identified accurately."
+    },
+    {
+      "id": "section-2",
+      "heading": "Application and reliefs sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{hearing day}} day of {{hearing month}}, {{year}} at {{hearing time}} or soon thereafter as Counsel for the Applicants can be heard on the application for the following reliefs:\n\n1. A declaration that the impugned actions and omissions of {{respondents}}, by and through their agents, as described in the supporting affidavits, constitute a violation of the Applicants’ rights to {{violated rights}} guaranteed under Articles {{articles relied on}} of the 1995 Constitution of the Republic of Uganda.\n\n2. A declaration that the {{respondents}} is responsible and/or vicariously liable for the violations committed by its agents in the course of their employment or official duty.\n\n3. An order for compensation in the form of general damages in the sum of UGX {{general damages}}, or such sum as this Honourable Court deems just and adequate, for the violation of the fundamental rights and freedoms of the Applicants.\n\n4. An order for exemplary and/or aggravated damages in the sum of UGX {{exemplary damages}} for the high-handed, oppressive and outrageous manner in which the agents of the {{respondents}} treated the Applicants.\n\n5. An order that the {{respondents}} pays interest on the sums decreed in Orders 3 and 4 above at the court rate from the date of filing of this application until payment in full.\n\n6. An order of permanent injunction restraining the {{respondents}}, their servants and agents from {{restrained conduct}}.\n\n7. Any other relief that this Honourable Court may deem fit to grant.\n\n8. The costs of this application be borne by the {{respondents}}.",
+      "fields": [
+        "hearing day",
+        "hearing month",
+        "year",
+        "hearing time",
+        "respondents",
+        "violated rights",
+        "articles relied on",
+        "respondents",
+        "general damages",
+        "exemplary damages",
+        "respondents",
+        "respondents",
+        "respondents",
+        "restrained conduct",
+        "respondents"
+      ],
+      "instruction": "Match every declaration to the right actually infringed and to the evidence; do not plead damages figures as if they were fixed by statute; exemplary and aggravated damages require oppressive, arbitrary or unconstitutional conduct; a permanent injunction requires a clear continuing threat; keep only reliefs supported by the affidavits and available under Article 50 and the Human Rights (Enforcement) Act."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are contained in the supporting affidavit(s) of the Applicants, which shall be read and relied upon at the hearing, but briefly are:\n\n1. That the Applicants are {{applicants capacity}} and bring this application to enforce their fundamental rights and freedoms under Article 50 of the Constitution.\n\n2. That on {{date of incident}}, while {{lawful activity}}, the Applicants were {{impugned conduct}} by the agents of {{respondents}}.\n\n3. That during and after the said events, the Applicants were {{custody or post-incident treatment}}.\n\n4. That the agents of the {{respondents}} acted without lawful cause and in disregard of the Applicants’ rights to {{violated rights}}.\n\n5. That the {{respondents}} is responsible and/or vicariously liable for the conduct of its agents, acting in the course of their employment or official duty.\n\n6. That the conduct of the agents of the {{respondents}} was high-handed, oppressive and outrageous, warranting compensation and exemplary and aggravated damages.\n\n7. That it is in the interest of justice that this application be allowed.",
+      "fields": [
+        "applicants capacity",
+        "date of incident",
+        "lawful activity",
+        "impugned conduct",
+        "respondents",
+        "custody or post-incident treatment",
+        "respondents",
+        "violated rights",
+        "respondents",
+        "respondents"
+      ],
+      "instruction": "Every ground must be anchored to the supporting affidavit and its annexures; plead the date, the lawful activity, the specific conduct of each agent, the right infringed, the liability of the respondent (personal or vicarious) and the head of damages sought; do not allege criminality as fact without a conviction; state the source of any advice or information."
+    },
+    {
+      "id": "section-4",
+      "heading": "Evidence and hearing",
+      "text": "TAKE FURTHER NOTICE that on the hearing of this application, the Applicants shall rely on the affidavit(s) of the Applicants together with the exhibits attached thereto.\n\nThe Applicants rely on {{annexures}}.\n\nThis application shall be served on {{service details}} and shall be heard at {{hearing details}} or as soon thereafter as counsel for the Applicants can be heard.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "annexures",
+        "service details",
+        "hearing details",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Annex only material that is readable and referenced; the affidavit must identify each deponent’s capacity and disclose the source of information; verify service on the proper office of the respondent (for the Attorney General, the Attorney General’s Chambers) and ECCMIS availability; damages figures must be supported by evidence of loss; the signature block must match the advocate on the record."
+    }
+  ],
+  "safety": "Article 50 enforcement template. Verify that the impugned conduct was committed by a person, authority or body contravening fundamental rights and freedoms (not a purely private dispute), the rights actually infringed, the evidence of the violation, the responsibility or vicarious liability of the respondent, the heads of damages claimed (general, exemplary, aggravated), interest, and that service is addressed to the correct office (for the Attorney General, the Attorney General’s Chambers); Article 50 remedies are discretionary and the quantum of damages must be supported by evidence of loss."
+}
