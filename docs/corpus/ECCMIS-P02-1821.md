@@ -18,6 +18,41 @@ A written statement of defence opens with the caption and the defendant’s appe
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+BBBB
+CIVIL [CASE-NUMBER]
+CCCC
+[NAME]
+[NAME]]S
+. [NAME] [NAME] FFFF
+. [NAME],GGGG.,... .DEFENDANTS
+[NAME]
+l. [NAME] s'hcrcin as cxprcssly admitted the dcfcndant dcnics cach and every
+allegatir>n containcd in thc plaint as if the same were sct forth vcrbatim and
+travcrscd scriatim.
+2. 'l'hc contcnts of paragraphs 1 & 2 of the plaint atc noted disputed and for
+purposcs of this suit, the [NAME] address shall be the r\ttorncl' (lcncral's
+(lhambcrs, Iganga [NAME] [NAME], [NAME] '[NAME] [NAME], Plot [ADDRESS], [NAME] Road
+P.(). Box 255, [NAME].
+3. 'l'hc contents of l)arapyaph 3 of the plaint ate dcnicd in toto and thc plainriff
+shall bc put to strict proof thercoL
+-1. I rr rcply to paragraph 4 of the Plaint, thc [NAME] shall avcr and contcnd
+that:
+a) 'l'[CASE-NUMBER] dclcndant is ^ statutorv bodl' and t[CASE-NUMBER]"d [NAME] is thc (lin'
+'l'r>rvn (.lcrk of t[CASE-NUMBER] l)cfcndant
+b) 'l[CASE-NUMBER] [NAME] (}rrnmittcc is manclatcd with authoriq' to .\lanage,
+llcg[NAME] all sccuritl'()pcrati()ns s,ithin t[CASE-NUMBER]" [NAME].rt's jurisdiction.
+c) 't'hc [NAME] [NAME] (-ommissioncr is thc [NAME] of thc [NAME] [NAME]
+(.ommittcc al<>ngsidc otl'rcr stakcholdcrs rvhr., arc alllliatcd to thc.f l,()S
+[NAME] 1 of 6
+I
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

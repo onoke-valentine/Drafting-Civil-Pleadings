@@ -18,6 +18,61 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+BBBB CCCC
+EXECUTION MISC.[CASE-NUMBER]
+(ARISING [NAME] OF CIVIL [CASE-NUMBER] [NAME] 2026)
+EEEE.
+-.JUDGMENT CREDITOR
+VERSUS
+1. FFFF
+2. GGGG
+3.SSSS.
+HHHH
+APPLICATION FOR EXECUTION OF DECREE ORDER 22 [LAW-FIRM] [NAME] for ihetlecree XXXX hereby cpply forexecution ofthe
+decrce herein below set forth
+No. of Suit
+[NAME]1of 2026
+Name of parties
+ts ahore
+Date of Decree
+24t [NAME]2026
+Previous Application
+[NAME]
+[NAME] [NAME]
+3.513.120
+Costs of awaurdied
+1370.000
+Total sum
+1.883.120
+Against whom to be executed
+The defendants
+IIII
+[NAME] pray that execution be issued against the
+JJJJ
+defendants by way of [NAME] anddetcntion of
+[NAME] judgment debtors in the civil prison
+We dccbure that what is stgrdherein is trug
+te best ot our knowledge and belicf
+[NAME] Jinja this.
+[SEAL]G
+t
+dhtyof [NAME]
+f+obc-0.6.
+M/[LAW-FIRM]
+KKKK
+Drawn &z filed by:
+M/s [NAME] &r [LAW-FIRM]
+P.O. Box [NUMBER],Jinja
+Plot [ADDRESS],[NAME] [NAME] East,
+[ADDRESS] [NAME] No. [NAME]- 76 8
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

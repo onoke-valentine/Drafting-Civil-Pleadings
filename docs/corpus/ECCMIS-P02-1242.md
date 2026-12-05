@@ -18,6 +18,70 @@ A witness statement identifies the witness and capacity, sets out the facts with
 
 Read against the numbers above — this filing runs to ≈ 1 page with 10 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+EEEE
+FFFF
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+CIVIL [CASE-NUMBER] 2021
+[NAME]
+BBBB:PLAINTIFF
+HHHH
+-V [NAME]
+CCCC:DEFENDANTS
+WRITTEN STATEMENT OF DEFENCE.
+1. Save as herein expressly admitted the defendant denies each and every allegation of
+fact set outin the plaint as ifthe same were set forth and traversed seriatim
+2. Paragraph 1&2 of the plaint is admitted save that the defendants address of service
+shall be IIII [ADDRESS] 1t Floor Room 40 [NAME]
+[NAME] Street Mbarara P.O. Box [NUMBER],Kampala.
+3. Paragraph 3 ofthe plaintis denied and the plaintiff shall be putto strict proofthereof
+4. Paragraph 4a) of the plaint is denied and the defendant contends that he has never
+caused the saidaccident as alleged by the plaintiff
+5. The defendant shall further raise a preliminary point oflaw that this suitis frivolous
+and vexatious anditdiscloses no reasonable cause ofaction.
+6. The paragraphs 4(d[NAME]).[NAME]) and [NAME]) are denied and the plaintiff shall be put to strict
+proof thereof
+7. Paragraphs 4(e)(g) and h) are denied and the plaintiff shall be put to strict proof
+thereof
+8. Paragraphs 45,6 and 7are denied.
+WHEREFORE.the defendant prays thatthis suit be dismissed with costs.
+Dated at Mbarara this 23rd day ofSeptember 2021.
+1[NAME]
+COUNSEL FOR THE DEFENDANT
+Drawn by:
+IIII [ADDRESS] [NAME] Room 40- [NAME] [NAME] Street Mbarara City.
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MBARARA AT MBARARA
+CIVIL [CASE-NUMBER] 2021
+DDDD:PLAINTIFF
+-V [NAME]
+CCCC:555DEFENDANTS
+DEFENDANT'S SUMMARY OF EVIDENCE.
+The defendant shalllead evidence to show that he did not cause the accident as alleged by the
+plaintiffin the plaintandthus notliable to pay the stated sumclaimedby the plaintiff
+DEFENDANT'S LIST OF WITNESSES.
+1.The defendant
+2.Any other with leave ofcourt
+DEFENDANT'S LIST OF DOCUMENTS
+Any documents will be produced with leave of court
+DEFENDANT'S LIST OF AUTHORITIES.
+l. The 1995 Constitution of[NAME] amended
+2. The Civil Procedure Act and the rules made thereunder
+3. The Evidence Act Cap.6
+4.[NAME]
+5.Any other with leave of court.
+Dated at Mbarara this 23rd day ofSeptember 2021.
+COUNSEL FOR THE DEFENDANT
+Drawn by:
+IIII [ADDRESS] I Floor Room 40- [NAME] [NAME] Street Mbarara City.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,40 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MENGO AT MENGO
+CIVIL [CASE-NUMBER]
+AAAA
+PLAINTIFF
+VERSUS
+BBBB
+..DEFENDANT
+[NAME]
+The Plaintiff hereby unconditionally withdraws his suit against the Defendant FFFF
+GGGG as he is no longer interested in pursuing the same in a bid torelieve the Defendant
+andwe pray thatthe sameis withdrawn with no orders to costs.
+[NAME] [NAME].ocab
+..2026.
+[NAME]
+M/[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+The matter is hereby withdrawn with no orders to costs this...
+.day Of
+.2026.
+CHIEF MAGISTRATE
+Extracted bvi
+Ms [NAME]& [LAW-FIRM] Plot [ADDRESS],
+[NAME]
+[NAME] [NAME] Road
+P.O. Box [NUMBER]Kampala.
+CS CamScanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

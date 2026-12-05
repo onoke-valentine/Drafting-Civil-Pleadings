@@ -18,6 +18,61 @@ A trial bundle is an indexed, paginated compilation (pleadings → applications/
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+CIVIL SUIT NO,0020 OF 2026
+BBBB:
+PLAINTIFF
+VERSUS
+CCCC
+DEFENDANT
+DEFENDANT'S TRIAL BUNDLE
+NO D
+IIII
+[NAME].
+DDDD
+1.
+Defendant ( [NAME])
+witness statement.
+1-3
+1.
+Copy of the Electoral Commission's
+declaration of results for the office
+of Chairperson LC lIl. [NAME]
+H
+Sub-county, 2026 General Elections
+2.
+NRM party primary election results
+for Chairperson LC ll [NAME]
+Sub-county. and the decisions of
+the NRM party organs on the
+5-6
+Plaintifs complaints and appeals
+3.
+Export / screenshots of the Team
+[NAME] WhatsApp group chat for
+24th March 2026 and the group
+member list
+Dated at EEEE this.y
+9h
+day of..
+[NAME]
+..2026
+[LAW-FIRM] KKKK
+[NAME] by
+M/s [NAME] & [LAW-FIRM],
+5tn [NAME] [NAME] [NAME] [NAME]
+P.O. Box [NUMBER].Kampala.
+&2nd Floor [ADDRESS]
+EEEE Town.
+[PHONE],[PHONE].
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

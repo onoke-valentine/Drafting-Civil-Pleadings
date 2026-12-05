@@ -18,6 +18,35 @@ A written statement of defence opens with the caption and the defendant’s appe
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT GULU
+CIVIL [CASE-NUMBER]
+AAAA ___________________________________________ PLAINTIFF
+VERSUS
+1. BBBB
+2. CCCC ____________________________ DEFENDANTS
+
+SUMMONS TO FILE A DEFENCE
+
+WHEREAS the above- named Plaintiff has instituted a suit against you upon the claim the
+particulars of which are set out in the copy of the Plaint attached hereto.
+YOU ARE HEREBY required to file a Written Statement of Defence within fifteen (15) days
+from the date of service of the Summons on you in the manner prescribed under the Civil
+Procedure Rules [NAME] 71-1.
+DDDD to file a Written Statement of Defence in the suit on or before the date,
+the Plaintiff may proceed with the Suit, and the Judgement may be given in your absence.
+GIVEN under my [NAME] and Seal of this Honourable Court this _______ day of
+_____________________ 2026.
+
+______________________________
+D/REGISTRAR
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

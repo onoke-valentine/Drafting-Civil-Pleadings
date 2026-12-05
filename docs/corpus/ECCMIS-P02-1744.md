@@ -18,6 +18,81 @@ A warrant of arrest (civil execution) commands the executing officer to arrest t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF AAAA
+BBBB 2026
+(ARISING FROM CIVIL [CASE-NUMBER])
+
+CCCC ………………PLAINTIFF/ JUDGMENT CREDITOR
+VERSUS
+1. DDDD
+2. EEEE      ………………… DEFENDANTS / FFFF
+3. GGGG
+
+HHHH
+(O.[NAME] r. 35 IIII. 71)
+To: -
+JJJJ,
+[NAME] of Court,
+Kampala
+
+WHEREAS the second Defendant (EEEE) was adjudged by the
+Court in Civil [CASE-NUMBER], to pay to the decree holder the sum of UGX.
+20,171,892/= as noted in the margin.
+Whereas the sum of UGX. 20,171,892/= has
+noted been paid to the said decree holder
+in satisfaction of the said Decree. This is to
+command you to RRRR the said judgment
+debtors
+unless
+the
+said
+debtor
+2nd
+Defendant (EEEE) pay to
+you the said sum of UGX. 20,171,892/=
+together with costs for executing the
+process to bring the said judgment debtors
+before Court with all convenient speed.
+
+This serves to direct every officer of the Uganda Police force to facilitate to witness
+the execution of this warrant / Order without any further delay, distraction,
+obstruction, [NAME] in accordance with Article 128 (2) and (3) of the 1995
+Constitution as amended and ensure compliance in a peaceful and / or an orderly
+manner.
+CLAIM
+SHS.
+Principal
+16,852,700/=
+Interest
+[NAME]
+General
+Damages
+[NAME]
+Costs of the suit
+3,319,192
+Execution costs
+Not yet taxed
+TOTAL
+20,171,892/=
+
+KKKK /OR ORDERED to return this warrant on/
+or before the ………… day of ……………………. 2026, with an endorsement
+certifying the way in which it has been executed, or the reason(s) why it has not
+been executed.
+
+GIVEN under my hand and the seal of the court this………Day of ……………….2026
+
+……………………………..
+MAGISTRATE
+VVVV
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

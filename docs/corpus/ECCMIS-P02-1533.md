@@ -18,6 +18,57 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+IN THE CHIEF MAGISTRATES COURT OF [NAME] BBBB
+[NAME] No......... .../2026
+[NAME]|CCCC [CASE-NUMBER]<54697-2O26
+DDDD
+====APPLICANT
+[NAME]
+EEEE=======
+DEFENDANT
+APPLICATION FOR EXECUTION OF A DECREE
+nder Order 22 [NAME]
+FFFF, the applicant hereby apply for execution of
+Decree herein below set forth.
+t Case Number
+GGGG [CASE-NUMBER]
+[NAME] rt ies
+Previous application if any. with date
+and resu lt
+[NAME] [NAME]
+[NAME] FFFF Trading Co. Ltd Vs
+EEEE
+[NAME]
+l_
+24,684,180/=
+Costs
+4,ooo,00o/=
+Less payrrren t made
+4,[NAME],[NAME]/:
+Total to be recovered
+Against whom to be executed
+[NAME] in which assistance of court is
+required
+Dated at Kampala this...
++L
+il-a
+day of .. ... ..
+24.684,180/=
+EEEE
+[NAME] and detention of Judgment
+debtor/Attachment and sale of Motor Vehicle
+..2026.
+APPLICANT
+Drawn an{t!le!_by:
+Applicant
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

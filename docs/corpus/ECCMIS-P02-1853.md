@@ -18,6 +18,60 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF KAWEMPE
+AAAA
+CIVIL [CASE-NUMBER]
+
+BANK OF AFRICA -UGANDA LIMITED ::::::::::::::::::::::::::::::::::::::::::: PLAINTIFF
+VERSUS
+BBBB  :::::::::::::::::::::::::::::::::::::::::::::::::::::: DEFENDANT
+
+NOTICE OF APPEAL
+
+To: 1. The Chief Magistrate,
+
+         2. The Registrar,
+
+Kawempe Chief Magistrates Court,               High Court of Uganda (Commercial Division),
+
+KAMPALA
+
+  KAMPALA
+
+TAKE NOTICE that the Plaintiff being dissatisfied with the Ruling and Order of dismissal of the
+suit/Decree of the Court presided over by Her Worship [NAME] [NAME], Ag. Chief Magistrate,
+delivered on ECCMIS on the 20th day of October 2026 in Civil [CASE-NUMBER], appeals to the
+High Court of Uganda (Commercial Division) at Kampala against the whole of the said decision.
+The address for service of the intending appellant is M/[LAW-FIRM],
+CCCC, WAKISO DISTRICT, P.O. Box [NUMBER], DDDD - UGANDA.
+It is intended to serve copies of this notice on M/S [NAME], [NAME] and [LAW-FIRM], Counsel
+for the Defendant.
+
+DATED at KAMPALA this 24th day of October 206.
+
+ For: M/[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+LODGED in this Court this …..….. day of ………..……...….…. 2026.
+
+………………………..
+CHIEF MAGISTRATE
+
+DRAWN & FILED BY:
+M/s [NAME] & [LAW-FIRM],
+CCCC, Wakiso District
+P.O. Box [NUMBER], DDDD, Uganda
+[NAME]: [EMAIL]
+Tel: [PHONE] /  [PHONE] /  [PHONE]
+26th
+october
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

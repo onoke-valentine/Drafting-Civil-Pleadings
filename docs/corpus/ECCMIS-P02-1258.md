@@ -18,6 +18,68 @@ An ordinary plaint opens with the court caption (court, station, docket line), s
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+Before me
+[NAME]
+[NAME]
+★[NAME]:BBBB
+[NAME]·
+A AAAA
+
+MEMORANDUM OF SALE OF MOTOR V [NAME]
+THE REPUBLIC OF UGANDA
+[SEAL]0G5
+0)
+)
+a)
+[NAME]:l4h
+Chassis No.7[NAME].t
+[NAME].l[NAME].k
+o1.1ao86
+b[NAME].ll85o31
+d[NAME].ootA.H
+DDDD
+0[SEAL]
+2
+1.
+9
+EEEE:FFFF
+Location [NAME] opp.[NAME]&[NAME]/[NAME] [NAME] [NAME] Station
+[NAME]/GGGG
+HHHH
+The blalance of[NAME]/UsD.
+IIII
+JJJJ
+[NAME].ca.o9o.ocol
+[NAME]
+Tel:+[ACCOUNT-NUMBER]
+yom
+8oo0.cool
+LLLL..
+[NAME].8t
+)[NAME] as Follows
+sha be paid within
+26
+[NAME]
+O
+[SEAL]
+fullsumofmoneydueadtransfered te log book ino ie name ofte [NAME]
+Th [NAME] [NAME] [NAME] bsurendrd to e purcaseronyaferneseleras receved te
+The 2nd installment Date
+The4thinstalmentDate
+The 3r instalmentDate
+The 1st[NAME] Date
+[NAME] No/Cash
+[NAME] [NAME]
+[NAME] [NAME]
+[NAME] No./Cash
+nominee(s)atthe[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

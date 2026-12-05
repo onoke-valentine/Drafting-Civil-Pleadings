@@ -681,7 +681,7 @@ if corpus_dir.is_dir() and corpus_manifest.exists():
     corpus_count = 0
     for mdf in sorted(corpus_dir.glob('ECCMIS-P02-*.md')):
         raw = mdf.read_text(encoding='utf-8')
-        body = markdown.markdown(raw, extensions=['tables'])
+        body = markdown.markdown(raw, extensions=['tables', 'fenced_code'])
         body = body.replace('.md">', '.html">')
         (corpus_target / (mdf.stem + '.html')).write_text(layout(mdf.stem + ' · ECCMIS part-02 register', corpus_shell(body), '../'), encoding='utf-8')
         corpus_count += 1

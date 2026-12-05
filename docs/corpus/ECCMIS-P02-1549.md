@@ -18,6 +18,100 @@ An application for taxation seeks taxation of the lodged bill by the Taxing Offi
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+i
+Date: 15th October, 2026
+Your Worship,
+PLAINTIFF
+DEFENDANTS
+RE: APPLICATION FOR TAXATION.
+In the circumstance, we pray for taxation of the plaintiffs bill exparte.
+Much obli:
+Tax | [NAME] [NAME]| [NAME] | [NAME] | [NAME] | Legal [NAME] | [NAME] & Investment | [NAME]
+[NAME] [NAME] [NAME]
+([NAME])
+[NAME] [NAME], DDDD,
+EEEE, [NAME]
+[NAME],
+GGGG,
+HHHH
+[PHONE]
+FOR M/[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+[SIGNATORY]
+[NAME] /Advocate),
+[NAME](Hons) ([NAME])
+Dip.[NAME] ([NAME]), Dip.
+[NAME] [NAME] ([NAME]),
+Dip.Law ([NAME])
+Tel: [PHONE]
+[PHONE]
+[NAME] CCCC
+(Advocate)
+[NAME] ([NAME]),
+[NAME](Hons) ([NAME]),
+Dip [NAME] ([NAME])
+Tel:[PHONE]
+[PHONE]
+[NAME] [NAME]
+(Advocate)
+[NAME] (Hons)([NAME])
+Dip.[NAME] ([NAME]),
+Tel: [PHONE]
+[PHONE]
+[NAME] [NAME]
+(Legal [NAME])
+[NAME] (Hons) ([NAME])
+Dip.[NAME] ([NAME])
+Tel:[PHONE]
+[PHONE]
+[NAME] [NAME]
+(Office/[NAME] Assistant)
+[NAME] (Hons), [NAME]
+[NAME] [NAME]
+([NAME] [NAME]/Advocate),
+[NAME] ([NAME]),
+.[NAME](Hons) ([NAME]),
+Dip.[NAME] ([NAME]),
+Dip. Finance ([NAME])
+Tel :[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+[NAME] [NAME]
+(Managing [NAME] /Advocate)
+[NAME], ([NAME])
+[NAME] (Hons),
+Dip.[NAME] ([NAME]),
+[NAME] of Law
+Tel: [PHONE]
+[PHONE]
+[LAW-FIRM]
+("[LAW-FIRM]")
+Head office
+Plot [ADDRESS], [NAME] Road
+2nd Floor, Room 10, [ADDRESS]
+P.O. Box [NUMBER], Mengo, Kampala,Uganda
+Tel: [PHONE] | [PHONE]
+Email: [EMAIL]
+[EMAIL]
+Mbarara Branch
+[NAME] Street, [NAME] House
+1st Floor, Room 2
+Tel: +[ACCOUNT-NUMBER]/ [PHONE]
+AAAA
+-V [NAME]
+1. BBBB
+2. CCCC :::::::::::::::::
+TO: The Trial Chief Magistrate
+Chief Magistrate’s Court of Ntungamo at
+Ntungamo.
+Your worship, the defendants in this case Civil [CASE-NUMBER]
+were decreed to pay to the plaintiff the sum of UGX. 852,600/= plus
+taxed costs of the suit.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

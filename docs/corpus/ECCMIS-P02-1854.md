@@ -18,6 +18,65 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF KAWEMPE AT KAWEMPE
+Election [CASE-NUMBER]
+IN THE MATTER OF LOCAL GOVERNMENT ACT,CAP 138
+AND
+IN THE MATTER OF THE ELECTION OF MUNICIPALITY/AAAA
+BBBB CCCC
+DDDD: PETITIONER/ EEEE
+VERSUS
+1.FFFF::1ST RESPONDENT/ GGGG
+2.THEELECTORALCOMMISSION:
+2ND RESPONDENT
+NOTICE OF APPEAL
+TAKE NOTICE that FFFF,the 1st Respondent herein
+in election petition No, 15 of 2026 in the Chief Magistrates Court of
+Kawempe at LLLL being dissatisfied with the Judgment and orders
+of HHHH, delivered at the chief magistrates court
+of kawempe at [NAME] on the 23rd day of October, 2026,intends to
+appeal to the High Court of Uganda at Kampala (Civil Division) against the
+whole Judgment and all the orders attendant to it.
+The address of service of the GGGG is C/o M/s [NAME] & Co, Advocates, Total [NAME] House, Ground Floor [NAME] 1,2 83.
+Plot [ADDRESS].[NAME]Box 205206,Kampala,Tel:[PHONE],+256
+786015464,Email:[EMAIL]
+The appeal shaill be based on the grounds set out in the memorandum of
+Appeal filed herewith.
+lt is PPPP to serve copies of this notice on;
+1. THE DEPUTY REGISTRAR, HIGH COURT OF UGANDA AT KAMPALA (CIVIL
+DIVISION).
+2.M/[LAW-FIRM].
+CS CamScanner
+
+DATED at Kampala this.
+2aayo
+[SEAL]
+[NAME]
+2026.
+M/[LAW-FIRM]
+COUNSEL FOR THE APPELLANT
+To: The Deputy Registrar of the High Court of Uganda at Kampala [NAME]
+Division).
+LODGED in the Court Registry this
+day of
+2026.
+C/MAGISTRATE
+DRAWN &.FILED BY:
+[LAW-FIRM],
+Total [NAME] House,Ground Floor [NAME] 1,2 83,
+Plot [ADDRESS].
+P.O. Box [NUMBER],Kampala
+Tel:[PHONE],[PHONE],
+Email: [EMAIL]
+CS CamScanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,60 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+AAAA
+IN THE HIGH COURT OF UGANDAAT MBALE HOLDEN AT MBALE
+BBBB 0F 2019
+19OCT 2026
+MMMM
+CCCC [CASE-NUMBER]
+1.
+DDDD
+2.
+EEEE
+FFFF [NAME] Of the estate
+Of the late GGGG
+PLAINTIFFS
+VERSUS
+1[NAME] PPPP
+2.HHHH
+3.IIII
+JJJJ
+5.KKKK
+DEFENDANTS
+NOTICE OFAPPEAL
+TAKENOTICE that the above-named 5s Defendant being dissatisfied by the decision of LLLL
+XXXX delivered on the 19m day of October.2026 intends to appeal to the Court of Appeal Kampala against
+the whole decision.
+[NAME] Mbale this 19m day ofOctober 2026.
+[LAW-FIRM]
+:
+COUNSEL FOR THE 5y DEFENDANT)
+LODGED in the Court Registry at Mbale this
+.[NAME]
+[SEAL]
+[NAME]
+2026.
+YYYY
+To be served upon:
+1The Registrar CourtofAppeaL Kampala
+2.[LAW-FIRM]
+[NAME] fled 6y
+aguiugoda [NAME]
+[NAME] Cooperative louse ma loor
+OCT
+2
+lot9epubic [NAME]
+.oBox2011,M6ale
+T[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+CS CamScanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

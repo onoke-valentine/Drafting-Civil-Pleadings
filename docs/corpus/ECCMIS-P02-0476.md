@@ -18,6 +18,76 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+(
+AAAA"![[NAME]
+BBBB CCCC)
+DDDD.......
+..,.oD 2oi26
+EEEE. [NAME] OF 20116
+[NAME]{[NAME] [NAME]:::::::::::::::::::::::::::::::!:::::::::i:!:::!:!::!:::::::::[NAME]
+T/A [NAME] [NAME] [NAME] [NAME]
+FFFF ([NAME] r.E)
+we lws [NAME], [NAME] and co. Advocates counsel for the decree holder, hereby apply for
+execution of the decree herein set forth.
+No. of Case
+Civil [CASE-NUMBER]
+Date of Decree/Consent
+121512023
+Whether an
+a
+from decree
+NONE
+P
+tof
+ustment made if
+Previous application, if any with date and result
+Amount with interest due upon decree or other
+relief granted thereby together with particulars of
+an
+cross decree
+9,820,000/=
+Amount of costs awarded
+Against whom to be executed
+SUB - GGGG
+Total 12,653,500/=
+HHHH
+oF cou[NAME] rs IIII
+JJJJ\ID SALE OF THE
+KKKK
+LLLL, VVVV, WWWW,
+XXXX, [NAME]\[, MMMM\D
+ZZZZ [NAME] at Ug. Shs
+12,000,000/= (Uganda Shillings l\ryelve
+[NAME]) only.
+When attachment and sale of TTTT
+Property is sought I pray that the total
+amount of Ug. Shs......
+together with interest on the Principal
+[NAME] up to date ofpayment and the
+costs of taking out this execution
+be realized by attachment and sale of
+Defendant's [NAME] Property as per
+as per annexed list and
+dtom
+[NAME],
+voc[NAME](s)
+[NAME] 1L
+[NAME] a--1A
+I
+I
+VERSUS
+SUB - NNNN:::::::::::::::::::::::::::i:!:::::!::::::::CCCCC|T
+any
+NONE
+NONE
+2r DDDDD/=
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

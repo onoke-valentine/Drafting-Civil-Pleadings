@@ -18,6 +18,35 @@ A certificate of taxation records the amounts allowed at taxation (instruction f
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+THE REPUBLIC OF UGANDA
+
+IN THE CHIEF MAGISTRATE'S COURT OF MBARARA AT MBARARA
+
+TAXATION [CASE-NUMBER] OF 2026
+
+(ARISING FROM CIVIL [CASE-NUMBER] OF 2026)
+
+AAAA Savings and Credit Society Ltd: PLAINTIFF
+
+VERSUS
+
+1. BBBB
+2. CCCC
+3. DDDD
+4. EEEE: DEFENDANTS
+
+**CERTIFICATE OF TAXATION**
+
+FFFF that the Plaintiff's Bill of Costs has been taxed on this … day of … 2026 and allowed at UGX ….
+
+MAGISTRATE
+
+Drawn and filed by: M/s [LAW-FIRM], Plot [ADDRESS], P.O. Box [NUMBER], Mbarara
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

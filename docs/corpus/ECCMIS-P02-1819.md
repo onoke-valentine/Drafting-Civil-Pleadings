@@ -18,6 +18,39 @@ A certificate of taxation records the amounts allowed at taxation (instruction f
 
 Read against the numbers above — this filing runs to ≈ 1 page with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+THE REPUBLIC OF UGANDA
+
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+
+CIVIL DIVISION
+
+TAXATION [CASE-NUMBER]
+
+(ARISING FROM MISCELLANEOUS [CASE-NUMBER])
+
+[LAW-FIRM]: APPLICANT
+
+VERSUS
+
+1. AAAA
+2. BBBB
+3. CCCC
+4. DDDD
+5. EEEE: RESPONDENTS
+
+**CERTIFICATE OF TAXATION**
+
+This bill has been taxed this 24th day of MARCH 2026 and allowed at UGX 8,960,000/= (Uganda shillings Eight Million Nine Hundred Sixty Thousand Only).
+
+______________
+REGISTRAR
+
+EXTRACTED BY: [LAW-FIRM], Suite 5 Plot [ADDRESS], Kololo, P.O. Box [NUMBER], KAMPALA
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

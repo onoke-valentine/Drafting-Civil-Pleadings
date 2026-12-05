@@ -18,6 +18,54 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+{
+THE REPUBLIC OF UGANDA
+IN TH E AAAA [NAME],A
+BBBB, COURT (CCCC)
+[NAME],[NAME] zoo5
+CONSTITUTION PETITION NO
+OF zoz6
+DDDD,EEEE I] : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :APPLICANT
+(nee FFFF)
+[NAME].][NAME]
+[NAME], OOOO
+TAKE NOTICE that on the......................day o
+zoz6
+at......,................o'clock in the fore/afternoon or soon thereafter as counsel can
+be heard, this court n'ill be moved for orders that:
+([NAME].er Article $[NAME]) o[NAME] Constitution o[NAME],, Section 4t of
+the [NAME] Act, Cap t3 o'nd. Rules g ond 4 oJ the [NAME]
+Court (petitions and [NAME] Rules)
+(i)
+The act of the Director of [NAME] [NAME], through the [NAME]
+State Attorney [NAME], one [NAME] [NAME], on z8th May zoz6 of
+drawing a fresh charge against the applicant after a complaint by the
+znd respondent, lr.hich charge was sanctioned on loth June 2026,
+whereupon the applicant took plea on 31st July 2cl26 in spite of the
+earlier anuulment of the charges against her by the Constitutional
+Court is in contravention of Article 44(c) of the Constitution.
+(ii) The act of the Director of Public [NAME] through the [NAME]
+State Attorney [NAME] on z8th I\tfay zoz6 whereupon the applicant
+took plea in spite of the earlier annulment of the law by thc
+Constitutional Court on ioth March 2026 is inconsistent with the
+Constitution especially as the1. failed to terminate the criminal
+proceedings against the applicant. The applicant prays for the
+following reliefs:-
+(a) Her prosecution in [NAME] Court Criminal Case No_ 557 of
+2024 on a charge of cyber stalking contrary to Section z6 of
+tlre [NAME] [NAME] Act 2o22 be terminated forthwith.
+(b) Court makes such other order as it deems fit, having regard to
+the circumstances of the case, including compensation, and
+permanent injunction.
+1. GGGG::::::::::::::::::::::::::::::::::::QQQQ{1'S
+2. RRRR\|[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

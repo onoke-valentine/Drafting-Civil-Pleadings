@@ -18,6 +18,44 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA,
+BBBB{f,CCCC [NAME],I([NAME]
+cwrL surr No. 0362 0? 2026
+N.[NAME]([NAME].f,,[NAME], V [NAME]:::::]::::::::::::::::::::::::::::::::::::::::::::: [NAME]
+VERSUS
+[NAME], HHHH::::::::::::::::::::::::::::::::::::i::::3:::3::::3:::::: IIII
+APPLICATION FOR EXECUTION OF DECREE
+[EMAIL]}
+I, [NAME](fw[NAME], v [NAME], the Decree holder hereby apply for execution
+of the decree herein below set forth.
+I pray that the costs awarded and the execution fees be realized by way of
+JJJJ of the Judgment Debtor.
+I [NAME]f,I(fw.f,[NAME] V [NAME] declare that whatever is stated herein is true to
+the best of o
+Dated this .
+ur knowl$[NAME] and belief.
+day of
+2026
+No. of Suit
+Date of Decree
+29rH/09/2026
+6,000,000/=
+Costs
+[NAME] of execution
+JJJJ
+TOTAL
+Against whom to be executed
+DDDD
+LLLL
+c[NAME] [CASE-NUMBER]
+[NAME] [NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

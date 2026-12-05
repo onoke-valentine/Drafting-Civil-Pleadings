@@ -18,6 +18,65 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT JINJA
+EXECUTION MISC.[CASE-NUMBER]
+(ARISING FROM TAXATION [CASE-NUMBER])
+(ARISING FROM CIVIL [CASE-NUMBER] 2023)
+AAAA.....
+.APPLICANT
+VERSUS
+BBBB..
+.RESPONDENT
+APPLICATION FOR EXECUTION OF DECREE
+(0.22,8)
+[NAME]/s [LAW-FIRM] on behalf of the decree -holder hereby apply
+for execution of the decree herein below set forth-
+No.
+Civil [CASE-NUMBER]
+Date of Decree/ order
+02/03/2026
+Whether any appeal
+[NAME]
+preferred from decree
+Payment of adjustment
+17,000,000/=
+made, if any
+Previous application ifany
+With date and result
+Amount with interest due
+8,000,000/=
+upon the decree or other
+relief granted thereby
+together with particulars of
+any cross-decree
+Amount of costs awarded
+As awarded in the decree
+36,000,000/=
+subsequently incurred
+44,000,000/=
+TOTAL
+Against whom to be
+BBBB
+executed
+[NAME]
+DDDD
+(When warrant of arrest is sought) we
+pray that the total amount of Shillings.
+Shs.44,000,000/= and the costs of taking
+out this execution be realized by way of
+arrest and detention in civil prison.
+[NAME]
+Dated this...1..
+.day of...0..2026
+99..
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

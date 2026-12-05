@@ -18,6 +18,115 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 25 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+IN THE CHIEF MAGISTRATES CoURT OF ISINGIRO AT ISINGIRO
+EXECUTION [CASE-NUMBER] 2026
+(ARISING FROM TAXATION [CASE-NUMBER])
+(ARISING FROM CIVIL Suite [NUMBER] OF 2026)
+AAAA
+AND CREDIT SOCIETY LTD
+1. BBBB
+2. CCCC
+3.
+DDDD
+4. EEEE::
+1. Number of the [CASE-NUMBER]
+2. Names of the parties
+We M/[LAW-FIRM] on behalf of the Plaintiff /judgment
+creditor in the above mentioned suit do hereby apply for execution of the decree
+below set forth.
+AND CREDIT SOCIETY LTD
+APPLICATION FOR EXECUTION OF A DECREE
+1. BBBB
+AAAA
+2. CCCC
+THE REPUBLIC OF UGANDA
+3. DDDD
+3. Date of Decree
+4. EEEE::::::
+4. Payment of adjustment......
+5. PrevioUs application/appeal if any
+with dates and results..
+5. [NAME] sum..
+6. Taxed costs.
+Total Amount Due.
+:DEFENDANTS/FFFF
+6. Against who to be executed.
+::PLAINTIFF/JUDGMENT CREDITOR
+VERSUS
+Dated at Mbarara this....
+::PLAINTIFF/JUDGMENT CREDITOR
+VERSUS
+:DEFENDANTS/FFFF
+... 17/09/2026
+..NONE
+.NONE
+7. [NAME] in which assistance of Court is sought
+UGX. 3,659,840/=
+UGX. 2,937,000/=
+UGX. 6,596,840/=
+.THE 1st,2nd, 3rd & 4th DEFENDANTS
+a) We pray that the above stated sum of UGX. 6,596,840/= be realized by
+way of arrest and detention of the defendants/ judgment debtors to a civil
+prison until full payment is made.
+....day of ..
+COUNSEL FOR THE PLAINTIFF /JUDGMENT CREDITOR
+)2026.
+
+TO:
+IN THE CHIEF MAGISTRATES CoURT OF ISINGIRO AT ISINGIRO
+EXECUTION [CASE-NUMBER] 2026
+(ARISING FROM TAXATION [CASE-NUMBER])
+(ARISING FROM CIVIL Suite [NUMBER] OF 2026)
+AAAA
+AND CREDIT SOCIETY LTD
+1. BBBB
+2. CCCC
+THE REPUBLIC OF UGANDA
+3. DDDD
+4. EEEE:
+1. BBBB
+2. CCCC
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+3. DDDD
+4. EEEE
+:PLAINTIFF/JUDGMENT CREDITOR
+VERSUS
+:DEFENDANTS/FFFF
+WHEREAS counsel for the plaintiff/judgment creditor herein has made an
+application to this court for the execution of the decree in civil [CASE-NUMBER]
+against you for payment of the decretal sum of UGX. 3,659,840/=
+and taxed costs of UGX. 2,937,000/= totaling to UGX. 6,596,840/= (Uganda
+shillings six million five hundred ninety six thou[NAME] eight hundred forty) for your
+arrest and detention in civil prison until full payment is made.
+2026.
+YOU
+GGGG to appear in person or your advocate duly instructed
+COurt
+the.
+..Day
+of
+this
+on
+honorable
+before
+.2026 at
+.0'clock in the forenoon to show cause
+why execution should not be granted and an order for your arrest
+Given under my hand and seal
+of
+this
+court
+this.
+of.......
+MAGISTRATE
+...day
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

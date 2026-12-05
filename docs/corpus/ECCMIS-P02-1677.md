@@ -18,6 +18,56 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+1
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+AAAA
+CIVIL [CASE-NUMBER]
+BBBB
+APPELLANT
+-V [NAME]
+CCCC (U) LIMITED
+RESPONDENT
+NOTICEOF APPEAL
+[NAME] [NAME] the above namned Appellant being dissatisfed with the decision of
+DDDD delivered at the High Court of Uganda at
+Kampala AAAA [NAME] on the 7TH day of October, 2026 intends to appeal to the
+Court of Appeal against the whole ofthe decision.
+The address of service of the intended appellant is clo M/s [NAME] [ADDRESS]
+KKKK KKKK[ADDRESS],[NAME] Box 187407,Kampala,
+It is intended to serve copies ofthis Notice of Appeal on:
+1. Registrar Court of Appeal Kampala,
+2.C/o M/s [NAME] [ADDRESS], LLLL, lst Floor
+[NAME] House, P.O. Box [NUMBER],Kampala and M/s [NAME] & [LAW-FIRM] Plot [ADDRESS], [NAME] Street, [NAME] [NAME],3rd Floor, P.O. Box [NUMBER],
+Kampala, Counsel for the intended Respondent.
+Dated this 2at day of dvy.b2026,
+[LAW-FIRM]
+[NAME] for the [NAME]
+To: High Court of Uganda at Kampala AAAA [NAME]
+HHHH in the High Court of Uganda at Kampala AAAA [NAME] this
+23rd
+day of October
+2026.
+[NAME]
+D
+IIII
+SEAL
+JJJJ
+
+[NAME] &snled bu:
+M/s [NAME] [ADDRESS],umumba Avenue
+1t Floor, [ADDRESS]([NAME] [NAME])
+P.O. Box [NUMBER]Kampala
+Tel:[PHONE]
+[NAME]:[EMAIL]
+[NAME]:[WEBSITE]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

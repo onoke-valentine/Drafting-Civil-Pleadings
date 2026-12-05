@@ -18,6 +18,39 @@ An ordinary plaint opens with the court caption (court, station, docket line), s
 
 Read against the numbers above — this filing runs to ≈ 1 page with 6 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA HOLDEN AT MBARARA
+AAAA 2026
+BBBB 2012 LIMITED…………………………..PLAINTIFF
+VERSUS
+1. CCCC
+2.  DDDD
+3. EEEE………………………………………………DEFENDANTS
+SUMMONS IN SUMMARY SUIT
+TO:
+1. CCCC
+2. DDDD
+3. EEEE
+WHEREAS the above-named plaintiff has instituted a suit against you under 0.36
+Rule 2 of the Civil Procedure Rules for recovery of UGX. 161,766,293/= (Uganda
+Shillings One Hundred [NAME] Million Seven Hundred [NAME] Thousand Two
+Hundred [NAME] Only) and costs of the suit, the particulars which are set out
+in the copy of the plaint hereto attached.
+YOU ARE HEREBY required within 10 days from the date of service to apply for leave
+from court to appear and defend this suit.
+FFFF within 10 days to apply for such leave, the plaintiff shall obtain
+judgement and decree entered for the said amount claimed in the plaint.
+Given under my hand and the seal of this honorable court this………Day
+of…………..2026.
+…………………………………………………………………………………….
+DEPUTY REGISTRAR
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

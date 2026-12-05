@@ -18,6 +18,39 @@ A summons issued in a civil matter directs the named party to appear or answer o
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF KIRA AT KIRA
+[NAME] [CASE-NUMBER] OF 2026.
+FFFF
+.\,[NAME]
+BBBB
+]
+PLAINTIFF
+I DEFENDANT
+CCCC A DEFENCE.
+BBBB
+HHHH the above-named [NAME] has instiruted a suit against vou upon the claim
+thc particulars of which are set out in the copy of the Plaint attached hereto.
+DDDD to 6le a defence in the said suit within 15
+(fiftecn) davs from the date of senice of summons on vou in the manner prescribed
+under Order 9 Rule 1 of the [NAME] [NAME] Rules.
+EEEE to [NAME] a defence on or before the date mentioned, the Plaintiff
+mav proceed s.rth the suit and judgment mav be given in vour absence.
+GIVEN undermy [NAME] and the Seal of the Court this ...... dry of ...............2026.
+MAGISTRATE
+Extracted by;
+itl / S I,ENT,4[NAME] dr CO. z[NAME],
+[NAME] [NAME]0), l [NAME] [NAME] [NAME],
+[NAME] Road, P.O. Box [NUMBER]I I 263, [NAME].
+[NAME] n a i / : i [EMAIL] n tago na du[NAME] tes. n m.
+TO:
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

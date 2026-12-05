@@ -18,6 +18,58 @@ A letter to the court is a one-purpose letter (compliance, transmittal, update, 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+Our Ref: [NAME]/3/11/25/[NAME]
+22nd October 2026
+Your Worship,
+18^
+Most obliged.
+For; [LAW-FIRM]
+THE TRIAL MAGISTRATE
+IBANDA COURT
+RE; MISCELLANEOUS [CASE-NUMBER] (ARISING
+FROM CIVIL [CASE-NUMBER]) AAAA
+OTHERS V [NAME].
+Legal Assistant
+[NAME] [NAME]
+[NAME] (Hons) [NAME],
+DDDD
+Mob: [PHONE]
+Legal Assistant
+[NAME] [NAME]
+[NAME] (Hons) [NAME],
+BBBB
+Mob: [PHONE]
+Clerk / Secretary
+[NAME] [NAME]
+Mob: [PHONE]
+Office [NAME]
+[NAME] [NAME]
+Mob: [PHONE]
+Managing [NAME]
+[NAME] [NAME]
+[NAME] (Hons) [LAW-FIRM]
+Mob:[PHONE]
+[LAW-FIRM], [NAME], Legal Consultants, Company [NAME], Administrators, [NAME] & [NAME] Agents & [NAME] for [LAW-FIRM]:
+Bushenyi Town, High street.
+Plot [ADDRESS], [NAME] to Bushenyi - [NAME] Municipal Council [NAME]
+P.O.Box, 291 Bushenyi, Tel:[PHONE],
+[NAME]: [EMAIL]
+However, our Mr [NAME] who is in personal conduct of this
+matter is unable to appear as he will be appearing in the High
+Court at Bushenyi in Civil [CASE-NUMBER] [CASE-NUMBER];
+[NAME] versus [NAME] [NAME] And
+Others
+We act for the Defendant in the above matter fixed for hearing on
+the 23rd October 2026.
+Our humble prayer is that the matter be adjourned to
+November 2026
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

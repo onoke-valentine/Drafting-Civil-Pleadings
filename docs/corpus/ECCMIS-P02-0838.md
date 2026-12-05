@@ -18,6 +18,72 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 7 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+AAAA{BBBB
+ADMINISTRATION [CASE-NUMBER]
+IN THE MATTER OF THE ADMINISTRATION OF ESTATES ([NAME]
+[NAME] (CCCC, CAP 269
+AND
+IN THE MATTER OF'THE ADMINISTRATION OF ESTATES ([NAME]
+[NAME](sp[NAME]"""[NAME]lirf[NAME].l,i3:rr#?[NAME]
+AND
+IN THE MATTER OF THE ESTATE DDDD
+o[NAME] (EEEE A FFFF, NTINDA,
+[NAME]{GGGG
+TTTT
+1. The deceased died on the sth [NAME] r 2024 and Letters of
+Administration were granted to HHHH and JJJJ
+VVVV (Administrator and the Administratrix) on 13th July 2026.
+2. [NAME] deceased left the following properties at the time of his death
+coming under Administration are;
+a. Motor cycle
+3. The deceased left the following credits (money owed to the deceased) at
+the time of his death.
+a. 75,7OO,[NAME] (Uganda Shillings [NAME] Million Seven
+Hundred) on her [NAME] bank PPPP Post bank account Number
+[ACCOUNT-NUMBER]
+4. The deceased left no debts at the time of death.
+5. The deceased at the time of death had no wife.
+6. The deceased left the following beneficiaries
+a. JJJJ ([NAME] to the deceased)
+b. HHHH ([NAME] to the deceased)
+c. [NAME] [NAME] ([NAME] to the deceased)
+d. [NAME] [NAME] ([NAME] to the deceased)
+
+7. The property of the deceased has been distributed as follows among the
+beneficiaries as follows;
+a. UGX.17,5OO,[NAME]|= has been
+b. UGX. 17,5[NAME]1= has been
+c. [PLATE],5[NAME]/= has been
+d. UGX.18,2OO,[NAME]/= has been
+e. IIII/= was paid
+costs and fees.
+HHHH [NAME] (Administrator)
+JJJJ (Administratrix)
+Lodged at the Registry of this Honourable Court
+2026
+tr,i".. I.dl...day of September
+CHIEF MAGISTRATE
+[NAME] and filed bs:
+[LAW-FIRM]
+KKKK
+LLLL,
+[NAME] FLOOR, SUITE 2221223
+Plot [ADDRESS], 6A-8A MMMM
+P.O BOX i6911
+KAMPALA.
+given to JJJJ.
+given to HHHH
+given to [NAME] [NAME]
+given [NAME] [NAME]
+to the lawyers of the estate as legal
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

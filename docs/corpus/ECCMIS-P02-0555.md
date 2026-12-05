@@ -18,6 +18,58 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBTIC OF UGANDA
+IN THE COURT OF APPEAT OF UGANDA AT KAMPALA
+AAAA 2A26
+BBBB :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: [NAME]
+VERSUS
+CCCC :::::::::::::::::::::::::::::::::::::::::::::::::::::::: RESPONDENT
+BEFORE: DDDD
+DATE: 15rH OCTOBER, 2026
+[NAME]
+10 Mr [NAME] for applicants
+The applicants are not in court because an arrest
+against them
+warrant was issued
+llPage
+
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+[NAME] EEEE 2A26
+BBBB :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: [NAME]
+VERSUS
+FFFF :::::::::::::::::::::::::::::::::::::::::::::::::::::::: RESPONDENT
+BEFORE: DDDD
+DATE: 15rH OCTOBER, 2026
+[NAME]
+10 Mr [NAME] for applicants
+The applicants are not in
+against them
+court because an arrest warrant was issued
+llPage
+
+The respondent is in court
+Mr [NAME] ::::::::::::::::::::: Court clerk
+Ms [NAME] :::::::::::::::::::::: Court [NAME]
+Mr [NAME]:
+My lord, we had filed two applications that is T7o and 76g of zaz6
+which was seeking interim orders but we shall seek court's leave to
+withdraw the interim application so that we can proceed with the one
+for temporary stay.
+Court:
+Mr [NAME], you have no representation/counsel?
+CCCC (Respondent):
+(speaks [NAME]) My lord, my counsel was served yesterday around 2pm
+and he had prior engagements so he could not be around today.
+2lPage
+25
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

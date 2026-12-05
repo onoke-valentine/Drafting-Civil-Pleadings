@@ -18,6 +18,46 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THEREPUBLIC OFUGANDA
+AAAA [NAME]
+[NAME][NAME]....
+.OF2026
+([CASE-NUMBER])
+CCCC.....
+APPLICANT
+VERSUS
+DDDD
+RESPONDENT
+BBBB
+TO;
+[NAME] [LAW-FIRM],Counsel for the Decree [NAME] in the above suit
+hasapplied tothis court forExecution ofthe [NAME].NO,1970F2012.
+You are hereby given NOTICE to appear before this Honourable Court on the
+day
+of
+2026,at
+o'clockin the forenoon/afternoon,orassoon thereafteras
+you may be heardtoshowcausewhy execution should notissue againstyou by way
+f
+1.[NAME] from the encroached portion of the landat[NAME],[NAME]
+District described in the extracted decree as Block 517 Plot [ADDRESS],excluding the
+Respondents kibanja measuring 198 feet by735 feetas recognised in the judgment
+and decree,and
+2.[NAME] committal to civil prison for failure to pay [PLATE],000(Uganda
+Shilings Nine Milion [NAME] Eleven Thousand)being mesne profts
+and costs of the suit
+[NAME]y.[NAME]ernotice.
+[NAME] under myhand and seal of the Court this
+dayof
+2026
+CHIEFMAGISTRATE.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,49 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+CIVILAPPEALNO........
+.OF2026
+(ARISING FROM THE CHIEF MAGISTRATE'S COURT OF MENGO AT MENGO)
+ELECTION[CASE-NUMBER]
+FFFF
+VERSUS
+1.
+AAAA
+2.
+3.
+ELECTORALCOMMISSION.................RESPONDENTS
+BBBB
+NOTICE OFAPPEAL
+TAKE NOTICE that CCCC being dissatisfied with the Ruling of Her
+the 16th dayof October, 2026 intends to appeal to the High Court of Uganda at
+Worship DDDD given at Chief Magistrate's Court of Mengo at Mengo on
+Kampala against the whole of the decision.
+The Appellant's Address of Service is [NAME] M/s [NAME] [ADDRESS]
+NNNN,2nd Floor,Suite 201,[NAME] [NAME]Box 10707,Kampala
+Itis intended to serve the copies of this Notice on the following:-
+1. Registrar High Court of Uganda Kampala Civil Division.
+2. The Respondents.
+Dated at Kampala this 20th day of October 2026.
+[LAW-FIRM]
+EEEE
+Lodged in the High Court of Ugandaat Kampala this ..
+..day of.
+..2026
+DEPUTY REGISTRAR
+Drawn and Filed by:
+[LAW-FIRM]
+Plot [ADDRESS]
+[ADDRESS] 2nd Floor Suite 201
+[NAME] Box 10707 Kampala.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

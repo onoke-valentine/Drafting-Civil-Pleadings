@@ -18,6 +18,50 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+(CIVILDIVISION)
+ELECTION PETITION [CASE-NUMBER]
+:OF2026
+(ARISING OUT ELECTION [CASE-NUMBER],CHIEF MAGISTRATES COURT
+AAAA
+BBBB
+=CCCC
+VS
+1.DDDD
+2.THE ELECTORAL COMMISSION
+=EEEE
+NOTICE OFAPPEAL
+TAKE NOTICE that BBBB, being dissatisfied with the ruling and orders of His
+Worship [NAME] [NAME] [NAME] Chief Magistrate delivered at the Chief Magistrate s Court of
+FFFF on 19tOctober 2026 in Election [NAME] [CASE-NUMBER] hereby givesnotice of appeal
+to the High Court ofUganda against the saidruling and orders.
+TAKE FURTHER NOTICE THAT the address of service for the CCCC is
+C/o M/s of M/s [NAME] &r [LAW-FIRM], Plot [ADDRESS]
+[NAME] Level3 Suite 33 Kampala, Uganda.
+Dated at Kampala this·
+19m
+..dayof..
+[NAME]
+.2026.
+[SEAL]
+COUNSEL FOR THE PETITIONER
+LODGED in the Registry of Court this·
+..day Of..
+,2026.
+REGISTRAR
+
+[NAME] & filed by:
+M/s [NAME] [ADDRESS],Makerere [ADDRESS],3rd [NAME]33
+P.O. Box [NUMBER],Kampala
+Tel:[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,89 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF MENGO AT MENGO
+EXECUTION MISCELLANEOUS [CASE-NUMBER]····....OF 2026
+ARISING FROM TAXATION APPLICATION NUMBER 174 OF 2026
+AAAA [CASE-NUMBER]
+BBBB
+APPLICANT/JUDGEMENT CREDITOR
+-V [NAME]
+CCCC
+DDDD/RESPONDENTS
+EEEE
+(0.[NAME].[NAME][NAME]71-1
+We M/s [NAME] advocates Counsel for the decree holder do hereby apply for
+execution of the decree herein below set forth:-
+NAME OF SUIT
+CS NUMBER 356 OF 2026
+FFFF
+[NAME]
+FROM DECREE
+GGGG
+[NAME]
+ANY
+PREVIOUS APPLICATION IF ANY WITH
+[NAME]
+HHHH
+IIII
+4,200,000
+THE DECREE
+JJJJ
+1,500,000
+TOTAL
+5,700,000
+KKKK
+LLLL
+MMMM
+NNNN A WARRANT OF
+OOOO
+PPPP
+AGAINST THE JUDGEMENT DEBTOR
+
+[NAME] Kampala this 24T September 2026
+[NAME]
+Counsel for the decree holder
+Drawn and filed by:
+M/[LAW-FIRM]
+Hotel [NAME] building,
+Plot [ADDRESS].[NAME]173658.
+[CASE-NUMBER] Level 5
+
+THEREPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF MENGO AT MENGO
+EXECUTION MISCELLANEOUS [CASE-NUMBER]·····0F 2026
+ARISING FROM TAXATION APPLICATION NUMBER 174 OF 2026
+[ALL ARISING FROM CIVIL [CASE-NUMBER]
+QQQQ (U) LTDAPPLICANT/JUDGEMENT CREDITOR
+-V [NAME]
+CCCC
+GGGGG/RESPONDENTS
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+(Order [NAME],19)
+TO
+CCCC
+[NAME] V [NAME] (U) LTD the decree holder has applied to this
+court for execution of the decree in the above suit.
+RRRR to appear before this court on the ·
+.day of
+2026at..[SEAL].
+[NAME] to show cause why
+execution should not issue
+TAKE FURTHER NOTICE THAT SHOULD you fail/refuse to appear by
+yourself/your pleader or any other person authorized to act for you. the case
+shall proceed and be decided in your absence.
+GIVEN under my hand and the seal of this honorable court this
+day Of..
+2025.
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

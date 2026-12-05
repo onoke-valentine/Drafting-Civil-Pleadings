@@ -18,6 +18,54 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF AAAA
+04
+ELECTION PETITION [CASE-NUMBER]
+(ARISING OUT OF ELECTION [CASE-NUMBER], Chief Magistrates
+Court of AAAA)
+BBBB=
+-CCCC
+VERSUS
+1.DDDD
+2.THEELECTORALCOMMISSION
+RESPONDENTS
+NOTICE OFAPPEAL
+TAKE NOTICE that the Petitioner being dissatisfied with the ruling of the Chief
+Magistrate Her Worship [NAME] [NAME] given on the 15t day of October 2026
+intends to appeal to the High Court of Uganda against the whole of the said judgment.
+TAKE FURTHER NOTICE THAT the address of service for the CCCC is
+C/o M/s of M/s [NAME] &c [LAW-FIRM], Plot [ADDRESS]
+[NAME] Level 3 Suite 33, Kampala Uganda and M/[LAW-FIRM] Plot [ADDRESS]ala
+Dated at Kampala this.
+5
+.day of.
+oehbel
+2026.
+[SEAL]
+COUNSEL FOR THE PETITIONER
+LODGED in the Registry of Court this.
+2oth.day of
+october
+,2026.
+REGISTRAR
+
+[NAME] [NAME]& filed by:
+M/s [NAME] [ADDRESS],Makerere [ADDRESS],3rd[NAME]33
+P.O. Box [NUMBER],Kampala
+Tel:[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+8
+[NAME],[NAME].[NAME],
+Plot [ADDRESS]
+Suite001
+P.O. Box [NUMBER],Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

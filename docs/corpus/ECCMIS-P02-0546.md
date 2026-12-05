@@ -18,6 +18,62 @@ A reply joins issue with the defence, answers only the new matter and raised def
 
 Read against the numbers above — this filing runs to ≈ 1 page with 7 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF ENTEBBE
+MISC [CASE-NUMBER]
+·.0F2026
+(ARISING OUT OF CIVIL SUIT NO,0770F 2026)
+AAAA --
+-APPLICANT
+VERSUS
+1. BBBB
+2. CCCC
+3.[NAME]
+-RESPONDENT
+AFFIDAVIT IN REPLY
+DDDD/[LAW-FIRM] swearthisaffidavitin reply in
+that capacity.
+l. [NAME] purchased halfan acre of the suit land for the 2nd respondent who is the right
+fully ownerofthe kibaja landat [ACCOUNT-NUMBER] milion [NAME](agreementofsale
+is annexed to the written statement of defence.
+2. That on compensation the applicant with 1.000.000million Uganda shillings the
+applicantconsented to landgradingand since landgrading ofmy land nothing else has
+taken place on the suit land and Ihave been in actual possession ofmy purchased
+portion of land since thcn to date.
+3. [NAME] fortheapplicantonthesuitland beitmy purchasedportion
+of land or the entire I acre of kibanja land claimed by the applicant nor is their a
+demolished house or any sign ofexistence ofa previous home by the applicant other
+than the burialtombs ofthe 2nd respondent family.
+4. That there is status qou of land to be altered if this application is not granted as the
+status quo was altered when the applicant allowed land grading ofthe suit land and
+there is no furtheralteration of the suit land.
+5. [NAME] is no damage suffered as theapplicanthadconsented to land gradingand per
+the advice ofmy lawyers. the belance ofconvenience is in my favour as the person in
+actualpossessionofmy purchased portion oflandandthus theapplicantwillnotsuffer
+any irreparable damage ifthis order oftemporary injunction is not granted.
+
+6.[NAME] this afjdavit in lolal reiection or gran oftemporary injunction to the
+applicant
+7. That whatever is stated herein is true and correct to the best of my knowledge and
+believe.
+8.That what is stated herein above is true and correet to the best of my knowledge and
+beliefsave for what is based on informuion the source ofwhichis disclosed.
+Dated this 19th day of October 2026
+Sworn by the said
+ub[NAME]
+DEPONENT
+BEFORE ME
+sADVOCATE
+EEEE
+oww6s8s
+OOOO
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

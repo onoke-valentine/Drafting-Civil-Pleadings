@@ -18,6 +18,116 @@ An amended plaint identifies every amendment (delete/substitute/add), attaches t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 7 numbered paragraphs and 2 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+CIVIL [CASE-NUMBER]
+BBBB
+PLAINTIFF
+[NAME] throuph his the lawful attorney
+[NAME] [NAME] [NAME].
+VERSUS
+CCCC
+2.DDDD
+3.EEEE H
+4.FFFF
+DEFENDANTS
+AMENDED PLAINT
+l. The [NAME] an adult female Ugandan ofsound mind aresident of
+[NAME] Trading Centre,[NAME] Sub-County,[NAME].
+2. The Defendants are adult female [NAME] presumed to be of sound mind
+residents of [NAME] Trading Centre. [NAME] Sub-County, Jinja District
+Service upon the Defendants shall be effected by a Court process server.
+3. The Plaintiffs claim against the Defendants is for an order for vacant
+possession ofthe Suit land and costs ofthe suit.
+4.By an agreement dated 8th December 2010. the Defendants sold to the
+Plaintiff a piece of land measuring 43fts by 100fts situated at [NAME]
+Trading Centre,[NAME] Sub-county,Jinja District at [NAME]Shs.5,000,000/=
+[NAME] million), and the Plaintiff duly paid the said money to the Defendants
+(See Annexure "A" attached hereto).
+5. The Defendants jointly undertook to handover the said 43fts by 100fts ofland
+to the Plaintiff immediately upon execution of the Agreement of sale dated
+8th December, 2010.but to date the Defendants have failed or refused to hand
+over the said land to the Plaintiff
+6.Despite several demands and reminders by the Plaintiff the Defendants have
+adamantly refused to hand over the said 43fts by 100fts ofland to the Plaintiff.
+(See Annexure "B").
+
+7.The Defendants have no valid defence at all to the whole of the Plaintiffs
+claim or any part thereof
+8.The causeofaction arose at [NAME] Trading Centre.[NAME] Sub-County
+Jinja District.within thejurisdiction ofthis Honourable Court.
+WHEREFORE the [NAME] for Judgment to be entered against the Defendants
+jointly in the following terms
+(a) An order for vacant possession ofthe [NAME] do issue against the Defendants
+and their agents.
+Cb) The Defendants to pay costs of the suit.
+Dated at [NAME].
+...day Of...
+[SEAL]
+[SEAL]+
+2020.
+Do
+Counsel for PLAINTIFF
+DRAWN & FILED BY:
+M/S RRRR&.[LAW-FIRM]
+GGGG 1
+HHHH
+1ST FLOOR
+FINANCE TRUST BANK BUILDING
+P.O. Box [NUMBER],LUGAZI.
+
+THE REPUBLIC OFUGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+[CASE-NUMBER]
+BBBB.
+PLAINTIFF
+[NAME] through his the lawful attorney
+[NAME] [NAME] [NAME].
+VERSUS
+1.IIII
+2. DDDD
+3.EEEE H
+4.FFFF
+DEFENDANTS
+SUMMARY OF EVIDENCE
+The Plaintiff seeks an order for vacant possession of the Suit land against the
+Defendants jointly and severally and their agents plus costs ofthe suit.
+List of Witnesses
+1.The Plaintiff
+2.[NAME] [NAME]
+3.[NAME] [NAME]
+4.[NAME] [NAME]
+5.Others with leave of Court
+List of Documents
+1.Sale Agreement dated 8th December, 2010
+2. Notice of [NAME] to [NAME]
+3.Others with leave of Court
+List of Authorities
+1. The Civil Procedure Act & the Rules
+2.[NAME]
+3. The 1995 Constitution of the Republic of Uganda. as amended
+4.Others with leave of Court
+
+[SEAL]
+Dated at Jinja this.2.
+lday of..27
+2020
+tu
+Counsel for PLAINTIFF
+DRAWN &FILED BY:
+M/[LAW-FIRM]
+GGGG 1
+HHHH
+15T FLOOR
+FINANCE TRUST BANK BUILDING
+P.O. Box [NUMBER],LUGAZI.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

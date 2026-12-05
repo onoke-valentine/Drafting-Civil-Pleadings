@@ -18,6 +18,44 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+22/09/2026
+The [NAME] Magistrate,
+Your Worship,
+RE:APPLICATION FOR DEFAULT JUDGEMENT IN CIVIL [CASE-NUMBER]
+0858-2026
+BBBB
+VERSUS
+AAAA
+wDEFENDANT
+The above matter refers;
+We represent the plaintiff in the above captioned matter on whose instructions
+we address you as follows:
+That we filed the summary suit and obtained Summons in summary suit from this
+honourable court to serve on the defendant.
+Service of court process was duly effected upon the defendant as per the
+affidavit of service on record.
+The defendant did not file his application for leave to appear and defend and
+time to do so has expired.
+In the premise, we pray for a default Judgement against the defendant.
+We so pray.
+Yours sincerely.
+4A
+FOR M/s [NAME]&[LAW-FIRM]
+COURT:Judgement in default is hereby entered against the defendant in the
+sum of shs.12.000,000/= (Twelve mllion shillings) and costs of the suit are
+granted to the plaintiff.
+GIVEN under my hand and seal of this Honourable Court this
+..day of
+..2026.
+MAGISTRATE.
+CS CamSeamner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

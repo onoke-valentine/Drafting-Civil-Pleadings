@@ -18,6 +18,53 @@ Written submissions open with the caption and a heading identifying the party an
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+I
+APPLICANTS
+VERSUS
+RESPONDENT
+AAAA
+1. BBBB
+2. CCCC
+3. DDDD
+[NAME].un[NAME].iimcr
+Even when the law on service of summons, that is to say service within 21
+days, applied to service of applications, it cannot be argued that service of
+this application expired when the application was endorsed by court on the
+22"° September 2026. Although filed in July the application could not be
+served before it had been endorsed by the court. It is obvious that counsel
+is not cognizant of the fact that this application was endorsed by court on
+the 22nd September 2026 and that Is hardly inordinate for counsel to
+submit that steps towards its prosecution since the filing. [NAME] toward
+prosecution could not be taken before endorsement by the court. The
+hands of the applicant were tied.
+EEEE
+IN THE CHIEF MAGISTRATE'S COURT OF IBANDA
+[NAME]
+MISC. [CASE-NUMBER] 2025
+(CIVIL [CASE-NUMBER])
+FFFF
+Counsel objected that since the filing of the application in July no step
+towards the prosecution of application had been taken and that service of
+the application had expired. Counsel objected further that the application
+was unnecessary as the appeal against the orders of court is automatic.
+
+(S [NAME]
+We so pray
+[LAW-FIRM], ADVOCATES
+Appeals from orders are governed order 44 Civil Procedure Rules
+wherein a list of orders from which appeals are automatic. And it is not
+true that an appeal from an order under the mortgage act and all other
+order sought is automatic. [NAME] to appeal against the said orders that has
+to be sought. We maintain that this a necessary application and counsel
+should overruled with costs and the application for leave to appeal be
+entertained on its merits'
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

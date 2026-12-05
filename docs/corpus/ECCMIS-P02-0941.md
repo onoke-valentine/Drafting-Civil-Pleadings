@@ -18,6 +18,4131 @@ This filing is a civil document of a type not itemised in the register’s const
 
 Read against the numbers above — this filing runs to ≈ 15 pages with 24 numbered paragraphs and 3 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MBARARA AT MBARARA
+AAAA...
+OF2026
+(CIVIL SUIT CIVIL [CASE-NUMBER])
+BBBB :APPLICANT/DEFENDANT
+VERSUS
+CCCC 2012 LTDRESPONDENT/PLAINTIFF
+NOTICE OF MOTION
+(Section 968 98 of the civil procedure rules,0.36 Rule 4,0.52r 183
+EEEEEE)
+TAKE NOTICE that this honourable court shall be moved on the
+day of
+2026at
+[NAME] in the
+fore/afternoon or soon thereafter as counsel for the Applicants can be heard
+on an application for orders that:
+1. The Applicant be granted unconditional leave to appear and defend civit
+No.07800f2026.
+2. The costs of this Application be provided for.
+TAKE FURTHER NOTICE that the grounds in support of this application are
+set out in the attached affidavit of BBBB that shall be read and
+relied on at the trial but briefly they are that:-
+1. The Applicant is not indebted to the Respondent as averred in the
+pleadings or at all.
+2. The applicants have a good defense that raises triable issues.
+3.That the applicant obtained a business a loan of Ug. Shs.350,000,000/=
+in 2020 however no sooner had she obtained the loan than outbreak of
+covid 19 which disrupted the business.
+4. That the applicant engaged the respondent to reschedule the loan and
+stop the interests and penalties, however they only rescheduled the
+loan.
+5. That in or around September 2024, when the loan had accumulated
+penalties of ug. Shs. 204,000,000/= and I engaged the HHHH to
+
+reschedule the loan, they agreed and scheduled as per agreement
+02/09/2024.
+6. The respondent keeps on rescheduling the loan to obtain exorbitant and
+access money from the applicant.
+7. That the applicant has so far paid more than Ug. Shs 650,000,000/= to
+the respond.(copies of the bank statement and receipts are hereto
+attached and marked as annexure A)
+8.It is in the interests of justice that the applicants be granted leave to
+appear and defend.
+W
+0
+[NAME] Mbarara,this.
+8
+dayof.
+[NAME]
+2026.
+FFFFFF 8CO.ADVOCATES
+COUNSEL FOR THE APPLICANTS
+GIVEN under my hand the seal of the court this
+day of
+2026
+CHIEF MAGISTRATE
+DRAWN AND FILLED BY
+M/S FFFFFF 8 CO.[ADDRESS], Level 3, Room 22
+[NAME] Road
+[NAME]Box423143,Mbarara
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MBARARA AT MBARARA
+MISC.[NAME]...
+OF2026
+(CIVIL SUIT CIVIL SUIT NO,0780 OF 2026)
+BBBB:APPLICANT/DEFENDANT
+VERSUS
+CCCC 2012 LTD::::
+RESPONDENT/PLAINTIFF
+AFFIDAVIT IN SUPPORT
+l, BBBB c/o FFFFFF 8 [LAW-FIRM], [ADDRESS], Level
+3,Room 22,[NAME] [NAME] Road,[NAME]Box 423143,Mbarara do solemnly
+make oath and state as follows:-
+1. [NAME] an adult female Ugandan of sound mind the Applicant herein
+and swear this affidavit in that capacity.
+2. That Ihave read the [NAME] of the Specially Endorsed Plaint and the
+Affidavit in support of in the Respondent's claim in CS 078 of 2026.
+3. That I obtained a business loan of [NAME]. Shs.350,000,000/= from the
+respondent and [NAME] a land title as securityandlwas guaranteed
+by my husband, the 2nd 8 3rd defendants.
+4. That no sooner I had gotten the said loan than the country was put
+under lockdown due to pandemic of covid 19.
+5. That my business was closed and [NAME] work to repay the fuul
+instalment as per the loan agreement however I could deposit
+something.
+
+6. That as the result, my loan attracted too much penalties of 20% per
+month and I requested the respondent to reschedule the loan and
+reduce on penalties.
+7. That respondent only rescheduled the loan with too much penalties and
+refused to stop the penalties.
+8. [NAME] the money as per rescheduled loan and around 2023,my
+husband fel sick was referred to India for surgery and better
+management and therespondent wasaware ofit becauselwas in touch
+with the VVVV officer.
+9. That on 02/09/2024, the balance of the loan,interest and penalties was
+Ug. Shs.205,000,000/= and [NAME] the respondent to reschedule
+[SEAL].
+10.
+That the respondent did not disburse the loan to me on
+02/09/2024 andihave repaid back the money to zero balance. Pm not
+demanded any money by the respondent at al.Ca copy of the bank
+statement and receipts are hereto attached and marked as annexure
+A)
+11.That l am informed by my lawyers [NAME] FFFFFF 8 [LAW-FIRM] which
+information lverily believe to true that interest of 2.59 and VVVVVV of
+20% per month is itlegal and of which I wil put a counter claim against
+the respondent to recover the access monies I paid to the respondent
+12.That I have so far paid more than Ug· Shs.650,000,000/= to the
+respondent as principal sumy interest and penalties.
+
+13.That the respondent also deducted Ug. Shs.40,000,000/= from the
+account of 3rd defendant which I have personal repaid to her and the
+said money had never been credited to my account.
+14. That I swear this affidavit in support of an application for leave to
+appear and defend the suit
+15.That what is stated herein is true and correct to the best of my
+knowledge.
+SWORN at Mbarara this.
+18
+day of
+,2026
+By the said BBBB
+[NAME]
+[NAME]
+DEPONENT
+BEFOREME:
+[NAME]
+ag[NAME]
+wcomo.
+commissioner for oaths
+GGGGGG
+DRAWN AND FILLED BY
+M/S FFFFFF 8 CO,[ADDRESS],Level 3,Room 22
+[NAME] Road
+P.O. Box [NUMBER],Mbarara
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MBARARA AT MBARARA
+AAAA.
+OF2026
+(CIVIL SUIT CIVIL [CASE-NUMBER])
+BBBB:8
+APPLICANT/DEFENDANT
+VERSUS
+CCCC 2012 LTD::RESPONDENT/PLAINTIFF
+SUMMARY OF THE EVIDENCE.
+At the hearing of the Application, the Applicants will adduce evidence that
+have a good defence to the suit which raises triable issues.
+LIST OF WITNESSES-
+1. The applicant
+2. Any other with leave of court
+LIST OF DOCUMENTS.
+1.[NAME] annexures to the Affidavit in support
+2. Any other with leave of court.
+LIST OF AUTHORITIES.
+1.The Constitution of the Republic of Uganda, 1995
+2.The Contract Act
+3. The Civil Procedure Act, 282
+4.The Civil Procedure Rules,[NAME]
+5.Case law
+6.Others with leave of court.
+Dated at Mbarara this.
+18
+···dayOf..
+00+
+2026
+[LAW-FIRM]
+COUNSEL FOR THE APPLICANT
+DRAWN AND FILLED BY
+M/S FFFFFF 8 CO.[ADDRESS], Level 3,Room 22
+[NAME] Road
+P.O. Box [NUMBER],Mbarara
+
+[NAME] v4.0:REPAYMENT SCHEDULE
+htps://adms.savingsplusinfollist schedulephploan id [NAME].
+HEAD OFFICE
+Member Name
+Local Address
+REPAYMENT SCHEDULE IN UGANDAN SHILLINGS
+Conditions
+DDDD
+IIIIII
+MBARARA
+[NAME].[NAME]
+commissioner for oaths
+[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+[NAME]&
+Member No
+20020750
+[NAME] No
+[PHONE]
+Loan Summary
+Loan Amount
+[PHONE]
+Annual Interest Rate ()
+30.000
+[NAME] Number of
+24
+[NAME] Date
+[ACCOUNT-NUMBER]:59:16
+RRRRRR
+Loan [NAME] [NAME])
+24
+[NAME] [NAME] [NAME])
+o
+Total Interest
+80,921,878
+VVVVVV Rate([NAME] VVVVVV
+120.000%
+Rate)
+[NAME] VVVVVV Rate
+0%
+[NAME] Date
+[ACCOUNT-NUMBER]
+[NAME] [NAME] [NAME]
+o
+No
+Date
+[NAME]
+[NAME]
+Principal [NAME]
+Principal
+[NAME] [NAME])VVVVVV([NAME])
+VVVVVV Amount
+[NAME] [NAME]
+Payment
+Total
+[NAME]
+[NAME]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+3
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE].7895836,473.750
+[ACCOUNT-NUMBER]
+Balance
+0
+0
+O
+O
+O
+0
+0
+0
+0
+0
+O
+O
+O
+0
+O
+O
+O
+0
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+71
+[ACCOUNT-NUMBER]
+0
+0
+0
+O
+O
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+.
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],615
+0
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O
+o
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O.
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o
+O
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O
+0
+O
+0
+O
+O.
+O
+o
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+EEEE
+MEMBER NO:
+NAME
+20007960
+FFFF
+20024087
+GGGG
+[NAME] FILLED IN
+Member Name:
+OOOOOO
+[SEAL]
+[NAME]
+)Date:[ACCOUNT-NUMBER]
+Banking [NAME]
+[SEAL]
+22
+2023
+A
+tentture:
+[SEAL]
+[SEAL]
+Date:[ACCOUNT-NUMBER]
+[SEAL]
+85
+[NAME]
+3/25/2023,11:01AM
+c1
+
+HHHH 2012 LTD
+P.O. Box [NUMBER]MBARARA
+TO:
+powote
+2
+[NAME]
+dt.1.h923c
+Reference is made to your application for aloan faciity dated.
+Re: IIII.
+[NAME]
+This is to notify thatyourrequesthas beengranted on the following terms and conditons:
+1moutk.dc..cc
+2.[NAME]..
+[NAME].[NAME]
+9o
+A+-3
+ann[NAME]
+3.Repayment period.
+monyinstament
+4.interest rate·
+8.st.
+aybleupfont
+[NAME]
+ol+if(y
+5.Security:.
+7.
+6. [NAME] WWWWWW:
+[NAME]
+S
+wwt8e
+i.
+[NAME]
+nl
+m.
+[NAME]
+mid
+1-4b00
+1hw9
+7.Loan insurance
+If the above terms and condition are acceptable to you please sign the duplicate copy of this letter and
+return it to the undersigned within 7days of the date of this letter
+YourS
+fairkknuN
+[NAME]
+a.[NAME]
+[NAME]
+97023
+osoons
+QQQQQQ
+Signed.
+Name
+C
+[NAME]
+[SEAL]
+M
+awa)0
+Date.,
+[NAME]
+2092
+
+[WEBSITE]
+[NAME]4.0
+[SEAL]
+PPPPPP
+[SEAL]
+HHHH [NAME]
+rmm
+Branch
+[NAME][SEAL]
+[SEAL]
+Branch
+lmport
+[NAME] 7 [NAME] [NAME] Support
+[NAME]293 daysl [NAME] [NAME] y[NAME]
+You are loggedinas
+[NAME]:v4.4.48
+[NAME]
+[NAME]
+customer
+ZZZZZZ
+[NAME]
+Due
+[NAME]
+List [NAME]
+[NAME]
+List Loan
+Repayment
+VVVV
+XXXXXX [NAME]
+[NAME].off
+Due
+[NAME]
+[NAME]
+Loan
+[NAME]: [NAME]
+[NAME]
+9[SEAL]
+Applications [NAME]
+[NAME]
+o8ns
+[NAME]
+[NAME]
+[NAME] [NAME] List [NAME]
+1o891os..
+[NAME]
+Provisions
+VVVV
+[NAME]
+[NAME]
+[NAME] [NAME]
+[NAME] [NAME] WWWWWW
+[NAME]
+[NAME] Loan
+[NAME]
+[NAME]oans
+Loan
+[NAME] Loan
+[NAME] By
+[NAME]
+[NAME] At
+[NAME] [NAME]
+JJJJ
+Member No
+20020750
+Amount [NAME]
+[NAME] Date:
+[ACCOUNT-NUMBER]:59:16
+[PHONE]
+[NAME] [NAME] [NAME]:
+[NAME] [NAME]
+0.789.583
+Principal Due:
+0.789.583
+Total [NAME] Due
+VVVVVV Due:
+161.960
+Total [NAME] [NAME]
+.161.960
+Number of[NAME]
+[NAME]
+[NAME]
+[NAME] jrotal
+Balance.
+Paid
+[NAME] Paid
+Paid
+Interest
+[NAME] [NAME]
+Paid
+[NAME]
+Balance
+[NAME]
+rotal
+[NAME]
+[NAME]
+[ACCOUNT-NUMBER]
+SSSSSS
+[ACCOUNT-NUMBER]
+b.o0
+806,783
+80115.095
+[ACCOUNT-NUMBER],065.095
+04:00:08
+[ACCOUNT-NUMBER]
+SSSSSS
+[ACCOUNT-NUMBER]
+[PHONE],666967
+[ACCOUNT-NUMBER]
+20:00:10
+[ACCOUNT-NUMBER]
+19.16:40
+a[ACCOUNT-NUMBER].c0
+990000.00
+[PHONE],[ACCOUNT-NUMBER]
+2023-05-0
+SSSSSS
+[PHONE]
+9800.00
+[ACCOUNT-NUMBER]
+20:00:07
+[ACCOUNT-NUMBER]
+SAVINGS
+[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+20:00:08
+[ACCOUNT-NUMBER]
+20:00:07
+SAVINGS
+[PHONE]
+499,[ACCOUNT-NUMBER]
+4.448.128
+[ACCOUNT-NUMBER],715.895
+[ACCOUNT-NUMBER]
+SAVINGS
+250,267767
+99,800
+999800.00
+4448.128
+[PHONE],716095
+20:00:07
+20:00:07
+2023-05-1
+[ACCOUNT-NUMBER]
+SAVINGS
+ba8239bao
+249.267,967
+48.768,167
+199,800
+507.750
+499800.00
+607750.00
+[ACCOUNT-NUMBER],[PHONE]
+74.448,[ACCOUNT-NUMBER]
+323,216,295
+[ACCOUNT-NUMBER]
+16:0714
+SAVINGS
+[ACCOUNT-NUMBER],050
+0.00
+42.050
+74,406,[ACCOUNT-NUMBER],566495[NAME]
+1054:00:09
+REGISTER PAYMENT
+[SEAL]
+[NAME] members savings
+Principal To
+[NAME]
+2823
+inerestTo
+JUN
+292
+VVVVVV To
+[NAME]
+Payment
+Cash
+[NAME]
+[NAME] [NAME]
+[NAME]
+No:([NAME])
+Date
+2023[NAME]
+v15
+Bank
+11-FINANCIAL INVESTMENTS
+Account
+[NAME]
+KKKK
+[NAME] To
+6/15/2023,3:06PM
+1of2
+
+[NAME] v 4.0
+https:/adms.savigspius.nrooans.pnpf
+TTTTTT
+Interest To
+TTTTTT
+VVVVVV 1o
+o
+TTTTTT
+TTTTTT [NAME] Cash
+[NAME] [NAME]
+[NAME]
+[NAME]
+Date
+2023vijunvi15
+Bank
+114[NAME]
+Account
+[NAME]
+[NAME]
+LLLL/VVVVVV
+VVVVVV Amount To UUUUUU
+[NAME]
+2023vjunv15v
+[NAME]:[NAME]
+0202[NAME]
+20f2
+6/15/2023,3:06 PM
+
+[NAME] v4.0:REPAYMENT SCHEDULE
+htps:/[WEBSITE]/istschedule.php?oan_id=[NAME]..
+8
+HEAD OFFICE
+REPAYMENT SCHEDULE IN UGANDAN SHILLINGS
+Conditions
+[NAME] ber Name
+BBBB
+IIIIII
+[NAME]
+MBARARA
+Member No
+20020750
+[NAME] No
+[PHONE]
+Loan Summary
+Loan Amount
+258,950,000
+Annual [NAME] [NAME] [NAME])
+[NAME] Date
+[ACCOUNT-NUMBER]:59:16
+30.000
+[NAME] Number of
+RRRRRR
+24
+Loan [NAME] [NAME])
+24
+[NAME] [NAME] [NAME])
+Total Interest
+[ACCOUNT-NUMBER]
+VVVVVV [NAME] VVVVVV
+120.000%
+Rate)
+[NAME] VVVVVV Rate
+0%
+[NAME] Date
+[ACCOUNT-NUMBER]
+[NAME] [NAME] [NAME]
+O
+Principal [NAME]
+[NAME]
+No
+Date
+[NAME]
+[NAME]
+Principal Interest VVVVVV([NAME])[NAME])
+VVVVVV Amount
+[NAME] [NAME]
+Payment
+Total
+Balance
+[NAME]
+1T
+82023-12-[PHONE].[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+7b[PHONE].[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2
+5
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+023:[PHONE].[ACCOUNT-NUMBER]
+[PHONE].[ACCOUNT-NUMBER]
+Balance
+O
+O
+O
+0
+O
+6
+0
+O
+0
+O
+C
+0
+o
+0
+O
+0
+O
+O
+0
+0
+0
+0
+O
+C
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+3
+[PHONE].587
+[ACCOUNT-NUMBER],615
+[ACCOUNT-NUMBER]
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],[ACCOUNT-NUMBER]
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER].[PHONE].967136
+O
+13.486,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+O
+O
+O
+3
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o
+O
+0
+0
+O
+0
+O
+O
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0
+0
+[ACCOUNT-NUMBER]
+0
+[ACCOUNT-NUMBER]
+MMMM
+[NAME]:
+NAME
+20007960
+FFFF
+20024087
+GGGG
+To Be FILLED IN
+Member [NAME]:
+BBBB
+Signature
+[NAME]:[ACCOUNT-NUMBER]
+Banking [NAME]:
+[NAME]
+2823
+[NAME]
+[ACCOUNT-NUMBER]
+6/15/2023,3:05PM
+1of1
+
+HHHH 2012 LTD
+From:Mon fJan,2024
+[PHONE]
+To:[NAME]2025
+[NAME] [NAME] City.Uganda
+ddle[NAME]
+[NAME]
+NNNN
+2025
+[SEAL]
+Balance [NAME] Forward (UGX)
+[ACCOUNT-NUMBER]
+[NAME] purchdse
+[NAME]
+42.33
+woried
+423,259.00
+230.69
+273.01
+[NAME]
+2306,868.00
+[ACCOUNT-NUMBER]
+[NAME]
+2
+[ACCOUNT-NUMBER]
+[NAME] purchase
+6.35
+63.488.85
+279.36
+[ACCOUNT-NUMBER]
+DDDDD(Mon 1Jan 2024- Tue1Apr2025)
+.ZZZZZZ:2-1-1-1[NAME] Savings [NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+Balance
+[NAME] [NAME] [NAME])
+5.000.74
+[ACCOUNT-NUMBER] loan
+[ACCOUNT-NUMBER] [NAME] for
+loan: [ACCOUNT-NUMBER]
+0.00
+205.0oo.0oo.00
+205,005,000.74
+2
+[ACCOUNT-NUMBER]
+notification
+sms
+account 200207501
+sms to [PHONE]
+200.00
+0.00
+205,004,800.74
+3
+[ACCOUNT-NUMBER]
+repdyment
+0F38511004
+Repayment for Loan
+204984,372.00
+0.00
+20,428.74
+4
+[ACCOUNT-NUMBER]
+notification
+sms
+aceount 200207501
+sms to [PHONE]
+200.00
+0.00
+20,228.74
+5
+[ACCOUNT-NUMBER]
+other
+PPPP
+6754
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+notification
+sms
+account 200207501
+sms to [PHONE]
+200.00
+0.0o
+37979874
+7
+[ACCOUNT-NUMBER]
+repayment
+Loan: [ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] Repayment for
+[ACCOUNT-NUMBER]
+0.00
+5.o00.00
+8
+[ACCOUNT-NUMBER]
+deposit
+CCCCCCC [NAME] V [NAME]
+0.00
+[ACCOUNT-NUMBER]
+9
+[ACCOUNT-NUMBER]
+notification
+sms
+account 200207501
+sms to [PHONE]
+200.00
+o.00
+W[PHONE]
+[ACCOUNT-NUMBER]
+repayment
+Loan:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] Repayment for
+29,999,799.26
+o.00
+5.000.74
+[ACCOUNT-NUMBER]
+deposit
+QQQQ
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+sms
+notification
+account 200207501
+sms to [PHONE].
+200.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for
+Loan:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+5.000.74
+[ACCOUNT-NUMBER]deposit
+RRRR
+0.o0
+10,[ACCOUNT-NUMBER]
+10,305,000.74
+[ACCOUNT-NUMBER]
+srs
+notification
+account 200207501
+sms to [PHONE]
+200.00
+0.06
+10,304,800.74
+
+[NAME]
+iyne
+[NAME]
+[NAME]
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] [NAME] for
+[NAME]:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+5.000.74
+[ACCOUNT-NUMBER]
+repayment
+Loan:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER][NAME]
+0.74
+o.00
+5.000.00
+[ACCOUNT-NUMBER]
+deposit
+SSSS
+0.00
+12.060,000.00
+[SEAL]
+12,005,000.00
+[ACCOUNT-NUMBER]
+notification
+sms
+account 200207501
+sms to [PHONE]
+[NAME]
+0.00
+12004,800.00
+[ACCOUNT-NUMBER]
+repayment
+Loan: [ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] Repayment for
+[ACCOUNT-NUMBER]
+0.00
+5.000.74
+[ACCOUNT-NUMBER]
+TTTTTT
+TTTTTT for loan:[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+8
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER]
+[NAME] for [NAME]:
+[SEAL]
+1.992,502.00
+0.00
+12,298.00
+[ACCOUNT-NUMBER]
+sms
+notification
+account 200207501
+sms to [PHONE]
+[NAME]
+0.00
+12.098.00
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for
+Loan: [ACCOUNT-NUMBER]
+7098.00
+o.00
+5.000.00
+[PHONE]
+deposit
+TTTT
+0.00
+[ACCOUNT-NUMBER]
+[SEAL]
+20,005,000.00
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for
+[NAME]:[ACCOUNT-NUMBER]
+w[PHONE]
+0.00
+5.000.00
+[ACCOUNT-NUMBER]
+deposit
+HHHHHHH [NAME] V [NAME]
+o.00
+[SEAL]
+5.ooo.0oo.00
+5.005,000.00
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for
+Loan:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+6.00
+5.000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+TTTTTT
+TTTTTT
+TTTTTT for loan: [ACCOUNT-NUMBER]:
+TTTTTT for loan: [ACCOUNT-NUMBER]:
+0.00
+0.00
+3,482,200.00
+3369,900.00
+3,374,900.00
+6,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan:
+[ACCOUNT-NUMBER]
+[NAME].oo
+0.00
+[NAME]
+[ACCOUNT-NUMBER]
+repayment
+Loan:[ACCOUNT-NUMBER]
+894341511 Repayment for
+2.100.00
+0.00
+5.000.00
+[ACCOUNT-NUMBER]
+other
+bank by UUUU.
+cash deposited at dfcu
+o.00
+[SEAL]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan
+[ACCOUNT-NUMBER]
+78,[ACCOUNT-NUMBER]
+0.00
+21634,834.80
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER]
+Repayment for [NAME]
+[ACCOUNT-NUMBER]
+0.00
+5.834.80
+VVVV ([NAME]
+2024
+Tue1Apr2025)
+1.ZZZZZZ:Business [NAME]
+[NAME] 25 March 2023 [NAME] [NAME] [PHONE] [NAME] [NAME] 30.09 No.[NAME] 24
+Balance [NAME] Forward(UGX)
+[NAME]
+iype
+[NAME] Interest [NAME]
+204984,372.00
+[NAME].[NAME]
+36,684,[ACCOUNT-NUMBER]
+241,[ACCOUNT-NUMBER]
+[NAME]
+2.ZZZZZZ: Business VVVV
+[NAME]:30 December 2023 [NAME] [NAME] [ACCOUNT-NUMBER]
+[NAME] lterest Rate:30.09
+No.[NAME]24
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER] UUUUUU
+Balance [NAME] Forward(UGX)
+Repayment [ACCOUNT-NUMBER]
+Type
+[NAME]
+0.00
+lnterest
+[ACCOUNT-NUMBER]
+[NAME]
+0.00
+204984,[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+6[NAME]
+o.oo
+0.00
+6405
+269.C
+0.00
+[SEAL]
+3.ZZZZZZ: Business VVVV
+bisbursed: 02 February 2024 [NAME] [NAME]: 205,000,000.00
+[NAME] interest [NAME] 30.0 9No.[NAME]:6
+
+[SEAL]
+[NAME] [NAME] [NAME]
+2
+5
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] o.oo
+[ACCOUNT-NUMBER]
+[NAME]
+o.00
+0.00
+0.00
+37479874
+20,125,201.26
+[ACCOUNT-NUMBER]
+0.00
+o.00
+o.o0
+0.00
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+205,000,000.0074,526,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+205,000,000.00
+B[SEAL]
+54026,063.20
+54,026,063.20
+[ACCOUNT-NUMBER]
+54.026,063.20
+54,026,063.20
+1143,400.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+6
+11
+26
+7
+8
+9
+10
+13
+14
+15
+16
+17
+24
+12
+18
+19
+20
+21
+22
+23
+25
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2024-1-27
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+TTTTTT
+Repayment
+TTTTTT
+Repayment
+Repayment
+[NAME]
+VVVVVV
+[NAME]
+Repayment
+Repayment
+TTTTTT
+[NAME]
+VVVVVV
+UUUUUU
+Repayment
+VVVVVV
+Repayment
+[NAME]
+Repayment
+UUUUUU
+VVVVVV
+Repayment
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+o.00
+0.00
+6.00
+0.00
+2.100.00
+C.[NAME]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+6.00
+6.00
+6.00
+00.00
+[ACCOUNT-NUMBER]
+7.098.00
+0.00
+0.00
+0.00
+0.00
+0.00
+o.o0
+0.00
+0.00
+16,[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+[NAME]
+0.00
+446,132.00
+[ACCOUNT-NUMBER](676773028
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+5.ooo.ooo.oo
+1143,399.26
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+5.700,700.00
+1852,100.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o.00
+0.00
+0.74
+o.60
+o.o0
+6,[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+170,833,300.00
+[ACCOUNT-NUMBER]
+170,833,300.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+170.833,300.00
+170,833,300.00
+170,833,300.00
+170.833,300.00
+170,833,300.00
+[ACCOUNT-NUMBER]
+170,833,300.00
+170,833,300.00
+170,833,300.00
+[ACCOUNT-NUMBER]
+182,[ACCOUNT-NUMBER]
+([ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+54.026,063.20
+37386,865.20
+36,942733.20
+54.026,06320
+54.026,063.20
+[ACCOUNT-NUMBER]
+36,94273320
+37388,865.20
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+54.018,965.20
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+54,026,063.20
+54026,063.20
+20,500,000.00
+54,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+36,[ACCOUNT-NUMBER]
+3369,900.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+8530,000.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+o.o0
+0.00
+6,852,100.00
+0.[NAME]
+0.60
+1143,399.26
+[NAME]
+2025
+ER
+[NAME]
+
+HHHH 2012LTD
+Wed1J,2020
+[PHONE]
+To:tsn13Oct2025
+[NAME] [NAME] City [NAME]
+[NAME]
+XXXXXX YYYYYY([NAME]
+[ACCOUNT-NUMBER]
+Balance [NAME] Forward (UGX)
+[NAME]
+[NAME] purchase
+230.69
+[ACCOUNT-NUMBER]
+mount
+[NAME]
+o.o0
+230.69
+[NAME]3
+2306,868.00
+0.00
+2
+[ACCOUNT-NUMBER]
+[NAME] purchase
+42.33
+[ACCOUNT-NUMBER]
+273.01
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME] purchase
+6.35
+63488.85
+279.36
+[ACCOUNT-NUMBER]
+[PHONE]
+[NAME] purchase
+45.28
+[ACCOUNT-NUMBER]
+324.65
+3246,459.85
+DDDDD(wod1Jan 2020- Mon1 Oct 2025)
+[NAME]:2-111[NAME] Savings [NAME]
+[SEAL]
+[NAME]
+[NAME]
+0.00
+Balance [NAME] [NAME])
+[ACCOUNT-NUMBER]
+deposit
+[NAME] 7970 Deposit by flt for customer BBBBBB
+CCCCCC..
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+3
+5
+4
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+notification
+repayment
+smns
+deposit
+17004 Repayment forLoan:17004
+17004 Repayment for Loan: 17004
+XXXX
+sms to [PHONE] qccount 200207501
+[ACCOUNT-NUMBER]
+[NAME]
+w.ooo.ooo.00
+0.00
+s.[ACCOUNT-NUMBER]
+6.o0
+0.00
+0.00
+[ACCOUNT-NUMBER]
+i[ACCOUNT-NUMBER]°
+5.oo0.00
+5.o00.00
+6
+[ACCOUNT-NUMBER]
+sms
+notification
+sms to [PHONE] account 200207501
+200.00
+o.o0
+4.800.00
+9
+8
+7
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+deposit
+repayment
+deposit
+YYYY
+ZZZZ
+17004 Repayment for [NAME]: 17004
+3799,799.26
+0.00
+0.00
+w.8oo.ooo.oo
+w.woo.000.00
+0.00
+7.805,000.74
+5.000.74
+3,804800.00
+[ACCOUNT-NUMBER]
+notification
+sms
+sms to [PHONE] account 200207501
+200.00
+o.o0
+7804,800.74
+11
+[ACCOUNT-NUMBER]
+repayment
+17004 Repayment for Loan: 17004
+[ACCOUNT-NUMBER]
+0.o0
+95978.74
+12
+[ACCOUNT-NUMBER]
+sms
+sms to [PHONE] account 200207501
+200.00
+o.00
+95.778.74
+notification
+915
+[ACCOUNT-NUMBER]
+13
+·[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+repayment
+deposit
+17004 Repayment for [NAME]: 17004
+17004 Repayment for Loan: 17004
+AAAAA
+90778.4
+0.00
+5.000.00
+[ACCOUNT-NUMBER]
+0.o0
+0.00
+5.ooo.000.oov
+0.00
+5.000.00
+[ACCOUNT-NUMBER]
+notificaton
+sms
+sms to [PHONE] account200207501
+200.00
+0.o0
+[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repdyment
+deposit
+17004 Repayment for Loan: 1Z004
+BBBBB
+[PHONE]
+0.00
+0.00
+11.000.ooo.00
+5.ooo.0o
+1.005,000.00
+[ACCOUNT-NUMBER]
+notificotion
+sms
+sms to [PHONE] account 200207501
+200.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+V[ACCOUNT-NUMBER]-loan
+repayment
+17004 Repayment for [NAME]: 17004
+[ACCOUNT-NUMBER] [NAME] for loan[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o.00
+0.00
+[ACCOUNT-NUMBER]
+[PHONE]a
+5.000.74
+[ACCOUNT-NUMBER]
+notfication
+sms
+sms to [PHONE] account 200207501
+200.00
+0.00
+205,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan: 0F38511004
+[ACCOUNT-NUMBER]
+0.00
+20,428.74
+[ACCOUNT-NUMBER]
+sms
+notificotion
+sms to [PHONE]cccount 200207501
+[NAME]
+o.o0
+20228.74
+[PHONE] other
+PPPP 6754
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+
+[ACCOUNT-NUMBER]
+notification
+smns
+smsto [PHONE]account 200207501
+200.00
+000
+[ACCOUNT-NUMBER]
+A..
+[ACCOUNT-NUMBER]..repayment
+89434151[NAME] Loan: 894341511
+[ACCOUNT-NUMBER]
+C00
+5.000.09
+[ACCOUNT-NUMBER] deposit
+CCCCCCC [NAME] V [NAME]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+sms
+notification
+smsto [PHONE] account 200207501
+200.00
+0.o0
+[ACCOUNT-NUMBER].[NAME]
+[ACCOUNT-NUMBER]
+repayment
+894341151Repayment for Loan:894341511
+[ACCOUNT-NUMBER]
+0.00
+5,000.74
+31
+[ACCOUNT-NUMBER]
+deposit
+QQQQ
+0.00
+2.o0o.000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+notification
+sms
+sms to [PHONE] account 200207501
+200.00
+0.00
+2,004,800.74
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for Loan:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+5000.74
+[ACCOUNT-NUMBER]
+deposit
+RRRR
+0.00
+10.woo.000.00
+10,305,000.74
+[ACCOUNT-NUMBER]
+sms
+notification
+sms to [PHONE] account200207501
+200.00
+0.o0
+10,304,800.74
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] [NAME] Loan:894341511
+10,299,800.00
+0.00
+5.000.74
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for Loan: [ACCOUNT-NUMBER]
+0.74
+0.00
+5.000.00
+[ACCOUNT-NUMBER]
+deposit
+SSSS
+0.o0
+[ACCOUNT-NUMBER]
+12.005,000.00
+[ACCOUNT-NUMBER]
+sms
+notification
+smsto [PHONE] account200207501
+200.00
+0.00
+[ACCOUNT-NUMBER]
+[PHONE]
+repayment
+[ACCOUNT-NUMBER] Repayment for Loan[ACCOUNT-NUMBER]
+11.999,799.26
+0.00
+5.000.4
+41
+2024-0710w
+TTTTTT
+TTTTTT for loan:[ACCOUNT-NUMBER]:
+0.00
+[ACCOUNT-NUMBER]
+([ACCOUNT-NUMBER]
+42
+20241071ow
+repayment
+Repayment for Loan:89434151
+11.992,502.00
+0.00
+12.298.00
+[PHONE]
+sms
+notification
+sms to [PHONE] account 200207501
+200.00
+0.00
+12,098.00
+44
+[PHONE]
+repayment
+[ACCOUNT-NUMBER] Repayment for Loan:[ACCOUNT-NUMBER]
+7098.00
+0.00
+5.000.00
+45
+[ACCOUNT-NUMBER]
+deposit
+CCCCC
+0.00
+[ACCOUNT-NUMBER]
+20.005.o00.00
+[PHONE]
+repayment
+894341151 [NAME] for Loan:894341511
+[ACCOUNT-NUMBER]
+0.00
+5.000.00
+47
+[ACCOUNT-NUMBER]
+deposit
+HHHHHHH [NAME] V [NAME]
+o.00
+5.ooo.000.00
+5.,005,000.00
+48
+[ACCOUNT-NUMBER]
+repayment
+894341511 Repayment forLoan 894341151
+[ACCOUNT-NUMBER]
+0.00
+5,000.00.
+49
+[ACCOUNT-NUMBER]
+TTTTTT
+TTTTTT for loan:[ACCOUNT-NUMBER]:
+o.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+50
+[ACCOUNT-NUMBER]
+TTTTTT
+TTTTTT for loan:894341511
+0.00
+3.482,200.00
+6,[ACCOUNT-NUMBER]
+51
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan: 894341511
+[ACCOUNT-NUMBER]
+0.00°
+7.100.00
+52
+[ACCOUNT-NUMBER]
+repayment
+894341151Repayment for Loan [ACCOUNT-NUMBER]
+2400.00
+0.00
+5.o00.00
+[ACCOUNT-NUMBER]
+qther
+cash deposited at dfcu bank.by UUUU
+0.00
+[ACCOUNT-NUMBER],1op.0o5.0oo.00
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan: [ACCOUNT-NUMBER]
+78,370165.20
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+Repayment for Loan: [ACCOUNT-NUMBER]
+21.629,000.00
+0.00
+5.834.80
+56
+[ACCOUNT-NUMBER]
+deposit
+RRRRRRR 2024 BBBBBBB
+0.00
+452844.00
+458,678.80
+[ACCOUNT-NUMBER]
+notification
+sms
+sms to [PHONE] account 200207501at 2025..
+200.00
+0.00
+458,478.80
+[ACCOUNT-NUMBER]
+repayment
+[ACCOUNT-NUMBER] Repayment for Loan: [ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+o.o0
+5.000.00
+VVVV [NAME]1Jan 2020-Mon 13oct202s)
+1.ZZZZZZ: Business [NAME]
+[NAME] 25 March 2023 [NAME]
+dAmount 258,950,000.00 [NAME]
+iest Rate 30.0[NAME] 24
+Balance [NAME] Forward
+[NAME] [NAME] UGX 258950,000.00
+erne X173115r
+686.o0
+noly [NAME] UGX0.00 [NAME] [NAME] UGX[ACCOUNT-NUMBER]V
+[NAME]
+lntorst
+[NAME]
+[NAME]
+[NAME]
+20[NAME]05-08
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+interes
+[NAME]
+0.00
+[NAME]
+[PHONE]
+[NAME]
+[ACCOUNT-NUMBER]
+paa
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+[NAME]
+Repayment
+Repayment
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+149980000
+[PHONE].
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.o0
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+Repayment
+Repayment
+Repayment
+Repayment
+[PHONE]
+[PHONE]
+[PHONE]
+249,267967.00
+250,267767.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+Repayment
+499,800.00
+607750.00
+0.00
+0.o0
+0.00
+000
+[ACCOUNT-NUMBER]
+607750.00
+Repayment
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+installment
+10,789.6000
+620401043
+0.[NAME]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+0.00
+42,050.00
+0.00
+42.050.00
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+[PHONE]
+0.00
+0.00
+[PHONE]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+imm
+K[SEAL]
+vic.c
+1
+
+[ACCOUNT-NUMBER] Repayment
+1.790,083.00
+a
+o.o0
+0.00
+[ACCOUNT-NUMBER]
+[SEAL]
+Repayment
+jtwaaa3o
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+0.00
+16,617.00
+0.00
+16617.00
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+000g
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+nent
+226,581251.00
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+installment
+Repayment
+[NAME]
+Repayment
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+10.789,600.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+6.00
+0.00
+0.00
+0.00
+0.00
+28,323728.00
+16758900
+0.00
+.000.0o.00
+[NAME]
+Repayment
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+226,581251.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+57454,592.26
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+o.00
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+3.080,846.00
+718953.26
+0.00
+379979926
+Repayment
+[ACCOUNT-NUMBER]
+52059,750.00
+0.o0
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+[NAME]
+Repayment
+Repayment
+instalment
+o.o0
+0.00
+10,789,600.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+5.000.00
+0.00
+90.778.74
+0.00
+0.00
+0.00
+0.00
+0.00
+(5000.00)
+0778.74
+770882200
+0.00 V
+0.00
+[NAME]
+Repayment
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+205,002000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.o0
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+o.o0
+[PHONE]
+0.o0
+[PHONE]
+Repayment
+[ACCOUNT-NUMBER]
+[PHONE]
+0.00
+[NAME]
+[ACCOUNT-NUMBER]
+VVVVVV
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+[NAME]:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] [PHONE]
+697.6
+for59 [NAME]
+[ACCOUNT-NUMBER]
+[NAME]
+10789,600.00
+5125,050.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[PHONE]
+697.6
+[ACCOUNT-NUMBER]
+1.coyaa0,aa
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2024-02-0W
+[ACCOUNT-NUMBER]
+nstalment
+installment
+[NAME]
+Repayment
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+17628.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE]
+[ACCOUNT-NUMBER]
+0.o0
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+cmne.pag
+wt
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+36,[ACCOUNT-NUMBER]
+36,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+3236,900.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER].oo
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+instaliment
+[NAME]
+[ACCOUNT-NUMBER]
+10.789,600.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+1c0y
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+36,[ACCOUNT-NUMBER]
+0.00
+0.00
+SSSSSSS
+[NAME]
+10.789,600.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+instalnent
+[NAME]
+instollment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+10.789,600.00
+1618,400.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.80
+0.00
+o.00
+ies
+i83
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+36,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+10.789,600.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.06
+204984,372.00
+36,684,600.00
+0.00
+[ACCOUNT-NUMBER]
+installment
+10.789,600.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+[SEAL]
+2025-0403 ynstalment
+2025-0303
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.09
+0.00
+[SEAL]
+204984,372.00
+204984,372.00
+36,684,600.00
+36,684,600.00
+0.00
+0.00
+2.ZZZZZZ: Business VVVV
+if3c
+[NAME]30December2023 [NAME][ACCOUNT-NUMBER][NAME]30.09
+nts:24
+Balance [NAME] Forward
+[NAME] galance UGX [ACCOUNT-NUMBER] nteost Balance UGX [ACCOUNT-NUMBER]panalty[NAME]
+68495.316
+alanee:UGX0.00
+[NAME] [NAME]
+s:[PLATE],042172.00
+[ACCOUNT-NUMBER]
+[NAME]
+[NAME] norot
+[NAME]57o
+Ma
+te
+[NAME]
+auaeea
+9
+hv[ACCOUNT-NUMBER] )[NAME] [ACCOUNT-NUMBER]
+[PHONE][NAME]
+o.o0
+[ACCOUNT-NUMBER]
+[NAME]
+640
+[NAME]
+[SEAL]
+2024-0202[NAME]
+0.00
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[NAME]
+[NAME]64057800
+0.00
+0.00
+0.00
+0.00
+bw
+[ACCOUNT-NUMBER][NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+instolment
+[ACCOUNT-NUMBER]
+491100.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+2024-04-0W
+[NAME]
+8,541000.00
+[PHONE]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+310312025
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME]
+instalment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+4484,000.00
+4270,500.00
+0.00
+0.00
+0.00
+0.o0
+0.00
+0.00
+0.o0
+0.00
+0.00
+0.00
+0.00
+0.00
+20,609o08
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+installment
+[NAME]
+8,[ACCOUNT-NUMBER]
+8,541000.00
+[ACCOUNT-NUMBER]
+[PHONE]
+0.00
+0.00
+0.00
+0.0
+0.00
+9.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+202409-03
+instalment
+[ACCOUNT-NUMBER]
+3629,900.00
+0.00
+0.00
+0.00
+[NAME]oo
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+8,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.80
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+3202,900.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+installment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.o0
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+8,541000.00
+2.775,800.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+8,[ACCOUNT-NUMBER]
+2,562,300.00
+0.00
+0.00
+0.o0
+0.00
+0.00
+9.00
+nstomo
+[ACCOUNT-NUMBER]
+instament
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2135,300.00
+[ACCOUNT-NUMBER]
+.00
+0.00
+o.00.
+0.00
+0.00
+0.00
+0.o0
+0.o0
+0.00
+0.00
+0.o0
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+instalment
+[ACCOUNT-NUMBER]
+1708,200.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+8,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+0.00
+6.00
+0.00
+0.00
+
+[NAME]
+ww99
+[NAME] eaacetd8
+[ACCOUNT-NUMBER]instoliment
+e.541000.00
+[ACCOUNT-NUMBER]
+o.oo
+0.00
+0.00
+0.00
+o.oQ.
+0.00
+[ACCOUNT-NUMBER]
+installment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+6.00
+6.00
+o.00
+0.00
+3.[NAME]: Business VVVV
+[NAME]:02February 2024 [NAME]
+[NAME]205,000,000.00 [NAME] [NAME]09o [NAME]:6
+Balance [NAME] Forward
+x1.500coa
+[NAME] [NAME] [ACCOUNT-NUMBER] mers[NAME]73616,943.20· [NAME] [NAME] UGX0.00
+[NAME] [NAME]
+[PLATE],616,943.20
+[NAME]
+VVVVVV
+[NAME] Paid
+[NAME]
+[NAME]
+lmaest
+[NAME]
+Balance
+[NAME]
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.00
+205,000,000.00.
+73,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+0.00
+374798.74
+o.00
+[ACCOUNT-NUMBER]
+Repayment
+205.000,000.00
+[ACCOUNT-NUMBER]
+2024-06-[NAME]
+Repayment
+t [ACCOUNT-NUMBER]
+20,125.20126
+0.00
+[ACCOUNT-NUMBER]
+[NAME]
+195.125,402.00
+53116,943.20
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+0.00
+0.00
+1.999,800.00
+Repayment
+[ACCOUNT-NUMBER]
+53.116,943.20
+[ACCOUNT-NUMBER]
+Repayment
+10299,800.00
+0.00
+0.00
+10,299800.00
+Repayment
+182825,802.00
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+VVVVVV
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+VVVVVV:[ACCOUNT-NUMBER]
+182,825,802.00
+53116,943.20
+for29 [NAME]
+[ACCOUNT-NUMBER]
+Repayment
+0.00
+0.00
+0.74
+0.74
+Repayment
+182825,802.00
+53,116943.20
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+TTTTTT
+[ACCOUNT-NUMBER]
+0.00
+[ACCOUNT-NUMBER]
+0.00
+TTTTTT
+182,825,802.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+UUUUUU
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+VVVVVV
+UUUUUU[ACCOUNT-NUMBER]
+182.825,802.00
+53,116943.20
+[ACCOUNT-NUMBER]
+Repayment
+[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+170,833,300.00
+53116,943.20
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+17083,330.00
+0.00
+0.00
+170,833300.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+0.00
+7098.00
+0.00
+7098.00
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME]
+2024-1-01
+VVVVVV
+0.80
+o.oo
+[ACCOUNT-NUMBER]
+0.60
+VVVVVV:[ACCOUNT-NUMBER]
+170,833,300.00
+53.109,845.20
+for:3o [NAME]
+[ACCOUNT-NUMBER]
+[NAME]
+0.o0
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+20.00o.ooo.00
+Repayment
+170,833,300.00
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+VVVVVV ·
+0.00
+0.o0
+[ACCOUNT-NUMBER]
+0.00
+[NAME]:[ACCOUNT-NUMBER]
+170,833,300.00
+[ACCOUNT-NUMBER]
+for:30 [NAME]
+[NAME]
+2025-0-01
+VVVVVV
+0.00
+8.00
+[ACCOUNT-NUMBER]
+0.00
+VVVVVV:[ACCOUNT-NUMBER]
+170,833,300.00
+36,[ACCOUNT-NUMBER]
+for:31 [NAME]
+[ACCOUNT-NUMBER]
+Repayment
+0.00
+0.00
+w.o0o.000.00
+[ACCOUNT-NUMBER]
+Repayment
+170,833,300.00
+[ACCOUNT-NUMBER]
+1
+[ACCOUNT-NUMBER]
+UUUUUU
+0.00
+p.o0
+[ACCOUNT-NUMBER]
+0.00
+wa5o
+VVVVVV
+170,833300.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+TTTTTT
+0.00
+o.00
+[ACCOUNT-NUMBER]
+0.00
+TTTTTT
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+...
+2025-0128
+TTTTTT
+0.00
+0.00
+3,482200.00
+0.00
+TTTTTT
+170,833300.00
+36,[ACCOUNT-NUMBER]
+f
+2025-0128
+[NAME]
+0.00
+0.00
+[ACCOUNT-NUMBER].
+0.00
+[NAME]6852100
+[NAME]
+170,833,300.00
+[ACCOUNT-NUMBER]
+(
+[ACCOUNT-NUMBER]
+Repayment
+[ACCOUNT-NUMBER]
+446132.00
+0.00
+[ACCOUNT-NUMBER]
+Repayment
+164,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+2ioo.oo
+0.00
+0.00
+2100.00
+[NAME]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[SEAL]
+[NAME]
+[ACCOUNT-NUMBER]
+VVVVVV
+0.00
+0.00
+2,829,300.00
+0.o0
+[NAME]279732.00
+for31 [NAME]
+[ACCOUNT-NUMBER]
+36,033.613
+[ACCOUNT-NUMBER]
+[NAME]
+[ACCOUNT-NUMBER]
+16,442733.20
+0.o0
+0.o0
+[ACCOUNT-NUMBER]
+36,033613.20
+...
+[NAME]
+[ACCOUNT-NUMBER]
+VVVVVV
+0.00
+0.00
+5.700,700.00
+0.oO
+VVVVVV:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+36.033,613.20
+for28 [NAME]
+[ACCOUNT-NUMBER]
+UUUUUU
+0.00
+0.60
+[ACCOUNT-NUMBER]
+0.o0
+W
+VVVVVV
+[ACCOUNT-NUMBER]
+36,033,613.20
+[ACCOUNT-NUMBER]
+Repayment
+[ACCOUNT-NUMBER]
+16,[ACCOUNT-NUMBER]
+0.00
+78,370165.20
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+(
+202504-01
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+Repayment
+[NAME]
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+0.o0
+6.00
+8,087090.00
+453478.80
+0.00
+0.00
+0.00
+0.00
+453478.80
+[ACCOUNT-NUMBER]
+Repayment
+Repayment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+80,870,900.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER] (
+[ACCOUNT-NUMBER]
+<
+[NAME]
+[ACCOUNT-NUMBER]
+[NAME]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.60
+[NAME]:[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+for29 [NAME]
+[NAME]
+[ACCOUNT-NUMBER]
+[NAME]
+0.00
+o.o0
+[ACCOUNT-NUMBER]
+0.o0
+[NAME]:[PHONE]
+80,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+for31[NAME]
+[NAME]
+[ACCOUNT-NUMBER] [NAME]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+o.00
+VVVVVV[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+for3[NAME]
+
+[NAME]202025
+M
+[PHONE]
+TTTTTTT
+City.[NAME]
+[NAME]2025
+a
+wcntoco
+0.00
+0.00
+[ACCOUNT-NUMBER]
+230.69
+[ACCOUNT-NUMBER]
+230.69
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME] purchs
+[NAME] purchase
+42.33
+6.35
+634385
+423.25900
+273.01
+279.36
+27936155
+2730,127.00
+[ACCOUNT-NUMBER]
+[NAME] purchas
+45.28
+452.84400
+324.65
+324645985
+OOOO
+[NAME]
+[SEAL]:6[SEAL]
+[SEAL]
+g6m
+[NAME]
+0.00
+[ACCOUNT-NUMBER]
+rdlu[NAME])
+deposit
+[NAME]7970[NAME] [NAME] for cus
+UUUUUUU.
+0.00
+16610900
+168108900
+[ACCOUNT-NUMBER]
+20230919
+[ACCOUNT-NUMBER]
+repaymnt
+smsnotfcton
+repayme
+17004 [NAME] forLoan:17004
+17004 Repayment fortoon17004
+smsto[PHONE]
+ount200207501
+20.00
+16758900
+3o0o.000.00
+0.00
+0.00
+0.00
+[ACCOUNT-NUMBER]
+160.9.00
+5.000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+23-09-29
+repayment
+deposit
+deposit
+EEEEE
+17004 [NAME] [NAME]
+WWWWWWW [NAME] FFFFF
+smsto[PHONE]
+an:17004
+200207501
+3799799.6
+200.00
+000
+0.00
+[ACCOUNT-NUMBER]
+0.00
+38oo.ooo.oo
+0.00
+4800.00
+5.ooo.oo
+[ACCOUNT-NUMBER]
+5.000.74
+[SEAL]
+1
+2
+22[SEAL]
+15
+33
+22
+5[SEAL]
+10
+13
+[SEAL]
+16
+2023114
+209-30
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2023-1011
+2023-1114
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2023-1114
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+loan
+smsnotifc
+repoyment
+other
+sms notificatior
+smsnotifction
+yment
+repaymont
+deposit
+[NAME] notficatlon
+sms notification
+deposit
+deposit
+repoyme
+ayment
+GGGGG
+1004 [NAME]:1004
+17004 Repayment for Loan17004
+89434151[NAME]
+YYYYYYY e[NAME]
+[EMAIL]
+170048epc
+smsto [PHONE]
+sms to [EMAIL]
+smsto[PHONE]account200207501
+ZZZZZZZ
+smsto[PHONE]account200207501
+17004 [NAME]
+17004 [NAME]
+Repayment for[NAME]:0F3851004
+smsto[PHONE]ace
+smsto[PHONE]account200207501
+HHHHH
+ymert forLoan:1704
+ment for Loan:17004
+nt forLoan:17004
+nt forloan:894341151
+nt200207501
+nt200207501
+0.00
+200.00
+[ACCOUNT-NUMBER]
+000
+200.00
+[ACCOUNT-NUMBER]
+200.00
+200.00
+000
+7708.2200
+200.00
+[PHONE]
+o.00
+200.00
+90.78.74
+s.ooo.00
+0.00
+200.00
+0oo
+[ACCOUNT-NUMBER]
+8.00
+6.00
+359770.00
+0.00
+5.000.000.o0
+[ACCOUNT-NUMBER]
+080
+0.80
+000
+000
+000
+600
+080
+0.00
+0.00
+7.800,
+000.00
+37979874
+37999.74
+5.000.0o0o0
+[ACCOUNT-NUMBER]
+20.42.74
+5.000.74
+[PHONE]
+5000.00
+20.228.74
+5.000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+95.77874
+78048004
+0.00
+[ACCOUNT-NUMBER]
+95.978.74
+[SEAL]
+33
+32
+37
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+24-06-17
+3s notcaon
+sms notiicaton
+repayment
+deposit
+repayment
+depost
+89434151 [NAME]9434151
+IIIII
+smsto[PHONE]acce
+smst [PHONE]ccount200207501
+894341151[NAME]
+QQQQ
+tforLoan: 894341511
+nt200207501
+374798.74
+[ACCOUNT-NUMBER]
+000
+0.00
+200.00
+200.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+000
+20o0.00o.0o
+0.00
+[ACCOUNT-NUMBER]
+20048004
+5.ooo.0o
+w[PHONE]
+5.000.74
+[ACCOUNT-NUMBER]
+3
+33
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+deposit
+sms notficoton
+repayment
+CCCCCCCC
+smst [PHONE]ccoun200207501
+[ACCOUNT-NUMBER][NAME]
+ent forLoan894341151
+[ACCOUNT-NUMBER]
+0.00
+200.00
+0.00
+1o.wo0.000.00
+o.o0
+[ACCOUNT-NUMBER]
+5000.74
+[ACCOUNT-NUMBER]
+[SEAL]
+[ACCOUNT-NUMBER]
+202406-25
+[ACCOUNT-NUMBER]
+2024-07-0
+repoyment
+deposit
+sms notlfcat
+9434151 [NAME] forLoan9434151
+DDDDDDDD
+943415 [NAME]:[ACCOUNT-NUMBER]
+smsto[PHONE]ac
+nt200207501
+0x
+0.00
+[ACCOUNT-NUMBER]
+200.00
+000
+[ACCOUNT-NUMBER]
+000
+o.80
+500074
+[ACCOUNT-NUMBER]
+5.ooo.00
+[ACCOUNT-NUMBER]
+[SEAL]104[SEAL]4
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+202410-02
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repayment
+repayment
+repoyment
+deposit
+sms notifica
+EEEEEEEE
+[NAME]:94341511
+[ACCOUNT-NUMBER] [NAME]
+smsto[PHONE]acco
+39434151 [NAME]
+entforLoan:[ACCOUNT-NUMBER]
+count200207501
+894341511
+709800
+0.00
+[ACCOUNT-NUMBER]
+200.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+000
+0.o0
+000
+0.00
+12096.00
+12298.00
+5000.74
+5.000.00
+[ACCOUNT-NUMBER]
+2O24:0-03
+TTTTTT
+TTTTTT forloon 694341151
+000
+119999.26
+[ACCOUNT-NUMBER]
+4[SEAL]44
+50
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+TTTTTT
+TTTTTT
+repo
+epoyme
+89434151[NAME]
+894341151[NAME]
+[NAME]:[ACCOUNT-NUMBER]
+TTTTTT forloon89434151:
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+000
+0.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+000
+0.00
+5000.00
+5000.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2025-0116
+deposit
+HHHHHHH[NAME] V [NAME]
+000
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+9[SEAL]38
+[SEAL]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+repcyment
+repayment
+repdyment
+other
+csh depostedotefeu bankby[NAME] IIIIIII
+Repayment forLoan:89434151
+Repayment fer Loan89434151
+[NAME]
+nt forLoan694341511
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+6,[ACCOUNT-NUMBER]
+0.00
+0.00
+[ACCOUNT-NUMBER]
+0.00
+8.00
+[ACCOUNT-NUMBER]
+583480
+100.0o5.o00.00
+7.100.00
+[ACCOUNT-NUMBER]
+9434151 [NAME]:89434151
+2100.00
+0.00
+5.000.00
+56
+2025-0411
+deposit
+JJJJJ
+0.00
+452.84400
+45867880
+57
+[ACCOUNT-NUMBER]
+[NAME]
+smso[PHONE]ccoun[ACCOUNT-NUMBER]
+200.00
+0.00
+458478.80
+58
+[ACCOUNT-NUMBER]
+repoyment
+89434151[NAME] forlon9434151
+4347.80
+000
+5.000.00
+
+GGGGGGGG
+[SEAL]
+ia[NAME]
+20241-03
+2024-0-03
+2024
+[ACCOUNT-NUMBER]
+02
+4·12-03
+wwmm
+mwwwmr
+7708
+0.78
+00
+C
+928457128
+431500.00
+348700.
+12505.0
+39479170
+427700.00
+100
+776,400.00
+100o
+00
+wwwwwwmmwwwmwwmwmmwwmmmmmmmmmmwwmmmmwmmmommm
+[SEAL]1aaa[ACCOUNT-NUMBER]
+3
+[SEAL]3
+16758
+8
+90778.74
+389.00
+E
+[PHONE]
+78703
+[ACCOUNT-NUMBER]
+5196397
+349887326
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+wwmw[NAME]
+wwwwwwmmmmwmmmwmwmwwwwwwmwmwm
+976
+[PHONE]
+[PHONE]
+[PHONE]
+[ACCOUNT-NUMBER]
+[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE]
+[PHONE]
+[PHONE]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE]
+[PHONE]
+[SEAL]wwww[SEAL]
+3204
+60775000
+99.800.00
+99800.00
+.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[PHONE]
+[PHONE]
+[ACCOUNT-NUMBER]
+248160,417.00
+7525046
+7
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+152570426
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+23741
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+8000c
+epymon
+[PHONE]
+152540426
+[ACCOUNT-NUMBER]
+[SEAL]
+166700
+[SEAL]
+243160.91
+[ACCOUNT-NUMBER]
+7.00
+151383726
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+125695726
+[ACCOUNT-NUMBER]
+2.ZZZZZZ Business [NAME]
+osuo:30December2023
+[NAME] [NAME]
+:[PLATE].984372.00
+[ACCOUNT-NUMBER]
+[NAME]
+acat
+[NAME]
+[SEAL]H
+[SEAL]
+S
+7750.0
+562300
+0
+0.00
+0.00
+wwwwwiwmwiwwiwwwwwwwwwwiwm
+wwwwwmwmmwwmwmwmmmmwwwu
+057800
+[NAME]
+wwwwwwwwwwwwwwwmwmmwwmm
+20wwmmmmm%mmwmwwmmmmmmm
+wwwmmmmmmmmmmmmmmmmwwmm
+[NAME]
+[SEAL]N
+8o0
+m
+0.0
+3.ZZZZZZ:E
+Balance
+[PLATE],00
+[NAME]0.00
+HHHHHHHH,616,943.2
+[SEAL]
+8
+[SEAL]
+[ACCOUNT-NUMBER]
+
+20241-01
+20241129
+20241201
+20240-03
+20241002
+2024-0701
+[NAME]4O:02
+2024-0-01
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2024-0-25
+[ACCOUNT-NUMBER]
+[NAME]
+[NAME]
+[NAME]
+wavar
+[NAME]
+[NAME]
+nctalmat
+[NAME]
+oaly
+[NAME]
+[SEAL]
+1aalm
+[SEAL]
+192s9.6ooo
+19925
+34166
+oo
+.0745
+50200
+700.00
+mm
+000
+080
+1360000
+[SEAL]
+E
+[NAME]
+33690000
+143396
+[ACCOUNT-NUMBER]
+369.90000
+[SEAL]
+a
+[SEAL]
+wwmm
+999
+880
+20000
+13298000
+502.00
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]:[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+364794520
+316320
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+531594320
+537694320
+531394320
+531694320
+[ACCOUNT-NUMBER]
+69
+3.3690000
+000
+336990000
+wwm
+0.00
+IIIIIIII
+1H33926
+14339926
+3.00
+ws.
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+23061450
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+23452
+2024:0607
+paymant
+199380000
+[ACCOUNT-NUMBER]
+3316432
+531694320
+000
+080
+35942745
+262425452
+20202-0
+20250-01
+05116
+205-0128
+2020128
+[ACCOUNT-NUMBER]
+[SEAL]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+enoly
+epoym
+[SEAL]
+210000
+[NAME]
+000
+6403868
+S
+[SEAL]wmww[SEAL]m
+000
+a8
+2220
+500000000
+2829
+[ACCOUNT-NUMBER]
+852100.00
+36990000
+100.00
+[NAME][SEAL]w[SEAL]
+880
+ioo.o
+000
+5.o0o
+.850
+panoiy wo
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+VVVVVV[ACCOUNT-NUMBER]
+52100
+852100
+:[ACCOUNT-NUMBER]f
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+170330000
+[ACCOUNT-NUMBER]
+170833,300.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+364194520
+[ACCOUNT-NUMBER]
+603361320
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+wm
+685210000
+185210000
+000
+[ACCOUNT-NUMBER]
+685210
+000
+2829,30000
+[ACCOUNT-NUMBER]
+200304528
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+nstment
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[NAME]
+000
+[ACCOUNT-NUMBER]
+360361320
+282930000
+[ACCOUNT-NUMBER]
+205040
+[ACCOUNT-NUMBER]
+2000
+20250602
+202-0701
+202-001
+[ACCOUNT-NUMBER]
+[NAME]
+st
+[NAME]
+[NAME]
+pymen
+poyn
+C
+08
+060
+[ACCOUNT-NUMBER]
+000
+1870
+[SEAL]
+88
+000
+3097
+45347880
+000
+[SEAL]wwww
+1200
+[ACCOUNT-NUMBER]
+570070000
+88
+4534780
+000
+3.00
+3.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+11370120
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+ww
+19SO0
+[ACCOUNT-NUMBER]
+070
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+10.030120
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+202-0329
+[NAME]
+000
+2.00
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+19590.00
+wwwm
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+2025-09-0
+[ACCOUNT-NUMBER]
+202540102
+[NAME]
+[NAME]
+060
+000
+[ACCOUNT-NUMBER]
+3
+88
+[ACCOUNT-NUMBER]
+127800.00
+0.00
+wm
+W
+1317120
+113740120
+[ACCOUNT-NUMBER]
+498760
+[ACCOUNT-NUMBER]
+49760000
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+
+[NAME] v 4.0: REPAYMENT SCHEDULE
+htps//[WEBSITE]/list schedule.php
+REPAYMENT SCHEDULE IN UGANDAN SHILLINGS
+Conditions
+Loan Amount
+250,000,000
+[NAME] Rate C96)
+24.000
+Loan [NAME] ([NAME])
+24
+[NAME] [NAME]
+O
+[NAME]
+[NAME]
+Principal [NAME]
+1
+NO
+[NAME]
+[NAME]
+Balance
+Payment
+Total
+Principal
+Interest
+[NAME]
+Balance
+[ACCOUNT-NUMBER]
+250,000,000
+[ACCOUNT-NUMBER]
+10.416,667
+5.000,000239,583,333
+2
+[ACCOUNT-NUMBER],416.667
+5.000,[PHONE],666
+3
+[ACCOUNT-NUMBER]
+1229.166,66615,416,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],749,999
+4
+[ACCOUNT-NUMBER],999115,416,667
+10.416,667
+5,000,000
+[ACCOUNT-NUMBER]
+5
+[ACCOUNT-NUMBER]
+15,416,667
+10.416667
+5.000,000
+[ACCOUNT-NUMBER]
+.6
+[ACCOUNT-NUMBER],916,665 15,416,667
+10.416,667
+5,000.000
+1187.499,998
+[ACCOUNT-NUMBER],499,998 15,416,667
+10,416,667
+5,000,0001177,083,331
+[ACCOUNT-NUMBER],083,331
+15.416,667
+110.416,6671
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],666,664 15,416.667
+10.416,667
+5,000,000156,249.997
+[ACCOUNT-NUMBER]
+5,000,000145,833,330
+[ACCOUNT-NUMBER],416,66710,416,667
+5,000,000135,416,663
+[ACCOUNT-NUMBER].[PHONE] [ACCOUNT-NUMBER]
+5.000,[PHONE],996
+[ACCOUNT-NUMBER],999,99615,416,66710,416,667
+5,000,000|114,583,329
+[ACCOUNT-NUMBER],[ACCOUNT-NUMBER],6671
+10,416,667
+5,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],166.66215,[PHONE]
+5,000,000193,749,995
+[ACCOUNT-NUMBER],749,995
+15.416667
+[ACCOUNT-NUMBER]
+5,000,00083,333,328
+[ACCOUNT-NUMBER]
+15,416,6671
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],916,661
+15,416,667
+10,416,66715,000,000162,499,994
+[ACCOUNT-NUMBER]
+15,416,667
+10.416,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],083,327
+15,416,667
+[ACCOUNT-NUMBER],00041,666,660
+21
+[ACCOUNT-NUMBER]
+15,416,66710,416,66715,000,[PHONE]
+[ACCOUNT-NUMBER],249,993 15,416,66710,416,66715,000,000|20,833,326
+[ACCOUNT-NUMBER],659
+[ACCOUNT-NUMBER],[PHONE],65910.416,[ACCOUNT-NUMBER]
+O
+TOTAL
+370,000,000250,000,000120,000.00ol
+4/21/20218:48AM
+1of1
+
+[ADDRESS]
+Head Office:
+HHHH 2cl2
+[NAME] Street opp:Total [NAME] Station
+P.O. Box [NUMBER],MBARARA
+[NAME] for [NAME]
+Our Ref:
+[NAME]..1
+uloef
+Your Ref:
+KKKKK.
+RE:LLLLL.
+This serves to notify you thaton 2/Feb/2024you guaranteed a loanofshs [ACCOUNT-NUMBER](Two hundred
+five milion shilings ony)to Mrs [NAME] thatwas supposed to be paidafter every4 months
+(quadrimester)fora period oftwo years. [NAME] instalmentofshs 54.612832([NAME]
+six hundred twelve thousand eight hundred thirty shilings only) has not been paid since
+5*/0ctober/2024.
+[NAME] theprincipal borrowerto pay butshehassincenotcomplied thatas per
+guarantee agreementexecuted betweenyouand the[NAME],itwasagreedthatin the eventof default
+bythe principalborrower,the amountin default shalberecovered by offsetting the WWWWWW
+savings or XXXXXX.
+Therefore this is tonotify you thatwe are left with no option but to freezeyouraccountnumber
+(20007960) fora period ofoneweek before offsetting yoursavings to pay the principalborrowers loan.
+We expect your maxirnum co-operation to avoid unnecessary costs.
+[NAME] faithfully.
+[SEAL]
+LLLLLLLL
+[SEAL]
+[NAME]
+13NOV2024
+[SEAL]
+MMMMMMMM.
+CREDIT MANAGER
+MMMMM
+CC,GENERAL MANAGER
+NNNNN
+
+OOOOO
+[NAME]/[NAME],
+roperty [NAME],
+[SEAL]
+Agents
+Email: [EMAIL]
+Tel: [PHONE]
+[PHONE]
+c
+Be
+P.O. Box [NUMBER],kampala
+[NAME] 3 [NAME]
+Road
+[NAME] [NAME]
+[ADDRESS]
+[NAME]1lo
+To:
+QQQQQQQQ.[NAME]
+[NAME].
+gu[NAME]
+[NAME]0
+[NAME] [NAME]
+commissionler for Oaths
+[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+[NAME]&
+PPPPP/QQQQQ
+RRRRR.
+We act for and on behaif of HHHH 2012 - MBARARA BRANCH (here in
+called our client) on whose express instructions we address you and demand the
+following:-
+You obtained a loan facility from our client on an understanding that you would pay
+back on the time and scheduled well stipulated in your signed undertakings.
+That despite repeated demands you have since stubbornly refused neglected or
+ignored to pay.
+Our client has suffered loss financially and psychologically for which you are strictly
+liable.
+our cens nowdemands.9wichhs cusedumnecessay
+inconvenience
+TAKE NOTICE: [NAME] the above payment is made plus our fees [NAME]
+10.390.00k.
+within (14) fourteen days from the date hereof we shaill be left with no option but
+SSSSSSSS and SALE the said RRRRR to recover the said money or to
+[NAME] you to [NAME] until full payment ls [NAME]. in the alternative to arrest and commit
+you to prison until full payment is made.
+SSSSS
+Yours faithfully.
+M/s [NAME]: Deputy Registrar - H
+High Court Mbarara
+Cc: [NAME] - Mbarara Police Station
+Cc: Chairperson [NAME] 1
+
+HHHH 2012 LTD
+LOAN REPAYMENT SCHEDULE
+VVVVVVVV
+[NAME] Street Mbarara City Uganda
+BBBB
+HHHH acle
+[PHONE]
+[NAME]
+Loan officer: [NAME] EEEEEEE
+[NAME] nlimber: [ACCOUNT-NUMBER]
+[NAME] Number:20020750
+[NAME] Date: Fri2 Feb,2024
+[NAME]: 3
+Interest [NAME]: declining
+Principal frequency:Every 4months
+ZZZZZZ:1-1-2-2 Business VVVV
+Amount [NAME]: UGX:205,000,000
+[NAME] [NAME]: O
+VVVVVV Rate:120.09
+Interest: UGX:71750,000
+No.[NAME]:6
+[NAME] On:Mon2 Feb,2026
+[NAME] [NAME] [NAME]:O
+[NAME] interest Rate:30.09
+WWWWWW
+[NAME]
+1:TTTTT
+1: UUUUU
+[NAME]:+256
+[NAME]: [ACCOUNT-NUMBER] ype:
+Other Assets ([NAME])
+2: VVVVV
+Description:UUUUU
+WWWWW
+Reference No: 20020750
+[NAME]:200079601 [NAME]:
+Valuation [NAME] Date:
+[PHONE]
+[ACCOUNT-NUMBER] [NAME] [NAME]
+[NAME] XXXXX
+[NAME]: [PHONE] [NAME]
+[NAME]:200207591[NAME];
+[NAME] Value: [ACCOUNT-NUMBER]
+[PHONE]
+instrument [NAME]: LAND
+[NAME] Valuation Date:
+[ACCOUNT-NUMBER]
+#Date
+[NAME] Balance
+Principal
+Interest
+installment
+[NAME] Balance
+[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER]
+34166,700.00
+20,500,000.00
+54,666700.00
+170,833,300.00
+[ACCOUNT-NUMBER]
+170,833,300.00
+34166,700.00
+17083,300.00
+[ACCOUNT-NUMBER]
+136,666,600.00
+[ACCOUNT-NUMBER]
+136666,600.00
+[ACCOUNT-NUMBER]
+13,666,700.00
+47.833,400.00
+102,499,900.00
+[PHONE]
+[ACCOUNT-NUMBER]
+([ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER],
+44416,700.00
+68,[ACCOUNT-NUMBER]
+[ACCOUNT-NUMBER].
+68,333,200.00
+34166,700.00
+6.833.300.ocM
+741.90o.000.00
+34.166,500.00
+[ACCOUNT-NUMBER]M.
+34166,500.00
+34166,500.00
+3416:78000
+37.583,200.00
+0.00
+17
+G
+Member Name: BBBB
+Signature:
+Banking Officer:.
+Signature:
+[NAME] On Tuesday,21 October 2025,02:25:11 PM By [NAME] [NAME]
+
+PPPPPP
+Church [NAME] [NAME]
+Head Office:
+AAAAAAAAA
+[NAME] Street [NAME]: Total [NAME] station
+P.O. Box [NUMBER],MBARARA
+[NAME] for Development
+[NAME]
+1[NAME]
+3003
+Date:.
+Our Ref:
+Your Ref:
+TO MR/MRS
+BBBBBBBBB
+[NAME]
+RE:DEMAND NOTICE/YYYYY You
+This servesto inform you as here under
+You obtained aloan fromthe above HHHH which has accumulatedto
+32t:133
+9283
+.([NAME]
++kon
+[NAME]
+we
+m[NAME].cenen
+1e0
+[NAME]
+[NAME] pay bacthesaidamountaccordingtothetermsandconditonsinyourloanagreementyousigned
+7-77[SEAL]
+[SEAL]
+butyouhave breachedtheagreement.
+ic[NAME] oN
+Since then ourloans ofwcers havebeen demanding theprincipalloan balance plus accumulated
+Interest from you butjlin vain.
+1
+[NAME] savings topayyourloanand evendeny themaccesstoloans untlyoudearyour
+loan as per the loan agreement.
+[SEAL]
+[NAME] ofthis noficeisto demandyou paytheabovestatedsum within 7daysfrom thedate ofreceiptof
+this demand notice to avoid embarrassment.
+[NAME] respondweshalwthoutfurtherwarning applyfor thelegalredress againstyouatyourown
+cost.
+[SEAL]
+LLLLLLLL
+ZZZZZ
+7fea3s
+24JAN2022
+DDDDDDDDD[ACCOUNT-NUMBER]/075893
+[NAME]
+Copy to:
+1.GENERAL MANAGER
+2.AAAAAA
+3.WWWWWW
+4.FFFFFFFFF([NAME])
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

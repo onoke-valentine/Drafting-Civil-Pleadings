@@ -18,6 +18,62 @@ A witness statement identifies the witness and capacity, sets out the facts with
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF KAMPALA AT MENGO
+CIVIL SUIT NO,[NAME]
+OF2024
+AAAA
+PLAINTIFF
+VERSUS
+BBBB
+DEFENDANT
+CCCC
+I BBBB of Ms [NAME] & [LAW-FIRM] [NAME] House 8m Floor Suite
+812,[NAME] Avenue, Plot [ADDRESS],[NAME] Road [NAME] Box 6645 Kampala, Uganda do solemnly
+make oath and swear as follows;
+[NAME] anadu mega ood  rsder [NAME] aoed
+_years,the Defendant hereinduly conversant with the matters pertaining
+thiscase.
+2. That the Plaintiff was not in Uganda on the 295 ofAugust 2019 as alleged and
+no meeting or agreement between the [NAME] and [NAME] arrived at as alleged
+by the Plaintiff
+3. That [NAME] not receive the sum of Ugx.30,500,000/=(Uganda shilings Thirty
+Million Five Hundred Thousand only) as alleged by the Plaintiff.
+4.That the acknowledgement dated 3r September 2019 is not witnessedandthe
+contents of the deed are a forgery and unknown to me. The Plaintif attempts
+to unjustly enrich himself by using courts of law to justify his fraudulent
+practices.
+5.That theamount [NAME] on the Plaintiffs bank account was made on behalf
+of my cousin a one [NAME] who is a resident of the United States who requested
+me to help him repay his loan of 7000000/= (Uganda Shillings Seven Milion
+only) that he had received from the plaintiff
+6.That I am not indebted to the sums claimed by the plaintiff at all and in any
+caseany sums caimed and as such the [NAME] does not disdose any cause
+of action against me
+[NAME] state.
+
+[NAME] Kampala this.
+19
+dayof_[NAME]
+0
+2026.
+SIGNED by the said:
+NAME
+[NAME]
+an
+SIGNATURE
+DRAWN & FILED BY
+M/s [NAME] & [LAW-FIRM],
+[NAME] House 8m Floor, Suite 812,
+[NAME] Avenue, Plot [ADDRESS],
+P.O. Box [NUMBER]Kampala,Uganda.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

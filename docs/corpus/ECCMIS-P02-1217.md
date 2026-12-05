@@ -18,6 +18,71 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[LAW-FIRM]&[LAW-FIRM]:
+CHAMBERS
+[NAME].[NAME][PHONE]
+[ADDRESS],
+[NAME](Hons)([NAME].)Dip.[NAME]([NAME]),[NAME]([NAME]),
+Plot [ADDRESS],Kampala Road,
+Advocate,Commissioner for Oaths&[NAME]
+P.O. Box [NUMBER],
+DDDD·[NAME][ACCOUNT-NUMBER]
+[NAME],
+[NAME]([NAME].of[NAME])[NAME](Hons)([NAME].)Dip.[NAME]([NAME]
+[EMAIL]
+Advocate [NAME]/Notary Public/[NAME]
+[EMAIL]
+[EMAIL]
+[NAME]:
+[NAME]:[ACCOUNT-NUMBER]
+[NAME]:[NAME]/477/10/2026
+Your [NAME]
+Date:
+20tOctober,2026
+The Trial Magistrate
+The Chief Magistrate's Court of Buganda Road at [NAME]
+Your Worship,
+RE:[CASE-NUMBER],([NAME]-VS- [NAME])
+The above matterreferswherein werepresentthe Plaintiff
+The Defendant was served on 1st day of October 2026,with a copy of the plaint and summons
+as peraffdavit ofservce of[NAME] [NAME] on [NAME]
+The Defendant has not applied forleave to defend the suit to date
+We pray therefore that this Honourable Court be pleased to enterjudgment in default in favour
+of the Plaintiff against the Defendant in the sum of Ug.Shs.6,010,000/=(Six million ten
+thousand shillings onlyl agreed interest at Commercial rate of 2.5% per month, monitoring
+fees of 5% per months and administrative fees of 3% per month from October 2025,till
+payment infulland costs ofthe suitas per0.36r.3(2)of[NAME].1.71-1.
+Much obliged.
+[NAME],
+[NAME]
+For: M/s [NAME] & Solicitors
+UPON the application ofthe Plaintiff default judgment is AAAA as prayed for.
+GIVEN under my hand and the seal of this Honourable [NAME]
+-dayOf--
+2026.
+CHIEF MAGISTRATE
+[NAME] our reference above inall correspondences
+CCCC:
+[LAW-FIRM]
+[NAME] [NAME]
+[NAME]([NAME]).[NAME]
+[NAME].[NAME].
+[NAME]
+.[NAME]([NAME])
+[NAME]([NAME]
+)(.[NAME])Dip.[NAME]([LAW-FIRM]
+NO.[PHONE]-875-968.
+Tel. No.
+-[CASE-NUMBER]-203-75
+Tel.NO.[PHONE]
+[EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

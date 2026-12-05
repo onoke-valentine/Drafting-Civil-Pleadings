@@ -18,6 +18,107 @@ A decree extracts the judgment into operative form: the decretal orders (sum, in
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MENGO HOLDEN AT MENGO
+EXECUTION MISC [CASE-NUMBER]
+(ARISING FROM CIVIL [CASE-NUMBER] 2025)
+[NAME]
+VERSUS
+AAAA:KKKK
+APPLICATION FOR EXECUTION OF DECREE.
+(Under Order 22 r.8 (2) of the Civil Procedure Rules)
+We, M/s [NAME] & [LAW-FIRM] Counsel for the Decree [NAME]/judgment
+Creditor do hereby apply for execution of the decree herein below set forth.
+Number of suit
+CIVIL [CASE-NUMBER] 2025
+Name of parties
+[NAME] Vs  [NAME]
+Date of Decree/Order
+4h day of May 2026.
+Whether any appeal preferred from
+[NAME]
+decree/Application
+Principal Amount (Special damages)
+[NAME]
+General Damages
+[NAME]
+Interest on principal amount
+[NAME]
+Payment of adiustment made if any
+Amount of costs awarded
+Ugx5,810,000/=
+Against whom to be executed
+BBBB
+TOTAL
+Ugx5,810,000/=
+[NAME] in which assistance of Court is
+By way of arrest and detention in a civil prison of
+required.
+BBBB,the Respondent.
+Dated at Kampala this
+1e
+[SEAL]
+day of [NAME] bo-_2026.
+R
+M/s [NAME] &[LAW-FIRM]
+(Counsel for the Applicant/judgment creditor)
+Drawn and Filed by
+M/[LAW-FIRM]
+Plot [ADDRESS],Buganda Road
+[NAME] Courts Building5t [NAME] B
+P.O. Box [NUMBER]Kampala.
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MENGO HOLDEN AT MENGO
+CIVIL [CASE-NUMBER]
+CCCC
+VERSUS
+MMMM:[ACCOUNT-NUMBER]DEFENDANT
+DECREE.
+This matter coming up on the 4m day of May 2026, for hearing before H/W [NAME]
+OOOO in presence of [NAME] [NAME] Counsel for the Defendant and in absence
+of the Defendant and in absence of both the plaintiff and her counsel.
+DDDD as Follows:
+1.
+That this matter is dismissed for the non appearance of the plaintiff with costs
+to the defendant under Order 9 Rule 22 of the Civil Procedure Rules.
+2.
+The Counterclaim is irregular as under Order 8 Rule 7 of the Civil Procedure
+Rules and is hereby struck off without costs.
+Given under My [NAME] and the Seal of this Honourable Court this
+day of
+2026.
+H/W EEEE
+MAGISTRATE
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MENGO HOLDEN AT MENGO
+TAXATION [CASE-NUMBER]
+(ARISINGFROMCIVIL [CASE-NUMBER])
+FFFF
+VERSUS
+BBBB:RESPONDENT
+CERTIFICATE OF TAXATION
+GGGG that the applicants bill of costs is taxed and allowed UGX
+5810,000/=(Uganda Shillings Five Million Eight Hundred Ten Thousand
+Only).
+Given under my hand and seal of this Honorable court this....
+..day.·
+.2026.
+H/W EEEE
+Magistrate
+Drawn by:
+M/[LAW-FIRM]
+Plot [ADDRESS],Buganda [ADDRESS]
+[NAME] floor [NAME] B
+P.O. Box [NUMBER],KAMPALA
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

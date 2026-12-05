@@ -18,6 +18,47 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGHCOURT OF UGANDA AT KAMPALA
+(CIVIL DIVISION)
+EEEE [CASE-NUMBER]
+(AAAA [CASE-NUMBER])
+BBBB
+VERSUS
+CCCC:RESPONDENT
+NOTICE OFAPPEAL.
+TAKE NOTICE that the Applicant in the above matter being dissatisfied with the Ruling of
+Hon [NAME] given at Kampala on the 30m day of September 2026 in
+the above Suit intends to appeal to the High Court of Uganda against the said decision.
+The address of service of the intended Appellant is M/s [NAME] & Co,Advocates
+Block213 Plot [ADDRESS].O. Box [NUMBER]KAMPALA
+[NAME] Kampala this .okt
+dayof
+[NAME].·
+_2026.
+[SEAL]
+DDDD
+LODGED in the HIGH COURT this_
+21st
+day of_oetober
+_2026.
+[SEAL]
+KKKK
+To be served ony
+1. The Registrar Court of Appeal
+2.M/[LAW-FIRM]
+Drawn&fled by
+Ms [NAME]&[LAW-FIRM]
+Block 213 Plot [ADDRESS].10
+Ntinda [NAME] Road
+P.O. Box [NUMBER]KAMPALA
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

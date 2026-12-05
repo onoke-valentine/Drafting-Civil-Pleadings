@@ -18,6 +18,59 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+JJJJ
+Financial
+Services
+buto ekorera bukuru
+23/10/2026
+AAAA
+BBBB
+P.O. Box [NUMBER]MBARARA
+THE TRIAL MAGISTRATE
+CHIEF MAGISTRATES' COURT OF KIRUHURA AT KIRUHURA
+Your Worship
+RE: APPLICATION FOR JUDGEMENT IN DEFAULT IN CIVIL [CASE-NUMBER] [NAME] V [NAME],
+CCCC,DDDD.
+Your Worship
+the plaint on the [NAME] day ofOctober 2026 to apply for leave to appear and defend but to date
+The above subject matter refers wherein the defendants were fully served with the summons and
+they have not applied. An affidavit of service dated 20m October 2026is on court record.
+In the circumstances we apply for judgement in default under order 36 Rule 302) of the Civil
+Procedure Rules [NAME].
+EEEE.
+COUNSEL FOR THE PLAINTIFF
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES' COURT OF KIRUHURA AT KIRUHURA
+[CASE-NUMBER]
+FFFF
+8:[ACCOUNT-NUMBER] PLAINTIFF
+VERSUS
+1.GGGG
+2.CCCC
+3.HHHH
+4.IIII: DEFENDANTS
+JUDGEMENT IN DEFAULT
+Ihave seenan application foradefaultjudgementreceived by this court fledby the
+plaintiff/applicant counsel.
+Ihave seen proofof service ofsummons and other pleadings uponthe defendants
+[NAME] no application forleaveto appear and defendthis suit despite service ofsummons and
+the plaint to the defendants.
+Default judgement is hereby entered against the defendants jointly in accordance with the
+provisions of Order 36 ofthe Civil Procedure Rules [NAME] for the sum ofUGX6,201,2571
+(Six Million Two Hundred One Thousand Two Hundred Fifty Seven Shillings Only) and
+costs ofthe suit.
+GIVEN UNDER my hand and the seal ofthis court this
+dayof_
+2026
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

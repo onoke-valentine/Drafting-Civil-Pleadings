@@ -18,6 +18,46 @@ A record of appeal reproduces the proceedings below chronologically (pleadings, 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+BBBB [NAME] [NAME]
+[NAME] [LAW-FIRM] [NAME] for [LAW-FIRM] [NAME]
+A
+BBBB
+[NAME]([NAME])[NAME]([NAME])
+Advocate [NAME]
+[LAW-FIRM]
+Mob:[PHONE]
+[LAW-FIRM] [NAME]
+Our Ref: [NAME]/MR/[CASE-NUMBER]
+October, 20th 2026
+The Chief Magistrate,
+Chief Magistrate's Court of Mengo
+At Mengo, Kampala.
+Your Worship,
+RE:REQUEST FOR CERTIFIED COPIES OF THE RULING AND RECORD OF
+PROCEEDINGS IN ELECTION [CASE-NUMBER],CCCC
+AAAA.
+Reference is made to the above matter where we represent the intending Appellant
+([NAME] [NAME]) and we wish to address you as follows:
+That the Petitioner in the above matter intends to file an appeal at the High Court of
+Uganda at Kampala Civil Division against the entire decision.
+In the circumstances, we respectfully pray that the intending Appellant be availed with a
+typed record of proceedings and certified ruling at the earliest opportunity, for purposes
+of prosecuting the Appellant's appeal,
+[NAME]
+We so pray
+[LAW-FIRM]
+Counsel for the intended Appellant
+0707
+Chambers:
+Kampala
+Ntungamo
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

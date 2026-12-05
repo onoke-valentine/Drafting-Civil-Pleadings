@@ -18,6 +18,62 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[NAME]33.ement[NAME]
+P.O.[NAME]10946,
+AAAA, BBBB
+Tel:+[ACCOUNT-NUMBER]/349244/349315
+[PHONE]
+8.[LAW-FIRM]
+emai:[EMAIL]
+website:[WEBSITE]
+Advocates& Solicitors.
+nersfor[NAME].[NAME] [NAME]& [NAME]&uqudators.Company [NAME] [NAME] [NAME] [NAME] [NAME]
+[NAME] 07099-[NAME]
+14th September 2026.
+The Registrar
+High Court Of Uganda.
+Commercial Division.
+[NAME]: Your Worship.
+RE: DEFAULT JUDGMENT V [NAME] [CASE-NUMBER])
+LTD Vs  [NAME].
+Reference is made to the above subject matter wherein we act for the Plaintiff
+[NAME]) Limited.
+The above suit was brought against the Defendant by way of Ordinary plaint
+under Order 7 Of the Civil Suit Procedure Rules 71-1. The summons to file
+Defence and plaint were duly served upon the Defendant by way of
+substituted service. CA copy Of the Affidavit of service and [NAME] Monitor
+[NAME] of the Summons and Plaint is attached hereto for reference).
+The Defendant has failed or refused to file a Defence as required under Order
+8 Rule 1Of the Civil Procedure Rules.
+We accordingly pray that Judgment be entered against the Defendant in
+Default Of filing a statement of Defence under 0.9 Rule 5 and 6 of the [NAME].
+[NAME] oblige
+A
+n
+[LAW-FIRM]
+[NAME][SEAL]
+[NAME] [NAME]
+INTERNATIONAL
+CCCC
+
+Default judgement is here by entered against the defendant in the following
+terms;
+a) Payment of [ACCOUNT-NUMBER] Ugandan Shillings [NAME] Million Four
+Hundred [NAME] Thousand One Hundred Eight and [NAME] [NAME] ).
+b)The defendant shall pay interest of 189 per annum on the amount in (a)
+above from the date of the Judgement until payment in full
+c General Damages.
+d) The plaintiff is awarded Costs of this suit.
+Given under my hand and seal of this honorable court on this
+.2026.
+JUDGE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

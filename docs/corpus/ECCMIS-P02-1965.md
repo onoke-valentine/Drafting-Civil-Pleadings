@@ -18,6 +18,66 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+(CIVIL DIVISION)
+CIVIL [CASE-NUMBER]
+(ARISING FROM THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT
+MAKINDYE V [NAME] [CASE-NUMBER])
+DDDD:APPELLANT
+VS
+1.AAAA
+2.THE ELECTORAL COMMISSION: RESPONDENTS
+NOTICE OF APPEAL
+TAKE NOTICE that [NAME] V [NAME] being dissatisfied with the
+Judgment of the decision and orders of Her Worship [NAME] [NAME]
+given at Chief Magistrate Court of Makindye at Makindye on the 12th
+day of October, 2026 intends to appeal to the High Court of Uganda at
+Kampala against the whole of the decision.
+The Appellant's Address of Service is [NAME] [NAME] 8 [LAW-FIRM] of
+[NAME].[NAME], 1st Floor,Suite 110,Plot [ADDRESS],GGGG Road,P.O. Box [NUMBER],Kampala, C/o Ms [NAME] [ADDRESS]
+GGGG,2nd Floor,Suite 201,P.O. Box [NUMBER],
+Kampala 8 Ms [NAME] [ADDRESS] HHHH 23,[NAME] Box
+203097,Kampala
+It is intended to serve the copies of this Notice on thefollowing:-
+1.
+Registrar High Court of Uganda Kampala
+Civil Division.
+2.
+M/s [NAME]
+3.
+M/s [NAME]
+1
+
+DATED at Kampala this 26th day of October 2026.
+BBBB
+Lodged in the High Court of Uganda at Kampala this ·
+day of
+2026.
+DEPUTY REGISTRAR
+CCCC 8 FILED BY:
+M/s [NAME] 8 [LAW-FIRM],
+J.[ADDRESS], Suite 110,
+1st Floor, GGGG Road,
+P.O. Box [NUMBER],
+KAMPALA.
+Tel No.[PHONE]
+[NAME]:[EMAIL]
+M/s [NAME]
+Plot [ADDRESS], GGGG Road
+2nd Floor Suite 201
+[NAME] Box 10707 Kampala
+M/s [NAME] [ADDRESS], HHHH 23
+P.O. Box [NUMBER]TEL[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+[EMAIL]
+2
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

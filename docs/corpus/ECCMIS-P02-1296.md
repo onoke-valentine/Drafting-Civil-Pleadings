@@ -18,6 +18,94 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 9 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+CIVIL [CASE-NUMBER]
+(ARISING FROM CIVIL [CASE-NUMBER])
+1.AAAA
+2.JJJJ
+3.BBBB
+4.CCCC:
+]APPELLANTS
+([NAME] as the [NAME] of the [NAME] of the late IIII [NAME])
+VERSUS
+1.DDDD
+2.PPPP
+3. THE COMMISSIONER LAND REGISTRATION:] RESPONDENTS
+Appeal arising from the [NAME] and Orders of the Judgment of the
+learned [NAME] Justice [NAME] delivered on
+ECCMIS on fhe 30th day of April 2026
+MEMORANDUM OF APPEAL
+AAAA,EEEE,BBBB &
+CCCC the above named Appellants being
+dissatisfied and aggrieved by the judgment and orders of the
+learned [NAME] Justice Mrs olive [NAME] [NAME] delivered via
+ECCMIS on the 30mn day of April 2026 appeals against the entire
+decision to the Court of Appeal on the following grounds namely:
+1. The learned trial judge erred in law and fact when she failed
+to adjudicate on and evaluate the Appellants' evidence on
+the lst and 2nd Defendants' trespass on the suit land.
+2. The learned trial judge erred in law and fact when she failed
+to adjudicate on and evaluate the Appellants' evidence on
+the [NAME] and 2nd Defendants' fraudulent conversion of 3
+
+decimals out of the 11 decimals of the suit land to their own
+use.
+3. The learned trial judge erred in law and fact when she
+declared the purchase of the suit land by the late [NAME]
+IIII from the lst Defendant was illegal and subjected the
+purchase to validation by the Administrator General.
+FFFF to ask Court for the following orders.:
+1. That the Appeal be allowed.
+2. That the judgment and orders arising therein be set aside.
+3. The costs of this Appeal & the High Court be granted to the
+Appellants.
+DATED at Kampala this [NAME]
+day of [NAME]
+2026.
+[NAME]
+TTTT &.[LAW-FIRM]
+GGGG]
+LODGED in the registry this of this Honourable [NAME]
+of
+2026.
+THE DEPUTY REGISTRAR
+To; The Honourable Court,
+High Court of Uganda,
+Land Division.
+KAMPALA.
+2
+
+Copies fo be served on
+1. M/s [NAME] & [LAW-FIRM],
+Block 670 Suite 1.
+Buganda Road [NAME],
+[NAME] wing.
+Plot [ADDRESS].
+P.O. Box [NUMBER],
+Kampala.
+Email: [EMAIL]
+2. The Commissioner land Registration
+Plot [ADDRESS]
+P.O. Box [NUMBER],
+[ADDRESS].
+Drawn & Filed by:
+M/s [NAME] & [LAW-FIRM] and Solicitors
+Plot [ADDRESS].
+P.O. Box [NUMBER],
+Kampala.
+Tel:[PHONE].
+[NAME]: [EMAIL]
+:[EMAIL]
+[NAME]:[WEBSITE]
+3
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

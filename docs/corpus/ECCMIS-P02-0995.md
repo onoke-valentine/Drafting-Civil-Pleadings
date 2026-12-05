@@ -18,6 +18,50 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDAAT KAMPALA
+(CIVIL DIVISION)
+MISCELLANEOUS[CASE-NUMBER]
+(Arising from Company [CASE-NUMBER] and Miscellaneous [CASE-NUMBER]
+2026)
+1.AAAA
+1
+2.[NAME]
+3.BBBB
+4.LLLL::::::::::::::::
+APPLICANTS
+Versus
+MMMM:::::
+RESPONDENT
+CCCC
+Under Section 98 ofthe Civil [NAME] (Cap.282) and Order 25 rule 1(1)ofthe
+Civil Procedure Rules ([NAME]l.No.71-1)
+TAKE NOTICE that the Applicants,[NAME].S.
+DDDD,M.
+EEEE,BBBB and FFFF
+LIMITED, have wholly withdrawn Miscellaneous [CASE-NUMBER] against the Respondent,who has not filedany Affidavit in Reply in the
+matterand pray that the NNNN be entered with no order as to costs.
+DATED at KAMPALA this_227
+_day of October 2026.
+C
+8
+[SEAL]
+[LAW-FIRM]
+COUNSEL FOR THEAPPLICANTS
+DRAWN [LAW-FIRM]
+1ST FLOOR, GGGG
+24[NAME] HHHH,QQQQ
+P.O. Box [NUMBER]KAMPALA
+Tel:[PHONE]
+[EMAIL]
+Page 1 0f 1
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

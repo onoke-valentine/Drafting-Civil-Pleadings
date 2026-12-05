@@ -18,6 +18,42 @@ This filing is a civil document of a type not itemised in the register’s const
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+CIVIL [CASE-NUMBER]
+AAAA=
+=APPELLANT
+VERSUS
+BBBB =
+=[LAW-FIRM]
+TAKE NOTICE that we Ms [NAME] &c Co, Advocates, Plot [ADDRESS]
+[NAME] [NAME] Mengo [NAME] [NAME].[ADDRESS] P.O. Box [NUMBER]Kampala Tel
+[PHONE], [NAME]: [EMAIL]
+named Appellant to represent him in the above matter and any proceedings related
+thereto should be addressed to us at the above mentioned address.
+Dated at Kampala this 19th day of October 2026
+[NAME]
+To be seroed upon
+Ms [NAME] 8 Co,[NAME] [NAME] Counsel
+1st Floor, Office No. [NAME]-[NAME] [NAME],
+Plot [ADDRESS], [NAME] [NAME] Road [NAME]),
+P.O. Box [NUMBER],
+KAMPALA
+Drawn & filed by:
+[SIGNATORY]
+Plot [ADDRESS]
+[NAME] [NAME] [NAME] Society [NAME]
+P.O. Box [NUMBER],
+KAMPALA
+Tel:[PHONE]
+[NAME]:[EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

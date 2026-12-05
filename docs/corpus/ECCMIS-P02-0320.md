@@ -18,6 +18,70 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[ACCOUNT-NUMBER]
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+[NAME]
+DDDD
+(CIVIL DIVISION)
+CIVIL [CASE-NUMBER] 2017
+19OCT2026
+2.EEEE
+1.AAAA
+TIME.[NAME].SIGN
+RECEIVED
+3.GGGG [NAME]...PLAINTIFF
+VERSUS
+KAMPALA CAPITAL CITY AUTHORITY...................DEFENDANT
+NOTICE OF APPEAL
+TAKE NOTICE that Kampala Capital City Authority ([NAME]), the Defendant being
+dissatisfied with the whole of the judgement and orders of Hon [NAME]
+delivered on the 30m September 2026 intends to appeal to the Court of Appeal of Uganda
+against the whole decision and orders that-
+1. The tort of negligence is made out against the Defendant.
+2.The defendant pays:
+(a) UGX.121,716,000/= being damages for loss of dependency, apportioned as
+follows;
+(i) UGX 40,600,000/= for [NAME] [NAME]([NAME]).
+(ii) UGX 40,600,000/= for [NAME] [NAME] ([NAME]).
+(ii) UGX 30,516,000/= for AAAA([NAME]).
+(iv)UGX 5,000,000/= for [NAME] [NAME]([NAME]).
+(v) UGX 5,000,000/= for [NAME] [NAME] ([NAME]).
+b)UGX 2,200,000/= being special damages.
+C) Interest on (a)and(b)at the rate of 10%p.a.from the date of judgment until
+payment in full.
+d)70%of the taxed costs of the suit.
+The grounds of appeal shall be specifically stated in the Memorandum of Appeal.
+The address of service of the CCCC is [NAME] The [NAME] of Legal Affairs.
+Kampala Capital City Authority, Plot [ADDRESS], P.O. Box [NUMBER]Kampala.
+BBBB to serve copies of this Notice on:
+1. The Registrar, Court of Appeal of Uganda, Kampala
+2.M/s [NAME] & [LAW-FIRM]
+
+DATED at Kampala this....
+....cayof
+2026.
+S
+[SEAL]
+COUNSEL FOR THE DEFENDANT /CCCC
+LODGED in this Honorable Court this
+12th
+.dayof....
+october
+..2026
+REGISTRAR
+DRAWN&FILED BY:
+The [NAME] of Legal Affairs
+Kampala Capital City Authority
+Plot [ADDRESS]
+P.O. Box [NUMBER],Kampala.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

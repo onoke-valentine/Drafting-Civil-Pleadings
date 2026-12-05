@@ -18,6 +18,142 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE [NAME],T OF MAKINDYE AT MAKINDYE
+DDDD:.i$ 1....-zozo
+(ARISING FROM [NAME] [CASE-NUMBER])
+AAAA : : : :::::::::: : : : : : : : : : : : : :: : : : : : :::: : : :PLAINTIF
+VERSUS
+BBBB:::::::::::::: ::::::::::::::: ]::: ::: DEFENDANT
+[NAME],I(]CCCC ()F DECREE
+O.[NAME] r.7 ('l'R
+I,AAAA
+hcrein below set forth.
+the Decree holder hcrclly applv for execution of lhe decrec
+I pray that the [NAME] sum awarded and the execution fees be realized by way of arrest of the
+Judgment Debtor.
+I AAAA declare that whatever is stated herein is true to the best of our
+knowledge and belief.
+Dated this .......d-2=
+-(.n
+4,*-
+PLAINTIF
+tlay of
+1..o
+2026.
+No. of Suit
+DDDD
+oF 2026
+Date of Decree
+z2[NAME]) 11012026
+I)ecretal [NAME]
+Costs
+[NAME] of execution
+n R I{lls I'
+/
+Against whom to be executcd
+BBBB
+ToTAL
+
+THE REPUBLIC OF UGANDA
+F EEEE
+.-2026
+(ARTSTNG FROM [NAME] [NAME] [CASE-NUMBER])
+AAAA
+WWWW
+v[NAME]
+BBBB : : : : : : :: : : : : : : : : : : : :: : : : : : : : : : : :: :: : DEFENDANT
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+(FFFF 19 [NAME] )
+TO:
+BBBB
+GGGG the decree holder has made an
+application for execution of decree in CIVIL SUIT NO, [PHONE] where
+the judgement was entered in favour of the Plaintiff for
+UGX .................................../ =
+IN THE CHIEF MAGISTRATE [NAME]
+DDDD:.....1.).f
+HHHH to appear before
+the ...............day of ............. .....,2026 at ..........................
+show cause why execution should not issue
+th is court
+......... .[NAME]
+on
+to
+TAKE FURTHER NOTICE THAT should you fail/refuse to appear by
+yourself/your or any other person authorized to act for you the case shall
+proceed and decided in your absence.
+[NAME] under my hand and seal of the court this
+day of ...........2026.
+H/W IIII
+MAGISTRATE
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF MAKINDYE AT MAKINDYE
+DDDD:..... ......-2026
+(ARTSTNG FROM [NAME] [NAME] [CASE-NUMBER])
+JJJJ : : : : : : : : : : : : : : : : : : : : : ] : : : : : : : : : : : :: : : : :PLAINTIF
+VERSUS
+BBBB : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : KKKK
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+(LLLL 19 [NAME] )
+TO:
+BBBB
+GGGG the decree holder has made an
+application for execution of decree in CIVIL [CASE-NUMBER] where
+the judgement was entered in favour of the Plaintiff for
+u[NAME] ..................,,............... / =
+HHHH to appear before this court
+.........[NAME]
+on
+to
+the ...............day of ......................,2026 al
+show cause why execution should not issue
+TAKE FURTHER NOTICE THAT should you fail/refuse to appear by
+yourself/your or any other person authorized to act for you the case shall
+proceed and decided in your absence.
+[NAME] under my hand and seal of the court this
+day of ...........2026.
+H/W IIII
+MAGISTRATE
+
+THE REPUBLIC OF UGANDA
+MMMM EEEE
+DDDD:..1.$ 1.....-zozo
+(ARTSTNG FROM [NAME] [NAME] [CASE-NUMBER])
+NNNN : : : :: :: : : : : : : :: : : : :: : : : : : :::: : : : : : :: : : :PLAINTIF
+VERSUS
+BBBB:::::::::::::::::::::::::::::::::::: DEFENDANT
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+(LLLL 19 [NAME] )
+TO:
+OOOO
+GGGG the decree holder has made an
+application for execution of decree in CIVIL SUIT NO, 0444/2O26 where
+the judgement was entered in favour of the Plaintiff for
+UGX .................................../=
+HHHH to appear
+before this court
+[NAME]
+the
+day of ......................,2026 at
+show cause why execution should not issue
+TAKE FURTHER NOTICE THAT should you faillrefuse to appear by
+yourself/your or any other person authorized to act for you the case shall
+proceed and decided in your absence.
+[NAME] under my hand and seal of the court this
+day of ...........2026.
+H/W IIII
+MAGISTRATE
+on
+to
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

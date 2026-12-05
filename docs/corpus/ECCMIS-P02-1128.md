@@ -18,6 +18,48 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT MAKINDYE
+ELECTION [CASE-NUMBER]
+AAAA: PETITIONER/APPELLANT
+VERSUS
+1,BBBB
+2,ELECTORALCOMMISSION:RESPONDENTS
+NOTICE OFAPPEAL
+TAKE NOTICE that the JJJJ appellant being dissatisfied with the Ruling of HER WORSHIP
+CCCC given at the Chief Magistrates Court of Makindye at Makindye on the 13n
+day October 2026 intends to appeal to the High Court of Uganda against the whole of the said
+Ruling·
+The address of service of the Applicant is C/o M/s [NAME] & Solicitors, 3[NAME] Floor
+Buganda Road [NAME],Block 670,[NAME]Box 33268,Kampala.
+[NAME] ON:
+1,The Registrar High court.
+2.The respondents.
+[SEAL]
+20
+ibev
+DATED AT KAMPALA,this.
+.day of
+2026.
+na
+M/S [NAME] [NAME] &Solicitors
+(COUNSEL FOR THE PETITIONER/APPELLANT)
+Lodged in the High Court registry at kampala this.......day.....
+.2026
+REGISTRAR
+Drawn&.FiledBy:
+CS CamSeamner
+
+M/s [NAME]&Solicitors
+KKKK,[NAME][NAME],[NAME]0Box33628,Kampala,
+CS [NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

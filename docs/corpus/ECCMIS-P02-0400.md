@@ -18,6 +18,44 @@ A reply joins issue with the defence, answers only the new matter and raised def
 
 Read against the numbers above — this filing runs to ≈ 1 page with 6 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+AAAA
+APPLICANT
+VERSUS
+RESPONDENTS
+THE 5^” RESPONDENTS AFFIDAVIT IN REPLY
+pg. 1
+1. BBBB
+2. [NAME] V [NAME]
+3. [NAME] V [NAME]
+4. FFFF
+5. ATTORNEY
+GENERAL
+........
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+miscellaneous [CASE-NUMBER] of 2026
+(Arising from Civil [CASE-NUMBER])
+1. That I am employed in the Civil Service of the Republic of Uganda and currently
+serve as the Permanent Secretary and [NAME] Officer of the Ministry of [NAME]
+and [NAME] (hereinafter ''the Ministry"), and I swear this affidavit in reply to
+the affidavit of AAAA sworn in support of this application for an
+interim injunction.
+I, CCCC, an adult male Ugandan of sound mind and the Permanent
+_ecretary of the Ministry of [NAME] and [NAME], c/o Ministry of [NAME] and
+nvironment, Plot [ADDRESS], [NAME] [NAME], Luzira, Kampala, P.O. Box [NUMBER], Kampala
+do hereby solemnly swear and state as follows:
+'
+That I have read and understood the contents of the Notice of Motion and affidavit
+in support, with the assistance of my [NAME] from the [LAW-FIRM], and I am conversant with the facts of this matter by virtue of my office
+my access to the relevant project records, procurement documents, and financing
+correspondence of the Ministry.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,45 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+=VERSUS=
+RESPONDENTS
+day
+1. BBBB
+2. CCCC
+NOTICE OF MOTION
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA
+HOLDEN AT GULU
+MISC. [CASE-NUMBER]&.fe... OF 2026
+ARISING FROM CIVIL [CASE-NUMBER]
+AND
+IN THE MATTER OF SUCCESSION ACT, CAP 162
+AND
+IN THE MATTER OF THE ESTATE DDDD
+2. Costs of this application be provided for.
+TAKE FURTHER NOTICE that the grounds in support of this Application are
+based on the provisions of the law aforementioned and is supported by the Affidavit
+of EEEE. Applicant herein which shall be read and relied
+upon at the hearing but brie by are that;
+1 That the Applicant sued the late DDDD [NAME] [NAME] and [NAME] [NAME] m the
+Chief Magistrate Court of Gulu at Gulu vide Civil [CASE-NUMBER] of _016
+whereby judgement was delivered in the Applicant s lavoi.
+TAKE NOTICE that this Honourable Court shall be moved on the .
+of
+ 2026 as the Applicant will move Court for order that:-
+I. The Respondents substitutes the late DDDD [NAME] [NAME] who was a party to
+Civil [CASE-NUMBER] as the legal [NAME].
+([NAME] under Section 218 of Succession Act Cap 162, Article 126 (2) of the
+1995 Constitution of the Republic of Uganda as Amended S. 98 FFFF 71,
+0.52rl&2ofthe[NAME].1171-l)
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

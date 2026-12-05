@@ -18,6 +18,60 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+THE CHIEF MAGISTRATE COURT OF KAMPALA AAAA
+BBBB. [CASE-NUMBER]
+ (ARISING FROM TAXATION [CASE-NUMBER])
+(ALL ARISING FROM CIVIL [CASE-NUMBER] OF 2025
+
+1. CCCC
+2. DDDD:::::::::::::::::::::::::::::::::::::::::: EEEE
+([NAME] through their lawful Attorney [NAME])
+VERSUS
+FFFF ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: JUDGEMENT DEBTOR
+
+APPLICATION FOR EXECUTION
+(Under order 22 Rule 8 of the [NAME])
+[LAW-FIRM] as counsel for the decree holder apply for
+execution of the decree herein as set forth;
+[CASE-NUMBER] OF 2025
+Date of decree
+31st December 2025
+Where any appeal or stay of execution
+preferred
+[NAME]
+Payment adjustment if any
+
+[NAME] sum
+
+Interest
+nil
+Costs
+UGX 6,018,000
+Total Amount
+UGX 6,018,000
+Judgment debtor
+FFFF
+
+GGGG HHHH
+I pray that the execution be realized by way of PPPP against the judgement debtor unless the
+same pays the costs thereto.
+
+Dated at Kampala this 15th day of September, 2026
+
+ COUNSEL FOR THE JUDGEMENT CREDITOR
+
+Drawn and Filed by;
+[LAW-FIRM]. [ADDRESS] Suite 674
+Plot [ADDRESS]
+P.O. Box [NUMBER]Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

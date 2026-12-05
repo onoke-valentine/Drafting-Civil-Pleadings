@@ -18,6 +18,64 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF JINJAAT JINJA
+AAAA
+-9
+FFFF
+(ARISING FROM CIVIL [CASE-NUMBER] 2023)
+BBBB ttttt APPLICANT
+VERSUS
+HHHH
+APPLICATION FOR EXECUTION
+[NAME] seon3l[NAME] p7lorder[NAME])
+[LAW-FIRM] Box 5333[NAME]62 [ADDRESS]
+[ADDRESS] on behalf of the applican theJudgement creditor hereby apply for the execution of
+the Decree.
+I.Number of the suit
+[NAME].960F 2023
+2.Name of the parties
+1.CCCC
+2.IIII.
+3.Date of the Decree
+20TH/NOVEMBER/2025
+4. Whether any appeal has been preferred from
+the decreel
+NONE
+5.Whether any payment or adjustments have
+2.000,000/=
+been made between the parties subsequent to
+the decree?
+6.Whether any application has been made for
+NONE
+execution
+7.The amount due upon the claim.
+1,000,000/=
+8.The amount of costs awarded
+Ugx3,000,000/=
+9.The name of the person against whom
+execution of the decree is sought.
+1.DDDD
+is required.
+10. The mode in which the assistance of court
+By [NAME] and detention of in civil prison.
+
+Dated at Kampala this
+oen
+2026.
+COUNSEL FOR THE APPLICANT/EEEE
+Drawn & Filed by:
+[LAW-FIRM]
+Plot [ADDRESS],
+[ADDRESS][ADDRESS]
+P.O. Box [NUMBER]KAMPALA.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

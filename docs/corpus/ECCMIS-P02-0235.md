@@ -18,6 +18,90 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+ctvtL sulT No 0125 0F 2026
+[NAME] L [CASE-NUMBER] CREDIT AND FINANCIAL
+AAAA/][NAME] V [NAME]
+BBBB
+[NAME]
+14TH CCCC, 2026
+E OF PARTIES
+rE OF DECREE
+[NAME]
+[NAME]
+|DDDD
+:N EEEE
+[NAME]
+wt-
+BE
+[NAME]
+I
+[NAME]
+AN
+FFFF
+D WITH DATE OF RESULTS
+GGGG, HHHH
+2026, IIII 1,605,980/
+Interest at 966,784/=
+UGX 1,328,000/=
+[NAME]\
+[NAME]
+RE
+[NAME]
+o1
+fourrrr \ /JJJJ
+forrr r[NAME] DECREE oR orHER
+KKKK
+loer[NAME] wtru [NAME]
+: ANY CROSS DECREE
+u[NAME] 1,605,980/=
+AN/LLLL
+23[NAME] DAY OF SEPTEMBER, 2026
+MMMM
+D
+T
+[NAME]
+[NAME] NNNN and ZZZZ
+BBBB
+OOOO
+A
+IIIII
+PPPP
+QQQQ
+RRRR
+[NAME]|S|SSSS [NAME]
+)
+CREDIT AND FINANCIAL SERVICES
+[NAME]
+APPLICANT/ JUDGMENT CREDITOR
+VERSUS
+TTTT
+UUUU
+RESPONDENTS/ VVVV
+[NAME]
+[LAW-FIRM], Counsel for the Applicant/ Judgment Creditor hereby apply for
+tron of the decree herein below set forth
+[NAME]
+We pray
+that a
+warrant of
+arrest be
+issued
+against the
+Respondent
+[NAME] at Jinja this. . .. 2-
+day of
+2026
+WWWW
+1.
+2.
+We,
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

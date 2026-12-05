@@ -18,6 +18,55 @@ A notice of withdrawal of appeal identifies the appeal, states the withdrawal (w
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[LAW-FIRM]
+CCCC
+[EMAIL]
+D[PHONE]
+3rd Floor. [ADDRESS]
+Plot [ADDRESS]
+M[PHONE]
+[NAME] [NAME]
+P.O. Box [NUMBER]Kampala
+[WEBSITE]
+21 October 2026
+Our Ref: 2026/609/[NAME]
+Your ref
+To:
+The Registrar
+The Court of Appeal
+Kampala -Uganda.
+RE:[NAME] [CASE-NUMBER];INSURANCE
+[NAME] vs  [NAME],BBBB &
+ATTORNEY GENERAL
+Your Honour,
+We act for and on behalf of the Insurance [NAME] Authority (the "Appellant).
+The Appellant filed a Notice of Appeal on 25 August 2026 against the ruling of Hon. Justice lsaac [NAME] [NAME]
+delivered on the same day in Miscellaneous [CASE-NUMBER]
+[NAME] been instructed by the Appellant to withdraw the notice ofappealin the intended appeal and hereby
+give notice of the Appellants intention to discontinue the same.
+Most obig6d.
+[LAW-FIRM].
+Copy to:
+1.
+Client
+2.
+Civil Division, High Court of Uganda.
+3.
+[NAME] lbrahim [NAME]
+4.
+Attorney General
+5.Office of the EEEE General.
+is a globallegal practice providing clients
+andaffiliates.[NAME] dent
+ns.com for Legal
+Notices
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

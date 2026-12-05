@@ -18,6 +18,100 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+[NAME]
+[NAME] [CASE-NUMBER]
+ARISING FROM CIVIL [CASE-NUMBER]
+
+BBBB=JUDGEMENT CREDITOR/JJJJ
+
+VERSUS
+
+CCCC
+=JUDGEMENT DEBTOR/RESPONDENT
+
+APPLICATION FOR EXECUTION OF THE DECREE
+0.DDDD
+We the plaintiff, being the decree holder, apply for execution of the decree set
+forth below
+
+CIVIL [CASE-NUMBER]
+1
+Name of suit
+
+EEEE
+- PLAINTIF
+
+[NAME]
+- DEFENDANT
+
+3
+Name of Parties
+
+1 7/08
+/ 202
+6
+4
+Date of
+[NAME]
+/JUDGEMENT
+
+NO
+[NAME]
+
+5
+Any [NAME] prefered
+from the [NAME]
+
+10,0/=
+
+6
+Payment of adjustment
+made, if any
+
+NONE
+
+7
+Previous [NAME], if
+any
+
+PRINCIPAL
+[NAME]
+ OF
+ 400,000/= WITH
+KKKK
+
+AT
+20,0/= FFFF 01/04/2026
+
+GGGG
+.
+8
+Amount with interest
+due upon the decre or
+other relief granted
+thereby toge
+ther with
+particulars of any cro
+s -
+decre
+
+9
+Amount of costs, if any,
+awarded
+
+CCCC
+
+10
+ Against whom to be
+executed
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

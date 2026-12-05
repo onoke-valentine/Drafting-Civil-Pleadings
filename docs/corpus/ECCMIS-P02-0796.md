@@ -18,6 +18,48 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF THE UGANDA
+IN THE CHIEF MAGISTRATES' COURT OF IBANDA AT IBANDA
+r [CASE-NUMBER].0190 aF 2026
+AAAA
+AND CREDIT SOCIETY LIMITED
+PLAINTIFF
+VERSUS
+1. BBBB
+2. CCCC
+3. MMMM
+:::::]::: DEFENDANTS
+RE: APPLICATION FOR DEFAULT JUDGMENT
+Your Worship,
+This court issued sumrnons on summary suit on endorsed plaint to be served upon the
+defendants.
+The defendants were effectively served on 10ft 10912026 by one [NAME] [NAME] of
+[LAW-FIRM]. The affidavit of service to is on court record.
+The defendants have however failed to file in their application for leave and defend the
+suit within the prescribed time of 10 days as it was required by law.(Ref o.3613(1).
+Herein, I pray that default Judgment be entered against defendants as prayed in endorsed
+plaint. Attached hereto are draft copies of the decree for your necessary action.
+Much obliged.
+DDDD T}EEEE
+Court: Default Judgment is hereby entered for the plaintiff against defendants under the
+provision of civil procedure Rules.
+FFFF my hand and seal of this honorable court on this.,.....,,.day
+{
+:
+I
+I
+of.
+2026.
+MAGISTRATE
+-L
+l::::r
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

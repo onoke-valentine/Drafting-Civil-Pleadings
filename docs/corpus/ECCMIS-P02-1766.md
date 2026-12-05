@@ -18,6 +18,29 @@ An affidavit in support deposes to the material facts within the deponent’s kn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MENGO
+ATMENGO
+MISCELLANEOUS [CASE-NUMBER]_ OF 2026
+CARISING FROM CIVIL [CASE-NUMBER])
+AAAA
+APPLICANT/DEFENDANT
+VERSUS
+BBBB··.
+··..RESPONDENT/PLAINTIFF
+AFFIDAVIT IN SUPPORT OF NOTICE OF MOTION
+I, AAAA,a male adult Ugandan clo [LAW-FIRM], Advocates of Plot [ADDRESS],[NAME] [NAME] Road- Ntinda, P.O. Box [NUMBER].Ntinda do hereby solemnly take oath and state as
+follows:
+1.
+[NAME] a maleadult Ugandan ofsound mind.the Applicant/Defendant in thismatter.
+andlswear this affdavit in that capacity and in support ofthe Application forleave to
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

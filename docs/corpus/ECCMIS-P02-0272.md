@@ -18,6 +18,35 @@ An application for taxation seeks taxation of the lodged bill by the Taxing Offi
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT MAKINDYE
+TAXATION [CASE-NUMBER] OF 2026
+(BBBB [CASE-NUMBER] -324 OF 2026)
+HHHH:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::PLAINTIFF
+IIII
+CCCC ::::::::::::::::::::::::::::::::::::::::::i::::::::::::::::::::::DEFENDANT
+DDDD
+TO:
+CCCC
+TAKE NOTICE that Hearing of the above case has been fixed on the
+2026 at ................ [NAME] in the fore/afternoon' or thereafter
+heard in this Court.
+Day of
+as the case can be
+EEEE is made on your behalf, by yourself' your pleader or someone ty law
+authorized to act for you, rhe plaintifls bill of costs shall be taxed and a ruling made in your
+absence.
+GIVEN under my hand and seal of this Court on this
+day of
+2026.
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

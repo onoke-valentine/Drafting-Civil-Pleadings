@@ -18,6 +18,54 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT MBARARA
+EXECUTION APPLICATION NO…………. OF 2026
+(ARISING FROM TAXATION [CASE-NUMBER])
+(ARISING FROM CIVIL [CASE-NUMBER])
+AAAA :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+APPLICANT
+VERSUS
+BBBB ::::::::::::::
+RESPONDENT
+NOTICE TO SHOW CAUSE WHY EXECUTION SHOULD NOT ISSUE
+(UNDER ORDER 22 CCCC 282)
+TO:
+BBBB
+C/O M/[LAW-FIRM] & LEGAL
+CONSULTANTS.
+9th DDDD,
+Plot [ADDRESS]
+P.O. Box [NUMBER],
+KAMPALA
+WHEREAS the plaintiff has made an application to this court for
+execution of the order vide Taxation [CASE-NUMBER]
+
+against you for payment of a total of Shs. Shs. 4,981,000/=( Four
+Million nine hundred eighty one thousand shillings only )being half
+of the dully taxed costs of the suit and costs subsequently incurred.
+YOU ARE HEREBY required to appear in person or your advocate
+duly instructed before this honorable court on the ………………….
+day of ………………………. 2026 at .....................[NAME] to show
+cause why execution should not be issued against you.
+GIVEN UNDER my hand and seal of the court this ................... day
+of ............................ 2026
+_____________________
+DEPUTY REGISTRAR
+Extracted & filed by:
+M/[LAW-FIRM]
+Plot [ADDRESS], High Street,
+[ADDRESS], Ground Floor,
+[NAME]. Bank of Uganda
+P.O. Box [NUMBER],
+Mbarara.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

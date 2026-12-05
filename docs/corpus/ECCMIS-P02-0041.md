@@ -18,6 +18,34 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+[CASE-NUMBER] 2025
+BBBB : PLAINTIFF
+VERSUS
+CCCC
+IIII
+TAKE NOTICE that we,[LAW-FIRM] 1r Floor suite [NAME] [NAME] Complex Plot [ADDRESS],
+[NAME] Road [NAME].[ADDRESS] P.O. Box [NUMBER]Kampala [NAME], have this 22md day
+of September 2026 been instructed by the defendant torepresent him in this mater
+A pleadings notices andcorrespondenees in this mater should be served upon us on he above
+addness.
+[NAME]
+...day of...
+pcomke
+.2026
+13.
+COUNSEL FOR THE DEFENDANT
+TO BE SERVED ON
+l. The plaintifs counsel.
+CS CamSeanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

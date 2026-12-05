@@ -18,6 +18,37 @@ An order of court states the application heard, the parties present, the ruling 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF IBANDA AT IBANDA
+HHHH [CASE-NUMBER] 2024
+IN THE MATTER OF APPLICATION FOR AAAA.
+950,000/= TO [PHONE] [NAME] BY [PHONE] [NAME]
+DDDD ([NAME] [ACCOUNT-NUMBER]).
+COURT ORDER
+IT IS HEREBY ORDERED THAT,
+1. That the respondent (KKKK Uganda ltd) reverses UGX. 950, 000/= to
+[PHONE] registered in the names of DDDD sent by
+[PHONE] in the names of EEEE ([NAME] [ACCOUNT-NUMBER]).
+2. That No order as to costs.
+day of
+H/W FFFF
+MAGISTRATE
+GIVEN UNDER my hand and seal of this court this
+2026 at Ibanda.
+UNDER SECTION 98 [NAME], SECTION 33 OF JUDICATURE ACT, [NAME] 52 r 2, 7
+[NAME]
+This application coming up for final disposal this
+day of
+2026 before GGGG for
+Ibanda court, in the presence of the applicant and in the absence of the
+respondent.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,69 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[NAME]
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF WAKISO AT WAKISO
+CIVIL [CASE-NUMBER]
+AAAA:
+PLAINTIFF
+VS
+1.BBBB
+2.CCCC
+3.[NAME]
+APPLICATION FOR EXECUTION OF A DECREE
+We V [NAME] Counsel for the plaintiff in the
+above suit do hereby apply for the execution of decree herein below set
+forth.
+ARISING OUT OF CIVIL [CASE-NUMBER]
+Date of Decree
+5tDec,2024
+Whether any appeal referred from decree
+[NAME]
+Previous application if any with date and
+[NAME]
+result
+As awarded by the decree.
+1.[NAME] amount 41,199,020
+Interest at 10% for 10 years
+2.Interest 10%4,119,902
+General damages
+3.General damages 7,000,000
+Payment of adjustment made, if any
+[NAME]
+[NAME] of the suit awarded
+Not yet taxed
+Total
+52,318,922
+Against whom to be executed
+1.BBBB
+2,CCCC
+3.JJJJ
+DDDD EEEE
+By way of arresting and detaining BBBB,CCCC,
+FFFF defendants
+Dated at Kampala this..
+15t
+day of...
+[NAME]
+282on[NAME]
+LEGAL DEPARTMENT
+mma
+150CT2026
+COUNSEL FOR THE PLAINTIFF
+Sign:
+HEAD OFFICE
+Extracted by;
+GGGG [NAME] Uganda Limited
+Legal department
+Head office [NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

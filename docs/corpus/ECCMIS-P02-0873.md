@@ -18,6 +18,48 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+(CIVIL DIVISION)
+
+MISCELLANEOUS [CASE-NUMBER] [CASE-NUMBER]
+
+AAAA ::::::::::::::::::::::::::::::::::::::::::::: APPLICANT
+
+VERSUS
+
+THE COMMISSIONER FOR LAND REGISTRATION :::::::::::::::::::::::::: RESPONDENT
+
+BBBB
+
+TAKE NOTICE that the Applicant, AAAA, hereby wholly withdraws
+Miscellaneous [CASE-NUMBER] [CASE-NUMBER] (filed on July 11th 2026 admitted on
+21st October) under Order 25 rule 1 of the Civil Procedure Rules.
+
+The Respondent has not been served, has filed no reply, and has taken no step in this cause.
+No costs have been incurred by the Respondent, and the Applicant prays that the EEEE be
+recorded with no order as to costs.
+
+This EEEE is without prejudice to the Applicant's rights and claims, including those pending
+in Civil [CASE-NUMBER] [CASE-NUMBER]
+
+Dated at Kampala this 21st day of October 2026.
+
+AAAA
+APPLICANT (FFFF)
+
+Lodged by:
+AAAA
+P.O. Box [NUMBER], [NAME], Kampala
+Tel: [PHONE]
+Email: [EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

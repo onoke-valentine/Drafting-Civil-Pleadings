@@ -18,6 +18,91 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES' COURT OF MBARARA
+HOLDEN AT MBARARA
+CIVIL [CASE-NUMBER]
+AAAA -IIII:PLAINTIFF
+VERSUS
+JJJJ
+TO
+The Trial Magistrate,
+Chief Magistrate Court Of Mbarara,
+at Mbarara.
+Your [NAME],
+RE:APPLICATION FOR JUDGEMENT IN DEFAULT
+The aboverefers wherein werepresent the plaintiff
+The summons to file an application for leave to appear and defend this
+suit were issued on the 3rd day of September 2026 for service onto the
+defendant herein.
+The said summons were consequently extracted and served onto the
+defendant by KKKK [NAME] Court process server attached te
+M/s M/S [NAME] 8s [LAW-FIRM] who subsequently deponcd
+affidavit of service lA copy of the afdauit of seruice is on court
+record)
+The defendant has since failed/defaulted in filling an application for
+leave to appear and defend this suit within the prescribed time as
+required by the law.
+In the premises, we hereby apply for judgment in default of filling an
+application for leave to appear and defend this suit as per Order 36
+Rule3. Order 9 Rule 3 and Order 5 and 10 of the Civil Procedure Rules
+and pray that costs of the suit be granted to the plaintiff.
+Much [NAME]
+CS CamSeamner
+
+m
+0
+sma
+For, M/[LAW-FIRM].
+COURT Upon the application of the plaintiff, Judgment in defaiult
+BBBB against the defendants in favor of the plaintiff for
+recovery of Ugx.8,160,000/=(Eight Million One Hundred Sixty
+Thousand Uganda shillings only) and Costs of the suit under Order
+36Rule3(2) of the Civil Procedure Rules [NAME] 71-1 as prayed for.
+CCCC of this Honorable Court this
+day of..
+2026.
+MAGISTRATE
+Extracted by:
+M/[LAW-FIRM].[NAME]
+[NAME] [NAME].Bank of Uganda
+1st Floor Suite [NUMBER]
+P.O. Box [NUMBER],Kampala
+CS CamSeamner
+
+IN THE CHIEF MAGISTRATES COURT OF MBARARA
+THE REPUBLIC OF UGANDA
+HOLDEN AT MBARARA
+CIVIL [CASE-NUMBER]
+DDDD ss PLAINTIFF
+VERSUS
+MMMM
+DECREE
+This matter coming up for final disposal on the.
+·....day Of...
+2026,before EEEE,Magistrate, in ti
+of all parties.
+[NAME];
+l. The defendants pay to the plaintiff the decretal sum of
+Ugx.8,160,000/=(Eight Million One Hundred Sixty Thousand
+2. The defendants pay to the plaintiff Costs of this suit
+Uganda shillings only)
+C
+CCCC of this honorable court this
+C....
+2026
+MAGISTRATE
+M/[LAW-FIRM]
+[ADDRESS],Plot [ADDRESS]
+[NAME] Bank of Uganda
+CS CamSeamner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

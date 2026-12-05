@@ -18,6 +18,91 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+2.
+THE REPUBTIC OF UGANDA
+!N THE COURT OF APPEAT OF UGANDA AT KAMPALA
+crvrl APPEAT No.[NAME]tfu. oF 2026
+(ARTSTNG FROM [NAME] [NAME]|T NO. 0245 [NAME] 2023)
+AAAA (U) tl[NAME] ================= [NAME][[[NAME]
+VERSUS
+BBBB =================== ft[$p[NAME]
+MEMORANDUM OF APPEAT
+CCCC (U) tl[NAME], the obove nomed [NAME],
+oppeols to the Court of Appeol of [NAME] ogoinst the whole of the obove
+mentioned decision on the following grounds nomely;
+The leorned triol Judge erred in low ond foct when she held thot there
+wos no legolly enforceoble controct between the [NAME] ond the
+Respondent, thereby occosioning o miscorrioge of justice.
+The leorned triol Judge erred in low when she held thot the insuronce
+controcts between the [NAME] ond the Respondent were illegol for
+controvening Section 62(1) of the lnsuronce Act, [NAME]. l9l whereos not,
+thereby orriving of o wrong decision.
+The leorned triol Judge erred in low when she held thol there ore
+currently no exceptions to Section 62(1) of the lnsuronce Act, [NAME]. l9l ,
+without giving due regord to Section 62(2) of the some Act, which
+empowers the lnsuronce [NAME] Authority to provide for the
+poyment of premiums in ony other monner, thereby occosioning o
+miscorrioge of justice.
+The leorned triol Judge erred in low when she held thot the lnsuronce
+[NAME] Authority [NAME] Ref. No. [NAME]/[NAME]|121181431 doted 3lst
+December 2018 ([NAME] l2), which provides for the poyment of premiums in
+instolments ond the issuonce of policies on credit, wos inconsistent with
+the lnsuronce Act ond could not stond, thereby occosioning o
+miscorrioge of justice.
+The leorned triol Judge erred in low ond foct when she foiled to find thot
+the Respondent, hoving obtoined ond benefited from the insuronce
+3.
+4.
+5
+
+6.
+cover extended by the [NAME], wos lioble to poy the premiums due
+thereon, thereby occosioning o miscorrioge of .iustice.
+The leorned triol Judge erred in low ond foct when she foiled to properly
+evoluote the evidence on record, which wos unchollenged os the
+Respondent did not file o defence, thereby orriving of o wrong decision.
+It is proposed to osk the Court for orders thot;
+The Appeol is ollowed ond the judgment ond orders of the leorned
+Judge [NAME] JJJJ be set oside.
+The proyers mode in the triol Court be gronted os proyed for by the
+[NAME].
+ln the olternotive, the motter be remitted to the High Court for
+determinotion of the issues left unresolved.
+The [NAME] be ordered to poy the costs of this Appeol ond the costs
+in the Court below.
++<
+,... doy of .
+86
+M
+2.
+3.
+4.
+[NAME] of [NAME] this
+2026
+L
+tu
+....t.
+M/[LAW-FIRM]
+(COUNSEL FOR THE APPELLANT)
+To: The [NAME] of the Court of Appeol of [NAME].
+Copies to be served on:
+The Respondent
+LODGED in the [NAME], of [NAME] this ............ doy of ..
+D/REGISTRAR
+DDDD:
+M/[LAW-FIRM]
+[ADDRESS]
+Plot [ADDRESS], [NAME] [NAME], [NAME]
+3'd Floor, Suite Nos. l-6
+P.O. Box [NUMBER], [NAME]
+2026
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,88 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+crv
+[CASE-NUMBER] v [NAME] [U] LTD V [NAME]
+MMMM N/AAAA
+[NAME]
+BE
+[NAME]
+BBBB
+CCCC
+E OF PARTIES
+E OF DECREE
+[NAME]
+24TH DAY OF AUGUST. 2026
+[NAME]
+[NAME]
+AN
+[NAME]
+UP
+[NAME]
+TO
+OF
+DDDD
+WITH DATE OF RESULTS
+EEEE
+THE DECREE OR OTHER
+FFFF
+HER WITH PARTICULARS
+GGGG
+UGX '1,000,000/= remaining since UGX
+200,000/= was paid
+lnterest at 436,800/=
+[NAME]\iI
+ON
+HHHH
+OF CERTIFICATE OF
+[NAME]
+[NAME]
+[NAME]
+[NAME]
+IIII
+[NAME]
+JJJJ
+rHe nrpua[NAME] oF ucA
+r ru rs e c sr er ruaclsrmlo[NAME],tll[NAME]
+[NAME]=[NAME]
+ARISING OUT OF MISC
+([NAME]|KKKK
+)
+SSSS [U] LTD
+APPLICANT/ JUDGMENT CREDITOR
+VERSUS
+LLLL
+RESPONDENT/ JUDGMENT [LAW-FIRM], Counsel for the Applicant/ Judgment Creditor hereby apply for
+tion of the decree herein below set forth
+crvrl sutT No 0099 0F 2026
+[NAME]
+We pray
+that a
+warrant of
+arrest be
+issued
+against the
+Respondent
+day of
+2026
+[LAW-FIRM]
+We,
+[NAME]
+D at Jinja this.. .
+[NAME]
+[NAME]
+NONE BY THE APPLICANT
+[NAME]
+TAX,
+UGX 1,300,000/=
+*\
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

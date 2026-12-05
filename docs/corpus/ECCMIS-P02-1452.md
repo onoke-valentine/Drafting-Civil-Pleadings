@@ -18,6 +18,63 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+ELECTION PETITION [CASE-NUMBER] 2026
+(Arising out of Election [CASE-NUMBER])
+AAAA
+80008588
+APPELLANT
+-V [NAME]
+1.BBBB
+2. THE ELECTORAL COMMISSION : RESPONDENTS
+MEMORANDUM OF APPEAL
+EEEE,the above-named Appellant being dissatisfied and aggrieved
+by the Judgment and Orders made by CCCC K.
+GGGG delivered on the l3t day ofOctober2026 appeals to the CourtofAppeal
+of Uganda against the said Judgment and Orders on the following grounds
+namely:
+GROUND OF APPEAL
+The Learned Trial Judge erred in law and fact when she struck out Election
+[CASE-NUMBER] without affording a hearing to the parties on an issue
+framed by the court and not addressed by the parties, thereby occasioning a
+miscarriage of justice,
+WHEREFORE it is proposed to ask this Honourable Court to allow the Appeal
+with costs and Orders that
+a)  The Appeal be allowed and the Judgment and Orders of the [NAME] be
+setaside.
+b) That the Respondents pay the Costs of this [NAME] in the Court below.
+[NAME] this...
+aP
+dayof.cce
+............2026
+28'
+M/[LAW-FIRM]
+COUNSEL FOR THE APPELLANT
+CS CamScanner
+
+To be served on
+1. M/[LAW-FIRM]
+[ADDRESS], [NAME] [NAME]
+P.O. Box [NUMBER],Kampala.
+2. THE LEGAL DEPARTMENT OF THE ELECTORAL COMMISSION.
+LODGED in the High [NAME] this.25th.day of..9ctober.2026
+[NAME]
+REGISTRAR
+[NAME] and filed bui
+M/s [NAME] & [LAW-FIRM],
+Plot [ADDRESS],[NAME] [NAME]
+[NAME] Kololo [NAME] Road
+[NAME] [NAME] Avenue
+P.O. Box [NUMBER]Kampala [NAME]
+CS [NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

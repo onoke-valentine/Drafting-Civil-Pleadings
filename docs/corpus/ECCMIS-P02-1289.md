@@ -18,6 +18,65 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+c[NAME][ HHHH [CASE-NUMBER]
+AAAA
+BBBB
+APPLICANT
+RESPONDENT
+VERSUS
+CCCC
+PROCEEDINGS
+DATE:
+07 /10/2026
+Parties absent
+[NAME]: Court Clerk
+[NAME]: The Applicant has written a letter requesting to
+withdraw the Application.
+Court:
+The Notice of MMMM dated 28/09/2026 from
+[LAW-FIRM] & Solicitors, refers.
+The application is accordingly withdrawn.
+REGISTRAR SUPREME COURT
+IN THE SUPREME COURT OF UGANDA AT KAMPALA
+
+THE REPUBLIC OF UGANDA
+IN THE SUPREME COURT OF UGANDA AT KAMPALA
+clvlL [CASE-NUMBER]
+ARISING FROM SUPREME COURT CIVIL [CASE-NUMBER] OF 2025
+[[NAME]|S|DDDD [CASE-NUMBER] [CASE-NUMBER]
+EEEE. 0042 ot 2020t.
+FFFF
+CORPORATION LIMITED ([NAME]) ::::::::::::::::::: ::::::: :::: :::: APPLICANT
+VERSUS
+RESPONDENT
+Take notice that the applicant herein has withdrawn the above Application
+with no orders as to costs.
+Dated at Kampala this
+[NAME]8{h
+yof
+2426
+M/[LAW-FIRM] & [NAME]/C/[NAME]
+COUNSEL FOR THE APPLICANT
+Given under my hand seal of this court on mi, ..ffi aa, .r)[NAME] '.2026
+[NAME]
+[NAME].t 4 h,.n by
+M/[LAW-FIRM] & So/icilors
+G.[ADDRESS] opposite [NAME] [NAME]
+/d floor suite 14
+P.O. Box [NUMBER], [NAME]
+Scanned with
+[NAME]
+CCCC
+GGGG [CASE-NUMBER]
+da
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

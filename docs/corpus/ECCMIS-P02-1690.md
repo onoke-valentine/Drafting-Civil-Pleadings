@@ -18,6 +18,81 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[SEAL]
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT JINJA
+AAAA...
+...OF2026
+(ARISING OUT OF CIVIL [CASE-NUMBER] 2025)
+1.BBBB
+2.CCCC
+3.DDDD
+APPLICANTS
+VERSUS
+JJJJ:
+RESPONDENT
+APPLICATION FOR EXECUTION
+[SEAL]
+[NAME]22r.7AND8(2)..32[NAME]
+[LAW-FIRM], Counsel for the applicant do hereby apply
+for execution of a decree herein below set forth.
+Case No.
+Civil [CASE-NUMBER]
+Name of the Case
+BBBB
+CCCC
+[NAME] V [NAME]
+KKKK
+Date of decree/Consent Judgment
+15th June 2026
+Amount with interest due upon the
+[NAME] alia,that the tenants on the suit
+order or othet relief granted thereby
+property comprised in Plot [ADDRESS]
+together with particular of any cross
+Road, Jinja,[NAME] 1365 Folio 7,together
+decree.
+with all buildings and structures
+thereon. shal vacate the property
+within two (2) months from the date of
+the Consent and give vacant
+possession.
+Costs awarded
+[NAME]
+Against whomi to be executed
+EEEE and the tenants
+and/or occupants of the suit property
+who have failed andlor refused to
+vacate and give vacant possession in
+compliance with paragraph 3 of the
+Consent Judgment.
+
+[NAME] in which the assistance of the
+[NAME] possession.
+court is required
+[LAW-FIRM],declare that what is stated herein
+above is true to the best of our knowledge and belief.
+Dated at [NAME] this..
+210
+....day of...
+0.(33x.2026
+1.
+COUNSEL FOR THE APPLICANT/FFFF
+[NAME]&[NAME] by:
+M/s [NAME],
+1s Floor,[NAME] House
+[NAME] Finance Trust Bank Ltd
+[NAME].[NAME] [NAME],
+Hoima Road,Nansana,
+[SEAL]
+[SEAL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

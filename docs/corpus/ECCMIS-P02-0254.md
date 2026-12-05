@@ -18,6 +18,44 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF LUWEERO AT LUWEERO
+CIVIL [CASE-NUMBER]
+AAAA
+::::PLAINTIFF
+VERSUS
+1.
+BBBB
+2.
+CCCC
+DEFENDANTS
+JOINT SCHEDULING MEMORANDUM
+PLAINTIFF'S CASE
+a. The plaintitf states that on the 17th day of March, 2024, a land sale
+Agreement was entered between the Plaintiff and the lst Defendant upon
+which the lst Defendant sold land comprised in [NAME] Block 643 Plot [ADDRESS]. 16,500,000/=.
+b. Upon payment of the said consideration, the Plaintiff was handed with a
+[NAME] of Title, dully signed transfer forms, passport photos and all the
+necessary requirements which he executed and transferred the said Title
+into his names as the current registered proprietor.
+c. That sometime in the late 2024, the Plaintiff instructed his agent to clear
+the land and prepare it ready for cultivation. However, the Plaintiff was
+informed by his agent that he and his laborers had been prevented from
+accessing and clearing the land by the express instructions of the 2"d
+Defendant.
+d. The Plaintiff states that he has been denied use, vacant possession and
+quiet enjoyment of his land by the 2nd Defendant and that the 2"d
+defendant has trespassed on the same.
+e. That the actions of the l.t defendant amount to breach of land sale
+agreement.
+llPage
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -2,7 +2,7 @@
 
 **2041 civil filings, each published individually.** This register lists every civil filing identified in part 02 of the 2026-12-04 ECCMIS all-pleadings OCR checkpoint (6,994 documents; 2,041 civil (-CV-) matters), in corpus order. No filing is screened out, merged into a family, or deduplicated. Criminal and other non-civil matters are outside this library. Parts 01 and 03 are not present on the connected Drive.
 
-Anonymisation: each entry carries a sequential `ECCMIS-P02-` reference only. Party, advocate, firm, judge, docket, date, station and filename identifiers are withheld and must not be reconstructed. The register is a drafting-structure reference; it is not legal advice. Verify current law and practice with a qualified lawyer.
+Each page carries the full anonymised plain text of the filing below its profile: the body is normalised from the OCR of the scanned document (five filings were additionally AI-redrafted into clean plain text), and where a scan yielded no extractable text the page says so. Anonymisation: each entry carries a sequential `ECCMIS-P02-` reference only. Party, advocate, firm, judge, docket, date, station and filename identifiers are withheld and must not be reconstructed. The register is a drafting-structure reference; it is not legal advice. Verify current law and practice with a qualified lawyer.
 
 | Ref | Type (OCR classification) | Related exemplar |
 |---|---|---|

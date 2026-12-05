@@ -18,6 +18,138 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 8 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+I
+THE REPUBLIC OF UGANDA
+[NAME] c[NAME] xo.flfff.or zozo
+[NAME]
+IN THE MATTER OF TRANSFER OF MOTOR V [NAME]
+AAAA. [PLATE]
+BBBB
+APPLICANT
+VERSUS
+CCCC ::::=::=::=::RESPONDENT
+(Under [NAME]. 98 [NAME], an$[NAME]l [NAME]
+TAKE NOTICE that on *"
+^t 4 .
+dav ol
+u1 \)'t[NAME]11r[NAME] in the afternoon or soon there;lter as
+herein can be heard. this Honourable Court shall be moved o
+s. t 7l-
+)
+counsel for the appl
+n an application for.
+2026
+icant
+I . An Order permitting and or directing Ministry of CCCC & transport to transfer
+ownership of Motor Vehicle REG. No. [PLATE] into the name
+BBBB.
+2. Costs in the cause.
+TAKE FURTHER NOTICE that this application is brought under the
+alorementioned provisions of the law and is based upon the grounds and reasons set
+out in the supporting affidavit of BBBB lodged herewith but
+briefly that;
+A. The applicant [NAME] the above mentioned motor vehicle from its current
+registered owner (hereinafter referred to as the seller).
+B. The [NAME] gave the applicant physical possession of the vehicle and its [NAME]
+Book.
+C. The applicant is desirous of having the Motor Vehicle registered into his name
+BBBB but the seller is not in position to sign transfer since
+the vehicle is still in names of the importer
+D. That it is in the interest pl. justice th
+DATED ar Kampala,r,l......\1...... auy of
+e\ction be granted.
+cl+8r
+2026.
+at this ap
+J","J
+hand and seal ol this
+APPLICANT
+,, \t$
+[NAME] under my
+}[NAME](;[NAME].A
+day of
+2026
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT MAKINDYE
+NOTICE OF MOTION
+
+--
+THE REPUBLIC OF UGANDA
+EEEE]FFFF u{.(c oF 2026
+IN THE MATTER OF TRANSFER OF MOTOR V [NAME]
+AAAA. [PLATE]
+GGGG
+I, BBBB of [NAME] Road.Makindye,Makindye Division
+Kampala District, do hereby solemnly affirm and state as follows:
+l. That I am an adult malc Ugandan of sound mind and therefore competent to
+make this declaration.
+2. That I am thc lawful owner of motor vehicle Registration No. [PLATE],
+Chassis No. [NAME]2[NAME]100021875 [NAME]: 351926003 [NAME] HHHH
+3. That I wish to have the said motor vehicle verified before the transfer is
+cffccted which I bought from [NAME]|[NAME],IIII
+4. That I make this declaration in support of my application to the Ministry of
+CCCC and Transport fbr registration of the said motor vehicle in my names
+and to l-urnish prool of ownership.
+5. That hereto annexcd arc copies of the [NAME], National Identity Card, and
+Motor Vehicle [NAME] Form. The same are attached as evidence in support
+of this declaration, which is instituted as a cry for help, as the Applicant is
+desirous of having thc said motor vchiclc registcred in his name.
+6. That what is stated hereinabove in paragraphs 1,2,3, 4,, and 5 is true and
+corrcct to the bcst olnry kno.ufi'dgc and bclicf. ,2.\ t\ I
+[NAME] at [NAME],hi. .........[NAME]...........da) ", -[NAME]
+.............2026.
+By thc said BBBB
+DEPONENT
+L
+rj
+U
+<,
+(;
+[PHONE]
+('()[NAME]. t-
+o
+RATE
+IN [NAME] JJJJ(;[NAME] [NAME].[NAME] ()F MAKINDYE AT MAKINDYE
+AFFIDAVIT
+[NAME]3sroner
+
+I
+I
+KKKK
+LLLL I\[NAME](;VVVV]'S MMMM
+NNNN,R OF MOTOR V [NAME]
+AAAA. [PLATE]
+[NAME],OOOO
+[NAME],[NAME]
+VERSUS
+CCCC
+RESPONDENT
+o[NAME],)t
+This application for transt'er of Motor Vehicle make HHHH coming up lbr
+disposal this l9'h day of October, 2026 before PPPP
+BBBBB Magistrate , upon perusal of the application, al'fidavit in support and
+documents attached the application is granted with the following orders:-
+L The Applicant presents a physical Motor Vehicle Reg. No. [PLATE]
+CHASSIS: [NAME]72[NAME]100021875 to CCCC before
+transfer.
+2. A copy of [NAME] Book be presented to CCCC before
+transfer.
+3. Ministry of CCCC transfers motor vehicle upon verification of above
+mentioned documents.
+No costs to the application.
+I so order.
+[NAME] lgth day of
+October,2026.
+0
+[NAME]
+[NAME]
+MISC [CASE-NUMBER]!RRRR
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.
