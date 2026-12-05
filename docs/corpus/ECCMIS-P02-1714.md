@@ -18,6 +18,60 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+1. AAAA
+IN THE CHIEF MAGISTRATE'S COURT OF BBBB
+THE REPUBLIC OF UGANDA
+CCCC==============
+2, DDDD
+No. of Suit
+Costs
+Name of parties
+Date of decree
+execution of a decree herein below set forth.
+Previous Application if any
+[LAW-FIRM] Counsel for the Decree holder do hereby apply for
+[NAME] sum
+APPLICATION FOR EXECUTION OF DECREE( (0. 22 [NAME])
+General damages
+Amount paid
+Total sum
+EEEE.
+CIVIL SUIT NO, 031 OF 2022
+FFFF
+GGGG
+HHHH
+VERSUS
+Against whom to be executed
+Dated at Jinja this
+OF 2026
+S=er--==z=
+DEFENDANTS
+As above
+As above
+05/05/2025
+N/A
+1,500,000/=
+======
+PLAINTIFF
+4,358,000/=
+1,000,000/=
+[NAME]
+6,858,000/=
+1.
+AAAA
+2. DDDD
+We pray that execution be issued by way of [NAME] and
+[NAME] of the Judgment [NAME] in Civil prison in
+order to recover the said sum.
+day of...etobe... 2026.
+co[NAME] IIII
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

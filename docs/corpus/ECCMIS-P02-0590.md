@@ -18,6 +18,69 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA,BBBB
+[NAME] [NAME],[NAME] [NAME] [NAME].tr[NAME]
+crvrl [CASE-NUMBER] 0t 2026
+DDDD & FINANCE LTD :::::::::::::::::r:: PLAINTIFF
+VERSUS
+EEEE : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :SSSS
+TTTT rOR FFFF
+Your Worship.
+RE: CIVIL SUIT 0624 [NAME] 2026 - GGGG & FINANCE
+LTD VS  [NAME],[NAME].
+The above Suit was instituted against the Defendant by way of Ordinary
+Plaint. The summons to file a defence were duly served upon the
+defendant by [NAME] [NAME] a Court [NAME] Served attached to Nakawa
+Chief Magistrates Court. Copies of the [NAME] of Service and the
+summons are attached for ease of reference.
+The Defendant have failed and /or deliberately refused to file a Written
+Statement of Defence as required Under Order 8 Rule I of the Civil
+Procedure Rules [NAME]l 71-1
+{l'
+XXXX at I(ampala this
+day of October 2026.
+Plaintiff.
+Court: Default Judgment is hereby entered against the defendant under
+9 Rule 5 and 6 of the Civil Procedure Rules as prayed with costs.
+Given under my [NAME] and [NAME]! of this Court this
+Day
+of
+2026.
+HHHH
+MAGISTRATE
+f\tr+;
+
+IIII Of UGANDA
+JJJJ KKKK [NAME]
+crvrl., surT No 624 0t 2026
+GGGG & LLLL)
+PLAINTIFF
+VERSUS
+EEEE : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :DEFENDANT
+DECREE.
+The matter coming up for final disposal on
+day of
+................,2026 before His Worship HHHH, Magistrate, in
+the presence of the Plaintiff and in absence of the Defendant.
+MMMM t[NAME];
+l. A default judgement is entered against the Defendant.
+2. The defendant shail pay the Plaintiff Ugx 4,000,000 (Uganda
+Shillings Four I\{illion).
+3. Interest on the outstand.ing [NAME] at Court rate from the date of filling
+until payment in full.
+4. Costs to the Suit.
+Given under my [NAME] and Seal of this Court
+day of
+2026.
+T,NNNN
+I\4tr[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

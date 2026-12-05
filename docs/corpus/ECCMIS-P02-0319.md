@@ -18,6 +18,72 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+CIVIL [CASE-NUMBER]
+OF2026
+AAAA
+([NAME])...
+·.APPELLANT
+VERSUS
+BBBB,[NAME]
+UNION...
+..RESPONDENTS
+MEMORANDUM OF APPEAL
+The Appellant brings this appeal to the Court of Appeal of Uganda, against the
+decision of the Industrial Court ofUganda dated 9th ofJuly 2026 in the [NAME]
+[NAME] Claim No, 31 of 2015 on the following grounds;
+1. The learned trial Judge erred in law in declaring the 2009 amendment to
+the lst Respondents [NAME] [NAME] [NAME] and [NAME] [NAME]
+legally invalid for lack of individual employee consultation under the
+Employment Act Cap: 226, thereby improperly mixing administrative
+policy dissemination with the statutory power of the National FFFF
+Council to enact binding workplace policies under Section 8(1] ofthe [NAME]
+Act Cap. 210
+2. The learned trial Judge erred in fact by making contradictory findings that
+the 2009 [NAME] [NAME] [NAME] was never disseminated or brought
+into force prior to March 2013, thereby ignoring documentary evidence
+establishing operational knowledge and stafr complaints as early as
+October 2009
+DDDD to ask this Honourable Court for the following orders and
+declarations:
+a) That this Appeal be allowed.
+b) Costs in this Honourable Court be awarded to the appellant.
+
+DATED at Kampala this
+1544
+day of.
+[NAME]+oboy
+.2026.
+COUNSEL FOR THE APPELLANT
+TO:
+The Registrar
+Court of Appeal of Uganda
+DDDD to serve copies on;
+M/s [NAME] 8 [LAW-FIRM]
+Buganda Road [NAME]
+Plot [ADDRESS],Buganda Road,
+P.O. Box [NUMBER],
+Kampala,
+Lodged in the
+Court of Appeal Registry on this
+day of
+2026.
+REGISTRAR
+Drawn & filed by:
+The Legal Department,
+AAAA,
+Plot [ADDRESS],[NAME] [NAME],
+[NAME]
+[NAME] Box 6329
+Kampala- Uganda
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

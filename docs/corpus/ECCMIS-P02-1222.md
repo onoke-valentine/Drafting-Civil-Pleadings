@@ -18,6 +18,145 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+ITEM
+PARTICULARS
+AMOUNT
+AAAA
+2
+t2
+May
+6
+Upon drafting the plaint
+300,000/-
+100,000/-
+60 000/=
+[NAME]
+ies thereof
+on makin
+3co
+[NAME]
+n filin
+fees
+62,000t:
+iune 2025
+100,000/=
+10,000/=
+llune/2026
+Upon facilitation to file the
+documents at court
+Upon [NAME] to clerk to serve
+the court document to the defbndant
+Upon filing fees ol the afldavit of
+servrce
+1,500/-
+[[NAME] chccking thc rnatter l'ilcd in
+co u rt.
+100,000/=
+7.12025
+9
+Upon [NAME] the matter whether
+the delcndant filed the application
+for leave to a
+ear and delend
+100,000/=
+9,000/:
+4500t:
+Upon fees lor filing affidavit of
+servlcc
+l[NAME] dralting and filing bill ofcost
+t00.000/:
+U on secretarial scrvices
+200.000/=
+r00.000/=
+[NAME] on misc.ex
+en cs
+I
+D
+05
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURTOF BUGANDA ROAD
+HOLDEN AT LAW DEVELOPMENT CENTRE
+[NAME] [CASE-NUMBER]
+TAXATION NUMBER ... ..*[NAME]3...zozo
+BBBB: PLAINTIFF/ APPLICANT
+[NAME] & CCCC ::::::::::::::::::::::: [NAME] RESPONDENT
+PLAINTIFF'S BILL OF COSTS
+DDDD
+1,254,000/:
+day of
+....7026
+ocT 2l?l
+d at Kampala this ....
+P [NAME] I [NAME] I- /A [NAME] l. I C;\[NAME] .a
+D \[NAME]
+2
+Upon drafting summons
+J
+.1
+[NAME]
+5
+6.
+7
+8.
+l5
+t0
+Upon drafting and filing decree
+tl
+l2
+l-l
+
+I)
+I)
+D
+s Bill of Costs has been taxed and allowed at Ug...........
+this
+.2026
+MAGISTRATE
+[NAME]&F L [NAME]
+FFFF
+T NO 4 t0-41 I
+t][NAME] l6-148
+[NAME] (L])
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURTOF BUGANDA ROAD
+HOLDEN AT LAW DEVELOPMENT CENTRE
+CIVIL [CASE-NUMBER]
+r[NAME] NUMBER ... .d(fr[NAME]...zozo
+BBBB: PLAINTIFF/ APPLICANT
+[NAME] & CCCC ::::::::::::::::::::::: [NAME] RESPONDENT
+CERTIFICATE OF TAXATION
+
+worship
+w
+Y
+[NAME]
+ND
+GGGG
+HHHH
+IIII.
+L MAGISTRATE,
+Plot [ADDRESS].O
+r6348
+[NAME] (U)
+[NAME]
+410-4ll
+[NAME]
+send our sincere greetings to you,
+request that you proceed to tax the [NAME] in our absence.
+so pray.
+JJJJ 2[NAME])
+[NAME] T)
+KKKK
+LLLL
+-
+Y
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

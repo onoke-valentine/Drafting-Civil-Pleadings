@@ -18,6 +18,118 @@ A trial bundle is an indexed, paginated compilation (pleadings → applications/
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 10 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THEREPUBLIC OFUGANDA
+IN THE HIGH COURT OF UGANDAAT KAMPALA
+(COMMERCIALDIVISION)
+CIVIL[CASE-NUMBER]
+(ARISINGFROM [CASE-NUMBER])
+AAAA......
+·.APPLICANT
+VERSUS
+1. BBBB ([NAME] through his lawful attorney [NAME] [NAME])
+2.GGGG......
+.·.RESPONDENTS
+AFFIDAVIT IN REPLY
+CCCC of C/[LAW-FIRM] & [NAME] 11
+DDDD,EEEE,1ST [NAME] 26933
+KAMPALA, solemnly swear and state on oath as follows:-
+1. THAT Iam an [NAME] male Ugandan of sound mind the Respondent herein andI
+swear this affidavit in that capacity.
+2. THAT withall ableguidanceofmy [LAW-FIRM] & Solicitors
+Ihave read and understood the contents of Civil [CASE-NUMBER]
+together with the Affidavit in support of the Application sworn by [NAME]
+[NAME] the Managing Director of the Applicant and thus address you inreply as
+hereunder.
+3. [NAME] [NAME]wear this Affidavitin Reply
+to the Applicants Application and the matters deponed to herein are within my
+knowledgesave where otherwise stated.
+4.[NAME] been advised by my [LAW-FIRM] & Solicitors
+which advice[NAME] believe to be true that the Applicants explanation that the
+delay was occasioned by difficulties with the ECCMIS portal is untenable and
+does not suficiently explain the Applicants failure to take the necessary steps
+within the prescribed time.
+5. THAT all the parties in the matter are linked to the ECCMIS system and the
+Applicant cannot reasonably attribute its failure to comply with the prescribed
+timelines solely to the ECCMIS portal without placing before this Honourable
+
+[NAME] demonstrating thealleged technicaldifficulties andhow
+such difficulties prevented the Applicant from taking the requisite steps.
+6. THAT the Applicant had previously filed Miscellaneous [CASE-NUMBER] in the High Court of Uganda at Kampala Commercial Division seeking
+extension of time within which to file a Notice of Appeal.
+7. THAT the said Miscellaneous [CASE-NUMBER] was subsequently
+withdrawn by the Applicant.
+8. THAT the filingand subsequent withdrawal ofthe said application demonstrates
+that the Applicant was aware of the applicable timelines and the need to seek the
+intervention of Court but has nevertheless continued to pursue further
+proceedings relating to the same matter.
+9. THAT the present Application is therefore not the first occasion on which the
+Applicant has sought indulgence of Court in relation to the time within which to
+pursue its intended appeal.
+10.THAT this is a very old matter which has been before the Courts for
+approximately thirteen (13) years, and the Respondent has already endured
+prolonged litigation in pursuit of finality
+11.THAT the continued filing of applications seeking extension of time and/or other
+interlocutory reliefs has the effect of prolonging the litigation and delaying the
+Respondent fromenjoying the fruits of successive litigation and/or the benefit of
+the orders and decisions already made in the matter.
+12.THAT the Applicant has not demonstrated any sufficient or compelling reason
+why, after such a prolonged period of litigation the Respondent should be
+subjected to further delay.
+13.[NAME] the [NAME] pursueitslegalremedies inaccordance
+with the law suchright ought to be exercised within the prescribed timelines and
+cannot be used to perpetually keep the Respondent in litigation
+14.THAT the Respondent has been and continues to be prejudiced by the Applicants
+continued delay and repeated applications particularly given the age of the
+matter and the length of time that has elapsed since its commencement.
+
+15.THAT it is in the interests of justice and the need for finality in litigation that the
+Applicant be held to the applicable procedural timelines and that the present
+Application be dismissed for want of sufficient cause.
+16.[NAME] advised by my [LAW-FIRM] & Solicitors,which
+advice I verily believe to be true that the Applicant has not placed before this
+Honourable Court sufficient grounds to warrant the exercise ofits discretion in
+the Applicant's favour.
+17.THAT the Applicants reliance on alleged difficulties with the ECCMIS portal
+without sufficient evidence establishing the nature duration and effect of the
+alleged difficulties, cannot by itself constitute a satisfactory explanation for the
+prolonged delay.
+18. THAT the Applicant has also failed to satisfactorily account for the period
+between the expiry of the relevant time and the filing of the present Application
+including the circumstances surrounding the withdrawal of Miscellaneous
+[CASE-NUMBER]
+19.[NAME] believe that allowing the present Application would further delay
+the conclusion of a matter that has already been before the Courts for
+approximately thirteen (13) years and would occasion further prejudice to the
+Respondent.
+20.THAT in the circumstances I pray that this Honourable Court be pleased to
+dismiss Civil [CASE-NUMBER] with costs.
+21.[NAME] affidavitinoppositionofanapplicationforOrders under Civil
+[CASE-NUMBER]
+22.THAT whateverIhave stated herein is true to the best of my knowledge save for
+advice of my [LAW-FIRM] & Solicitors.
+
+SWORN at KAMPALA this 22h day of September2026
+By the said BBBB
+AM
+DEPONENT
+BEFORE ME
+LLLL
+[NAME]
+P.O. Box [NUMBER][NAME]
+[NAME]
+18
+[NAME] [LAW-FIRM] and Solicitors
+Plot [ADDRESS],
+1m Floor EEEE
+P.O. Box [NUMBER],
+Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

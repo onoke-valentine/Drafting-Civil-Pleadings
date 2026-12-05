@@ -18,6 +18,44 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA*BBBB
+IN THE CHIEF MAGISTRATES, COURT OF IBANDA AT IBANDA
+I [CASE-NUMBER].0191 0F 2026
+CCCC
+DDDD
+PLAINTIFF
+VERSUS
+1. EEEE
+2. KKKK{[NAME] J
+3. FFFF
+[NAME]
+DEFENDANTS
+[NAME]: GGGG
+Your Worship,
+This court issued sumlnons on summan' suit on endorsed plaint on 1[NAME] lA9D026 ta he
+served upon the defendants.
+flre defendants were eft-ectively served on l0t1' l09[NAME]26 by one [NAME] [NAME] of
+[LAW-FIRM]. The aftrdavit of service' to is on coutt record.
+'l'he defendants have however tailed to file ir, their application fbr leave and del"end the
+suit u,itl-rin the prescribed tirne of 10 days as it was required by laiv.(Ref o.3613(1).
+Herein, I pray that default Judgment be entered against deiendants as pra,ved in endorsed
+plaint. Attached hereto are draft copies of,the decree tbr your necessaly action.
+Much obliged.
+[NAME]
+FOR THE PLAINTIFF
+Court: Default "ludgrnent is hereb;, entered fbr tlre plaintiff against defendants under the
+provision of civil procedure Rules.
+[NAME] tl[NAME] my hand and seai of this honorable court on this..........day
+(}
+2026.
+I\{NNNN
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

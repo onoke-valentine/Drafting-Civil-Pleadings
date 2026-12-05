@@ -18,6 +18,35 @@ A list of authorities lists enactments first (with current Cap. numbers), then d
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA HOLDEN AT MBALE
+CIVIL [CASE-NUMBER]
+M/AAAA======
+======APPELLANT
+[NAME]========
+VERSUS
+==== RESPONDENT
+BBBB
+1. [NAME]. [NAME] [NAME] &[NAME] vs  [NAME] [CASE-NUMBER] [NAME]
+2.
+Kampala District Land Board &Anor vs National Housing and
+[NAME] Corporation Civil [CASE-NUMBER] [NAME]
+3. [NAME] [NAME] [NAME] vs  [NAME] Ltd Civil
+[CASE-NUMBER] [NAME]
+4. [NAME] vs  [NAME] [CASE-NUMBER]
+[NAME]
+Dated at Kampala this 20tn day of october 2026
+[NAME]
+RESPONDENT
+DRAWN & FILED BY:
+Respondent
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

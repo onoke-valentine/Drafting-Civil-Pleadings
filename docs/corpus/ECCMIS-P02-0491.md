@@ -18,6 +18,45 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE SUPREME COURT OF UGANDA AT KAMPALA
+[NAME] [CASE-NUMBER]
+[NAME] [NAME][CASE-NUMBER]&Courtof [NAME]
+[CASE-NUMBER]
+Arising From High Fort Portal Court Civil [CASE-NUMBER]
+Arising From Fort [NAME] Chief Magistrates Court Civil [CASE-NUMBER]
+AAAA
+APPLICANT
+VERSUS
+1. BBBB
+2. CCCC
+RESPONDENTS
+DDDD/[LAW-FIRM]
+Under Rule 24 of the ludicature ([NAME] Courts) Rules
+TAKE NOTICE that we [LAW-FIRM], 2nd Floor [NAME] House [NAME] Jinja-
+Road, ([NAME] to [NAME] [NAME] Hotel), P.O. Box [NUMBER], Kampala [NAME], have been instructed
+by the Plaintiff herein to take over the conduct of this application going forward.
+Accordingly, all notices, pleadings, correspondences and any other Court process
+on the aforementioned address.
+R
+A
+COUNSEL FOR THE
+To be served on (via ECCMIS);
+1. The Registrar- Supreme Court
+2.M/[LAW-FIRM]
+3. [LAW-FIRM] - Counsel for the Respondents
+Drawn & Filed [NAME];
+[LAW-FIRM]
+[NAME] House,2nd [NAME] Jinja Road
+([NAME] to [NAME] [NAME] Hotel)
+P.O. Box [NUMBER]Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

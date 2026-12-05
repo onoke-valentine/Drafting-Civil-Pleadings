@@ -18,6 +18,126 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+BBBB, CCCC[CASE-NUMBER] OF 2026
+(DDDD [CASE-NUMBER]'[CASE-NUMBER] OF 2026\
+EEEE......,......,.,.. PLAINTIFF
+VERSUS
+FFFF............,.,... DEFENDANT
+PLAINTIFF'S BILL OF COSTS
+ITEM
+DATE
+PARTICULARS
+AMOUNT (UGX)
+GGGG
+UGX
+1
+8108t2026
+[NAME] of plaint and
+preparation of documents for
+filin
+100,000
+2
+9t0812026
+[NAME] and printing co[NAME] of
+plaint and documents for filing
+and service
+20,000
+3
+10t0812026
+Payment of court filing fees
+50,000
+4
+11t08t2026
+[NAME] incuned in
+arranging and instructing a
+process server to effect
+service upon the defendant
+60,000
+5
+20t08t2026
+[NAME] ex[NAME]
+relating to preparation,
+commissioning and filing of
+affidavit of service
+20,000
+6
+15t09t2026
+[NAME], printing and
+uploading of application for
+default judg ment on ECCMIS
+7
+15109t2026
+Court fee relating to
+application for default
+3,000
+8
+21t0912026
+[NAME] and obtaining of
+decree following delivery of
+20,000
+I
+Court fee for decree
+6,000
+10
+100,000
+20,000
+iudqment
+iudqment
+21t09t2026
+21t09t2026
+[NAME] at court for
+delivery of judgment and
+consequential proceedings
+
+30,000
+[NAME] of taxation
+hearing notice and [NAME]
+Bill of Costs
+23t09t2026
+11
+20,000
+[NAME], scanning,
+photocop[NAME] and u[NAME]
+of taxation documents on
+ECCMIS
+23t09t2026
+12
+3,000
+a
+ication
+Court fee for taxation
+23t09t2026
+13
+100,000
+[NAME] miscellaneous
+expenses incuned in the
+conduct and recovery
+proceedings, including
+telephone communication,
+photocop[NAME], trans[NAME],
+interneudata and related
+ex
+[NAME]
+[NAME]
+14
+552,000/=
+TOTAL
+la this 23rd daY of SePtember 2026.
+EEEE
+APPLICANT
+D
+AND FILED BY:
+THE APPLICANT
+Dated at
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

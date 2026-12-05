@@ -18,6 +18,68 @@ An ordinary plaint opens with the court caption (court, station, docket line), s
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 10 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[NAME]
+CIVIL [CASE-NUMBER]
+BBBB
+PLAINTIFF
+VERSUS
+1. CCCC
+2. DDDD
+DEFENDANTS.
+AFFIDAVIT OF SERVICE
+I EEEE of Ibanda Chief Magistrate’s Court P.O. Box [NUMBER]Ibanda swear
+by the [NAME] [NAME] that the facts deponed by me in this Affidavit are the truth and
+nothing else but the truth.
+1. That 1 am a [NAME] [NAME] Ugandan of [NAME] [NAME], a [NAME] [NAME] by designation
+attached to Ibanda Chief Magistrate’s Court and swear this Affidavit in this capacity.
+2. That on the 28th day of July 2025, I received Summons in summary Suit to be
+served upon the Defendants; CCCC and [NAME] [NAME].
+3. That on the 13th day of August 2025 at around 8:00am, with the help of the loans
+officer one [NAME] [NAME], I proceeded to the residence of the 1st Defendant
+one CCCC which is located in [NAME] village [NAME] [NAME],
+[NAME] Ward, [NAME] Town Council [NAME] District. Upon reaching her home,
+she was there. I greeted her and told her the purpose of my visit. She read through
+the Court document that I had taken to serve her. I explained to her the details of the
+[NAME] and she seemed to have understood.
+4. That I requested her to acknowledge receipt which she did and signed on my return
+copy. A copy is hereto attached as ANNEXTURE “A”. While serving her,
+photographs were taken and copies are hereto attached as JJJJ “B” and
+“C” respectively.
+5. That I continued to the residence of the 2nd Defendant one [NAME] [NAME] which is
+located in [NAME] 1, [NAME] parish, [NAME] Ward, [NAME] Division Ibanda
+Municipality. I met him in [NAME] trading Centre while he was heading to Ibanda
+town. I greeted him and told him the purpose of approaching him. I read for him the
+content in the Court document and explained for him the details and he seemed to
+have understood.
+court
+7 6 SEP
+THE REPUBLIC OF UGANDA^
+
+T
+BEFORE ME
+[NAME]
+[NAME]/COMMISSIONER FOR OATHS.
+1
+service was dully done upon the
+6. That I requested him to acknowledge receipt which he did and signed on my return
+copy. A copy is hereto attached as ANNEXTURE “A” where the first Defendant
+had signed. While serving him a photograph was taken and a copy is hereto attached
+as ANNEXTURE “C”.
+7. That I swear to this Affidavit that the Court
+Defendants in the manner stated herein above.
+8. That all what I have stated herein above is true and correct to the best of my
+knowledge, information and belief.
+Sworn at [Ibanda]. This.5>)[NAME].day of.
+2025
+BY [EEEE]....... (
+[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

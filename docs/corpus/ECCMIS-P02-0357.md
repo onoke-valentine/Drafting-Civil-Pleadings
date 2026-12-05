@@ -18,6 +18,110 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 10 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+AAAA
+BBBB
+oF 2026
+MISC [CASE-NUMBER] THE MATTER OF TRANSFER OF MOTOR V [NAME] I{CCCC
+REG NO. [NAME]( 8r6Q
+DDDD
+===[NAME],AAAAA
+VERSUS
+THE CHIEF' LICENSING OFFICER
+EEEE==
+=========BBBBB{[NAME]
+afternoon or soon thereafter as counsel for the applicant herein can be heard, this
+Honorable Court shall be moved on an application for.
+1. An order permitting and directing Ministry of works and transport to transfer
+ownership of Motor vehicle REG I{FFFF( 8l6Q into the names of YYYY
+ZZZZ
+2. Costs in the cause.
+GGGG I{[NAME] that this application is brought under the aforementioned
+provisions of the law and is based upon the grounds and reasons set out in the
+supporting affidavit of DDDD lodged herewith but b efly that.
+A. The applicant purchased the above mentioned motor vehicle from its current
+registered owner (hereinafter referred to as the seller).
+B. The seller gave the applicant physical possession ofthe vehicle and its [NAME] Book.
+C. The applicant is desirous of having the Motor Vehicle registered into his name
+DDDD but the seller is not in position to sign transfer since the
+vehicle is still in names of the importer.
+D. That it is in the interest ofjustice that this application be granted.
+[NAME] at [NAME] *'" 'o. u': ":""^*[f:'-i:..{^............
+[NAME]\
+GIVEN under my hand and seal of this Court this. . . . I.. .\... day of October,2o26
+'[NAME] r{orrcE ::::T"'i$' :;} ;:::";i,";ii fJ:t'!'s .,",."u,,,,n"
+MAGISTRATE
+HHHH
+
+IIII
+IN THE MATTER OF THE OATHS ACT, CAP 2I, LAWS OF UGANDA
+AND
+IN THE MATTER OF THE STATUTORY JJJJ, CAP 24
+AND
+IN THE MATTER OF SUPPORT OF APPLICATION FOR TRANSFER OF
+OWNERSHIP OF MOTOR V [NAME]{ KKKK. [PLATE]
+AND
+LLLL A MMMM
+I, DDDD a resident of NNNN,MAKINDYE
+DIVISION,KAMPALA DISTRICT . Do hereby affirm and state as follows;
+1. THAT I am an adult male Ugandan of sound mind.
+2. THAT I am the owner of motor vehicle REG NO. [PLATE], CHASSIS NO.
+c[NAME]21-OO38rO.
+3. THAT the said motor vehicle be taken for verification before transfer is done,
+4. THAT I make this Declaration to furnish proof of ownership of the said motor
+register the said motor vehicle in my names.
+5. THAT What is declared herein above in paragraph 1,2,3, and 4 is true and
+correct to the best of my knowledge and belief.
+DECLARED at Kampala, By the said DDDD this 16th day of
+October,2O26
+DDDD (HHHHH
+BEFORE ME,
+A [NAME]
+s
+0
+AFFIDAVIT IN SUPPORT OF NOTICE OF IIIII{
+-L)*J,
+1
+5280
+
+THE REPUBLIC OF UGANDA
+[NAME],OOOO
+[NAME] [CASE-NUMBER],1.q'!,L.. oF 2c,26
+IN THE MATTER OF MOTOR V [NAME] I{CCCC
+[NAME]{D
+IN THE MATTER OF AN APPLICATION FOR TRANSFER OF OWNERSHIP OF
+MOTOR V [NAME]
+[NAME]{PPPP
+==========APPLICANT
+\KKKKK
+THE CHIEF LICENSING OFFICER
+EEEE==
+========LLLLL
+ORDER
+This application for transfer of Motor vehicle make QQQQ coming up
+for lrnal disposal this 19rE day of October,2O26 before RRRR
+NNNNN [NAME], upon perusal of the application, affidavit in support
+and documents attached the application is granted with the following orders;-
+1. The applicant presents a physical Motor vehicle REG NO. [PLATE],
+TTTT, to ministry of works and transport before
+transfer.
+2. A copy of [NAME] be presented to Ministry of works and transport before
+transfer.
+3. Ministry of works and transport transfers, motor vehicle upon verification
+of the above mentioned documents.
+No cost to the [NAME].
+I so order.
+[NAME] this l9rH day of
+October,2O26
+H/W VVVV
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

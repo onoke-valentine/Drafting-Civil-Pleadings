@@ -18,6 +18,53 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MAKINDYE AT MAKINDYE
+MISC.[NAME].....
+·..OF2026
+IN THE MATTER OF MOTOR V [NAME].NO.[PLATE]
+AND
+IN THE MATTER FOR AN APPLICATION FOR TRANSFER OF A MOTOR
+AAAA
+[NAME]
+VERSUS
+1.BBBB
+2.CCCC
+[NAME] &TRANSPORT:·
+HHHH
+NOTICE OF MOTION
+(Under Section 98 c.[NAME],andO.52R.1and2C.[NAME])
+TAKE NOTICE that on the
+.dayof.....
+·..2026 at..oclock in the
+forenoonlafternoon or soon thereafer as counsel for the applicant herein can be
+heard, before this Honourable Court on an application for
+An order permiting and or directing the ChiefLicensing [NAME] Ministry of[NAME] and
+Transport to Transfer Motor Vehicle Registration.
+TAKE FURTHER NOTICE that this application is based upon the grounds and
+reasons set out in the supporting affidavit of DDDD lodged herewith but
+briefly that;
+e) The Applicant purchased the above mentioned motog vehicle from [NAME]
+Credit U) [NAME] under the chatel mortgage agreement herein after refered
+to as the seller).
+D The seller gave the Applicant physical possession of the Motor vehicle and its
+log book and all the necessary documents but the Chief Licensing Officer
+Ministry of [NAME] and Transport cannot effect transfer
+g) The Applicant is desirous of having the said motor vehicle urgently registered
+in his names and uses the said Motor vehicle without any restrictions.
+[NAME] Kampala this...
+h) That it is in the interest ofjustice that this application be granted.
+33d
+.....dayof...
+[NAME]
+..2026
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

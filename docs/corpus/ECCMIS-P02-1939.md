@@ -18,6 +18,40 @@ A notice to show cause particularises the order/direction breached or the act re
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF [NAME]
+AAAA
+EXECUTION [CASE-NUMBER] 2026
+(Arising from [NAME] Claim [CASE-NUMBER])
+DDDD
+APPLICANT
+=VERSUS=
+BBBB.·..
+...RESPONDENT
+NOTICE TO SHOW CAUSE WHY EXECUTION CCCC)
+TO:
+BBBB
+Whereas,[NAME] [NAME] Applicant has made application to this court for execution
+oforderldecree in [NAME] No 06of2026by way ofarrest and detention in civil
+prison/attachment of property.3,532,500/= [NAME] million Five hundred Thirty
+Two Thousand Five Hundred Shillings Only) and to date the same remained
+unsatisfied.
+You are hereby required to appear before this court on the· day of
+..2026 at.....oclockto show cause why execution shouldnotbeissued
+in cxccution of thc said order and unless you pay to this court the sum of Ugx.
+3,532,500/= [NAME] million Five Hundred Thirty Two Thousand Five Hundred
+Shillings Only) being the Costs and the Claim amount.
+GIVEN under my hand and the seal of this honorable court this....
+......day Of
+.2026.
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

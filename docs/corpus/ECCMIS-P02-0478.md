@@ -18,6 +18,77 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 10 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MUKONO AT MUKONO
+CIVIL [CASE-NUMBER]
+
+AAAA=======================================PLAINTIFF
+VERSUS
+1. BBBB
+2. CCCC
+3. DDDD         =================DEFENDANTS
+4. UGANDA REVENUE AUTHORITY
+5. EEEE
+
+REPLY TO THE 4TH DEFENDANT’S WRITTEN STATEMENT OF DEFENCE
+1. The Plaintiff reiterates all the averments in the plaint and replies to the 4th
+Defendant’s written statement of defence as follows;
+
+2. The Plaintiff maintains paragraphs 1 to 7 of the plaint and admits the
+contents of paragraph 1 of the 4th Defendant’s written statement of
+defence only to the extent of the address of service of the Defendant and
+wishes to add that the address of service of the Plaintiff shall be c/o M/[LAW-FIRM], [NAME] House, [NAME] [NAME] Mukono, [NAME] [NAME] Mukono [NAME]
+Station, P.O. Box [NUMBER], Kampala, Uganda.
+
+3. In reply to paragraph 2, the Plaintiff asserts that the 4th Defendant was
+joined for purposes of the effective implementation of orders concerning
+the preservation, custody, release and movement of the subject cargo
+because
+their
+officers
+issued
+and/or
+communicated
+instructions
+concerning its release and onward movement and that no monetary
+liability for the Plaintiff’s contractual freight and demurrage claim is asserted
+against them merely by reason of their statutory or custodial roles.
+
+4. In reply to paragraphs 3, 4, 5, 6 and 9 of the 4th Defendant’s written
+statement of defence, the Plaintiff reasserts that the 4th Defendant was
+joined for purposes of the effective implementation of orders concerning
+the preservation, custody, release and movement of the subject cargo and
+that no monetary liability for the Plaintiff’s contractual freight and
+demurrage claim is asserted against them merely by reason of their
+statutory or custodial roles.
+
+5. The Plaintiff shall further assert that it does not seek to impose any
+contractual debt on the 4th Defendant.
+
+DATED at Mukono this___________day of _________________2026
+
+______________________________
+[LAW-FIRM]
+[COUNSEL FOR THE PLAINTIFF]
+
+Drawn and filed by
+[LAW-FIRM]
+[NAME] House, [NAME] [NAME]
+[NAME] [NAME] Mukono [NAME] Station
+P.O. Box [NUMBER], [NAME]
+Tel: [PHONE] | [PHONE]
+Email: [EMAIL]
+[WEBSITE]
+
+   19th
+      October
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

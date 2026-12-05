@@ -18,6 +18,52 @@ A chamber summons opens with the caption and application docket line, identifies
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 1 annexure reference — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+AAAA
+BBBB.....
+OF2026
+CCCC:DDDD
+VERSUS
+EEEE & 52 ORS [NAME] members of FFFF
+[NAME].......DEFENDANT()
+CHAMBERSUMMONS
+[NAME].1r8[NAME]71-D
+GGGG parties atend the this honorable Court on this.
+Of.
+..day
+2026 at 9:00am [NAME] fore/afternoon or sooner as the Applicant/Counsel
+for the Applicant shall be heard on orders that
+a) A representative Order be granted to the Applicant
+b) Costs of the Application be provided for
+TAKE NOTICE that the grounds for this Application is supported by the Affidavit of [NAME]
+[NAME].which shall be read and relied up on during the hearing but briefly they are;
+1. That the Applicant an artificial person with capacity to sue or be sued in its own right
+1.
+(Copy of the certificate ofineorporation hereto attached as annexure "A").
+That the Defendant(s) is (are) indebted to the Applicant to a liquidated sum of
+Shs10.596000[NAME] million fve hundred ninety-six thousand shillings) plus penalty and
+interest.
+2.1
+That it is in the best interest of justice that a [NAME] Order be granted to the
+[NAME] Plaintiff.
+Dated this.
+dayof.
+.2026
+[NAME]
+4.S
+COUNSELFOR THE APPLICANT/DDDD
+Given undermy hand and seal of this Court this
+day of.
+2026
+[SEAL]
+CHIEF MAGISTRATE/MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,107 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 1 page with 7 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT
+MAKINDYE
+MISC.[CASE-NUMBER]
+oF 2026
+IN THE MATTER OF THE NATIONAL AAAA
+[NAME]
+AND
+IN THE MATTER OF AN ORDER BBBB
+[NAME]960,926/=CCCC: [PHONE] [NAME]
+DDDD [PHONE] IN THE NAMES
+EEEE .
+FFFF
+=== APPLICANT
+VERSUS
+GGGG =========RESPONDENT
+TAKE NOTICE that this Honourable Court shall be movec{ on the
+dav of
+2026 at _
+[NAME] in the forenoon or soon thereafter as
+Counsel for the Applicant may be heard for orde'rs that:
+1) The [NAME] be compellccl to re.verse. the sum of UGX 960,926/=
+( Nine hundred sixty thousand Nine hundred twenty six shillings Only)
+erroneously sent by thc' Applicant.
+2) The said funds be redirected from HHHH (Tel No.
+IIII: ID NO:IIII: [PHONE]) to the
+Applicant FFFF (Tel No. [PHONE].
+3) Costs of this application be providetl for.
+GROUNDS OF THE APPLICATION
+a) Thc transaction was successfully effcctecl on 20th fl0/2026 at 11:01 am,
+whereby the'Applicant, FFFF (Tel No.
+[PHONE]\, erroneously transferred funds to HHHH (Tel No. :
+[PHONE]).
+b) The saitl transfer was made inadvertently ancl without intention to benefit
+the recipient.
+c) The Respondent has the ability to reverse the transaction but has failed and
+re'fused to do so.
+d) It is iust and equitable
+mone.v be refun
+DATED at Kampala this
+yof
+ded to the Applicant
+2025
+that -flrt
+qr)"aa
+(APPLICANT)
+Lodged in the Court [NAME], this......................dav of
+2026
+RRRR
+NOTICE OF MOTION
+J Under JJJJ Cap.282 and O. 52 r. 1 and 2 of the Civil Procedure Rules
+s.l 71 -11
+
+THE REPUBLIC OFUGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT
+MAKINDYE
+MISC.[CASE-NUMBER]
+oF 2026
+IN THE MATTER OF THE NATIONAL AAAA
+[NAME]
+AND
+IN THE MATTER OF AN ORDER KKKK
+MOBILE MONEY UGX960,926/= CCCC: [PHONE] IN THE
+DDDD [PHONE] IN THE NAMES
+EEEE .
+FFFF
+APPLICANT
+VERSUS
+GGGG =========RESPONDENT
+I, FFFF, C/O of [NAME],Makindye,[NAME]
+Division Kampala District, do solemnly swear anti state as follows:
+\e?!
+TTTT
+E
+a
+CO
+[PHONE]
+[NAME]
+1. THAT I am the Applicant herein and competcnt to swear this affidavit.
+2. THAT the transaction was successfully effected on 20th flO/2O26 at 11:01
+am,whereby I erroneously transferred funds from my number
+[PHONE] to HHHH [PHONE]
+3. THAT the said transfer of UGX 950,926/= was made inadvertently and
+in error.
+4. THAT the said funds were not intended for the recipient named above.
+5. THAT upon discovering the error, I made efforts to notify the
+Respondent to reverse the transaction, but no action has been taken.
+6. THAT the Respondent has the technical capacity to reverse the
+transaction.
+7 . THAT it is in the interest of iustice that this Honourable Court orders the
+reversal of the said funtls.
+8. THAT what is stated herein is,^tgue to the best of my knowledge and belief.
+SWORN at Kampala this !!day of r:c-[NAME]2026
+OATHS
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

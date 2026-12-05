@@ -18,6 +18,55 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+IN THE CHIEF MAGISTRATES' COURT OF MAKINDYE AT MAKINDYE
+[NAME].
+OF2026
+ARISING FROM TAXATION APPLICATIONS [CASE-NUMBER] & 68 OF 2026
+ARISING FROM MISC.[CASE-NUMBER] 2025
+[LAW-FIRM]
+APPLICANT
+VERSUS
+BBBB
+RESPONDENT/HHHH
+[NAME]& 35
+We Ms [NAME]& [LAW-FIRM] Counsel for the Applicant hereby apply for execution
+and recovery of the taxed costs as herein below set forth;
+Suit Number.
+[NAME] 86 0f2026&68 of2026(Arising from
+Misc.[CASE-NUMBER])
+Whether any appeal preferred
+[NAME]
+Payment or ajustment if any
+[NAME]
+Taxed Costs in Tax [NAME]. [CASE-NUMBER]
+2,678,000/=
+Taxed Costs in Tax [NAME] [CASE-NUMBER]
+22.248.000/=
+Total amount payable
+24,926,000/
+Against whom the order is enforceable
+BBBB [NAME]
+[NAME] in which the assistance ofthe court is
+By way ofarrestanddetentonincivil prison
+required.
+Dated at Kampala this
+day ofOctober 2026
+[NAME]
+COUNSELFOR THE APPLICANT
+DRAWN BY:
+[LAW-FIRM]
+Plot [ADDRESS],EEEE,KKKK
+P.O. Box [NUMBER]KAMPALA
+TEL:344746/251044
+FAX:344749
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

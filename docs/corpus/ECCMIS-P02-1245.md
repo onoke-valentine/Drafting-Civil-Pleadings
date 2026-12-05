@@ -18,6 +18,86 @@ A witness statement identifies the witness and capacity, sets out the facts with
 
 Read against the numbers above — this filing runs to ≈ 1 page with 12 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF MBARARA AT MBARARA
+Civil [CASE-NUMBER]
+AAAA:
+FFFF
+VERSUS
+5R2024
+BBBB
+CCCC
+I, DDDD a male adult Ugandan of sound mind aged 36 years, a
+resident of [NAME] Kampala District do hereby state as follows;
+1. That I am an employee of the plaintiff company since the year 2013 andI
+am a witness in this matter.
+2. That victoria Motors insured the vehicle Reg No. [PLATE] with the
+Plaintiff for a period between O8tn day of February 2019 to o7th day of
+February 2020 and an insurance policy for comprehensive was duly
+issued out and the premium was thereof paid. (See copy of the [NAME]
+schedule marked as "A").7E2
+3. That on the 18th day of November, 2019 Motor vehicle Reg. No. [PLATE] belongs to insured [NAME] Motors) while parked in the parking lot
+was knocked by the vehicle Reg No.[PLATE] [NAME] which was being
+driven by Mr [NAME] (Defendant causing damages on it.
+4. That the insured immediately contacted us and we met the defendant who
+initially agreed that he would compensate for the damages caused however
+later refused.
+5.That we advised the insured to take out a police report and as well fill a
+claim form and attach a copy of quotation which the company bases on to
+make payments.
+6. That we further appointed [NAME] [NAME], [NAME] [NAME], [NAME] and
+[NAME] to do assessment of the damages and advise accordingly.
+2
+253
+ay
+
+7. That the [NAME] completed a report that we among others based on and
+made payment to the insured.
+8.That usually, in our kind of work, the insurer may pay cash in licu of
+damages, repair the vehicle or replace the vehicle depending on the nature
+Of the accident in question. (See a copy of the receipt of payment
+marked"B").
+[SEAL]*3
+9. That those payments were paid basing on the fact that the insured and
+plaintiff had an existing contract of insurance and a detailed assessment
+report provided to the plaintifr by [NAME] [NAME], [NAME] [NAME],
+[NAME] and [NAME].
+10.
+That we contacted the [NAME] of [NAME] [NAME] consults Limited
+requiring them to engage the Defendant so that he could make good of the
+damages he caused.
+11.
+That it is a principle in insurance that when a claim is paid, all rights
+of recovery are transferred to the Insurance Company.
+12.
+That when the [NAME] failed to amicably recover from the
+Defendant we engaged services of [NAME] for recovery.
+13.
+This statement made by me accurately sets out the evidence that I
+would be prepared, if necessary to give in this Honorable Court as a
+witness.
+14.
+This statement is true to the best of my knowledge and belief as
+evidence.
+Dated this
+0
+day of..hwpto
+2024.
+Signed by the said;
+[SIGNATORY]
+[SIGNATORY]
+[SIGNATORY]
+Drawn and [LAW-FIRM] &s Solicitors
+Plot [ADDRESS],
+[ADDRESS] [NAME]7&[NAME],
+EEEE 5483,[NAME].
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

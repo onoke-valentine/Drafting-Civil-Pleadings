@@ -18,6 +18,139 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[NAME]
+ITEM
+PARTICULARS
+AMOUNT
+AAAA
+Upon drafting the plaint
+300,000/:
+Upon drafting summons
+100,000/:
+n makin
+U
+3co ies thereol
+60.000/=
+72,000/:
+I )une 2025
+i 00,000/:
+/!une/2026
+Upon [NAME] to clerk to servc
+the court document to the defendant
+Upon filing fecs ofthe affidavit of
+service
+ti on filin
+fees
+10.000/:
+1,500/=
+Upon checking the matter filed in
+court.
+r00.000/-
+107.12025
+Upon [NAME] the matter whether
+thc delendant filed the application
+lor leave to a
+ear and defend
+100.000/:
+and filin
+decree
+U on draliin
+9,000/=
+4500/:
+Upon lees lor fi ling alfidavit of
+t-[NAME] drafting and filing bill ofcost
+servrce
+100.000/=
+200.0001=
+l1 l[NAME] lsc.cx
+ncs
+tJ
+100.000/=
+I,289,500i-
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURTOF BUGANDA ROAD
+HOLDEN AT LAW DEVELOPMENT CENTRE
+CIVIL [CASE-NUMBER]
+[NAME] NUMBER ....ca..4 ttzoza
+BBBB: PLAINTIFF/ APPLICANT
+CCCC
+DEFENDANT/ RESPONDENT
+PLAINTIFF'S BILL OF COSTS
+DDDD,
+day of
+ted at Kampala this
+[NAME]
+NNNN/[NAME],[NAME]]
+[i [NAME] ?l?]
+2026.
+1
+May
+I
+2
+.,
+4
+c
+5
+Upon facilitation to file the
+documents at court
+0
+6.
+7
+8.
+I
+9
+l0
+lt
+l2
+t3
+Upon secretarial services
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURTOF BUGANDA ROAD
+HOLDEN AT LAW DEVELOPMENT CENTRE
+CIVIL [CASE-NUMBER]
+r[NAME] NUMBER .... [NAME]6.[NAME]zozo
+BBBB: PLAINTIFF/ APPLICANT
+CCCC
+DEFENDANT/ RESPONDENT
+EEEE
+Bill of Costs has been taxed and allowed at Ug
+this
+.....dav of ..........
+2026
+MAGISTRATE
+wN & tjl[NAME] uY
+[NAME])lr[NAME] ( [NAME])[NAME] l:l.A lS t,i[NAME] l,t)
+-tNo4t0-4ll
+[NAME] t6348
+PPPP (U)
+I).
+
+LIMITED
+[NAME] (U)
+410-41I
+x 16348
+FFFF
+Plot [ADDRESS].O
+MAGISTRATE.
+CHIEF MAGISTRATE,
+our worship,
+GGGG
+e send our sincere greetings to you,
+e request that you proceed to tax the Bill of costs in our absence.
+e so pray.
+CC OCT [NAME]
+[NAME] I)
+ii
+HHHH
+: CIVIL [CASE-NUMBER] [NAME] V
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

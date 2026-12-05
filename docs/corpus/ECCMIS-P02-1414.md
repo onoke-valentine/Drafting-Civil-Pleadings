@@ -18,6 +18,48 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+CIVIL [CASE-NUMBER]
+ARISING FROM MISCELLANEOUS [CASE-NUMBER]
+AAAA c[NAME] DIVISION
+[NAME] [NAME]
+VERSUS
+BBBB: RESPONDENT
+NOTICE OF APPEAL
+TAKE NOTICE that [NAME] [NAME] being dissatisfied with the decision of the [NAME] Justices
+[NAME] [NAME] [NAME] [NAME] [NAME] [NAME] [NAME] [NAME] given at the Court of
+Appeal o[NAME] at Kampala on dhc [NAME] dy ofJuly 2026 intends to appeal to the Supreme
+Court against the whole of the decision
+The address of the Appellant is [LAW-FIRM] [NAME] 4 2nd Floor [NAME] House Plot [ADDRESS]
+[NAME] Street P.O. Box [NUMBER]Kampala.
+Itis EEEE to serve copies of this noticc on Bank of[NAME]
+[NAME]
+2026
+[LAW-FIRM]
+CCCC
+To: The Registrar of the Court ofppealofUganda nt Kampala
+Lodged in he Court ofAppeal at [NAME] this
+27th
+.dnyof.
+[NAME]
+2020
+[NAME]
+D
+D/REGISTRAR
+Drawn& Filed byi
+[NAME] lhoauae
+[NAME] adFloor nssy [NAME]
+[NAME] [NAME]
+DO Box201209
+[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

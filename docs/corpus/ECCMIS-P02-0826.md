@@ -18,6 +18,55 @@ A summons for directions issues where pleadings are closed and fixes a direction
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MBARARA AT MBARARA
+CIVIL [CASE-NUMBER]
+
+AAAA :::::::::::::::::::::::::::::::::::::::::::::::: PLAINTIFF
+VERSUS
+BBBB ::::::::::::::::::::::::::::::::::::::::::::::::::: DEFENDANT
+
+SUMMONS FOR DIRECTIONS
+
+CCCC attend the Learned Trial Magistrate in
+Chambers at Mbarara Court on the ............ day of ................ 2026 at
+........................... [NAME] in the forenoon / afternoon or soon thereafter
+when this Honorable Court can give Directions / Schedules to the Parties as
+to the filing of:
+1. That the matter be referred for mediation.
+
+2. That the suit be fixed for scheduling conference within 45 days from the
+issuance of the summons for direction and unless the time is otherwise
+extended.
+
+3. That the parties be allowed to file witness statements
+
+4. The costs of the application be in the cause.
+
+This summons has been taken out by M/s [NAME] & [LAW-FIRM], Plot [ADDRESS], [NAME] Road, [ADDRESS], 2nd Floor
+[NAME] No.37 & 38, P.O. Box [NUMBER], Mbarara.
+
+Given under my hand and seal of this [NAME] Court this …………….. day
+of ……………….. 2026.
+
+………………………………………….
+MAGISTRATE
+
+To be served onto:
+The Defendant
+
+[NAME] out by:-
+M/s [NAME] & [LAW-FIRM]
+Plot [ADDRESS], [NAME] Road, [ADDRESS]
+2nd Floor, [NAME] 37 & 38,
+P. O.  Box 311, Mbarara
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

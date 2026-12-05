@@ -18,6 +18,41 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+matsiko
+anda [LAW-FIRM]
+Q
+[SEAL]
+[NAME]2nd [NAME] 173520Kampala.
+[WEBSITE]
+Plot [ADDRESS]
+[PHONE]
+M
+[EMAIL]
+Our Ref:[NAME]/44/2026
+26thOctober2026
+Your Ref:
+The Trial Magistrate,
+Chief Magistrates' Court of Buganda Road at Buganda Road
+Your Worship,
+RE:AAAA [CASE-NUMBER] 2026(BBBB)
+CCCC 1OF THE CIVIL PROCEDURE RULES.
+The above subject refers to the matter wherein we continue to represent the Plaintiff.
+We have since been reliably informed by the Plaintiff that the Defendant has fuly paid his
+loan and hence no cause of action exists to continue pursuing this matter They instructed us
+towithdraw the matter.
+In the premises, we hereby withdraw the said suit and we pray that no order be made as to
+Costs.
+[NAME] pray.
+Yours faithfully
+For:M/s [NAME] 8[NAME] Advocates
+[NAME]c Client
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,61 @@ A request for a hearing date states closure of pleadings, readiness, the time es
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+Block D, Suite [NAME],
+Ntinda Complex,
+P.O. Box [NUMBER],
+Kampala - Uganda.
+Cell: [PHONE]
+[NAME] [NAME]
+Managing  [NAME]
+[NAME] ([NAME]), [NAME] ([NAME]),
+[NAME], Dip. [NAME]
+
+[NAME] [NAME]
+[NAME] [NAME]
+[NAME], Dip. [NAME]
+
+ [NAME] [NAME]
+Legal Assistant
+[NAME], Dip. [NAME]
+
+[NAME] [NAME]
+Administration
+[NAME]
+
+K/Civil/13/26
+
+20th October, 2026
+
+The Trial Judge,
+High Court (Civil Division),
+Kampala.
+
+My Lord,
+
+Re: Request for a Hearing Date vide Miscellaneous [CASE-NUMBER]
+
+On 13th October 2026, the captioned matter was filed and it is pending
+before this Court.
+
+ Article 28 (1) of the Constitution provides that in determination of
+civil rights and obligations, “a ‘person shall’ be entitled to a fair,
+speedy and public hearing” before an independent and impartial
+court.
+
+In the premises, we pray that the matter is fixed at Court’s earliest
+convenient date in order to facilitate the attainment of justice and
+further its ends.
+
+[LAW-FIRM]
+cc Principal Judge
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

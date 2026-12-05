@@ -18,6 +18,47 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+CIVIL[CASE-NUMBER] 2024
+(Arising from High Court (Commercial [NAME] [NAME] Suit No,42 of2020)
+1.AAAA
+2.BBBB
+APPELLANTS
+-V [NAME]
+1.CCCC
+2.DDDD (MMMM
+RESPONDENTS
+(Appeal from the decision of the High Court (Commercial [NAME]) in Ciuil
+[CASE-NUMBER] the Hon [NAME] on the
+29h day of [NAME] 2023)
+NOTICE OFAPPEAL
+TAKE NOTICE THAT the Appellant being dissatisfied with the decision of
+EEEE, FFFF
+GGGG SSSS
+TTTT, Justices of the Court of Appeal delivered on the 21st day of
+October, 2026,intends to appeal to the Supreme Court against the whole
+decision.
+THE ADDRESS OF SERVICE of the UUUU appellant for purposes of
+the appealis KKKK IIII, P.O. Box [NUMBER],Kampala,
+HHHH to serve copies of the appeal on;-
+l. [LAW-FIRM]
+2. The Registrar, Supreme Court
+DATED at Kampala this.
+22
+·.day.pf
+[NAME]
+.2026.
+VVVV
+DRAWN&FILEDBY:
+APPLICANT
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

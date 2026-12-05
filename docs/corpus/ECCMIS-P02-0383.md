@@ -18,6 +18,57 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL COURT AAAA
+KAMPALA
+CIVIL [CASE-NUMBER]
+·..OF 2026
+(ARISING FROM CIVIL LAND [CASE-NUMBER])
+(BBBB[CASE-NUMBER]-[NAME],001 OF2020)
+DDDD
+VERSUS
+EEEE
+MEMORANDUM OF APPEAL
+CCCC the above-mentioned appellant. being dissatisfied with
+the judgment/decision of the High Court of Uganda presided over by His
+Lordship [NAME] delivered on the [NAME] day of May. 2026
+at Mubende High, appeal to the Court of Appeal against the whole
+Judgment on the following grounds:
+1. The learned trial judge erred in law and fact in interpreting and
+applying the law relating to the conduction of a locus visit thereby
+arriving to an erroneous decision.
+2. The learned trial Judge erred in law and fact when he failed to
+properly re-evaluate the evidence on record as required by the first
+appellant court thereby arriving at an erroneous decision.
+GGGG,it is proposed to ask this Honorable Court for orders that:
+1. The appeal be allowed.
+2. The Orders of the trial Judge be set aside.
+3. The costs of this appeal and lower courts be awarded to the Appellant
+Dated at Kampala this 19th day ofOctober 2026.
+(COUNSEL FOR THE APPELLANTS)
+Scanned with
+GSCamScanner
+
+[NAME] Registry this.
+·...day of June 2024
+REGISTRAR
+To be served to:
+The Respondent
+Drawn and filed by:
+[LAW-FIRM]
+[NAME] House Plot [ADDRESS].[NAME] Road2 Floor
+Suite No.[NAME]Kampala,
+Tel No.[PHONE]
+Email:[EMAIL]
+Scanned with
+GSCamScanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

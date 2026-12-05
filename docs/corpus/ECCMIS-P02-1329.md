@@ -18,6 +18,383 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF IBANDA AT IBANDA
+TAXATION MISC.[CASE-NUMBER]
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+AAAA:APPLICANT
+VERSUS
+1.BBBB
+2,CCCC
+3.DDDD:RESPONDENTS
+[NAME]
+We represent the Applicant in the above taxation application (the Plaintiff
+in the head suit).
+Default judgement was entered against the Respondents/Defendants and
+costs were awarded to the Applicant/Plaintiff.
+We have since filed EEEE Bill of Costs
+We therefore pray that this Honourable Court proceeds and taxes the
+said bill of costs ex-parte in accordance with Regulations 50 & 54 of
+the Advocates ([NAME] and Taxation of Costs) Regulations.
+Much obliged
+[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+Drawn by:-
+M/[LAW-FIRM]
+[ADDRESS]
+Room [NAME]6 [NAME] Street
+Mbarara City
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF IBANDA AT IBANDA
+TAXATION MISC.[CASE-NUMBER] 2026
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+AAAA:APPLICANT
+VERSUS
+1.BBBB
+2.CCCC
+3.DDDD:RESPONDENTS
+[NAME]
+DATE
+ITEM
+PARTICULARS
+AMOUNT
+AMOUNT
+AMOUNT
+OOOO
+TAXED
+PPPP
+[NAME]
+03/07/20
+1
+To interviewing Plaintiff's
+100,000/=
+29
+manager for 1 hour
+03/07/20
+2
+TO
+instruction
+fees to
+1,447,000/=
+26
+institute  and prosecute
+Civil [CASE-NUMBER]
+of subject matter value
+UGX.12,479,199/=
+17/07/20
+3
+To drawing a Plaint
+300,000/=
+26
+4
+To making five (4) extra
+200,000/=
+copies thereof
+5
+To extracting summons
+50,000/=
+6
+To making five (5) extra
+100,000/=
+copies thereof
+To scanning the plaint,
+100,000/=
+summons
+summary
+OF
+evidence
+and all
+the
+attachments
+at
+the
+printer shop
+20/07/20
+8
+[NAME] for filing the plaint l
+50,000/=
+26
+together
+with
+the
+attachments
+07/08/20
+26
+9
+[NAME] for downloading
+summons, plaint together
+20,000/=
+with the attachments
+14/08/20
+26
+10
+To drawing an affidavit of 150,000/=
+service upon serving the
+three(3) Defendants with
+summons and copies for
+the Plaint
+H
+111
+TO making one (1) extra 20,000/=
+
+copy thereof
+12
+[NAME]
+affidavit
+of
+20,000
+service at the printery
+15/08/20
+13
+[NAME] to file affidavit of|20,000/=
+26
+service on [NAME]
+14
+To drawing application for
+100,000/=
+Default judgement
+15
+To making one (1) extra
+50,000/=
+copy thereof
+16
+TO
+drawing
+Default
+50,000/=
+judgement
+17
+To making two (2) extra
+60,000/=
+copies thereof
+18
+To drawing a decree
+50,000/=
+19
+To making two (2) extra
+60,000/=
+copies thereof
+12/10/20
+20
+To drawing the Plaintiff's
+200,000/=
+26
+Bill of Costs
+12/10/20
+21
+To making two (2) extra
+100,000/=
+26
+copies thereof
+20
+To drawing Certificate of
+50,000/=
+Taxation
+1
+21
+To making two (2) extra
+60,000/=
+copies thereof
+[SEAL]
+22
+To drawing application for
+100,000/=
+NNNN Taxation
+23
+To making one [NAME]) extra
+30,000/=
+copy thereof
+24
+application
+[NAME]
+the
+for
+decree,
+default
+20,000
+judgement
+and
+bill .of
+costs
+15/10/20
+26
+24
+decree application
+default judgement and
+[NAME]
+for
+filing
+for
+the
+20,000/=
+bill of costs
+[NAME] for downloading
+the
+decree
+and
+25
+application for default
+20,000/=
+judgement
+25
+To attendance by Counsel
+100,000/=
+to Court to for taxation
+[NAME]
+tn
+receive
+a
+
+QQQQ
+3,647,000=
+RRRR
+20/07/20
+26
+To filing fees and bank
+101,500/=
+26
+charges for the Plaint
+17/07/20
+27
+To
+transporting
+the
+100,000/=
+26
+Plaintiff's Branch Manager
+from Ibanda to mbarara
+and from Mbarara back to
+ibanda to swear affidavit
+verifying Plaint before the
+commissioner for oaths
+17/07/20
+28
+To [NAME] fees for
+10,000/=
+26
+the affidavit
+verifying
+plaint
+20/07/20
+29
+To transporting Clerk from
+40,000/=
+26
+Mbarara
+to
+Court i
+in
+Ibanda to file Plaint
+09/08/20
+30
+To transporting Clerk from
+40,000/=
+25
+Mbarara to and from
+Court in Ibanda to follow
+up on the summons with
+the magistrate
+14/08/20
+31
+To transporting Clerk to
+250,000/=
+26
+serve summons on the
+three (3) Defendants at
+respective villages
+14/08/20
+32
+To commissioning fees for
+10,000/=
+26
+affidavit of service after
+service of summons on
+the Defendants
+33
+To transporting Clerk to
+40,000/=
+and from Court in Ibanda
+to
+follow up with tha
+Magistrate in regards to
+signing of the decree,
+entering
+default
+judgement and taxation
+issuing hearing notices.
+34
+TO filing fees and bank
+5,300/=
+charges for application for
+defauit judgement
+35
+TO filing fees and bank
+8,300/=
+charges for Decree
+08/09/20
+25
+37
+To filing fees and bank
+charges for Bill of Costs
+5,300/=
+QQQQ
+610,400/=
+FFFF
+4,257,400/=
+
+TOTAL AMOUNT TAXED
+[NAME]
+TOTAL
+AMOUNT
+PPPP
+DATED at Mbarara this
+20
+Y
+day of
+[NAME]/
+2026
+COUNSEL FOR THE APPLICANT/
+PLAINTIFF
+DRAWN AND FILED BY:
+M/[LAW-FIRM]
+[ADDRESS]
+Room [NAME]6 [NAME] Street
+Mbarara City
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF IBANDA AT IBANDA
+TAXATION MISC.[CASE-NUMBER]
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+AAAA:·APPLICANT
+VERSUS
+1.BBBB
+2.CCCC
+3.DDDD:RESPONDENTS
+CERTIFICATE OF TAXATION
+[NAME] that the Applicants Bill of Costs in the above-mentioned suit has
+been Taxed today on
+....day Of...
+·:2026 and
+UGX.
+hasbeen
+PPPP.
+DATED at Ibanda,this
+Day of
+2026
+MAGISTRATE
+Extracted by:-
+M/[LAW-FIRM]
+[ADDRESS]
+Room [NAME]6 [NAME] Street
+Mbarara City
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

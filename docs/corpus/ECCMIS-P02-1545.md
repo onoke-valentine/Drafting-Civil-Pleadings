@@ -18,6 +18,392 @@ An application for taxation seeks taxation of the lodged bill by the Taxing Offi
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 6 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+OF 2026
+AAAA. [CASE-NUMBER]
+BBBB
+PLAINTIFF
+-V [NAME]
+1. CCCC
+DEFENDANTS
+2. DDDD
+PLAINTIFF S BILL OF COSTS
+ITEM
+PARTICULARS
+DATE
+200,000/ =
+1
+500,000/ =
+2
+3
+4
+5
+6
+[LAW-FIRM] ([NAME] and Taxation of
+Costs)(Amendment)
+To making 3
+copies of the
+plaint.
+To drafting list of
+witnesses, list of
+authorities, list of
+documents.
+To making 3
+copies thereof.
+AMOUNT
+TAXED
+[NAME]
+AMOUNT
+LLLL
+AMOUNT
+MMMM
+Drawing and
+serving demand
+notice___________
+To instructions
+fees_____________
+DRAWING
+COURT PAPERS
+To drafting the
+plaint
+300,000/ =
+Under rule 10 (1)
+of the Advocates
+([NAME]
+and Taxation of
+costs) Rules.
+150,000/ =
+Under rule 10(1)
+of the
+Advocates ([NAME]
+neration and
+Taxation of
+costsjRules_____
+200,000/ =
+Under rule 10 (2)
+of the Advocates
+([NAME]
+and Taxation of
+costs) Rules_____
+90,000/= Under
+rule 10(2) of the
+Advocates
+([NAME]
+and Taxation of
+IN THE CHIEF MAGISTRATE’S COURT OF NTUNGAMO AT NTUNGAMO
+MISC. TAXATION [CASE-NUMBER]?
+
+7
+90,000/ =
+8
+9
+60,000/ =
+10
+11
+12
+13
+14
+15
+16
+50,000/ =
+17
+50,000/ =
+18
+50,000/ =
+19
+To making 3
+copies thereof.
+50,000/= Under
+rule 10 (3)
+50,000/= Under
+rule 12 (2)(b)
+To drafting an
+application for
+default judgment
+To making 3
+copies thereof
+To extracting a
+judgment in
+default._________
+To making three
+copies__________
+To drafting the
+bill of costs
+To extracting a
+Decree___________
+To making 3
+copies thereof.
+To clerk’s
+attendance to pay
+filing fees for the
+plaint.____________
+To clerk’s
+attendance at
+court to file the
+plaint____________
+To clerk’s
+attendance to
+pick duly signed
+summons.________
+To clerk’s
+attendance to
+court to file the
+application for
+judgment in
+default and copies
+of the judgment in
+default.__________
+To clerk’s
+attendance to
+pick duly signed
+and sealed copies
+of the judgment in
+default from
+costs)Rules_____
+200,000/ =
+Under rule 10(2)
+200.000/= under
+rule 10 (5). of the
+Advocates
+([NAME]
+and Taxation of
+Costs) Rules_____
+150,000/= under
+rule 10(5) of the
+Advocates
+([NAME]
+and Taxation of
+Costs) Rules.
+100,000/ =
+Under rule 11(1)
+60,000/= Under
+rule 11(2).
+20,000/=
+
+court.
+20
+22
+50,000/ =
+23
+50,000/ =
+24
+150,000/ =
+26
+50,000/ =
+27
+50,000/ =
+28
+50,000/ =
+29
+100,000/ =
+30
+To clerk’s
+attendance to file
+the Bill of costs.
+To plaintiffs
+transport from
+Ntungamo to
+Mbarara to
+engage lawyers
+and lunch back
+To transport to
+Clerk to pay filing
+fees and file the
+plaint and
+summons in
+Court____________
+To transport to
+clerk to pick duly
+signed and sealed
+summons from
+court_____________
+To transport to
+court process
+server to serve the
+summons and the
+plaint on
+defendant
+personally._______
+To transport to
+clerk to file the
+application for
+judgment in
+default and copies
+of the judgment in
+default.__________
+To transport to
+clerk to pick the
+duly signed copies
+of judgment in
+default___________
+To transport to
+clerk to file copies
+of the bill of costs
+To transport to
+the court process
+server to serve
+copies of the Bill
+50,000/= Under
+rule 12 (2)(b) of
+the Advocates
+([NAME]
+and Taxation of
+costs) Rules
+100,000/ =
+
+31
+200,000/ =
+TOTAL
+Shs. 2,970,000/=
+DATED at Mbarara this
+day of
+
+2026
+
+COUNSEL FOR THE PLAINTIFF
+DRAWN & FILED BY:
+[LAW-FIRM],
+[NAME] street,
+[NAME] House , 1st Floor,
+Room 2, Mbarara city.
+of costs and
+Notice to Show
+Cause on the
+Defendant________
+To other
+miscellaneous
+expenses
+including but not
+limited to;
+f) [NAME] fees
+g) Bank
+charges
+h) [NAME]
+ning
+i) [NAME]
+g, printing
+j) Telephone
+calls
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF NTUNGAMO AT NTUNGAMO
+EEEE. [CASE-NUMBER]
+BBBB
+PLAINTIFF
+-V [NAME]
+1. CCCC
+DEFENDANTS
+2. DDDD
+CERTIFICATE OF TAXATION
+CHIEF MAGISTRATE
+DRAWN & FILED BY:
+[LAW-FIRM],
+[NAME] street,
+[NAME] House , 1st Floor,
+Room 2, Mbarara city.
+I FFFF that the Plaintiffs Bill of costs has been taxed on this
+Day of
+ 2026 and LLLL at
+[NAME]
+
+Date: 15th October, 2026
+TO:
+Your Worship,
+BBBB
+PLAINTIFF
+-V [NAME]
+1. CCCC
+DEFENDANTS
+UGX. 852,600/= plus
+In the circumstance, we pray for taxation of the plaintiffs bill exparte.
+Much oblig<
+4
+Tax | [NAME] [NAME] | [NAME] | [NAME] | [NAME] | Legal [NAME] | [NAME] & Investment I [NAME]
+[NAME] [NAME]
+(Office/Legal Assistant)
+[NAME](Hons), [NAME]
+Your worship, the defendants in this case Civil [CASE-NUMBER]
+were decreed to pay to the plaintiff the sum of
+taxed costs of the suit.
+FOR M/[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+2. DDDD ::::::::::::::::::::::::::::::::::::::::::
+RE: APPLICATION FOR TAXATION.
+[NAME] [NAME]
+(Legal [NAME])
+[NAME] (Hons) ([NAME])
+Dip.[NAME]([NAME])
+Tel:[PHONE]
+[PHONE]
+[NAME] [NAME] [NAME]
+([NAME])
+[NAME] [NAME], OOOO,
+PPPP, [NAME]
+[NAME],
+GGGG,
+SSSS
+[PHONE]
+[NAME] [NAME]
+([NAME] [NAME]/Advocate),
+[NAME] ([NAME]),
+.[NAME](Hons) ([NAME]),
+Dip.[NAME] ([NAME]),
+Dip. Finance ([NAME])
+Tel:[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+[NAME] [NAME]
+(Managing [NAME] /Advocate)
+[NAME], ([NAME])
+[NAME] (Hons),
+Dip.[NAME] ([NAME]),
+[NAME] of Law
+Tel. [PHONE]
+[PHONE]
+[NAME] [NAME]
+[NAME] /Advocate),
+[NAME] (Hons) ([NAME])
+Dip.[NAME] ([NAME]), Dip.
+[NAME] [NAME] ([NAME]),
+Dip.Law ([NAME])
+Tel: [PHONE]
+[PHONE]
+[NAME] [NAME]
+(Advocate)
+[NAME] ([NAME]),
+[NAME](Hons) ([NAME]),
+Dip [NAME] ([NAME])
+Tel:[PHONE]
+[PHONE]
+[NAME] [NAME]
+(Advocate)
+[NAME] (Hons)([NAME])
+Dip.[NAME] ([NAME]),
+Tel: [PHONE]
+[PHONE]
+[LAW-FIRM]
+("[LAW-FIRM]")
+M ba rar a Branch
+[NAME] Street, [NAME] House
+1st Floor, Room 2
+Tel: +[ACCOUNT-NUMBER]/ [PHONE]
+Head office:
+Plot [ADDRESS], [NAME] Road
+2nd Floor, [ADDRESS]
+P.O. Box [NUMBER], Mengo, Kampala,Uganda
+Tel: [PHONE] | [PHONE]
+Email: [EMAIL]
+[EMAIL]
+mi[NAME]
+• V
+The Trial Chief Magistrate
+Chief Magistrate’s Court of Ntungamo at
+Ntungamo.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,90 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+([NAME] Fort Portal [CASE-NUMBER])
+IN THE HIGH COURT OF UGANDA AT MUBENDE
+[CASE-NUMBER]
+THE REPUBLIC OF UGANDA
+8n:
+e
+HIGH COURT
+ECEIVED
+18SEP
+MUBENDE
+2026
+OF
+ON
+[SEAL]
+[SEAL]
+(Administrator of the Estate of
+Late [NAME])
+888888
+PLAINTIFF
+VERSUS
+1.[NAME]
+2.BBBB
+3.CCCC
+([NAME] of the Estate of the
+Late [NAME]
+DEFENDANTS
+SSSS through their Lawful Attorney [NAME] OFAPPEAL
+TAKE NOTICE that the Defendants above named being dissatisfied with the
+judgment and orders of His Lordship [NAME] delivered on
+September 8,2026 at the High Court at Mubende intend to appeal against the whole
+of the said decision and orders.
+The address of service of the OOOO appellants is [LAW-FIRM], Plot [ADDRESS],P.O. Box [NUMBER],Fort Portal, Email
+[EMAIL]
+Itis intended to serve this Notice on [LAW-FIRM], Plot [ADDRESS],
+[NAME],[NAME],Kampala,P.O. Box [NUMBER]Kampala,Tel;[PHONE],Email:
+[EMAIL]
+DATED tat Fort Portal this.
+9K
+y.yOf.
+8.Al.m.Q
+2026
+wb
+[LAW-FIRM]
+91152.
+DDDD
+PPPP
+LODGED in the High
+Court of Uganda at Mubende
+this..1
+[NAME]
+.....day
+Of.....
+2.1.2026.
+[SEAL]
+EEEE
+3
+Drawn &flled by:
+[LAW-FIRM]
+FFFF
+First Floor,[ADDRESS]
+Plot [ADDRESS]
+P.O. Box [NUMBER],
+[NAME]:5
+AMOUNT...
+ECEIPT No.
+23mml
+[SEAL]3
+MUBENDE
+21
+[NAME]
+[NAME]
+Fort Portal
+Sign.
+[NAME].
+a[NAME].c
+Email:[EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

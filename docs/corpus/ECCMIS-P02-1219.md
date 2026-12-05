@@ -18,6 +18,52 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE COURT OF AAAA
+[NAME].
+OF2026
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+BBBB::APPLICANT/ CCCC
+VERSUS
+DDDD:EEEE
+APPLICATION FOR EXECUTION OF DECREE
+We the Advocates ofthe decree holder [LAW-FIRM],
+Advocates do hereby apply to execute a decree as set hereunder:
+Item
+Rate
+Amount
+[NAME]
+Compensation [NAME]
+Ug.Shs.[ACCOUNT-NUMBER]/
+Costs
+Ug.Shs.9,327,000/=
+Interest
+[NAME]
+General Damages
+Ug.Shs.5.000.000
+[NAME] Damages
+Ug.shs.2.000.000
+Total
+Ug.Shs.101,327.000
+Against whom to be executed: DDDD
+[NAME] by which the assistance is required: [NAME] and committal to [NAME]
+a
+11012025
+FFFF
+DRAWN & FILED by
+Ms [NAME]& [LAW-FIRM]
+[NAME] House [ADDRESS]
+[NAME] to [NAME] [NAME] [NAME]
+P.O. Box [NUMBER].Kampala.
+Scanned with
+[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

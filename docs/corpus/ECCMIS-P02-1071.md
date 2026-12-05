@@ -18,6 +18,73 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 7 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+IHE REPUBLIC OF UGANDA
+AAAA
+crvrL AppEAt *o....69.1.... .....ot 2o2o
+[NAME] 2026
+CCCC
+T/A [NAME] |LLLL...................
+MMMM
+VERSUS
+DDDD
+RESPONDENT
+PPPP M OF APPEAL
+The oppellont, EEEE T/A FFFF, being
+dissotisfied wiih the decision of [NAME] Justice [NAME] given ot the
+High Court of [NAME] ([NAME] Division) on the llth doy of [NAME],2026
+oppeols to this [NAME] court ogoinst the whole of the whole ruling ond orders
+ihereof on the following grounds;
+1. Thot the leorned lriol judge ened in low ond foct when she held thol there
+existed on error opporent on ihe foce of the record where none existed
+hence orriving ot o flowed conclusion occosioning o miscorrioge of
+justice.
+2. Thot the leorned triol judge ened in low ond foct when she foiled to
+properly evoluote the evidence on record thus oniving ot o wrong
+conclusion hence o misconioge of justice.
+3. Thot the leorned triol judge erred in low ond foct when she wrongly
+exercised her discretionory review powers orbitrorily ond perversely by
+toking into occounl irrelevont considerotions while ignoring vilol focts on
+record hence occosioning o misconioge of juslice.
+4. Thot the leorned triol judge erred in low ond foct when she used the
+review procedure os o disguised oppeol 1o re-weigh evidence on focts
+
+lhol were olreody decided in her originol judgment hence occosioning o
+miscorrioge of justice.
+WHEREFORE,
+The oppelloni proys thot lhis honoroble court be pleosed to:
+l. [NAME] oside the ruling ond orders in [NAME] [NAME] No.l738 of
+2026.
+2. The defoult judgment ond resultonl decree entered ogoinst the
+respondent on 2nd june, 2026 in Civil [CASE-NUMBER] be upheld.
+3. [NAME] judgment for the oppelloni.
+4. [NAME] for this oppeol ond proceedings in ihe lower court lower couri be
+oworded io the oppellont.
+-J
+O.*u"-
+DATED AT KAMPALA this
+doy of
+2026.
+GGGG
+LODGED in
+lhis Registry on
+lhis
+............2026.
+doy
+of
+REGISTRAR
+DRAWN & FILED BY:
+M/[LAW-FIRM].
+Plot [ADDRESS], [NAME] Avenue
+I st Floor, 2nd Suit
+P.O BOX t2343
+[NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

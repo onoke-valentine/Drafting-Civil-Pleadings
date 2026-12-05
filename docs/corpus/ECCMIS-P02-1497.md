@@ -18,6 +18,71 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF ISINGIRO AT ISINGIRO
+[CASE-NUMBER]....
+.0F2025
+AAAA [CASE-NUMBER]]
+AAAA [CASE-NUMBER]]
+BBBB
+CCCC
+VERSUS
+1.DDDD
+2.NNNN
+3.OOOO
+4.EEEE
+FFFF
+APPLICATION FOR [LAW-FIRM] & SOLICITORS act
+for and on behalf of the judgment creditor in the above-mentioned
+application dohereby apply for execution ofthe decreeas belowsetforth.
+1. Number of the suit
+[CASE-NUMBER]
+2. Names of Parties
+BBBB
+VERSUS
+1.DDDD
+2.NNNN
+3.GGGG
+4.EEEE
+5.Date ofDecree
+29t September,2026
+6. [NAME] sum
+UGX2,329,600/=
+1IPage
+
+7.Costs ofthe suit
+UGX2,105,000/=
+8.Total sum due
+UGX4,434,600/=
+9.Against whom to be executed
+1.DDDD
+2.NNNN
+3.GGGG
+10.
+[NAME] in which assistance of Court is sought
+al We pray for [NAME] and imprisonment of the 1st 2nd & 3rd
+judgment QQQQ to civil prison until full payment.
+Dated at Mbarara this ·..
+220
+..dayOf..
+ax2026
+hunu
+se COUNSEL FORTHE JUDGMENT CREDITOR
+DRAWN AND FILED BY
+M/[LAW-FIRM]&SOLICITORS
+HHHH
+1ST IIII
+[NAME][NAME]
+Mob:[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+Email [EMAIL]
+2IPage
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

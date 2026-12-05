@@ -18,6 +18,57 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+
+IN THE CHIEF MAGISTRATES COURT OF KAWEMPE AT
+CCCC
+
+ELECTION [CASE-NUMBER]
+
+AAAA :::::::::::::::::::::::::::::::::::::::::::::::::::::::::PETITIONER
+
+VERSUS
+
+1.
+BBBB
+2.
+THE ELECTORAL COMMISSION:::::::::::::::::::RESPONDENTS
+
+NOTICE OF APPEAL
+TAKE NOTICE THAT the 1st Respondent/intended [NAME], BBBB
+being dissatisfied with the decision of the Her Worship [NAME] [NAME] delivered on the
+21th day of October 2026 intends to appeal to the High court against the whole of the
+decision.
+The address of service of the 1st Respondent/Appellant shall be C/o Messrs [NAME] [ADDRESS], GGGG, P.O. Box [NUMBER]Kampala.
+It is intended to be serve copies of this notice on;
+1. [LAW-FIRM],
+Plot [ADDRESS], Makerere [NAME] [ADDRESS]
+KAMPALA.
+
+Dated at Kampala this _______________ day of ______________________ 2026
+
+_________________________
+[LAW-FIRM]
+[ COUNSEL FOR THE 1st RESPONDENT/ APPELLANT]
+
+To. The registrar of the Chief Magistrate at Kawempe Chief Magistrates Court -
+Kampala.
+Lodged in the registry of this honorable court this _____________ day of
+_________________ 2026.
+
+_________________________________
+CHIEF MAGISTRATE
+Drawn & filed by:
+[LAW-FIRM],
+Plot [ADDRESS], GGGG,
+P.O. Box [NUMBER]KAMPALA.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

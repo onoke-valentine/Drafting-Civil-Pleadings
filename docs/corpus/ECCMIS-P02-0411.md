@@ -18,6 +18,54 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT JINJA
+AAAA 2026
+(BBBB [CASE-NUMBER])
+CARISING FROM CIVIL [CASE-NUMBER])
+CARISING OUT OF CIVIL [CASE-NUMBER] [NAME])
+DDDD
+VERSUS
+[NAME]
+APPLICATION FOR EXECUTION OF A DECREE
+We [NAME] silas & [LAW-FIRM] FFFF hereby apply
+forexecution of the decree herein below set forth:-
+Civil [CASE-NUMBER]
+Names of parties
+AS ABOVE
+Date of Decree
+22ND AUGUST,2025
+Payment of adjustment made, if any
+[NAME]
+Previous application. if any with date and
+result
+[NAME]
+Amount due to the decree
+[NAME]
+Amount of costs awarded
+Shs.7,510,000/=
+Total amount due
+Shs.7,510,000/=
+Against whom to be executed
+EEEE
+[NAME]:
+ipray that the total amount of Shs.7510.000/=plus the costs of taking out this
+execution be realized by way of arrest and detention of the judgment debtor in
+civil prison.
+141
+[NAME]
+Dated at Jinja this
+.day of
+.2026,
+[NAME]
+FFFF
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

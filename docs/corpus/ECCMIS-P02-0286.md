@@ -18,6 +18,28 @@ A taxed bill of costs is the post-taxation bill with the allocatur: instructions
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+22/9/2026
+To:
+THE MAGISTRATE
+MBARARA COURT
+Your Worship
+RE: [NAME] [CASE-NUMBER],BBBB &ANOTHER
+Reference is made to the above quoted suit wherein the plaintiffwas the successful party and court passed
+judgment against the defendants by way ofa default judgment.
+That on the same daycourt decreed that the defendants pay to the plaintiffthe claimed amount and the
+taxed costs ofthe suit.
+I hereby pray that the plaintiffs bill ofcosts on file be taxed CCCC to enable the plaintiff proceed with
+the execution process.
+Much obliged.
+[NAME]
+PLAINTIFF
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

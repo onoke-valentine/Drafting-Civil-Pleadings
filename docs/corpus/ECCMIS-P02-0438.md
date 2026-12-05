@@ -18,6 +18,44 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+BBBB CCCC
+ARISING OUT OF CIVIL [CASE-NUMBER] 2025
+[NAME]. t[NAME],I,Y DDDD ==
+=====JJJJ
+-V [NAME].
+sc[NAME] EEEE ================DEFENDANT
+FFFF
+TAKE NOTICE THAT wc [r4,/S [NAME] €r [LAW-FIRM], of Plot [ADDRESS]
+[NAME], [NAME] Kololo [NAME] [NAME], [NAME] [NAME] [NAME], P.O. Box [NUMBER][NAME] [NAME], ha'e been instructcd bv the [NAME] to take over the conduct of
+thc ab.r'e-ca pti.ned mattcr and all Applications arising thcrefrom and/or
+connr'ctctl to it.
+TAKE NOTICE THEREFORE THAT all correspondc,nce, notices and dcrcuments
+in relatiorr t. tlre above matte'r shoulcl be served at our address at Plot [ADDRESS]
+[NAME], [NAME] Kololo [NAME] Road, [NAME] [NAME] [NAME], p.O Box .127700
+[NAME] [NAME] or.r behalf of the [NAME].rt/ [NAME] fcntiant.
+DATED at KAMPALA this
+day of
+0 (/
+2026.
+[LAW-FIRM]
+(COUNSEL FOR THE RESPONDENT/DEFENDANT)
+[NAME] t/ FILED B
+tvl/S [NAME] €< (lo. [NAME],
+Plot [ADDRESS].1, ()ornl ()resrcnt,
+I -ore r Kololo [NAME], [NAME],
+O.[[ [NAME] [NAME],truc,
+P.O. Box [NUMBER][NAME] [NAME]
+lr.
+M
+I
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

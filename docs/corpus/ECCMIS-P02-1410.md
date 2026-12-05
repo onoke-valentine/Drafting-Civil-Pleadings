@@ -18,6 +18,62 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+HHHH
+IIII
+8[SEAL]
+RE:[CASE-NUMBER]
+JJJJ
+Dear Trial [NAME].
+We kindly request ihis lonourble Coun to renewthe warnt of arrt issued gins the
+Defendants)in the ahove-mentioned maucr
+[NAME] could not beexecatedasthe [NAME])were not ppnhended wihin the
+periodofitsvalidity.[NAME] reques tha the wan berenewedtoallowtherelevant
+authoriies to proceed with lhe arest andexecutlon ofihe Coun sorder.
+We shall be grateful for your eonsidertion ofthisrquest
+Yours fhithfully
+[SEAL]
+[NAME]
+
+AAAA
+THE REPUBLIC OF UGANDA
+AT NTUNGAMO
+BBBB
+CIVIL [CASE-NUMBER]
+1.CCCC
+VERSUS
+OOOO
+2.PPPP
+3.DDDD
+RRRR
+EEEE
+TO...
+FFFF
+court topay toihejudgmentcreditorthesumofUgx,4750.500/=and
+whereas thesame has nolbeen paid.
+[NAME] dcfendantswere adjudged Judgment debtorsin an orderof
+judgmentdebtors pay toyauihesaid sumorugx.4.750.500/=
+bring ihem(him/her]beforecourlwithall convenienispeeduniessihe
+and.
+GGGG to arresttne said judgment debfors and
+being cosis for executing ihis womranf.
+the...
+You are aiso further commanded to return thiswarantonor before
+...ayOf...
+reasonswhy ithasnot beenexecuted.
+[NAME] ihe day and ihemanner inwhich it hasbeen executcd orthe
+.-2026withanendorsement
+Given undermy hand andfhe seal of ihis honorable courf
+ihis.
+...dayOf..
+2026.
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

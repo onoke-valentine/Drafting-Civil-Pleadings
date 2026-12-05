@@ -18,6 +18,38 @@ This filing is a civil document of a type not itemised in the register’s const
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+THE CHIEF MAGISTRATE’S COURT OF GULU AT GULU
+FFFF [CASE-NUMBER]
+AAAA
+BBBB
+VERSUS
+HEARING NOTICE
+day
+CHIEF MAGISTRATE/MAGISTRATE
+GIVEN under
+of.....................
+CCCC is made on your behalf by yourself, your pleader or by
+someone by law authorized to act for you, the matter shall be heard and determined
+in your absence.
+TO: DDDD & 45 ORS (All members of EEEE
+LOAN ASSOCIATION)
+DDDD & 45 ORS (All members of EEEE
+LOAN ASSOCIATION)::::::::::::::::::::::::::::::::::::::::::::::DEFENDANT(S)
+TAKE NOTICE that this case has been fixed for hearing on this 29th day of
+October 2026 at 9:00 [NAME] in the forenoon or soon as the case can be heard in
+this Court.
+my hand and the seal of this Court this
+....2026
+22nd
+October
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

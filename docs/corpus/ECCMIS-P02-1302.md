@@ -18,6 +18,52 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+AAAA
+CIVIL [CASE-NUMBER]
+BBBB
+VERSUS
+KAMPALA DISTRICT LAND BOARD... DEFENDANT
+NOTICE OF APPEAL
+[NAME] Rule 76 ofthe Judicature [NAME] of Appeal Rules) Directions [NAME])
+TAKE NOTICE that CCCC BBBB DDDD Ltd the Plaintiff being dissatisfied with part
+ofthe decisionof the Honorable Justice [NAME] J·given at Kampala on the
+13th day of October 2026 intends to appealto the Court of Appeal ofUganda against such
+part ofthe decision as decided thatthe Court cannot orderthe defendantto pay orrefund:
+[NAME]) UGX 4100000000/= which was the purchase price for the lease interest [NAME]) UGX
+62,700000/= which was the stamp duty paid: and [NAME]) UGX 15,000,000/= which was
+paid as professional fees to [NAME].
+The address ofservice ofthe intended Appellant is c/o M/[LAW-FIRM]
+[NAME] House [NAME].Hotel [NAME], Below [NAME] [NAME] Station Plot [ADDRESS],[NAME] Road [NAME].
+Box 15273,Kampala.
+Itis intended to serve copies ofthis Notice on M/[LAW-FIRM] Plot [ADDRESS].
+DATED at KAMPALA this....
+1[SEAL]
+.day Of...
+[NAME]
+.2026
+[SEAL]
+M/[LAW-FIRM]
+Counsel for the [NAME] Appellant
+LODGED in the High Court [NAME] Division) Registry at Kampala this 19th. Day of
+[NAME]2026
+[NAME][SEAL]
+D/REGISTRAR
+DRAWN & FILED BY:
+M/[LAW-FIRM]
+[NAME] House [NAME]. Hotel [NAME]
+Below [NAME] [NAME] Station
+Plot [ADDRESS],[NAME] Road,
+[NAME]Box15273
+Kampala.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

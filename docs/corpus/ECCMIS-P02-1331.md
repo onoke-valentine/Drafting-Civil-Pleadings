@@ -18,6 +18,39 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF IBANDA AT IBANDA
+TAXATION MISC.[CASE-NUMBER]
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+AAAA:..APPLICANT
+VERSUS
+1.BBBB
+2.CCCC
+3.DDDD:RESPONDENTS
+EEEE
+We represent the Applicant in the above taxation application (the Plaintiff
+in the head suit).
+Default judgement was entered against the Respondents/Defendants and
+costs were awarded to the Applicant/Plaintiff
+We have since filed Applicant's Bill of Costs
+We therefore pray that this Honourable Court proceeds and taxes the
+said bill of costs ex-parte in accordance with Regulations 50 & 54 of
+the Advocates ([NAME] and Taxation of Costs) Regulations.
+Much obliged
+FOR M/[LAW-FIRM]
+COUNSEL FOR THE PLAINTIFF
+Drawn by:-
+M/[LAW-FIRM]
+[ADDRESS]
+Room [NAME]6 [NAME] Street
+Mbarara City
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

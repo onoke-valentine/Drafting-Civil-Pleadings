@@ -18,6 +18,35 @@ A certificate of taxation records the amounts allowed at taxation (instruction f
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA
+HOLDEN AT GULU
+TAXATION [CASE-NUMBER]
+(ARISING FROM CIVIL [CASE-NUMBER])
+(Arising From the Judgment of the Chief magistrate's Court of [NAME] Holden
+at [NAME] Civil [CASE-NUMBER] 2016)
+AAAA·...
+APPLICANT
+VERSUS
+BBBB..
+.RESPONDENT
+CERTIFICATE OF TAXATION
+This Bill of costs has been taxed at Ug. Shs 5,530,000 [NAME] million five hundred
+thirty thousand Uganda shillings) at this.....
+·.day Of
+.2026
+DEPUTY REGISTRAR
+EXTRACTED BY:
+M/s [NAME] & [LAW-FIRM]
+Plot [ADDRESS],Gulu Avenue, 2nd Floor [NAME] [NAME] [NAME].
+P.O. Box [NUMBER],Gulu.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

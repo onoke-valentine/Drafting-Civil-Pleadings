@@ -18,6 +18,53 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+Page1
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF NAKAWA AT NAKAWA
+ELECTION [CASE-NUMBER]
+AAAA ………………… PETITIONER
+VERSUS
+1. BBBB
+2. THE ELECTORAL COMMISSION ……………………. RESPONDENT
+
+NOTICE OF APPEAL.
+
+TAKE NOTICE that the 1st Respondent in Election [CASE-NUMBER], being
+dissatisfied with the Judgement and orders of CCCC,
+delivered at Chief Magistrate Court of Nakawa at Nakawa on the 20th day of October 2026 via
+ECCMIS, intends to appeal to High Court of Uganda at Kampala (Civil Division) against the
+whole Judgment and Orders therein.
+The grounds of appeal shall be specifically stated in the Memorandum of Appeal.
+The address of service of the appellant is C/O M/[LAW-FIRM], 2ND FLOOR, DDDD, EEEE, MMMM
+FFFF.
+It is intended to serve copies of this notice on M/s [NAME] & [LAW-FIRM] of [NAME]. [NAME],
+1st Floor, Suite 110, Plot [ADDRESS], [NAME] Road, P.O. Box [NUMBER], Kampala, M/s [NAME] [ADDRESS], PPPP p. [NAME], 2nd Floor, Suite 201, P.O. Box [NUMBER], Kampala & M/s [NAME] [ADDRESS], QQQQ 23, P.O. Box [NUMBER], Kampala.
+DATED at KAMPALA this …………………… Day of ………………….… 2026
+
+…………………………………….…………………………….
+[LAW-FIRM]
+(COUNSEL FOR THE 1st RESPONDENT)
+To: The Chief Magistrate of Nakawa at Nakawa.
+
+Page2
+LODGED in the Registry of this Court this ………………… Day of …………..…… 2026
+
+……………………………………………………..
+CHIEF MAGISTRATE
+Drawn &Filed by;
+M/[LAW-FIRM]
+2nd floor, [ADDRESS],
+ EEEE, MMMM FFFF
+
+October
+22nd
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

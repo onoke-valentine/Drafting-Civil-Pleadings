@@ -18,6 +18,93 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+5
+[NAME]
+[NAME] [NAME] House2nd Floor,Plot [ADDRESS]
+ADVOCATES
+Email:[EMAIL]
+[NAME]:[WEBSITE]
+To [NAME].[NAME].
+[NAME]:[PHONE]+[PHONE]
+THE REPUBLICOFUGANDA
+IN THE CHIEF MAGISTRATE'S COURTOF BUGANDA ROAD AT KAMPALA
+[CASE-NUMBER])
+AAAA:
+[ACCOUNT-NUMBER]
+PLAINTIFF
+VERSUS
+1.BBBB
+2.CCCC
+DDDD
+DEFENDANTS
+This Honorable Court issued Summons in Summary Suit on Plaint on the 17th day of
+August2026 to be served upon the Defendants.
+On the 19th day of August ,2026 the Defendants were duly served with Court
+process as ordered by this Honorable Court to file their [NAME] for leave to
+[NAME] and [NAME] within (10) days. An Affidavit of service is on court record.
+However they have not filed the same and the time within which to file has long
+expired.
+We, therefore, apply for the default judgment to be entered against the Defendants
+under order 36 rule 3(2) of the Civil Procedure Rules [NAME] 282-1 for payment ofUGX
+80,000,000/=(Eighty Million Shillings only) and costs of the suit
+Dated atKampala this 24th day of September,2026
+mn
+.8yx....
+[LAW-FIRM]rators|[NAME] [NAME] [NAME]
+[NAME] [NAME]rationlcorporate [NAME]
+EEEE [NAME]
+FFFF
+[NAME] ([NAME].[NAME].QQQQ([NAME]
+[NAME]([NAME]  [NAME]
+[NAME] potnerl
+1[NAME]
+CommissionerofOaths|Notary Public
+Tel[PHONE]TTTT
+[NAME][ACCOUNT-NUMBER]E
+
+[NAME]
+[NAME] [NAME] House2nd Floor,Plot [ADDRESS]
+ADVOCATES
+Email:[EMAIL]
+[NAME] [NAME].There isa[NAME].
+[NAME]:[PHONE]+[PHONE]
+[NAME]:[WEBSITE]
+Judgment entered as prayed this
+.day of..
+2026for
+ordersthat;
+a) The Defendants shall pay UGX 80,000,000/=(Eighty Million shillings Only)
+to the Plaintiff.
+b) The Defendants shall pay an interest on a) above at the rate of 24% per
+annum from the date of dishonor (6thNovember 2024) until payment in full:
+and
+C) The Defendant shall meet costs of the suit
+GIVEN under my hand and seal of this Honorable court this..
+·.day of
+.2026
+CHIEF MAGISTRATE
+Drawn &filed [ADDRESS] [NAME] House
+Plot [ADDRESS]
+[LAW-FIRM]ators[NAME] for[NAME] [NAME] [NAME]
+[NAME] [NAME]rementlmmigration[NAME] Law
+RRRR.[NAME]
+GGGG
+[NAME].
+[NAME]
+HHHH
+[NAME] ([NAME] tao
+hiatal
+[NAME] Public
+el:[PHONE] [NAME]:shetl
+[EMAIL]
+[NAME] [ACCOUNT-NUMBER]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

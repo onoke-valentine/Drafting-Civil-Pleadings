@@ -18,6 +18,40 @@ A rejoinder confines itself to the new points taken in reply, answers each in tu
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF BUGANDA ROAD AT
+BUGANDA ROAD
+EEEE [CASE-NUMBER]
+(ARISING OUT OF CIVIL [CASE-NUMBER])
+AAAA
+BBBB
+VERSUS
+CCCC
+APPLICANTS WRITTEN SUBMISSIONS IN REJOINDER
+This application was brought by Notice of Motion supported by the Affidavit
+in Support affirmed by AAAA seeking for the following orders:-
+l.That the applicant be granted unconditional leave to appear and
+defend Civil [CASE-NUMBER]
+2.Costs of this application be provided for.
+DDDD
+The Applicant is a Ugandan and a resident of [NAME] who at the time was
+selling scrap, used vehicles and assortments from [NAME] Power [NAME] The
+applicant entered into an agreement for the sale of a sino truck with the
+respondent at a price of [PLATE],000,000 ([NAME] million shillings only.
+However the respondent could not afford the same and he instead bought a
+scania truck at [PLATE],000,000 (Sixty Million shillings only) from the
+applicant. [NAME] were even paid a sum of UGX 3,000,000 (Three million
+shillings only) for facilitation of the sale and the respondent eventually sold
+the scania to third parties. The respondent claims that he is indebted to the
+applicant for a sum of [PLATE],000,000 (Sixty million shillings only) hence
+filing Civil [CASE-NUMBER]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

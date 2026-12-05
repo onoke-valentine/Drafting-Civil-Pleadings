@@ -18,6 +18,49 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+1"
+2
+3
+THE REPUBLIC OF THE UGANDA
+AAAA, COURT OF IBANDA AT IBANDA
+I [CASE-NUMBER].0192 0F 2[NAME]26
+BBBB
+AND CREDIT SOCIETY LIMITED
+PLAINTIFF
+VERSUS
+CCCC
+DDDD
+DEFENDANTS
+EEEE
+RE: FFFF]LT JUDGMENT
+[NAME] Worship,
+This court issued summons on summary.. suit on endorsed plaint to be served upon thc-
+defendants.
+[NAME] def'endants rvere effuctively serv'ed on 1()th 10912026 by one [NAME] [NAME] of
+[LAW-FIRM]. The affidavit o1'serl,ice to is on court record.
+The defendants have however failed to file in their application fbr leave and defend the
+suit within the prescribed time of l0 days as it r.vas reqr"rired by laiv.(Ref o.3613(1).
+Herein, I pray that default Judgment be entered against 3"1 det'endants as prayed in
+endorsed plaint. Attached hereto are draft copies of the decree for your necessal-v action.
+[NAME] obliged.
+GGGG T"HE PLAINTIFF
+Court: [NAME] Judgment is hereby entered for the plaintiff against def'endants under the
+provision of civii procedure Rules.
+HHHH my hand and seal of this honorable court on this..... ...."day
+2A26.
+MAGISTRATE
+{
+T
+I
+I
+of.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

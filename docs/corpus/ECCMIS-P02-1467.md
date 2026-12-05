@@ -18,6 +18,57 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 6 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+[NAME]
+ctvtL sutT [NAME] 0F 2026
+EEEE B. [NAME] ...............r;;
+..,...............p[NAME]
+1. CCCC
+2. [NAME] V [NAME]
+3. [NAME] V [NAME]
+4. FFFF
+5. ATTORNEY GENERAL
+DEFENDANTS
+\()ll(
+l()l l\lllll)li\\\
+\l
+l()
+l. ,\'l.l ()ltl\l \ (;l [NAME],\1.'S ( llA\llll llS
+l'.o bor 7l ti'1,
+[NAME]rnrp.rl;,
+[NAME] nd l.
+2. rll\r.\K ,\[NAME]('l,\ f t,S, [NAME])\'0(Al l,S A\l) l.l (;Al ( ()\5[NAME] L\\ IS
+,\ lr nt.rk ('h.rnrcrs, Plot [ADDRESS],
+ltirr d sor ('rerccnl, Kololo,
+I'.() lror rl(){l l,
+[NAME] kl rr'.r.
+l',\[NAME]: N()'l'l[NAME] th.rt tlrt. [NAME].urrtrll [NAME] rlrllrrlr.rrrs [NAME] rl 5urt \o ()ll5 r,l l(llo at',arnst
+all thc [NAME] in lhis nratlt r.
+[NAME] at [NAME],rll this ...........i
+..........r|.ry of. .
+(,.i....:o:o
+,\yju Il.rlcr'sc
+([NAME])utrs('l
+(l\ (\ [NAME]('\
+for tlrc l'larrrtrll)
+I ()l)(;lrD in tlris ltort[NAME].r[rk'court tltis
+11,1r,'t'f. .. ..
+...]02(,
+,(, ( ;, \ L(.1li
+lr,r"qntullthtby
+lrrlt I llrlir( tr, \.
+l lttl , t\l\ll'11 I k() llr,
+t\l I I t)trr \r.lrr()\ rtlrlr\r,
+E,-.,---
+23rd
+october
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

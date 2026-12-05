@@ -18,6 +18,50 @@ A default judgment enters on proof of service and proved default (no appearance/
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[LAW-FIRM] (B&P)
+Advocates& [NAME]nsulants[NAME],
+[NAME] [NAME] [NAME]
+24September,2026
+Trial Magistrate
+Chief Magistrate's Court of Mengo at Mengo
+Kampala
+Your Worship.
+RE:CIVIL SUIT NO,485 OF 2026.
+AAAA
+[NAME] to the above wherein we represent the Plaintiff
+We instituted the said suit against the Defendant for a declaration that land
+measuring approximately 96ft X 54ft situate at [NAME] comprised in Plot [ADDRESS]
+Block 20 belong to the estate of the late [NAME] [NAME].
+On the i7n day of July 2026 summons to file a defense were issued by this
+honorable court to be served on the Defendant which were duly served. A
+copy of the Affidavit of service is on court record.
+[SEAL]
+However. since then the Defendant has deliberately failedl ignoredl neglected
+to put in his defense as required by law.
+In the premises we humbly pray that judgment be entered against him in the
+terms as prayed for in the Plaint.
+Much [NAME].
+h
+Dated this...
+C
+.....[NAME]..c
+.2026.
+[SEAL]
+COUNSEL FOR THE PLAINTIFF.
+CLERK
+89474
+
+[NAME] Judgment in [NAME] Suit No, 485 of 2026 is hereby entered in favour
+of the Plaintifs against the Defendant.
+Given under my hand and seal of this Honorable Court this ·· day of·· 2026
+MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

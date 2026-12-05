@@ -18,6 +18,52 @@ A request for a hearing date states closure of pleadings, readiness, the time es
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+[LAW-FIRM]
+1766/[NAME]/BBBB
+19october2026
+The Registrar
+High Court of Uganda,
+(Civil Division)
+KAMPALA.
+Your Worship
+RE:
+MISC.[CASE-NUMBER]
+(ARISINGFROM [CASE-NUMBER])
+AAAA
+VS
+UGANDA CO-OPERATIVE SAVINGS
+AND CREDIT UNION LIMITED
+We refer to the above matter and to ourearierletter dated 4 December 2025 requesting
+that [NAME] No.493of2024befixed forhearing.
+[NAME]itCivil [CASE-NUMBER],[NAME]
+[NAME] Union [NAME].[NAME],cameupforhearingon19October
+2026beforethetrialjudge.[NAME]rnedtrialjudgewasaway
+fromthe stationattendingto election petitionsand thatthe partieswould benotifiedofa
+new hearing datein due course
+We are concernedthat themain suit has been scheduled forhearing before Miscellaneous
+[CASE-NUMBER] hasbeen heard and determined.The said application seeks
+ordersstrikingoutthemainsuitandinourrespectfulviewoughttobeheardanddetermined
+priortoanyfurtherproceedingsin thesubstantivesuit.Determination oftheapplication is
+lkely to haveadirectbearing on whether the main suitproceeds atall
+[NAME]yrequest that Miscellaneous[CASE-NUMBER]
+befixed forhearingattheeariest availableopportunityand thatahearingdatebealocated
+assoonaspracticable,preferably beforethemain suitisrescheduled forhearing
+[NAME] begratefulforyourusualassistanceandconsiderationin thisregard
+[NAME]
+[SEAL]
+[LAW-FIRM]
+4[NAME]
+[NAME]7[NAME] [NAME]
+T:[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]/7
+ngauglnaft
+CCCC
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

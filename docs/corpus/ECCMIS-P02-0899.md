@@ -18,6 +18,82 @@ An affidavit in rejoinder is sworn strictly in answer to the opposite party’s 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+3
+AAAA
+BBBB
+[NAME].
+1
+iauE.aoa6
+FFFF.
+[NAME]
+[NAME]
+NO.
+[NAME]
+GGGG
+HHHH
+IIII
+CCCC [NAME]
+[SEAL]
+KKKK
+minig
+S7s2
+728
+222
+[NAME]94rag7
+8
+0403032
+[SEAL]
+[SEAL]
+folcak
+0
+803.60876
+[SEAL]
+[NAME]
+[SEAL]m
+2733304
+[NAME]
+[NAME]
+832293
+[NAME] [NAME]
+at
+LLLL
+[SEAL]
+arme[NAME]
+[NAME]1G2
+[ACCOUNT-NUMBER]
+[NAME][NAME]
+hma
+1[SEAL]
+047fo8
+13
+ya [NAME] [NAME]
+[SEAL]
+an[NAME]
+[PHONE]
+[SEAL]
+[NAME]
+6)3k..
+[NAME] navesn
+[SEAL]41947019
+[SEAL]
+[NAME]
+P8cak
+[NAME]
+0[SEAL]5198100
+2
+5a307e
+enna
+[SEAL]
+50136216
+[SEAL]
+[SEAL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

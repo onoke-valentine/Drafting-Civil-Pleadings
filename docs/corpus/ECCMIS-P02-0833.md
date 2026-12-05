@@ -18,6 +18,101 @@ A written statement of defence opens with the caption and the defendant’s appe
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+[NAME]6
+1
+[NAME]
+[NAME]
+CCCC
+[SEAL]
+[NAME]
+6
+[NAME]
+[NAME] [NAME] BBBB
+Date
+p
+70
+DDDD [NAME]
+[NAME]
+[NAME] [SEAL]nago ce [NAME] [NAME]
+888
+omioamit
+[NAME] [NAME] no [NAME]
+2an
+[NAME]: [NAME] vakowo.[NAME]
+[NAME]
+[NAME] [NAME] [NAME].xawp k[NAME] ar
+C
+nqe
+[NAME] [NAME]
+0?
+ad2sx5o era
+et[NAME]
+[NAME] arsD n+adxs'[NAME].ga
+[NAME]
+[NAME] Z arsn[NAME] [NAME] [NAME] [NAME] Y°
+[NAME]
+[NAME]
+ekawa ki pleaca aun en faa se ki de
+e[NAME] [NAME] [NAME]
+S
+ts[NAME]
+C
+[NAME]
+dbukade [NAME] vu) 7 0D,osf
+[NAME]
+C
+C
+[NAME]
+[NAME]
+[NAME]
+C
+erg luadlaile
+c[NAME]
+C
+[NAME]+kte v
+bboa[NAME] [NAME]
+863
+[NAME]
+[NAME]4
+[NAME]80H0s906359
+88
+[SEAL]
+e
+C
+[NAME],kub
+C
+2.iucas
+[NAME]
+[SEAL]
+[NAME] sseoc
+80241S500
+[NAME]
+o3
+.a[NAME] [NAME]
+3
+2
+[NAME]
+[NAME]
+[NAME]
+mawuu
+[NAME] hro6iu6
+cotalo
+[NAME]
+[SEAL]
+T[PHONE]
+ydam
+[NAME]
+D4oS3484[NAME]
+[NAME]
+ul[NAME]717
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

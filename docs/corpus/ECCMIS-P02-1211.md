@@ -18,6 +18,176 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 4 numbered paragraphs and 1 annexure reference — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF UGANDAAT KAMPALA
+MISC.[NAME].
+OF2026
+[CASE-NUMBER]
+1.AAAA
+2.JJJJ===
+======APPLICANTS
+VERSUS
+BBBB
+===RESPONDENT
+NOTICE OF MOTION
+([NAME] Rule26ando.52r.283ofthe Civil Procedure
+Rules asAmended)
+TAKENOTICE that this Honourable Court shall bemoved on
+....dayof
+.2026at
+[NAME] theforelafternoonorsoon
+thereafteras[NAME] be heard on an application for orders that;
+a.[CASE-NUMBER]
+summonsfordirections.
+b.[NAME] of this appiication be provided for
+TAKEFURTHER NOTICE that the grounds of thisApplication are contained in the
+affdavit of MMMM herein the1stApplicant which shall be read
+andrelied uponatthe hearing ofthisApplication butbrieflyarethat;
+1.TheApplicants are the1st and3defendants in Civil suit No,10of2026which
+wasfiledon the12January,2026.
+2
+2.[NAME] theirlawyers fleda[NAME] [NAME]
+the4May,2026.
+3.The Respondent fledhis Reply tothejointwritten statement of defence on the4m
+June,2026.
+4.The respondenthas neversoughtfor summons fordirections as provided forwithin
+thelaw.
+
+5.That the time within which the directions are to be sought for has elapsed.
+6. The respondenthas failed to prosecute their case.
+7.Itis ony fair appropriate and in the interest ofjustice that this Honourable Court
+allows this Application.
+DATED at LUWEERO this...
+lcrt
+·..Day of..
+[NAME]+ba
+..2026
+[LAW-FIRM]
+(COUNSEL FOR THE APPLICANTS)
+GIVEN under my [NAME] and seal of this Honorable Court this
+day of
+2026
+MAGISTRATE
+Drawn &filed by:
+Ms [NAME]&[LAW-FIRM].
+Kampala offceat Plot [ADDRESS].Buganda [NAME],[NAME],
+Suite [NUMBER][NAME],
+[NAME] Box 166193,Kampala
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF UGANDA AT KAMPALA
+MISC.[NAME].
+OF2026
+[CASE-NUMBER]
+1.AAAA
+2.CCCC===
+===APPLICANTS
+VERSUS
+BBBB
+===RESPONDENT
+AFFIDAVIT IN SUPPORT
+DDDD clo Ms [NAME]& [LAW-FIRM],Kampala office
+locatedon Plot [ADDRESS].Buganda Road,[NAME] Courts,Suite [NUMBER][NAME],P.O. Box [NUMBER],Kampala hereby depose and state as folows:-
+1.[NAME] an advocate of the Courts of Judicature in the employment of M/s [NAME]&[LAW-FIRM]structed Counsel for the Applicants,
+sufficientlyfamiliarwith thefactsset forth herein.
+2.[NAME]1stand3defendantsrespectivelyin [CASE-NUMBER]
+System(ECCMIS)by the respondent on the 12 January,2026byway ofa
+summary suit
+3.That the Applicants filed Miscellaneous [CASE-NUMBER] seeking for
+leavetodefendthemselvesin Civil [CASE-NUMBER]
+granted.
+4.[NAME] having obtained leavefromthis Honourable Court filed their
+[NAME]n4mMay,2026andthesamewasserved
+onto theRespondent.
+5.[NAME]4 June,202amonthaferthefiling ofthe [NAME] statementof
+defence,te[NAME] Joint Written [NAME]
+thereby closingthepleadings.
+
+6. That the respondenthas never extractedany summons for directions as he ought
+to have done within 28 days from the date offiling ofthe last pleading to wit the
+reply to the written statement of defence which time has now lapsed.
+7.[NAME] is now4 months and 12 days(134days) from hedate offling ofthe Reply
+to the Joint Written Statement of Defence making the Respondent unreasonably
+guity of dilatory conduct as the respondent failed to extract summons for directions
+within 28days.
+8. Thatthe respondenthasaisonottaken any visiblefundamentalstep in prosecuting
+their case.
+9. That the respondent burdened the Applicants with instructing teir lawyers of [LAW-FIRM] that filed their defence which process is obviously
+costly yet they had no intention of prosecuting their case.
+10.That its only fairappropriate and in the interest of justice that this Honourable
+Court dismisses Civil [CASE-NUMBER] with costs in the favor of the Applicants
+11.[NAME] that what is stated herein is true and correct to the best of my
+knowledge and belief.
+SWORN at KAMPALA this.../
+1[SEAL]
+·day of.....fele
+2026
+By the said;
+EEEE
+[SEAL]
+DEPONENT
+s[NAME]
+BEFOREME;
+C
+RRRR
+m
+[NAME]
+1.5510HER
+[NAME]
+S
+A
+FFFF
+Drawn &filed by:
+Ms [NAME]8 [LAW-FIRM].
+[NAME]13.[NAME].[NAME]
+Suite [NUMBER][NAME].
+P.O. Box [NUMBER].Kampala
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF UGANDA AT KAMPALA
+MISC.[NAME].
+OF2026
+[CASE-NUMBER]
+1.GGGG
+2.JJJJ==
+==APPLICANTS
+VERSUS
+BBBB
+=====RESPONDENT
+SUMMARY OFEVIDENCE
+TheApplicant shallleadevidencetoshowthattheApplication merits grant
+LIST OFWITNESSES
+1.The Applicants
+2.[NAME] with leaveofcour
+LISTOF DOCUMENTS
+1.All annexureson theApplication
+2.[NAME] leaveofcourt
+LISTOFAUTHORITIES
+1.The Magistrates Court Act
+2.The Civil Procedure Act
+3.The Evidence Act
+4.The [NAME] Procedure Rules
+5.[NAME] cases
+6.[NAME] leaveofcourt
+DATED at LUWEERO this
+9t
+day of.
+[NAME]
+2026
+[LAW-FIRM]
+(COUNSELFOR THE APPLICANTS)
+Drawn&filed bv:
+Ms [NAME]&[LAW-FIRM]
+Kampala oficeatPlot 13.[NAME] [NAME]
+Suite [NUMBER][NAME]
+P.O. Box [NUMBER].Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

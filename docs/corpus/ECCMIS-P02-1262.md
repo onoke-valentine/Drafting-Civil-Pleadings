@@ -18,6 +18,69 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF KAMPALA AT MENGO
+GGGG [NAME] [NAME] NO..... ..._.....oF 2026
+(Arising out of Civil [CASE-NUMBER] ot 2020 )
+AAAA::::::::::::::::::::PLAINTIFF/JUDGMENT CREDIToR
+VERSUS
+BBBB
+2.[NAME] FFFF ::::3:::::::::::;:::::::DEFENDANTS/CCCC
+3. DDDD
+EEEE, E
+I][NAME]
+OF DECREE
+wE [NAME] OOOO * "". [NAME]:'^$l3,tflrr*, ror Decree horder hereby appry ror
+execution of
+the
+decree herein
+below
+set
+fbrth:_
+No. of suit
+302 of 2020
+Date ofjudgment/ decree
+2[NAME]/2020
+Whether any appeal preferred for Decree
+[NAME]
+Payment of adjustment made if any
+[NAME]
+Previous application if any
+With date and result
+[NAME]
+Amount with interest due upon the
+Decree or other relief granted thereby
+[NAME] with particulars ofany cross-decree
+[NAME] sum:
+Costs
+:
+Interest :
+TOTAL
+10,535,000/:
+3,8 15,500/:
+[NAME]
+14J50,500/=
+Against whom to be executed: FFFF
+[NAME] in which the
+[NAME] of the
+Court b required
+ll/e pray thot the totdl omount of shs 14,350,500 /= and the
+[NAME] of corrying out this execulion be realizett by woy of [NAME] and
+detention in civil prison
+day
+Dated at Kampala this
+COUNSEL FOR
+P
+[NAME]
+2026
+I
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

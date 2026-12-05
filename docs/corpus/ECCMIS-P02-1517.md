@@ -18,6 +18,27 @@ A licence filed in the proceedings identifies the issuer, number, date, validity
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+IN THE HIGH COURT OF UGANDA AT KAMPALA
+
+THE JUDICATURE (BBBB) RULES, 2022
+
+Issued under Rule 8(o) of the Judicature (BBBB) Rules, 2022
+
+**APPOINTMENT OF COURT BAILIFF**
+
+[NAME] is hereby appointed and licensed to be a Court Bailiff of the Courts of Judicature of Uganda until the … day of … 20….
+
+Dated at Kampala this … day of April 20….
+
+Ag AAAA
+[NAME]
+
+[SEAL]
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,83 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+
+ELECTION [CASE-NUMBER]
+(Arising out of Election Miscellaneous [CASE-NUMBER])
+And
+(Arising out of Election [CASE-NUMBER])
+
+AAAA  :::::::::::::::::::::::::::::::::::::::::::::::::::::::: APPELLANT
+VERSUS
+ELECTORAL COMMISSION :::::::::::::::::::::::::::::::::::::::::::::::::::::::: RESPONDENT
+(Appeal against part of the Ruling of the High Court of Uganda sitting at Kampala in [NAME] Election
+Miscellaneous Applications No.01 and 705 of 2026 delivered electronically on the 7th day of October,2026 by
+Her Lordship [NAME] [NAME].K)
+MEMORANDUM OF APPEAL
+The Appellant, being dissatisfied with part of the Ruling of the High Court of Uganda at
+Kampala in consolidated Election Miscellaneous Applications [CASE-NUMBER] and [CASE-NUMBER], delivered electronically on 7th October 2026 by Her Lordship Hon [NAME] K, appeals on the following grounds:
+
+1. The learned trial Judge erred in law when she held that the ninety-seven (97)
+affidavits were not properly filed and could not be received as evidence in support
+of the petition.
+
+2. The learned trial Judge erred in law when she held that affidavits filed after the
+petition were supplementary affidavits that required leave of court.
+
+3. The Trial Judge erred in law when she departed from and disregarded a binding
+Court of Appeal the decision in [NAME] [CASE-NUMBER] [NAME] V
+[NAME] [NAME] & Electoral Commission on filing of affidavit evidence in election
+petitions.
+
+BBBB to pray to this Honourable Court for orders that;
+i.
+The Appeal be allowed and the ruling and orders of the Trial Judge in Election
+Miscellaneous [CASE-NUMBER] be set aside.
+
+ii.
+Election [CASE-NUMBER] be remitted back to the High Court for retrial
+before a different Judge of the High Court.
+
+iii.
+The costs of this Appeal be borne by the Respondent.
+
+It is intended to serve a copy of this memorandum on:
+
+Electoral Commission,
+M/s [NAME],
+             ([LAW-FIRM] & Consultants),
+              Plot [ADDRESS], [NAME] House, 3rd Floor, Suite [NAME]2,
+              P.O. Box [NUMBER], Kampala.
+
+DATED at Kampala this………………21st ……………………….day of…………October…….2026
+
+ ………………………………………………………………………………………..
+For: [LAW-FIRM]
+Counsel for the Appellant
+
+Lodged in the Registry of Court of Appeal at Kampala this……………… day of ………..2026.
+
+……………………………………………………………………………
+REGISTRAR
+
+To: The Honourable Justices of the Court of Appeal.
+
+Drawn and Filed by:
+M/s [NAME] & [LAW-FIRM]
+Plot [ADDRESS], [NAME] Street,
+P.O. Box [NUMBER], Kampala, Uganda,
+[NAME]: [PHONE],
+Email: [EMAIL],
+[NAME]: [WEBSITE]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

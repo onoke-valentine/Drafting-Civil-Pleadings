@@ -18,6 +18,65 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA
+BBBB
+MAKINDYE
+CCCC [CASE-NUMBER]
+DDDD EEEE,[NAME]
+AND
+[NAME]
+GGGG
+AND
+[NAME]
+IIII,
+WAKISO DISTRICT,[NAME] 2026
+KKKK:LLLL
+VERSUS
+1.THE ELECTORALCOMMISSION
+2.YYYY:RESPONDENTS
+NOTICEOFAPPEAL
+TAKE NOTICE that the [NAME] Appellant MMMM
+KKKK,being dissatisfied with the ruling and orders of Her Worship [NAME]
+[NAME],Chief Magistrate,delivered on the 12th day of October,2026,in
+Election Petition No, 0025 of 2026 hereby intends to appeal to the
+appropriate appellate court against the whole ofthe said ruling and the orders
+arising therefrom.
+TAKE FURTHER NOTICE that the [NAME] Appellant's address for
+service shall be care of M/s [NAME] &c [LAW-FIRM], [ADDRESS],Level 2,Parliamentary Avenue,Kampala,Uganda.
+The [NAME] Appellant shall formulate and particularise the grounds of
+
+appeal in accordance with the applicable law and rules ofprooedure
+It is intended to serve copies of this Notice of Appeal upon the following:
+1.[LAW-FIRM],Plot [ADDRESS],[NAME],Ntinda,P.O. Box [NUMBER],
+Kampala,Uganda.
+2.The Electoral [NAME] 1-3/5Seventh Street Industrial Area,
+Kampala,Uganda.P.O. Box [NUMBER],Kampala,Uganda
+3.[NAME] Registrar of the High Court Kampala
+[NAME] Kampala this
+16
+.day Of.
+[NAME]
+2026.
+Q
+NNNN
+Given under my hand and seal of this Honorable Court this..
+·.day
+Of...
+2026
+OOOO
+[NAME] and Filed bv:
+M/s [NAME] &Co.[NAME]
+Level 2Parliamentary [NAME]
+[NAME] [NAME]
+[NAME] Floor [NAME] 6
+Kampala,Uganda
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

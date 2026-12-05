@@ -18,6 +18,63 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDAAT ENTEBBE
+CIVIL [CASE-NUMBER]
+AAAA
+VERSUS
+1.BBBB
+2.HHHH
+3.IIII
+4.CCCC
+5.DDDD
+NOTICE OFAPPEAL
+TAKE NOTICE that the Plaintiff herein being dissatisfied with the Ruling and
+Orders ofthe Honourable [NAME],QQQQ
+High Court given at Entebbe on the 12 of [NAME] 2026 in Misc[CASE-NUMBER] of[NAME]
+thewhole Judgement and Decree.
+The Address of [NAME] ofthe Respondent is M/s [NAME]&
+[LAW-FIRM].O:NNNN,Kampala,Plot [ADDRESS],([NAME] khan
+foundationbuilding)1sfloor,[NAME] Kampala,[NAME] to [NAME] [NAME] [NAME] [NAME]
+Dated at Kampala this...
+l3[SEAL]
+.day of.
+[NAME]
+,2026
+FOR: M/[LAW-FIRM],ADVOCATES
+[NAME] thisHighCourt Registry
+at
+[NAME]...1oth....day
+of..[NAME].2026
+[NAME]
+DEPUTY REGISTRAR
+TO BE SERVED UPON
+1.Registrar,Court of Appeal
+2.Counsel for.the Applicants
+Drawn&fled by:
+1t floor, [LAW-FIRM]
+[NAME].OOOO
+Plot [ADDRESS]
+squo [LAW-FIRM] PPPP
+P.O. Box [NUMBER],Kampala
+☆160CT2026
+RECEIVED
+jolaenc
+10
+[NAME]
+wla
+com[NAME]
+Scanned wit
+tow
+Scanned with
+GSCamScanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

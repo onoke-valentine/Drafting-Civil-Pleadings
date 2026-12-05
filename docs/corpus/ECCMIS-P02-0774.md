@@ -18,6 +18,47 @@ A chamber summons opens with the caption and application docket line, identifies
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 1 annexure reference — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THEREPUBLICOFUGANDA
+AAAA
+BBBB...
+......OF2026
+CCCC::DDDD
+VERSUS
+EEEE::DEFENDANT(S)
+NNNN&45ORS [NAME] members of[NAME] [LAW-FIRM]OOOO
+[NAME] FFFF)
+GGGG parties attend the this honorable Court on this..
+Of...
+..day
+the Applicant shall be heard on orders that;
+2026 at 9:00am [NAME] fore/afternoon or sooner as the [NAME] for
+a) A representative Order be granted to the Applicant
+b) Costs of the Application be provided for
+TAKE NOTICE that the grounds for this Application is supported by the Affidavitof [NAME]
+[NAME]. which shall be read andrelied up on during the hearing but briefly they are:
+1. That the [NAME] an artificial person withcapacity to sue or be sued in its own right.
+(Copy of the certificate of incorporation hereto attached as annexure "A").
+a) That the [NAME])is (are)indebted to the Applicant to a liquidated sum of
+penalty andinterest.
+Shs12.621,000 (Twelve million six hundred twenty-one thousand shillings only) plus
+b) That itis just and fair in the best interest of justice that a [NAME] Order be granted
+totheApplicant.
+[NAME].
+dayof.
+.2026
+[SEAL]nAS
+COUNSEL FOR THE APPLICANT/DDDD
+Given under my hand and seal ofthis Court this..
+day of.
+.2026
+CHIEF MAGISTRATE/MAGISTRATE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

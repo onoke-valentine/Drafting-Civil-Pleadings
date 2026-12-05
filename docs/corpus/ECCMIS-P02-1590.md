@@ -18,6 +18,78 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+AAAA
+CARISING FROM LD CIVIL [CASE-NUMBER])
+[CASE-NUMBER] [CASE-NUMBER]
+.OF2026
+BBBB
+(ADMINISTRATOR OF THE ESTATE
+APPELLANT
+1.CCCC
+DDDD)
+HIGH COURT
+EEEE
+[NAME]
+[NAME]
+VERSUS
+2.FFFF
+UUUU
+C
+4.GGGG:
+3.HHHH
+:RESPONDENTS
+[NAME]
+MEMORANDUM OF APPEAL
+The Appellant herein having been aggrieved and dissatisfied with the
+whole judgment decision and orders of the Trial Magistrate HER WORSHIP
+IIII Magistrate [NAME] One sitting at Mbarara chief
+magistrates' Court delivered on the 9in day of March 2026 appeals to this
+Honourable Court against the whole judgment decision and orders and
+set forth the grounds of appeal as follows
+1. The Trial Magistrate erred in law and fact when She held that the
+land in [NAME] 2 is not the land the subject matter in LD CIVIL [CASE-NUMBER]
+2. The Trial Magistrate erred in law and fact when She held that the
+deceased never owned land mentioned in [NAME] 2 and [NAME] 3.
+3. The Trial Magistrate erred in law and fact when She held that the
+defendants are not trespassers on the suit land.
+4. The Trial Magistrate erred in law and fact when She held that the suit
+land does not form part of late QQQQ [NAME] estate.
+5. The Trial Magistrate erred in law and fact when she failed to
+evaluate the adduced evidence in court and at locus.
+JJJJ, the appellant prays that this Honorable court be
+pleased to make the following orders:
+a) This appeal be allowed.
+bl The decision and orders of the Trial Magistrate [NAME] One be set
+aside.
+C) The costs of this appeal and in the lower court be awarded to he
+appellant.
+
+DATED at Mbarara this...
+08m
+.day
+..2026.
+A
+COUNSEL FOR THE APPELLANT
+9H the [NAME] of nis [NAME] court tns
+My
+...2026
+.day of
+re
+re[NAME]
+ea
+DEPUTY REGISTRAR
+DRAWN AND FILED BY:
+M/S KKKK,ADVOCATES.
+Plot [ADDRESS],LLLL
+P.O. Box [NUMBER],MBARARA
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,75 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 8 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES' COURT OF MAKINDYE AT MAKINDYE
+EXECUTION [CASE-NUMBER] OF 2026
+(ARISING FROM CIVIL [CASE-NUMBER])
+
+AAAA
+BBBB  ::::::::::::::::::::::::::::::::::::::::::::::::::::JUDGEMENT CREDITOR
+VERSUS
+CCCC ::::::::::::::::::::::::::::::::::::::::::::: JUDGEMENT DEBTOR
+APPLICATION FOR EXECUTION
+We M/[LAW-FIRM], counsel for the Judgment Creditor hereby
+apply for Execution of the decree herein set forth;
+1.
+Number of SUIT
+CIVIL [CASE-NUMBER]
+2.
+Name of Parties
+AAAA
+BBBB
+versus DDDD
+HHHH
+3.
+Date of decree
+
+4.
+Whether any appeal has been preferred
+from decree
+NO
+5.
+[NAME] [NAME]
+38,000,000/=
+
+6.
+Amount of Costs awarded
+8,821,600/=
+7.
+[NAME] of which the [NAME] of Court is
+required
+Attachment and sale of
+Motor [NAME] Toyota
+[NAME] [NAME] Registration
+
+No. [PLATE] and Motor
+Vehicle [PLATE]
+8.
+To whom it should be executed against
+CCCC
+
+Dated at Kampala this  20th .day of  October 2026
+
+……………………………………
+([LAW-FIRM])
+COUNSEL FOR THE JUDGEMENT CREDITOR
+
+DRAWN & FILED BY:
+M/[LAW-FIRM]
+Plot [ADDRESS], [NAME] [NAME] Road,
+Ntinda Kampala,
+P.O. Box [NUMBER],
+[NAME]
+Mob: [PHONE]
+Email: [EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

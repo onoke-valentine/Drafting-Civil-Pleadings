@@ -18,6 +18,45 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+AAAA I\4[NAME]<[NAME],E
+crvrl [CASE-NUMBER] 0t 2026
+[NAME] & FINANCE LTD :::::::::::::::::::: PLAINTIFF
+VERSUS
+r. DDDD (U) LTD
+2. EEEE : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :DEFENDANTS
+APPLICATION TOR DEFAULT JUDGMENT
+Your Worship.
+RE: FFFF 0622 [NAME] 2026 - GGGG & OOOO
+LTD VS  [NAME],PPPP (U) LTD & HHHH.
+The above Suit was instituted against the Defendant by way of Ordinary
+Plaint. The summons to file a defence were duly served upon the
+defendants by [NAME] [NAME] a Court [NAME] Served attached to Nakawa
+Chief Magistrates Court. Copies of the [NAME] of Service and the
+surrunons are attached for ease of reference.
+The Defendants ha,re lailed and /or deliberately refused to file a Written
+Statement of Defence as required Under Order 8 Rule I of the Civil
+Procedure [NAME] [NAME] 71-1.
+DATED at I(ampala this
+rq
+day of October 2026.
+Plaintiff.
+Court: [NAME]:lt Judgment is hereby entered against the defendants under
+9 [NAME] 5 and 6 of the Civil Procedure Rules as prayed with costs.
+Given under my [NAME]..d and Seal of this Court this
+Day
+of
+2426.
+IIII
+[NAME]tr[NAME]
+[NAME]+-
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,48 @@ An application for default judgment (notice of motion or chamber summons) proves
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF AAAA
+[CASE-NUMBER]
+BBBB:PLAINTIFF
+VERSUS
+1.CCCC
+2.IIII
+3.DDDD:
+DEFENDANTS
+RE: DEFAULT JUDGEMENT
+The above suit refers, the Defendants were duly served with summons and
+endorsed plaint to appear and defend the suit within the statutory ten
+days on 23rd [NAME] but up to date the Defendants have not applied
+for leave to appear and defend the instant suit An affidavit of service
+sworn by [NAME] [NAME] is on court record.
+Your Worship,I herein pray for a default judgement to be entered against
+the Defendants as stipulated under [NAME] r 3 (2) of the Civil Procedure
+[NAME].171-1.
+[NAME].
+Yours faithfully,
+EEEE)
+
+Court:
+Default Judgement entered in favour of the Plaintiff against the
+Defendants for Shs.2,000,000/= under 0.36r3 (2)of the civil
+procedure rules [NAME].
+The Defendants are ordered to pay the costs of the suit to the
+Plaintiff.
+Given under my hand and the seal of this Honourable Court
+this..
+day of..
+.2026.
+MAGISTRATE
+Drawn and filed by:
+The Applicant.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

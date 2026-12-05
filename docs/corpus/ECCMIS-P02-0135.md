@@ -18,6 +18,107 @@ A petition opens with the cause caption, states standing and the enabling provis
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+MMMM
+[NAME]2-20
+C²l6 lo2o-oa-2oan
+NNNN
+[NAME]
+[NAME]
+RECEIVED
+[NAME]
+gude
+THE REPUBLIC OF UGANDA
+m[NAME]
+a
+IN THE CHIEF MAGISTRATES' COURT BUGANDA ROAD. [NAME]
+G
+AAAA ak
+[EMAIL]
+AND
+[SEAL]:6
+[NAME]
+IN THE MATTER OF THE LOCAL GOVERNMENT ACT,BBBB
+[NAME]
+AND
+reonemet
+CCCC QQQQ (ELECTION OF WORKERS
+[NAME][NAME]
+DDDD, 2016
+AND
+C
+[SEAL]
+EEEE FFFF
+TO LOCAL GOVERNMENT COUNCILS,2018.
+915126
+IN THE MATTER OF AN ELECTION FOR A GGGG
+AND
+O
+[NAME]:[NAME]
+[NAME]
+HHHH
+IIII 21/01/2026.
+10
+8888888
+PETITIONER
+[NAME]
+w
+[SEAL]
+[SEAL]
+[SEAL]
+lam
+1
+Versus
+t
+S
+1.JJJJ
+[SEAL]
+Or
+[SEAL]
+2.KKKK
+[ACCOUNT-NUMBER]
+RESPONDENTS.
+ELECTION PETITION
+in
+[SEAL]
+([NAME] under [NAME] 180 of fhe [NAME] of Uganda
+88
+[SEAL]S
+amendedss.129(5&7),151(d),150(2&3)offhe local [NAME]
+Act cap.15 Paragraph 52 offhe [NAME] of workers councilos ound
+Act BBBB, s5,4(3)& 132) offhe Kampala [NAME] City [NAME]
+fo Local Government Councils,2018).
+[NAME] atin a
+s[SEAL]
+M
+The humble Petition of LLLL whose address for purposes
+of this Election Petition is clo M/s [NAME] & Co, Advocates, [NAME]
+Kampala showeth:-
+Chambers, [NAME], Kyadondo Block 273, Plot [ADDRESS], P.O. Box [NUMBER]CCCCC
+207629.
+[NAME]
+[NAME]
+ec
+0
+[NAME]
+80L
+how
+[SEAL]
+uhm
+P
+C
+0JUN2023
+[NAME]
+[NAME]
+Sign.
+41
+CS CamSeanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

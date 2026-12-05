@@ -18,6 +18,65 @@ A witness statement identifies the witness and capacity, sets out the facts with
 
 Read against the numbers above — this filing runs to ≈ 1 page with 18 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+61
+CIVIL [CASE-NUMBER]
+DEFENDANTS
+»»»»»»»»»
+?!
+‘: K.
+■i i '
+IN THE HIGH COURT OF UGANDA
+HOLDEN AT GULU
+Is
+•i ■’ ’ : j
+I, AAAA, of C/o [NAME]/s [LAW-FIRM], Plot [ADDRESS],
+pt Floor [NAME] [NAME] Station Gulu City, P.O. Box [NUMBER]Gulu City, do hereby make oath and
+sincerely state a,$!fbllo'ws;
+1. BBBB
+2. CCCC
+3. DDDD
+4. EEEE
+5. FFFF
+6. GGGG
+7. HHHH
+8.
+IIII
+9. JJJJ
+10. KKKK
+ll.LLLL
+12. MMMM
+13. LLLLL: MMMMM
+14.NNNN
+15.OOOO
+16.PPPP
+17.QQQQ
+18. RRRR
+19. GGGG I
+20. SSSS
+21. TTTT
+22. UUUU
+23.VVVV
+24.WWWW
+25.XXXX
+■ r.-
+' • 1
+DEFENDANT’S WITNESS STATEMENT (AAAA)
+oflate [NAME] [NAME].) >»»»»>»[NAME]![NAME]
+=VERSUS=
+1. That I am a male adult Ugandan of sound mind 53 years old, a Catholic by faith,
+a retired [NAME] soldier, a resident of [NAME] village. [NAME] Parish, [NAME] Sub-county,
+. i ■ .
+_______________
+l|Page< I' * ■
+!J;
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

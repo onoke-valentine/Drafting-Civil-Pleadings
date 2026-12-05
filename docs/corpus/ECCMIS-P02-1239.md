@@ -18,6 +18,146 @@ An application for taxation seeks taxation of the lodged bill by the Taxing Offi
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MAKINDYE AT MAKINDYE
+TAXATION [CASE-NUMBER]
+(ARISING FROM CIVIL [CASE-NUMBER])
+AAAA
+([NAME] through his lawful attorney BBBB)
+VERSUS
+CCCC
+APPLICANT'S BILLOF COSTS
+lUnder the prouisions of Section 27 of the Ciuil Procedure Act and the [NAME]
+([NAME] and Taxation of Costs Regulations) as Amended by [NAME] 7 of 20181
+DATE
+ITEM
+PARTICULARS
+AMOUNT
+AMOUNT
+KKKK
+LLLL
+(UGX)
+UGX)
+MMMM (UNDER SECTION 27OF DDDD)
+12/02/2025
+[NAME]
+To instructions to file a
+2.000.000
+civil suit against the
+defendant
+02
+Upon photocopying and
+250.000
+documentation expenses
+CS CamSeamner
+
+DATE
+ITEM
+PARTICULARS
+AMOUNT
+KKKK
+AMOUNT
+LLLL
+UGX)
+u[NAME])
+19/03/2025
+03
+For commissioner of
+153,000/=
+bath to commission
+affidavit in support of
+the specially endorsed
+plaint and its
+attachments
+21/03/2025
+04
+Upon court filing fees
+150,000/=
+and bank charges
+28/03/2025
+05
+To transport the process
+4400,000/=
+server to serve summons
+in summary suit on
+plaint the defendant and
+filing an affidavit of
+service
+02/09/2025
+06
+Upon filing an
+172,000/=
+application for default
+judgement and making
+of copies thereor
+20/10/2026
+07
+For upon drawing and
+354,000/=
+filing bill of costs and
+bank charges, filing fees
+and making copies
+thereof
+CS CamSeamner
+
+DATE
+ITEM
+PARTICULARS
+AMOUNT
+AMOUNT
+KKKK
+LLLL
+(UGX)
+(UGX)
+08
+For upon extraction or
+277,000/=
+the dully signed taxation
+hearing notice and bank
+charges
+09
+For upon the extraction
+407,000/=
+of taxation certificate
+10
+Upon expenses or
+500,000/=
+necessary telephone
+calls and legal research
+11
+To facilitating service of
+200,000/=
+the hearing notice to the
+defendant
+12
+To counsel attending
+200,000/=
+taxation hearing
+EEEE
+5,063,000/=
+[NAME] [NAME] [NAME]
+o0f3gl
+2026.
+CSCamScanner
+
+COUNSEL FOR THE APPLICANT
+Lodged in the Court this
+day of
+2026.
+FFFF
+Drawn e Filed By:
+M/s [NAME] OOOO OOOO OOOO
+OOOO Court [NAME]
+P.O. Box [NUMBER],
+Kampala
+CS [NAME]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

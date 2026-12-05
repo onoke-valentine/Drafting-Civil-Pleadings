@@ -18,6 +18,87 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA AT KAMPALA
+ELECTION PETITION [CASE-NUMBER]
+(ARISING OUT OF ELECTION [CASE-NUMBER] AT MBARARA HIGH COURT)
+
+[NAME] V [NAME]:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::APPELLANT
+VERSUS
+AAAA::::::::::::::::::::::::::::::::::::1st RESPONDENT
+ELECTORAL COMMISSION:::::::::::::::::::::::::::::::::::::::::::::::::::::2nd RESPONDENT
+(Appeal against Judgement of the High Court of Uganda sitting at Mbarara in Election [CASE-NUMBER] delivered by Hon [NAME] on the 12th day of October 2026).
+
+MEMORANDUM OF APPEAL
+
+The Appellant being dissatisfied with the Judgment of the High Court of Uganda
+sitting at Mbarara in Election [CASE-NUMBER] delivered by Hon [NAME] appeals against the whole Judgment on the following grounds;
+
+1. The learned Trial Judge erred in law and fact in holding that provisions of Section
+49(7) of the [NAME] Code Act did not apply to the 1st Respondent’s demotion
+by the [NAME] Code Tribunal.
+
+2. The learned Trial Judge erred in law and fact in holding that the Appellant ought
+to have appealed the 2nd Respondent’s decision regarding pre-polling complaint
+against the 1st Respondent.
+
+3. The learned Trial Judge erred in law and fact in holding that the 1st Respondent’s
+clearance for retirement was tainted with irregularity but did not constitute
+dismissal from office.
+
+4. The learned Trial Judge erred in law in awarding costs against the Appellant.
+BBBB to pray to this Honourable Court for Orders and [NAME] in the
+following terms;
+a) The Appeal be allowed and the judgment of the lower court be set aside.
+
+b) A declaration be issued that the 1st Respondent was not qualified for
+nomination as Member of Parliament for [NAME] County Constituency on
+account of his demotion by the [NAME] Code Tribunal from office.
+
+c) An order annulling the 1st Respondent’s election as Member of Parliament
+for [NAME] County Constituency.
+
+d) An order that a by-election be conducted in [NAME] County Constituency
+by the 2nd Respondent.
+
+e) The Respondents jointly and severally meet the costs of this appeal and
+of the lower court.
+Dated at Kampala this…………..21st…………..day of…………. October………………… 2026.
+
+…………………………………………………………
+[LAW-FIRM]
+Counsel for the Appellant
+
+Lodged in the Court of Appeal Registry this…………………day of………………………..2026
+
+                                     …………………………………………………………..
+                                                       REGISTRAR
+
+To: The Honourable Justices of the Court of Appeal.
+It is intended to be served on:
+The 1st Respondent,
+C/O M/[LAW-FIRM],
+[ADDRESS], Ground Floor Suite 01,
+Plot [ADDRESS], [NAME] Avenue, [NAME].
+And
+The 2nd Respondent,
+C/O M/[LAW-FIRM],
+Plot [ADDRESS], Kampala Road, [NAME], Building,
+Suite No. [NAME].
+
+Drawn and Filed By;
+[LAW-FIRM],
+Plot [ADDRESS], [NAME] Street, [NAME],
+P.O. Box [NUMBER]Kampala, Uganda,
+[NAME]: [PHONE],
+Email: [EMAIL]
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

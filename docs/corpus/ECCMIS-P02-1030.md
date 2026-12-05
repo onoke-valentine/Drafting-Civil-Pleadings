@@ -18,6 +18,184 @@ A notice of motion opens with the court caption and docket line, names the appli
 
 Read against the numbers above — this filing runs to ≈ 2 pages with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+[NAME]
+MISC [CASE-NUMBER] 2026
+IN THE MATTER OF TRANSFER OF MOTOR V [NAME]
+REG NO.[PLATE]
+APPLICANT
+BBBB
+VERSUS
+THE CHIEF LICENSING OFFICER
+=RESPONDENT
+CCCC=
+DDDD)
+(Under sec,98 [NAME],and 052 [NAME].[NAME].[NAME])
+TAKE [NAME] on the..St.dyo
+f the afemoon Or soon thcreafter as counsel for thc applicant hercin can bc heard tis
+Honorable Court shall be moved on an application for
+8at
+.2026at......
+...oclock
+1.An order permiting and directing Ministry of works and tansport to transfor
+ownership of Motor vehicle REG NO.[PLATE] into the names of MMMM
+GGGG.
+TAKE FURTHER NOTICE that this application is brought under the aforementioned
+provisions of the law and is based upon the grounds and reasons set out in thc supporting
+affidavit of BBBB lodged herewith but briefly that.
+2.Costs in the cause.
+B. The seller gave the applicant physical possession ofthe vehicle and its [NAME] Book
+A: The applicant purchased the above mentioned motor vehicle from its current registered
+C. The applicant is desirous of having the Motor Vehicle registered into his name
+BBBB but the seller is not in position to sign transfer since the vehicle is
+owner (hereinafter referred to as the seller).
+DATED at Kampala this..
+D. That itis in the interest of justice that this application be granted.
+still in names of the importer.
+2-57
+[NAME]6....
+·dayof...
+[NAME]
+.2026
+APPLICANT
+24
+..day of..
+[NAME]
+.2026
+GIVEN under my hand and seal ofthis Court this....
+7%...
+MAGISTRATE.
+1
+CSCamScanner
+
+THE REPUBLIC OF UGANDA
+EEEE 52LAWS OF UGANDA
+AND
+IN THE MATTER OF STATUTORY DECLARATION ACT,FFFF
+UGANDA
+AND
+IN THE MATTER OF SUPPORT OF APPLICATION FOR TRANSFER OF
+OWNERSHIP OF MOTOR V [NAME] REG NO.[PLATE]
+IN THE MATTER OF A GGGG
+AND
+AFFIDAVIT
+1 BBBB of MAKINDYE MAKINDYE DIVISION KAMPALA District Do
+hereby affirm and state as followss
+2. [NAME] am the owner of motor vehicle REG NO.[PLATE], CHASSIS
+l. THAT I am an adult female Ugandan of sound minds
+3. THAT the said motor vehicle be taken for verification before transfer is
+[NAME]
+4. [NAME] make this Declaration to furnish proofof ownership ofthe said
+motor vehicle and in support of my application in Ministry of [NAME] and
+done.
+5. THAT What is declared herein above in paragraph 12.3,and 4 is true and
+transport to register the said motor vehicle in my names.
+correct to the best of my knowledge and belief
+DECLARED at Kampala,
+.obo..
+By the said BBBB
+QQQQ
+This.t
+·day of..1....
+BEFORE
+2026
+[SEAL]
+RRRR
+SSSS
+CS CamSeamner
+
+o
+CSCamScanner
+
+HHHH
+IIII
+[SEAL]
+[SEAL]
+[SEAL]
+cT
+8
+C
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+8
+c35
+105281[SEAL]271101406A1711013<<<35
+[NAME]<<s<<<<<<<<<3
+VVVV
+[SEAL]
+e
+302
+[SEAL]
+[SEAL]
+8
+[SEAL]
+137
+2
+[SEAL]
+1
+[SEAL]
+[SEAL]
+3
+[SEAL]
+[NAME]:[ACCOUNT-NUMBER]
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+[SEAL]
+8
+[SEAL]
+C
+[NAME]
+
+[NAME] MAKINDYE AT MAKINDYE
+MISC [CASE-NUMBER]·.OF2026
+THE REPUBLIC OFUGANDA
+IN THE MATTER OF MOTOR V [NAME]
+IN THE MATTER OF AN APPLICATION FOR TRANSFER OF OWNERSHIP OF
+MOTORVEHICLE
+AND
+=APPLICANT
+BBBB
+VERSUS
+THE CHIEFLICENSING OFFICER
+RESPONDENT
+JJJJ
+ORDER
+This application for transfer ofMotor vehicle make[NAME] [NAME] coming up for final
+WWWW [NAME] [NAME] one upon perusalofthe application affidavit
+in support and documents attached the application is granted with the following
+disposal this...l.....day of.......2026 before[NAME]
+order
+l. The applicant presents a physical Motor vehicle REG NO.[PLATE]
+KKKK, to ministry of works and transport
+2.A copy of [NAME] be presented to Ministry of works and transport
+before transfer.
+3. Ministry of works and transport transfers motor vehicle upon
+before transfer..
+verification of the above mentioned documents.
+No cost to the Application.
+[SEAL]
+[NAME] this.[NAME]lday
+[NAME] order
+0f.....2026
+BEFORE
+[SEAL][NAME]
+0
+MAGISTRATE
+CS CamSeamner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

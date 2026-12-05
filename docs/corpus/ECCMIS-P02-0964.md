@@ -18,6 +18,29 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF NAKAWA
+CIVIL [CASE-NUMBER] ______________OF 2026
+AAAA
+DDDD:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::PLAINTIFF
+VERSUS
+BBBB
+LTD::::::::::::::::::::::::::::::::::::::::::::::::::::::::::DEFENDANT
+CCCC
+TAKE NOTICE that we, M/[LAW-FIRM], Suite 5,
+[NAME] House, [NAME] Road P.O. Box [NUMBER], KAMPALA, have
+received EEEE from the Plaintiff to represent him in the
+above suit.
+Consequently, all the correspondences, documents, and notices
+incidental to the said matter and all applications thereto should
+now be served onto us at the address indicated herein above.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

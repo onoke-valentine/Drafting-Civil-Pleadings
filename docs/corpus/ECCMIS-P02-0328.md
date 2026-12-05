@@ -18,6 +18,57 @@ A memorandum of appeal opens with the appeal caption (appeal number and the deci
 
 Read against the numbers above — this filing runs to ≈ 1 page with 4 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+IN THE HIGH COURT OF UGANDAAT JINJA
+[NAME]
+[NAME],0023 OF 2022
+BBBB
+VERSUS
+1.EEEE
+2.CCCC:RESPONDENTS
+MEMORANDUM OF APPEAL
+n appsot from the decision of Her Worship [NAME] [NAME] [NAME] Magistrate
+dated 7h October 2025)
+The above appellant being dissatisfied with the whole of the judgement of Her
+Worship [NAME] [NAME] [NAME] appeals to the High Court on the following grounds;
+1. The learned trial Chief Magistrate erred in law and fact when she failed to
+properly evaluate evidence about the ownership of the suit property.
+2. The learned trial Chief Magistrate erred in law and fact when she dismissed the
+plaintiff's claim for land or refund of her money in spite of the empirical
+evidence supporting the same on record.
+3.[NAME] learned trial ChiefMagistrate erred in law and fact when she rejectedor
+refused or and failed to award the plaintiff special damages.
+4. [NAME] trial Chief Magistrate erred in law and fact when she failed to
+award the appellant interest at a commercial rate and costs incidental to the
+sale.
+5. The learned trail ChiefMagistrate erred in law and fact when she madea
+contradictory and confusing judgement.
+WHEREFORE,the appelant prays to this Honorable court for orders that
+a. The appeal is allowed with costs here and below
+CS CamScanner
+
+Dated at Mukono this
+19
+dayof.c.2026
+[SEAL]
+1029
+[LAW-FIRM]
+Lodged at the registry of this Honourable Court this.
+dayOf
+2026
+DEPUTY REGISTRAR
+Drawn 8 filed by
+[NAME] 8 co. advocates
+Plot [ADDRESS],[NAME] House,[NAME].[NAME] [NAME] [NAME],
+Jinja Road,[NAME] Mukono.
+CS CamSeanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

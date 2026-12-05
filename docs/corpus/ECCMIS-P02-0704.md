@@ -18,6 +18,91 @@ This filing’s title cannot be resolved from the OCR text; it is catalogued by 
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+20/10/2026
+The Trial Magistrate
+Mbarara Court
+[SEAL][NAME]
+Your Worship,
+RE:[NAME] V [NAME] [CASE-NUMBER]
+AAAA
+PLAINTIFF
+VERSUS
+1.BBBB
+2.CCCC
+3.DDDD
+4[NAME] OOOO:DEFENDANTS
+Your Worship, the 2nd defendant was arrested and committed to civil
+prison. The 2nd judgment debtor has paid part of the debt.
+1 therefore pray that this Honourable Court issues a GGGG of
+the 2nd defendant so that he can be released on terms of the consent.
+Much obliged.
+Yours [NAME]
+[NAME] ouamps
+EEEE
+:
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF [NAME]..q.AT
+[SEAL]
+mbaxaca.
+[CASE-NUMBER]+0F.096.
+[NAME] [NAME] le
+PLAINTIFF/JUDGMENT CREDITOR
+VERSUS
+[NAME] [NAME]
+:DEFENDANT/JUDGMENT DEBTOR
+To:FFFF
+[NAME]1kA
+GGGG
+YOU ARE HEREBY directed to produce the above mentioned
+[NAME]
+before the ChiefMagistrates Court of·Mbarara...
+On...
+22ng
+day of
+October
+2026at..
+9:00am
+.O²clock.
+DATED this 21st....day of October
+2026
+[NAME]
+.
+[SEAL]
+MAGISTRATE
+
+TTTT &HHHH
+High Court bailifs,[NAME]ors[NAME],
+[NAME] for[NAME] Estate
+2
+NO.
+P.O.Box C/[NAME]Mbarara
+Plot [ADDRESS]
+2103
+RECEIPT
+Email:[EMAIL]
+[NAME]:[ACCOUNT-NUMBER]
+DATE:[EMAIL]
+VVVV tanks fom.[NAME]4a
+[NAME].ndc
+1tauand
+33
+h..s
+aoa[NAME]
+Cash/[NAME] No.
+[NAME].2.4.6.0.ag.=
+Shs.
+3500603
+Signature
+[SEAL]
+IIII
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

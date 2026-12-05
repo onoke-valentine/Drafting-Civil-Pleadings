@@ -18,6 +18,23 @@ An ordinary plaint opens with the court caption (court, station, docket line), s
 
 Read against the numbers above — this filing runs to ≈ 1 page with 1 numbered paragraph and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF MUKONO AT MUKONO
+CIVIL [CASE-NUMBER]
+BBBB
+VERSUS
+AAAA
+PLAINT
+1.
+[NAME]fsound mind andisthe proprietorof[NAME]
+[NAME] and Primary School,in which capacity he brings this suitand whose addr
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

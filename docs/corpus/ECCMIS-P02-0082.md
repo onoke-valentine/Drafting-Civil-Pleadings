@@ -18,6 +18,44 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+EEEE
+[CASE-NUMBER] 2026
+BBBB:PLAINTIFF
+VERSUS
+CCCC:DEFENDANT
+DDDD/HHHH
+TAKE NOTICE that we [NAME] and [LAW-FIRM] ofPlot
+2A, [NAME] Road [NAME] [NAME], Building [NAME] [NAME] Kampala Police
+Station, Suite No 6,P.O. Box [NUMBER],Kampala have been instructed by the
+Defendant/Counter claimant herein to take over the conduct of their case. [NAME]
+communications connected thereto shall be directed to us.
+[NAME]
+[SEAL]7
+DATED at Kampala this..
+...day of..
+Co
+.[NAME]..2026
+[SEAL]
+M/s [NAME]& Co,Advocates
+Counsel for the Defendant/ counter claimant
+To be served on:
+M/s [NAME] & [LAW-FIRM]
+Plot [ADDRESS],[NAME] Road
+Kira House Level 4 Suite [NUMBER]A
+P.O. Box [NUMBER],Kampala
+DRAWN AND FILED BY
+M/s [NAME] & [LAW-FIRM],
+Plot [ADDRESS], [NAME] Road [NAME] [NAME], [ADDRESS] [NAME] [NAME] Kampala Police Station Suite No.6
+P.O. Box [NUMBER],Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

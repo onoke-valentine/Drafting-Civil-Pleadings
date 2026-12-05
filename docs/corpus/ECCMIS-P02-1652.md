@@ -18,6 +18,47 @@ A notice of appeal identifies the decision appealed from, states the whole or pr
 
 Read against the numbers above — this filing runs to ≈ 1 page with 2 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OFUGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF AAAA
+MISCELLANEOUS [CASE-NUMBER] 2025
+(ARISING FROM CIVIL [CASE-NUMBER])
+1.BBBB
+2.CCCC
+3.DDDD
+4.EEEE:APPLICANTS
+VERSUS
+NNNN
+NOTICEOFAPPEAL
+TAKE NOTICE that the Applicants/Appellants herein being dissatisfied with the
+decision orjudgementofHis Worship [NAME] [NAME] delivered on the 278
+day of April2026.intend to appealto the High Court ofUganda atMbarara against the
+whole of the said ruling/decision.
+The address of service of the Appellants is C/o [LAW-FIRM] 55.[NAME] Road [NAME] House 4 Floor P.O. Box [NUMBER]Kampala, Uganda
+Itis intended to serve copies of this notice on
+1. Trial Magistrate
+2. Counsel for the [NAME]
+DATED and SIGNED at Kampala this 19t day of October, 2026.
+[SEAL]
+M/[LAW-FIRM]
+COUNSEL FOR THE APPELLANTS
+To: The Deputy/Registrar
+High Court of Uganda at Mbarara,
+LODGED in this Honourable court this.
+day Of...
+.2026
+CHIEF/MAGISTRATE
+Drawn and filed bv:
+[LAW-FIRM]
+Plot [ADDRESS]
+[NAME] House 4h Floor
+P.O. Box [NUMBER],Kampala
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

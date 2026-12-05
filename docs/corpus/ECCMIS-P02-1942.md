@@ -18,6 +18,56 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE COURT OF APPEAL OF UGANDA
+HOLDEN AT KAMPALA
+CIVIL[CASE-NUMBER]
+(ARISING FROM MBALE HIGH COURT CIVIL [CASE-NUMBER])
+([NAME],10 OF 2013)
+1.BBBB
+(Administrator Of the Estate of The Late [NAME])
+2.IIII
+3.CCCC
+APPELLANTS
+VERSUS
+1.LLLL
+2.DDDD
+([NAME] [NAME] of the
+Estate of the Late [NAME])::
+.RESPONDENTS
+EEEE
+TAKENOTICE that we have this day been reinstructed by the [NAME] (FFFF)
+of the deceased 3rd Appellant to represent him in the above appeal in the court of
+Appeal and we have hereto filed an application in this court for his appointment as
+an administrator [NAME] [NAME] and written submissions to support the same.
+[NAME] process and correspondence on the matter should accordingly be served
+on us.
+[NAME] [NAME]...
+[SEAL]
+.of.
+lao.2026.
+0
+ci
+[NAME]
+FOR:[LAW-FIRM]
+(COUNSEL FOR THE 3[NAME])
+TO BE SERVED UPON.
+The Respondent.
+Drawn&filed by:
+[LAW-FIRM],
+[NAME] Cooperative House,2nd Floor,
+Plot [ADDRESS]
+P.O. Box [NUMBER]Mbale
+[EMAIL]
+Tel=[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]/[ACCOUNT-NUMBER]
+CS CamSeanner
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

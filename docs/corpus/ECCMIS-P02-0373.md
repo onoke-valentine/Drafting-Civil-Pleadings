@@ -18,6 +18,82 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF [NAME]
+HOLDEN AT MUKONO
+JJJJ Mr [NAME] 2026
+(ARTSTNG OUT OF [CASE-NUMBER])
+(ARTSTNG FROM [NAME] [NAME] [CASE-NUMBER])
+KKKK [NAME] [NAME] : : : : : : : : : : : : : : : : : : : :APPLICANT/AAAA
+VERSUS
+BBBB :: ::: : : : ::: : :: : :: : :::: : :: :: RESPONDENT/CCCC
+APPLICATION FOR
+DDDD A DECREE
+(Under Order 22.r.8 Civil Procedure Rules)
+We M/s [NAME] & [LAW-FIRM], counsel for the FFFF hereby
+apply for Execution of the Decree herein below set forth:-
+No. of Suit
+Civil [CASE-NUMBER]
+Date of Order.
+Whether any appeal preferred from
+decree
+[NAME]
+Payment of adjustment made, if ana
+Amount due to the decree
+15,600,000/=
+Amount of costs awarded
+4,22O,[NAME]=
+Total.
+19,820,000/ =
+Against who
+BBBB
+[NAME] rN [NAME] EEEE
+By way of arrest and detention of the said BBBB in civil prison in order
+to recover Ugx.19,82Or0O0/ =
+Dated at:inia tris.. [NAME]ilii:..,ouv ot
+M/[LAW-FIRM]
+COUNSEL FOR TH
+FFFF
+2026.
+23'd1212026
+[NAME]
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF MUKONO
+HOLDEN AT MUKONO
+GGGG 2026
+(ARTSTNG OUT OF [CASE-NUMBER])
+(ARTSTNG FROM [NAME] [CASE-NUMBER])
+HHHH ::::i:::i::::r::::::APPLICANT/JUDGMENT CREDITOR
+VERSUS
+BBBB
+RESPONDENT/CCCC
+IIII [NAME]
+LD NOT ISSUE
+(Under Section 98 of the [NAME] and [NAME] 22 rule 7 of [NAME])
+TO: BBBB
+WHEREAS M/s wafula & [LAW-FIRM] Counsel for the FFFF have
+applied to this court for execution of a decree in lvlisc. [CASE-NUMBER]
+by way of arrest and committal your person to civil prison so as to recover
+Ugx.19,820,000/ = (Nineteen Million Eight Hundred Twenty Thousand
+Shillings Only) being the decretal sum and costs awarded in Civil [CASE-NUMBER]
+YOU ARE required to appear before this court on the.........day
+of......................,2O26 at........,....am/pm to show cause why a warrant of arrest
+against your person should not issue in execution of the Decree.
+Given under my hand and seal of this court this.....,,.....day of.................,2026.
+MAGISTRATE
+[NAME]4&-[NAME]:
+M/s wafula & [LAW-FIRM]
+Plot [ADDRESS], [NAME] Road
+P.O. Box [NUMBER],
+linia.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

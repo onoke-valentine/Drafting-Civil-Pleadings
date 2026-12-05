@@ -18,6 +18,64 @@ A notice of instructions is the advocate’s notice of instructions to act/cease
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF KIRA
+[NAME]
+[CASE-NUMBER]
+HHHH
+PLAINTIFF/APPELLANT
+VERSUS
+AAAA,JJJJ
+BBBB
+:DEFENDANT/RESPONDENT
+CCCC
+TAKE NOTICE that we M/s [NAME]&[LAW-FIRM]
+Plot,75 [ADDRESS] Level 4 Suite No.[NAME]
+P.O. Box [NUMBER],Kampala have received LLLL from the
+plaintiff to MMMM him in the above mentioned suit.
+ALL correspondences relating to this suit should now be addressed
+to us at our address as indicated above
+DATED at Kampala this
+2
+day of
+[NAME]2026
+M/s [NAME] &[LAW-FIRM]
+Counsel for the [NAME].
+TO BE SERVED ON:
+This Honourable Court
+The Defendant/Respondent
+
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF KIRA
+AT KIRA
+
+ [CASE-NUMBER]
+
+Dear [NAME],
+
+RE: [NAME]
+   APPEAL.
+
+    EEEE  ::::::::::::::::::::::::::::::::: PLAINTIFF
+
+                   V [NAME]
+
+AAAA,FFFF
+GGGG  :::::::::::::::::::::::::::::::::::::::::::: DEFENDANT
+
+I, EEEE hereby instruct M/s [NAME] & [LAW-FIRM] to MMMM me in the above mentioned matter.
+
+DATED at Kampala this 23rd day of October, 2026
+
+_____________________
+EEEE
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

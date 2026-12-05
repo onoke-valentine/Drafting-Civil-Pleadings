@@ -18,6 +18,169 @@ A bill of costs itemises instructions and fees (instruction fee, drawing, attend
 
 Read against the numbers above — this filing runs to ≈ 1 page with 5 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF IBANDA AT IBANDA
+AAAA 87 OF 2026
+BBBB. 15 OF ?076
+CCCC,
+COOPERATIVE & CREDIT SOCIETY LTD : : : : : : : : :I : : : : : : i : : : : : : : : : : : : : : : : : : : LLLL.
+VERSUS
+1. DDDD
+2. EEEE
+3. PPPP
+:;:::::I::::;:: DEFENDANTS
+[NAME]
+M
+DATE
+PARTICULARS
+AMOUNT
+QQQQ
+TAXED
+[NAME]
+RRRR
+1
+1e /B/26
+[NAME] for taxation of
+bill of cost.
+[Sixth Schedule Rule 12 of
+Advocates [[NAME]
+& Taxation of [NAME]
+[[NAME] Regulations,
+2018.
+100,000/=
+)
+le /8/26
+[NAME] transport from.
+Mbarara to appear for
+taxation of bill of costs.
+400,000/=
+aJ
+2s /8 /26
+To draw an application for
+execution. Item 10 [2J of
+the sixth schedule
+Advocates [[NAME]
+& Taxation of Costs)
+([NAME] Re gu lations,
+2018.
+300,000/=
+4
+31/B/26
+[NAME] for p5rocess
+server to serve Notice to
+show cause fixed for
+1
+/2025 upon
+300,000/=
+$--+'
+
+5
+16/e /26
+[NAME] for Notice to
+shaw cause
+[Sixth Schedule Rule 12 of
+Advocates ([NAME]
+& Taxation of Costs]
+[[NAME] Regulations,
+2018.
+100,000/=
+5
+Counsel's transport from
+Mbarara to appear for
+taxation of bill of costs.
+400,000/=
+7
+To draw an affidavit of
+service of [NAME]. Item 10
+[1J of sixth schedule
+Advocates I [NAME]
+& Taxation of[[NAME] I
+[NAME]
+Regulations,2018
+200,000/=
+I
+17 /6/2a
+26
+For transport from
+mbarara to ibanda to
+attend court
+400,000/=
+SUBTOTAL
+z,[NAME],o0o / =
+SSSS
+1
+To pay court filing fees and
+Bank charges for the
+endorsed
+5,ooo/=
+2
+To commissioning the
+affidavit of service of
+[NAME]
+50,000/=
+3
+Transport for plaintiff s
+[NAME]
+200,0001=
+4
+Up keep for iudgement
+debtor in Civil prison for
+one month
+100,000/=
+5
+Fees for subsequent bill of
+costs
+5,0007=
+l
+I
+I
+tk
+
+{}
+[NAME] for process of this file
+on ECCMIS
+2A0,0a01=
+5
+SUB TOTAL
+510,000/=
+FFFF
+?,,7[NAME],[NAME] /--
+DATED ar MBARARA this , . . ...[NAME]day or .....&tuk/**.,...lza26.
+[LAW-FIRM]" ADVOCATES
+[couNsEL FOR THE PTATNTTFF]
+[NAME] & FILED BY:.
+[NAME] abe-[LAW-FIRM]. advacates
+[NAME] build ing, TTTT,
+P.O. Box [NUMBER]Mbarara.
+
+THE REPUBTIC OF UGANDA
+IN THE CHIEF MAGISTRATES COURT OF [NAME]$GGGG
+HHHH 87 OF 2A?.6
+IIII. 15 [NAME] 2A?,6
+JJJJ,
+COOPERATIVE & CREDIT SOCIETY LTD :: I : : : : : :: : : : : : : : ! : : : ! : : : : : : : : : : : : : : PLAINTIFF.
+VERSUS
+1. DDDD
+2. EEEE
+3, PPPP }[NAME]:::::::::::::::::::::::;::::;::::!::::::::::: DEFENDANTS
+CERTIFICATE OF TAXATION
+This bill of costs is taxed and allowed at UGX Shs"
+i
+i
+l
+l
+GIVEN under my hand and the seal of this Honourable court this
+of ..,...
+2026.
+MAGISTRATE
+day
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

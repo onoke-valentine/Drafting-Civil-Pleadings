@@ -18,6 +18,60 @@ An application for execution opens with the extracted, sealed decree, computes t
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE'S COURT OF BUGANDA ROAD AT KAMPALA
+AAAA
+(Arising out of Civil [CASE-NUMBER])
+BBBB:PLAINTIFF/JUDGMENT CREDITOR
+VERSUS
+CCCC:DDDD
+APPLICATION FOR EXECUTION OF JUDGMENT/ORDER
+(0.22.r.8(2)[NAME])
+WE M/[LAW-FIRM],Counsel for Decree holder hereby apply for
+execution of the decree herein below set forth:-
+No.of suit
+00950f2025
+Date of judgmentl Order
+24/09/2025
+Whether any appeal preferred for Decree
+[NAME]
+Payment of adjustment made ifany
+[NAME]
+Previous application if any
+With date and result
+[NAME]
+Amount with interest due upon the
+Decree or other relief granted thereby
+[NAME] with particulars of any cross-decree
+[NAME]:6,300,765/=
+Costs
+:3,356,600/=
+Interest
+:1,006,122/=
+TOTAL
+:10,663,487/=
+Against whom to be executed:
+CCCC
+[NAME] in which the
+We pray that the total amount of Shs.10,663,487/=
+[NAME] of the
+and the costs of taking out this execution,be realized by
+Court is required
+way of arrest and detention to civil prison.
+Dated at Kampala this.
+X
+...dayof..
+[SEAL]
+[NAME]
+2026
+COUNSEL FOR THE PLAINTIFF
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,40 @@ An ordinary plaint opens with the court caption (court, station, docket line), s
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+1
+CIVIL [CASE-NUMBER] 2022
+PLAINTIFF
+CCCC (U) LTD
+VERSUS
+DEFENDANT
+AAAA
+SUMMONS TO FILE A DEFENCE
+TO:
+AAAA
+WHEREAS the above-mentioned Plaintiff has instituted a suit against you in the above
+Court upon the claim the particulars of which are set out in the copy of the Plaint
+attached hereto;
+YOU ARE HEREBY required to file a Defence in the said suit within [NAME] (15) days
+from the date of service of the summons on you in the manner prescribed under 0.9
+[NAME]l Civil Procedure Rules.
+Extracted & Filed By:
+M/s [NAME] & [LAW-FIRM],
+Plot [ADDRESS],
+[ADDRESS],
+P.O. Box [NUMBER], Kampala
+THE REPUBLIC OF UGANDA
+IN THE HIGH COURT OF UGANDA AT MBARARA
+BBBB to file the Defence on or before the date mentioned, the Plaintiff
+may proceed with the suit and judgment may be given in your absence.
+GIVEN under my [NAME] and Seal of Court this /q; day of /kj^^/ 2022.
+DEPUTY/REGISTRAR
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

@@ -18,6 +18,61 @@ A written statement of defence opens with the caption and the defendant’s appe
 
 Read against the numbers above — this filing runs to ≈ 1 page with 6 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+AAAA 2012 LTD.
+IN THE CHIEF MAGISTRATE'S COURT OF ISINGIRO AT ISINGIRO
+CIVIL [CASE-NUMBER] 2026
+THE REPUBLIC OF UGANDA
+1.BBBB
+VERSUS
+PLAINTIFF
+2.CCCC
+3.DDDD
+4.[NAME]..........DEFENDANTS
+The Plaintiff repeats the contents of the plaint mutatis mutandis and replies to
+the 4rn and 3rd defendants joint Written Statement of Defence as hereunder
+1. In reply to contents of paragraph 3 of the 4t and 3rd written statement
+REPLY TO 4th and 3[NAME] DEFENDANTS JOINT WRITTEN STATEMENT OF DEFENCE
+loan from plaintiff and they signed all documents. wreferfo annexfure [NAME]
+and [NAME]' to fhe plainf)
+defendants stood as guarantors for the lst defendant while acquiring a
+of defence the plaintiff contends avers that the 4n and the 3rd
+2. in reply to contents of paragraph 4 of the 4n and 3d written statement
+be provided by the plaintiff to the 4in and 3rd defendants.
+of defence the plaintiff avers that their was no consideration that was to
+3. [NAME] of paragraph 5 of the 4h and 3rd written statement of defence
+he crossed once and wrote a right one and signed in front of it. [NAME] fo
+the loan application attached on the plaint)
+wrong account number and he was later told a correct number whereot
+are denied and the plaintiff avers that CCCC had written a
+4. In reply to the contents of paragraph 6 of the 3d & 4tn defendant's
+4th defendants signed the guarantee form
+statement of defence, the plaintif avers and contends that the 3rd and
+5. [NAME] paragraph 7 of the 4n and 3q written statement of defence of
+are denied the 4th and 3rd defendants will be put to strict proot.
+6. The Plaintiff retaliates the prayers soughtin the Plaint and pray that court
+allows its case and grant all the prayers sought therein.
+prayed for in the Plaint.
+the 4tn and 3rd defendants written statement of defence and allow all reliets
+EEEE, the Plaintiff prays to this honourable court to strikes ouf
+DATED at Mbarara this.·.
+1+
+.daxof..
+[NAME]
+[NAME]
+·...2026
+DRAWN AND FILED BY:
+[SIGNATORY]
+[SEAL]
+Plot [ADDRESS],GGGG
+M/[LAW-FIRM]
+P.O. Box [NUMBER],
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

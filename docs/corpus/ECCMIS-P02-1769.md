@@ -18,6 +18,42 @@ A notice of withdrawal identifies the suit/application/appeal/pleading withdrawn
 
 Read against the numbers above — this filing runs to ≈ 1 page with 3 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+-
+THE REPUBLIC OF UGANDA
+[NAME].
+[NAME] Suite [NUMBER] [NAME] 2024
+BBBB
+VERSUS
+..PLAINTIFF
+1. CCCC
+2. DDDD
+3. EEEE
+DEFENDANTS
+[NAME] 3'd KKKK
+(Under Order 25 Rule 1 of the Civil Procedure rules [NAME]77-l)
+GGGG that the Plaintiff has withdrawn CS.[CASE-NUMBER] against the 3'd
+defendant with immediate effect.
+The reason for JJJJ is that EEEE cannot be ably served and it is thought
+she was used by the [NAME] Defendant as a fictitious guarantor.
+Dated this
+a6b
+day of
+10
+.2026.
+&r^,z
+[LAW-FIRM]
+DRAWN & FILED BY:
+I\{/[LAW-FIRM]. advocates
+3'd Floor, [ADDRESS]
+Suite No.3
+P.O. Box [NUMBER],Mukono.
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.

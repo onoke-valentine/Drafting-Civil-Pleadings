@@ -18,6 +18,44 @@ A mediation summary states the parties and representatives, the dispute in one p
 
 Read against the numbers above — this filing runs to ≈ 1 page with 0 numbered paragraphs and 0 annexure references — the construction above describes this document’s own architecture, not a generic model.
 
+## The filing, redrafted (anonymised)
+
+_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+
+```text
+THE REPUBLIC OF UGANDA
+IN THE CHIEF MAGISTRATE’S COURT OF MAKINDYE AT MAKINDYE
+CASE NO: [CASE-NUMBER]
+AAAA ======================= APPLICANT
+VERSUS
+BBBB & CCCC ============ HHHH
+MEDIATION SUMMARY
+The mediation summary for the above case is as follows:
+The Names Of The Parties
+[NAME] Vs  [NAME] & CCCC
+The Address of The Parties [NAME] [NAME], Telephone and Email [NAME]
+[NAME] Zone LC 1, [NAME], Makindye For Applicant
+Address not provided for Respondents
+The Facts [NAME] [NAME] To The Civil [NAME] And The Defence To The Facts.
+The respondents too hostile to the Applicant, threatening putting him to
+death
+The Name and Address of [LAW-FIRM] of The Parties, If Any;
+M/s [NAME] 47, Kampala Road, [NAME] Complex. For
+Applicant
+None provided for Respondents
+The Names Of [NAME] Of The Parties, If Any
+[NAME] [NAME] for Applicant
+Counsel for Respondents not provided
+The [NAME] With [NAME] Authority To Sign a Settlement Agreement;
+The Applicant - AAAA
+The Respondents - BBBB & CCCC
+The Name Of The [NAME] Who Will Be The [NAME] [NAME] For Each Party;
+Not applicable
+The Name Of The [NAME] [NAME], BBBB [NAME] [NAME] [NAME], [NAME].
+The Documents That The Parties [NAME] To [NAME] On At The Mediation;
+Notice of Motion
+```
+
 ## Checks before relying on this exemplar
 
 - This entry records **structure and citation behaviour only**; it does not authorise any filing, and no part of this page is legal advice.
