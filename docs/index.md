@@ -33,6 +33,7 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 ## Vehicle purchase disputes
 
+- [Notice of motion: beneficial ownership of motor vehicle](guides/motor-vehicle-declaration-transfer.md)
 - [Vehicle dispute summary of evidence](guides/vehicle-dispute-evidence.md)
 - [Vehicle dispute defence](guides/vehicle-dispute-defence.md)
 - [Vehicle dispute reply](guides/vehicle-dispute-reply.md)
@@ -96,47 +97,55 @@ Each guide contains an annotated document illustration and a downloadable struct
 
 See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pleadings#readme) for installation and command-line examples. The checker accepts a JSON object of field names and values and reports missing fields. It does not produce pleadings, validate assertions, or transmit data.
 
-## Drive batch 5: OCR-derived execution-stage opposition submissions
+## Representative actions and starting suits
 
-- [Written submissions in opposition to a stay of execution pending appeal](guides/stay-execution-opposition-submissions.md)
+- [Representative action chamber summons](guides/representative-action-chamber-summons.md)
+- [Representative action supporting affidavit](guides/representative-action-supporting-affidavit.md)
 
-## Drive batch 6: OCR-derived judicial review application documents
-
-- [Notice of motion for judicial review (prerogative orders)](guides/judicial-review-notice-motion.md)
-
-## Drive batch 7: OCR-derived human rights and land caveat application documents
-
-- [Notice of motion for enforcement of fundamental human rights and freedoms](guides/human-rights-enforcement-motion.md)
-- [Notice of motion to remove a caveat from a certificate of title](guides/caveat-removal-motion.md)
-
-## Drive batch 8: OCR-derived police-custody release, mental-health adjudication and registry-disclosure documents
-
-- [Ex parte notice of motion for release of a motor vehicle held by the police](guides/vehicle-seizure-release-motion.md)
-- [Notice of motion for adjudication of a person as a person of unsound mind and appointment of a manager](guides/mental-health-adjudication-motion.md)
-- [Notice of motion against NIRA for disclosure of specified national identification registration records](guides/nira-disclosure-motion.md)
-
-## Drive batch 9: OCR-derived distress-for-rent arrears and tenant lockout re-entry documents
-
-- [Notice of motion for a special certificate to levy distress for rent arrears](guides/distress-for-rent-certificate-motion.md)
-- [Notice of motion for an order of re-entry and injunction after a landlord lockout](guides/tenant-lockout-re-entry-motion.md)
-
-## Drive batch 4: OCR-derived eviction and attachment-execution documents
-
-- [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)
-- [Notice of eviction (Land Evictions Practice Directions, 2021)](guides/eviction-notice.md)
-- [Bailiff’s return of warrant of arrest letter](guides/bailiff-return-of-warrant-letter.md)
-- [Warrant of attachment and sale of movable property in execution](guides/warrant-of-attachment-sale.md)
-
-## Drive batch 3: OCR-derived execution and application documents
+## Execution and attachment in execution
 
 - [Warrant of arrest in execution](guides/arrest-warrant-execution.md)
 - [Application to renew an expired warrant of arrest](guides/arrest-warrant-renewal-application.md)
 - [Recommendation of court bailiff letter](guides/bailiff-recommendation-letter.md)
-- [Affidavit in reply to garnishee application; insolvency bar](guides/garnishee-reply-affidavit-insolvency.md)
-- [Petition for liquidation of company unable to pay](guides/insolvency-liquidation-petition.md)
+- [Warrant of attachment and sale of movable property in execution](guides/warrant-of-attachment-sale.md)
+- [Bailiff’s return of warrant of arrest letter](guides/bailiff-return-of-warrant-letter.md)
 - [Submissions against execution: Government entity objection](guides/show-cause-government-objection-submissions.md)
 - [Applicant’s reply submissions on notice to show cause](guides/show-cause-reply-submissions-applicant.md)
-- [Representative action chamber summons](guides/representative-action-chamber-summons.md)
-- [Representative action supporting affidavit](guides/representative-action-supporting-affidavit.md)
-- [Notice of motion: beneficial ownership of motor vehicle](guides/motor-vehicle-declaration-transfer.md)
+- [Written submissions in opposition to a stay of execution pending appeal](guides/stay-execution-opposition-submissions.md)
+
+## Insolvency and garnishee proceedings
+
+- [Affidavit in reply to garnishee application; insolvency bar](guides/garnishee-reply-affidavit-insolvency.md)
+- [Petition for liquidation of company unable to pay](guides/insolvency-liquidation-petition.md)
+
+## Rent, eviction and distress applications
+
+- [Application for eviction order (Land Evictions Practice Directions, 2021)](guides/eviction-order-application.md)
+- [Notice of eviction (Land Evictions Practice Directions, 2021)](guides/eviction-notice.md)
+- [Notice of motion for a special certificate to levy distress for rent arrears](guides/distress-for-rent-certificate-motion.md)
+- [Notice of motion for an order of re-entry and injunction after a landlord lockout](guides/tenant-lockout-re-entry-motion.md)
+
+## Judicial review and human rights proceedings
+
+- [Notice of motion for judicial review (prerogative orders)](guides/judicial-review-notice-motion.md)
+- [Notice of motion for enforcement of fundamental human rights and freedoms](guides/human-rights-enforcement-motion.md)
+
+## Land and caveat applications
+
+- [Notice of motion to remove a caveat from a certificate of title](guides/caveat-removal-motion.md)
+
+## Vehicle and asset custody applications
+
+- [Ex parte notice of motion for release of a motor vehicle held by the police](guides/vehicle-seizure-release-motion.md)
+
+## Mental capacity applications
+
+- [Notice of motion for adjudication of a person as a person of unsound mind and appointment of a manager](guides/mental-health-adjudication-motion.md)
+
+## Registry disclosure applications
+
+- [Notice of motion against NIRA for disclosure of specified national identification registration records](guides/nira-disclosure-motion.md)
+
+## Preparing for hearing
+
 - [Trial bundle document list](guides/trial-bundle-document-list.md)
