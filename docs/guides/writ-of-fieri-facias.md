@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- The writ issues from the extracted, sealed decree; verify the decree, interest computation and any payments before presenting.
+- The levy attaches only goods of the judgment-debtor (not exempt goods; not third-party property); verify addresses and ownership before the levy.
+- Publication of sale as prescribed; keep proof; sale below reserved price may be set aside.
+- The sheriff/bailiff files a return; enforcement requires the return - diarize and follow up.
+- If the decree is satisfied midway, withdrawals/returns must be made; do not over-execute.
+- Costs of the writ are execution costs recoverable by the writ.
 - Civil corpus format: writ of fieri facias for levy of the judgment debtor’s movable property to satisfy a money decree, directing the appropriate officer to seize and sell; may only be issued, signed and sealed by the court; not to be served by a party.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Extracted sealed decree attached.
+- [ ] Interest/payments computation verified.
+- [ ] Exempt goods/third-party risk checked.
+- [ ] Publication proof retained.
+- [ ] Return filed by executing officer.
+- [ ] Execution costs recoverable.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,18 @@ WRIT OF FIERI FACIAS
 ### 2. Instrument and directions
 
 ```text
-1. WHEREAS the decree in the above suit orders payment of the sums specified therein, and the judgment debtor has failed to satisfy the decree,
+1. WHEREAS a decree was entered in this court on [date] in favour of {{plaintiff}} and against {{defendant}} for UGX [amount] together with interest and costs, and the decree remains unsatisfied,
 
-2. YOU ARE HEREBY COMMANDED, as officer of this Honourable Court, to levy execution on the movable property of the judgment debtor, to the value of the decretal sum and the costs of execution fixed by this Honourable Court, and to sell the same in accordance with the law and rules of this Honourable Court.
+2. YOU ARE HEREBY COMMANDED forthwith to levy upon the goods and chattels of the judgment-debtor to the value of the decretal sum, together with interest and costs, and to sell the same by public auction (upon publication as prescribed) and to pay the proceeds to the decree-holder in satisfaction of the decree.
 
-3. The proceeds of sale, after deduction of the costs of the levy and sale fixed by this Honourable Court, are to be paid into court and applied in satisfaction of the decree in the manner provided by the rules.
+3. YOU ARE FURTHER COMMANDED to make an inventory of the goods attached and to file a return of this writ within [x] days of its execution, showing the goods attached, sold and the money collected.
+
+4. YOU ARE FURTHER COMMANDED that if no goods are found or the goods are insufficient, to return this writ with the reason, to enable further execution steps.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 3. Given under hand and seal
 

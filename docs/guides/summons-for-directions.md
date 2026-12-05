@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- A summons for directions issues only where pleadings are closed; verify the record before presenting.
+- It fixes a directions hearing; obtain the date from the registry and state it precisely.
+- Attach/file the pleadings and any directions template proposed; the court adopts with or without variation.
+- Non-attendance may lead to directions being made ex parte; diarize the date.
+- The directions bind; obtain a copy for the file and diary every deadline.
 - Civil corpus format: court-issued summons for directions fixing the pleadings, scheduling and hearing of the matter; compliance is mandatory and may only be signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Pleadings closed on the record.
+- [ ] Directions date fixed; stated precisely.
+- [ ] Conferencing note filed if directed.
+- [ ] All parties served.
+- [ ] Directions copy obtained; deadlines diarized.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,9 +53,13 @@ SUMMONS FOR DIRECTIONS
 ### 2. Instrument and directions
 
 ```text
-1. YOU ARE HEREBY SUMMONED to attend before this Honourable Court on the date and at the time fixed by this summons, for directions in the above suit.
+1. WHEREAS the pleadings are closed in the above-referenced matter, and it is necessary for this Honourable Court to give directions for the expeditious and just determination of the suit,
 
-2. At the hearing of this summons the parties are to be prepared to propose directions on the pleadings, the timeline for discovery and the exchange of witness statements and documents, the number of witnesses, the medical/expert evidence (if any), mediation and the setting down of the matter for hearing.
+2. YOU ARE HEREBY SUMMONED to attend this Honourable Court on [date] at [time] to take such directions as this Honourable Court may give for the closure of pleadings, service, inspection, exchange of witness statements and fixing of the hearing date, and to settle such directions on that date.
+
+3. You may file a conferencing note/ joint scheduling memorandum not later than [x] days before the date fixed, in default of which the court will proceed on the record as it stands.
+
+4. Service of this summons shall be effected on all parties at their addresses for service.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.

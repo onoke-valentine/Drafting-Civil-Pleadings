@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- Arrest warrants in civil execution are last-resort instruments; verify impracticability of attachment of goods/earnings first.
+- Confirm the decree is final, executable, unsatisfied; confirm no stay is in force.
+- The statutory basis (means inquiry/committal) must be identified; arrest is not a general sanction for debt.
+- Execute through the sheriff/bailiff with police assistance if necessary; respect humane treatment and the judgment-debtor’s rights.
+- At the inquiry, the judgment-debtor discloses means; orders follow (pay/security/committal where lawful).
+- The return is mandatory; diarize it; update the matter after execution.
 - Civil corpus format: warrant of arrest of a person disobeying a court order or decree (civil contempt) or otherwise liable to civil arrest; may only be issued, signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Attachment of goods/earnings exhausted/impracticable.
+- [ ] Decree final; no stay; balance verified.
+- [ ] Statutory basis identified.
+- [ ] Executed lawfully; humane treatment.
+- [ ] Inquiry held; orders recorded.
+- [ ] Return filed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,18 @@ WARRANT OF ARREST
 ### 2. Instrument and directions
 
 ```text
-1. It is ORDERED that the person named as judgment debtor in the above decree/order be arrested and brought before this Honourable Court for the purpose of execution of the decree/order in accordance with the law and the rules of this Honourable Court.
+1. WHEREAS a decree was entered in this court on [date] in favour of {{plaintiff}} and against {{defendant}} for UGX [amount], and the judgment-debtor has failed or refused to pay, and execution against property is impracticable or insufficient,
 
-2. The officer executing this warrant is to take the judgment debtor into custody and to produce them before this Honourable Court on the return date fixed, or to report that the judgment debtor cannot be found after diligent search and proper service of the notice to show cause.
+2. YOU ARE HEREBY COMMANDED forthwith to arrest the judgment-debtor and bring him/her before this Honourable Court on [date] at [time] for inquiry into means to satisfy the decree, and for such orders as this Honourable Court may deem just (including committal for default where permitted by law).
 
-3. Civil arrest is not to issue where the law forbids it; verify the current provisions of the Civil Procedure Rules and the decree, the notice to show cause and the ability-to-pay position before the court issues any warrant.
+3. The judgment-debtor shall be afforded the opportunity to disclose property, income and means, and to show cause why he/she should not be dealt with according to law.
+
+4. YOU ARE COMMANDED to file a return of this warrant within [x] days showing the arrest effected, the inquiry held and the orders made.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 3. Given under hand and seal
 

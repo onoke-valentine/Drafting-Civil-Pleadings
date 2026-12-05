@@ -34,10 +34,14 @@
     },
     {
       "id": "section-2",
-      "heading": "Notice",
-      "text": "1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.\n\n2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.\n\n3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.",
-      "fields": [],
-      "instruction": "State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required."
+      "heading": "Hearing notice",
+      "text": "HEARING NOTICE\nCIVIL SUIT / APPEAL NO. {{suit number}} OF {{year}}\n\nTO: [party/advocate]\n\nTAKE NOTICE that the above matter is fixed for hearing before the [court] on [day] [month] 20XX at [time] at {{station}}.\n\nYou are required to attend and be ready to proceed. In default of attendance, the matter may proceed and orders may be made in your absence, or the matter may be dismissed/struck out, as the court may direct.\n\nThis notice is issued under the court’s practice and the applicable rules; it shall be served in the prescribed manner.",
+      "fields": [
+        "suit number",
+        "year",
+        "station"
+      ],
+      "instruction": "State the hearing date/time/place exactly as fixed; identify the matter and the party; state the consequence of non-attendance; serve in the prescribed manner; file proof of service."
     },
     {
       "id": "section-3",

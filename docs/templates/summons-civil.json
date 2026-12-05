@@ -33,8 +33,11 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. YOU ARE HEREBY SUMMONED to appear before this Honourable Court at the time and place fixed by this summons, and to answer the claim or matter brought against you in the above reference.\n\n2. Appearance is to be entered and any pleading or response is to be filed and served in accordance with the rules of this Honourable Court within the time fixed by this summons.\n\n3. Failure to appear or to respond entitles this Honourable Court to proceed ex parte or to make such orders as it considers just, in accordance with the rules.",
-      "fields": [],
+      "text": "1. WHEREAS the suit/matter referenced herein is pending before this Honourable Court,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] at {{station}} to answer to the claim of {{plaintiff}} in this matter, and to take such steps as this Honourable Court may direct on that date.\n\n3. TAKE NOTICE that in default of your appearance, the matter may proceed in your absence and such orders may be made as this Honourable Court considers just.\n\n4. Service of this summons shall be effected in the prescribed manner with proof of service filed before the date fixed.",
+      "fields": [
+        "station",
+        "plaintiff"
+      ],
       "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
     },
     {

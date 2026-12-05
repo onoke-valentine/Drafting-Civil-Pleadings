@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Plead all three limbs (serious question; damages inadequate; balance of convenience) in the affidavit; one limb missing defeats the application.
+- Define the restrained act with precision (the property, the act, the parties, the period); a general restraint will not be granted.
+- Undertaking as to damages is usually mandatory; state it expressly in the affidavit and in the draft order.
+- Evidence of the immediate threat is essential; attach the sale notice, listing, transfer documents, demand letters.
+- Full and frank disclosure (if ex parte); include all adverse facts.
+- File with the plaint or forthwith; serve forthwith; diarize the return date; be ready to argue on the inter partes date.
 - Civil corpus format: notice of motion for an interim injunction pending the hearing, showing a prima facie case with a probability of success, irreparable damage and the balance of convenience, with the usual undertaking as to damages. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] All three limbs pleaded in the affidavit/order.
+- [ ] Restrained act defined precisely.
+- [ ] Undertaking as to damages stated in affidavit + order.
+- [ ] Threat evidence annexed.
+- [ ] Full and frank disclosure (if ex parte).
+- [ ] Return date diarized; served.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ NOTICE OF MOTION FOR AN INTERIM INJUNCTION
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An interlocutory injunction restraining the respondent from [the specific act: selling/transferring/mortgaging/letting/possessing/disclosing] the [property/documents/rights identified], pending the hearing and determination of this suit.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An interim order in the same terms with immediate effect, returnable on [date], granted ex parte if necessary, upon the applicant’s undertaking as to damages.
 
-3. That the costs of this application be provided for.
+3. An order directing the respondent to preserve the property/documents/status quo and to do nothing inconsistent therewith pending the hearing.
+
+4. An order that the costs of this application be provided for and follow the event of the suit.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ NOTICE OF MOTION FOR AN INTERIM INJUNCTION
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. There is a serious question to be tried on the merits of the suit (the plaintiff’s right of [ownership/possession/contractual performance] is in issue), as shown by the annexed title/agreement/correspondence (annexures “A”-“C”).
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The balance of convenience favours the applicant: irreparable harm (loss of the property/right, which damages cannot compensate) would follow if the injunction were refused; the respondent can be adequately compensated in damages if it succeeds (per the applicant’s undertaking, annexed).
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The status quo should be preserved; the respondent’s own conduct shows [the imminent act - sale/transfer/registration].
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Damages are not an adequate remedy for the applicant; conversely any injustice to the respondent is compensable.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

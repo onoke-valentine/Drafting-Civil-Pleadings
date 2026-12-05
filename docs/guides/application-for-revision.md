@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Revision is discretionary and confined to patent illegality/material irregularity/jurisdiction - never argue the merits or re-weigh evidence; state the legal infirmity on the face of the record.
+- Attach the record of the proceedings below (or apply for its production); the illegality must appear on the face of the record.
+- Confirm the remedy is unavailable by appeal (revision does not lie as a second appeal); state this expressly.
+- Frame each ground as: illegality/irregularity → materiality → injustice; attach the relevant page/paragraph of the record.
+- Seek only what revision can give: quashing and remittal, or correction of the specific illegality - not damages or a different outcome on the merits.
+- Prompt application; state and explain any delay.
 - Civil corpus format: application for revision of an order or exercise of jurisdiction, under the revisionary provisions of the Civil Procedure Act and the Judicature Act, showing patent illegality or a material irregularity apparent on the record; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Grounds confined to illegality/irregularity/jurisdiction.
+- [ ] Illegality identified on the face of the record (page/para).
+- [ ] Appeal-not-available shown.
+- [ ] Record attached or production sought.
+- [ ] No merits re-argument disguised.
+- [ ] Prompt application; delay explained.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ APPLICATION FOR REVISION
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order revising/correcting the [ruling/order/judgment] of [court below] dated [date] in [matter No.], on the ground(s) that the said [ruling/order/judgment] is vitiated by patent illegality / material irregularity / want or excess of jurisdiction.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that the proceedings below be quashed and remitted for rehearing before [the court below/another magistrate/judge] in accordance with law.
 
-3. That the costs of this application be provided for.
+3. An order that in the interim, the operation of the impugned [ruling/order] be stayed pending the hearing of this application (as a consequential order).
+
+4. An order that the costs of this application be costs in the matter / as this Honourable Court deems just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ APPLICATION FOR REVISION
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. Revision lies only for patent illegality, material irregularity, or want/excess of jurisdiction; this application is confined to such grounds and is not an appeal in disguise.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The illegality/irregularity is apparent on the face of the record: [specify - e.g. no jurisdiction; no notice; violation of a peremptory rule; misreading of the applicable statute; refusal to exercise jurisdiction].
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The impugned order occasioned grave injustice and no effective remedy exists by appeal/application (or appeal is not available).
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is brought promptly upon the record being available; delay is explained by [reason].
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

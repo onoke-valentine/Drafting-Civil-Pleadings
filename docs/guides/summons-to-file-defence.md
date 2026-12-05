@@ -10,21 +10,22 @@ No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- This instrument is issued by the court only; the drawing party prepares it, the registrar/magistrate signs and seals it.
+- Verify the plaint is filed and lodged in this court, and that the summons carries the correct docket number, parties and capacity before presenting for issue.
+- The 15-day computation runs from service (not issue); the service affidavit proves the date.
+- If the defendant files a WSD within time, the summons is satisfied; no default judgment may enter while it is subsisting.
+- If default occurs, the plaintiff applies formally for default judgment; the court does not enter it automatically.
+- File the affidavit of service promptly after service; without it no step may be taken.
 - Civil corpus format: court-issued summons to file a defence, requiring the defendant to enter appearance and file the defence within the prescribed period; may only be signed and sealed by the court; not to be issued by any party.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Drawn for issue by this court; never self-signed.
+- [ ] Correct docket, parties, capacities.
+- [ ] 15-day period from service stated.
+- [ ] Plaint + verifying affidavit served with it.
+- [ ] Affidavit of service filed.
+- [ ] Default step (if any) only by application.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,18 @@ SUMMONS TO FILE DEFENCE
 ### 2. Instrument and directions
 
 ```text
-1. WHEREAS the plaintiff has instituted the above-referenced suit against the defendant, and the plaint has been lodged in this court,
+1. WHEREAS the plaintiff, {{plaintiff}}, has instituted the above-referenced suit against the defendant, {{defendant}}, by plaint filed in this court on [date], and the plaint has been lodged in this court,
 
-2. YOU ARE HEREBY SUMMONED to enter appearance and file a written statement of defence within the time fixed by this summons, failing which the plaintiff may apply for judgment against you upon proof of service of this summons and the plaint.
+2. YOU ARE HEREBY SUMMONED to enter appearance and file a written statement of defence to the plaintiff’s claim within fifteen (15) days from the date of service of this summons, failing which the plaintiff may apply to this Honourable Court for judgment against you in terms of the plaint, upon proof of service of this summons and the plaint.
 
-3. Service of this summons is to be effected in accordance with the rules of this Honourable Court together with a copy of the plaint and the verifying affidavit, if any.
+3. Service of this summons is to be effected upon you in person or in accordance with the rules of this court, together with a copy of the plaint and the verifying affidavit (if any).
+
+4. TAKE NOTICE that in default of your appearance and filing of the written statement of defence within the time herein fixed, the matter shall proceed and judgment may be entered against you ex parte.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 3. Given under hand and seal
 

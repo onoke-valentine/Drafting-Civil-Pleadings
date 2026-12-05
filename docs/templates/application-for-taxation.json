@@ -39,14 +39,14 @@
     {
       "id": "section-2",
       "heading": "Orders sought",
-      "text": "1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.\n\n2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.\n\n3. That the costs of this application be provided for.",
+      "text": "1. An order directing the taxation of the bill of costs filed on [date] by [party] against [party], in the matter of [suit/appeal No.], by the Taxing Officer within [x] days.\n\n2. An order directing the Taxing Officer to allow instruction fees on the [agreed/scale] basis and disbursements on proof, and to certify the amount due by allocatur.\n\n3. An order that the costs of this application be in the taxation / provided for as this Honourable Court considers just.",
       "fields": [],
       "instruction": "Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading."
     },
     {
       "id": "section-3",
       "heading": "Grounds",
-      "text": "1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.\n\n2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.\n\n3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.\n\n4. No prejudice is occasioned to the respondent that cannot be compensated in costs.",
+      "text": "1. The costs of the matter/appeal are payable under the judgment/decree dated [date] or by agreement/taxation order, and have not been agreed between the parties.\n\n2. The bill filed on [date] itemises instruction fees and disbursements and is supported by receipts/vouchers (annexed).\n\n3. The items claimed are properly incurred and reasonable; the application seeks taxation to fix the amount due, not to dispute liability.\n\n4. The application is made promptly and within any prescribed time limit for taxation.",
       "fields": [],
       "instruction": "Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing."
     },

@@ -33,8 +33,11 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. It is ORDERED that, in satisfaction of the decree in the above suit, the movable and immovable property of the judgment debtor identified in the attachment schedule to this warrant be attached and kept under attachment until the decree is satisfied or this Honourable Court otherwise orders.\n\n2. Notice of this attachment is to be served on the judgment debtor and, in the case of immovable property, proclaimed and registered in the manner prescribed by law.\n\n3. This warrant remains in force for the period fixed by this Honourable Court, and the attaching officer is to make a return of attachment before this court within the time fixed.",
-      "fields": [],
+      "text": "1. WHEREAS a decree was entered in this court on [date] in favour of {{plaintiff}} and against {{defendant}} for UGX [amount] together with interest and costs, and the decree remains unsatisfied,\n\n2. YOU ARE HEREBY COMMANDED to attach the immovable/moveable property described in the schedule below (property of the judgment-debtor), by [registration of this warrant with the relevant registry / seizure and safekeeping], and to keep the same under attachment pending further order of this Honourable Court or satisfaction of the decree.\n\n3. SCHEDULE: [description of property - location/title/registration number/moveables]\n\nYOU ARE FURTHER COMMANDED to file a return of this warrant within [x] days, showing the attachment effected and the condition of the property attached.\n\n4. NO SALE shall take place except under further order of this Honourable Court and upon publication as prescribed.",
+      "fields": [
+        "plaintiff",
+        "defendant"
+      ],
       "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
     },
     {

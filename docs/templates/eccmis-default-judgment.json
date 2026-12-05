@@ -33,8 +33,16 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. WHEREAS the defendant was duly served with the summons and the plaint on the date shown in the proof of service lodged in this court, and has neither entered an appearance nor filed a written statement of defence within the period fixed by this Honourable Court,\n\n2. AND WHEREAS the claim is for a liquidated sum or for unliquidated damages (delete as inapplicable), THIS COURT HEREBY ENTERS judgment against the defendant for the sums claimed, with interest and costs, in accordance with the rules of this Honourable Court.\n\n3. Taxation of the costs and (if the claim is for an unliquidated sum) assessment of the damages shall be as directed by this court on the application of the parties.",
-      "fields": [],
+      "text": "1. DEFAULT JUDGMENT\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nWHEREAS the plaintiff, {{plaintiff}}, instituted the above suit against the defendant, {{defendant}}, by plaint filed on [date], and the defendant was duly served with the summons and plaint on [date] (proof of service filed),\n\n2. AND WHEREAS the defendant has failed/refused to enter appearance or to file the written statement of defence within the time fixed by the summons/court/rules,\n\n3. THIS COURT DOES HEREBY ENTER JUDGMENT for the plaintiff against the defendant for the sum of UGX [amount] with interest at [rate] per centum per annum from [date], together with the costs of this suit to be taxed if not agreed.\n\n4. This judgment is entered upon proof of service and the default appearing of record; the decretal amount carries interest from the date of judgment until payment.\n\n5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "fields": [
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant",
+        "day",
+        "month",
+        "year"
+      ],
       "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
     },
     {

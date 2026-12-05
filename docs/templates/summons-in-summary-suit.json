@@ -33,8 +33,11 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. WHEREAS the plaintiff has instituted a suit under the summary procedure for a claim that appears to be for a debt or liquidated demand in money, supported by the affidavit verifying the cause of action,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on the date fixed in this summons, and to show cause why the plaintiff should not obtain judgment in the claim, or why you should be granted leave to enter appearance and defend.\n\n3. Within the time fixed by this summons the defendant is to file either an application for leave to appear and defend supported by an affidavit in the prescribed form, or to give such security as this Honourable Court may direct.",
-      "fields": [],
+      "text": "1. WHEREAS the plaintiff, {{plaintiff}}, has instituted this summary suit against the defendant, {{defendant}}, for the recovery of a liquidated debt arising on [the instrument/agreement], and the plaint is endorsed under the summary procedure rules and supported by a verifying affidavit,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] and to SHOW CAUSE why judgment should not be entered against you for the sum of UGX [amount], together with interest and costs.\n\n3. If you wish to defend, you shall on or before [date] file an affidavit disclosing the triable issues and the grounds of defence, and apply for leave to appear and defend, failing which your defence shall not be heard and judgment shall be entered against you at the hearing.\n\n4. Service of this summons shall be effected together with the plaint and verifying affidavit.",
+      "fields": [
+        "plaintiff",
+        "defendant"
+      ],
       "instruction": "This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it."
     },
     {

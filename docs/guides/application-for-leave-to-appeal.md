@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Identify whether the appeal is as of right or by leave (statute/rules); if by leave, state the specific provision.
+- Draft and annex the memorandum of appeal showing the arguable point(s); the court grants leave on the point shown, not in the abstract.
+- State the prospects of success concretely (error of law; misdirection; jurisdiction; against weight of evidence).
+- Apply promptly and within time; if out of time, apply to enlarge time and state the reason and prejudice.
+- Leave, if granted, is limited to the point(s) shown; frame the point(s) carefully and seek enlargement of time separately if needed.
+- File the notice of appeal within the time fixed after leave is granted; diarize it.
 - Civil corpus format: application for leave to appeal where leave is required by statute or rules, identifying the decision complained of, the grounds of appeal and the proposed question of law or fact meriting appellate consideration. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Leave required? specific provision stated.
+- [ ] Arguable point identified; draft memorandum annexed.
+- [ ] Prospects stated concretely.
+- [ ] Within time or enlargement sought with reasons.
+- [ ] Costs/security addressed.
+- [ ] Notice of appeal diary set post-leave.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,11 @@ APPLICATION FOR LEAVE TO APPEAL
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order granting leave to appeal to the [appellate court] against the [ruling/order/decree] of [court below] dated [date] in [matter No.], on the ground(s) that [the point of law/arguable issue].
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order enlarging the time for lodging the notice of appeal/memorandum by [x] days (if applicable), time being enlarged from [date].
 
-3. That the costs of this application be provided for.
+3. An order that the costs of this application be costs in the appeal / as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +69,13 @@ APPLICATION FOR LEAVE TO APPEAL
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The point(s) sought to be appealed raise(s) substantial/arguable questions of law or public importance warranting appellate consideration.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The court below erred in law/misdirected itself/exceeded its jurisdiction, as particularised in the annexed draft memorandum of appeal (annexure “A”).
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. There is a reasonable prospect of success; the appeal is not hopeless or brought for delay.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Any procedural step required (timelines, notice, security) is complied with, or enlargement is sought and justified by [reason].
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

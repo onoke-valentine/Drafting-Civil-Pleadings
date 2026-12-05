@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were 
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- Show-cause grounds must be particular and verified; an unspecified default cannot be answered and the notice fails.
+- State the specific order/direction and the specific default/act with dates and evidence.
+- Serve with proof; diarize the show-cause date; the party may file an affidavit in response.
+- Default of appearance may lead to ex parte orders; diarize and attend.
+- Contempt/committal is discretionary; courtesy, promptness and specificity of compliance are assessed.
 - Civil corpus format: notice to show cause directed at conduct said to amount to contempt of court or disobedience of a decree/order, identifying the act complained of and the requirement to show cause on the date specified. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Specific order/direction identified.
+- [ ] Default/act particularised with dates.
+- [ ] Evidence attached or identified.
+- [ ] Served with proof; date diarized.
+- [ ] Audience rights explained in the notice.
 
 <!-- illustration:start -->
 ## Annotated document illustration

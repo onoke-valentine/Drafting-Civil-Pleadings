@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- A stay is not automatic; show: (i) the appeal is filed and arguable, (ii) irreparable loss if execution proceeds, (iii) promptness, (iv) security offered.
+- Attach the notice of appeal/memorandum and the judgment/decree; without the appeal on file the stay will not be granted.
+- Identify precisely what execution is sought to be stayed (decree; warrant; sale; garnishee) and offer concrete security for the balance of the decretal sum.
+- Diarize the return/hearing date; interim stay pending hearing only on the statutory/rule basis stated.
+- An undertaking as to damages (or to pay the decretal sum if the appeal fails) materially improves the prospects; state it expressly.
+- If the appeal is successful/dismissed, the stay lapses automatically; do not assume otherwise.
 - Civil corpus format: notice of motion for stay of execution of a decree pending appeal or other event, showing substantial loss, a triable appeal and security where appropriate; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Appeal filed; notice/memorandum annexed.
+- [ ] Executable decree identified precisely.
+- [ ] Irreparable loss shown (not mere inconvenience).
+- [ ] Prompt application; security/undertaking offered.
+- [ ] Return date diarized; served.
+- [ ] Costs in the appeal / application addressed.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,13 @@ NOTICE OF MOTION FOR STAY OF EXECUTION
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order staying execution of the judgment/decree dated [date] in favour of the decree-holder, pending the determination of the appeal [Appeal No. [number] of [year]] (or pending the occurrence of the event: [event]).
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that any attachment/sale/process already issued be suspended and that no further execution step be taken before the disposal of this application inter partes.
 
-3. That the costs of this application be provided for.
+3. An order that the stay be granted subject to such conditions as this Honourable Court deems just, including [security / payment into court / an undertaking] in the sum of UGX [amount], or as this Honourable Court may order.
+
+4. An order that the costs of this application be costs in the appeal / provided for as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +71,13 @@ NOTICE OF MOTION FOR STAY OF EXECUTION
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The appeal has been duly filed/ lodged and is arguable; the judgment is not yet final as between the parties for enforcement purposes.
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. Execution would render the appeal nugatory: the decretal sum/property cannot be restored (e.g. [money paid over; property disposed of; possession surrendered]) if the appeal succeeds.
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. Substantial loss is likely to result; the application is brought without unreasonable delay; there is no undue prejudice to the decree-holder that cannot be compensated by security/costs.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. Security for the decretal sum is offered or an undertaking as to damages is given, so the respondent is protected fully.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

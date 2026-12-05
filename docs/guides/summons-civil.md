@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were 
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- General civil summons: verify the matter is pending in this court and the correct party/capacity before presenting for issue.
+- State the appearance date/time/place precisely; diarize it.
+- Serve in the prescribed manner; file proof before the date; non-service invalidates any hearing.
+- In default of appearance the matter may proceed; no one may be heard without it.
+- If a specific summons type applies (defence, summary suit, directions), use that type instead.
 - Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Matter pending in this court; parties correct.
+- [ ] Appearance date/time/place precise.
+- [ ] Prescribed mode of service used.
+- [ ] Proof of service filed.
+- [ ] Default-appearance consequences known.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +53,18 @@ SUMMONS
 ### 2. Instrument and directions
 
 ```text
-1. YOU ARE HEREBY SUMMONED to appear before this Honourable Court at the time and place fixed by this summons, and to answer the claim or matter brought against you in the above reference.
+1. WHEREAS the suit/matter referenced herein is pending before this Honourable Court,
 
-2. Appearance is to be entered and any pleading or response is to be filed and served in accordance with the rules of this Honourable Court within the time fixed by this summons.
+2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] at {{station}} to answer to the claim of {{plaintiff}} in this matter, and to take such steps as this Honourable Court may direct on that date.
 
-3. Failure to appear or to respond entitles this Honourable Court to proceed ex parte or to make such orders as it considers just, in accordance with the rules.
+3. TAKE NOTICE that in default of your appearance, the matter may proceed in your absence and such orders may be made as this Honourable Court considers just.
+
+4. Service of this summons shall be effected in the prescribed manner with proof of service filed before the date fixed.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{station}}`, `{{plaintiff}}`.
 
 ### 3. Given under hand and seal
 

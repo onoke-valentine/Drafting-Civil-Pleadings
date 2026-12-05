@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- Interlocutory judgment requires the admission/default to be explicit or properly proved; verify the record.
+- If damages are unliquidated/unassessed, order assessment and fix the forum/date; do not award an unliquidated sum outright.
+- Costs follow the event; state the costs position expressly.
+- The decree is final/in form only after assessment; do not enforce prematurely.
+- Diarize the assessment date; the parties shall attend with evidence.
 - Civil corpus format: interlocutory judgment upon formal proof or admission, determining a step or issue and directing the assessment of damages or further proceedings; may only be entered and signed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Admission/default identified and proved.
+- [ ] Liquidated sum vs assessment correctly routed.
+- [ ] Costs stated.
+- [ ] Assessment date fixed; parties notified.
+- [ ] Decree only after assessment.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,12 +53,26 @@ INTERLOCUTORY JUDGMENT
 ### 2. Instrument and directions
 
 ```text
-1. WHEREAS the defendant is in default / upon formal proof where the pleadings admit or do not dispute the matter (delete as inapplicable), THIS COURT HEREBY ENTERS judgment on the issue or step specified in the pleadings, subject to the assessment of damages or the further steps directed by this Honourable Court.
+1. INTERLOCUTORY JUDGMENT
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
-2. The further proceedings shall be as directed by this Honourable Court on the application of the parties.
+WHEREAS the defendant, {{defendant}}, has admitted [the claim/the debt/the liability] / has failed to plead to [the specific paragraph], and the plaintiff has applied for judgment upon the admission/default on the interlocutory issue,
+
+2. THIS COURT DOES HEREBY ORDER AND JUDGE that judgment be entered for the plaintiff against the defendant for [the admitted sum / on the issue of [issue] / for the assessment of damages before [this Honourable Court/a registrar]], with costs.
+
+3. The assessment/trial (if any) shall proceed [on [date] / on dates to be fixed by the registrar], and the parties shall attend as directed.
+
+4. This judgment is an interlocutory judgment; the final decree shall issue in accordance with the outcome of the assessment/further proceedings.
+
+5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+
+____________________________
+REGISTRAR / MAGISTRATE / JUDGE
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{suit number}}`, `{{year}}`, `{{defendant}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 3. Given under hand and seal
 

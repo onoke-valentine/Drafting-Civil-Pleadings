@@ -10,25 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Verify the procedural basis invoked (the rule, the inherent jurisdiction or the enabling enactment) and cite the current provision precisely; the heading of the application must state the correct basis.
-- Number the orders sought separately and distinctly, including the order as to costs; each order must be within the court’s power on the basis invoked.
-- Ground the application on facts in a supporting affidavit, not on assertion; verify every annexure for authenticity and label it consistently with the affidavit.
-- Show service on the respondent or the entitlement to proceed ex parte; an unsupported assertion of service is not proof of service.
-- If seeking an urgent hearing or interim orders, address urgency expressly and attach proof of it.
-- Costs follow the event; pray for costs of the application or explain why they should not.
-- Verify the return date, the record and the standing of the cited authorities before the hearing.
+- Identify the triable issues with particularity; a general assertion of a defence is not enough - attach the dispositive documents.
+- Offer terms realistically: payment into court/security where the debt is contested in part only; show capacity to comply.
+- Apply within the time fixed by the summary procedure rules; delay requires an enlargement application.
+- The affidavit must disclose (a) the defence on the merits, (b) the deponent’s sources, and (c) the terms offered; attach evidence.
+- If leave is granted unconditionally, diarize the WSD date; if conditional, comply immediately.
+- If leave is refused, the plaintiff may enter default/summary judgment; consider the appeal position forthwith.
 - Civil corpus format: application by a defendant served under summary procedure for leave to appear and defend, showing a triable issue or a proper ground of defence with affidavit evidence; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Procedural basis verified (rule/section/inherent jurisdiction) and correctly stated.
-- [ ] Orders sought are numbered, distinct and within the court’s power.
-- [ ] Affidavit in support filed and served with proof; annexures labelled.
-- [ ] Urgency addressed and proved, if claimed.
-- [ ] Service effected or ex parte basis established.
-- [ ] Hearing date, record and appearance confirmed.
-- [ ] Costs prayer included.
-- [ ] Authorities verified for currency and standing.
+- [ ] Triable issues identified with evidence.
+- [ ] Defence documents attached and authenticated.
+- [ ] Terms offered (payment/security) with capacity shown.
+- [ ] Within time or enlargement sought.
+- [ ] Affidavit confined to arguable defence.
+- [ ] Compliance diarized (if conditional).
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -60,11 +57,11 @@ APPLICATION FOR LEAVE TO APPEAR AND DEFEND
 ### 2. Orders sought
 
 ```text
-1. An order granting the relief sought by the applicant in respect of the subject matter, as particularised in the supporting affidavit and annexures attached hereto.
+1. An order granting the defendant leave to enter appearance and file a defence to the summary suit wholly / to the extent of UGX [amount] / on condition that the defendant pays UGX [amount] into court / gives security for the sum of UGX [amount], as this Honourable Court may direct.
 
-2. Such consequential and further orders as this Honourable Court may deem necessary and proper for the just determination of the application.
+2. An order that upon compliance with the condition(s) fixed, the suit proceed as an ordinary suit and time for filing the WSD be enlarged to [date].
 
-3. That the costs of this application be provided for.
+3. An order that the costs of this application be in the cause / provided for as this Honourable Court considers just.
 ```
 
 → **Fill / review:** Number each order separately and distinctly, including the order sought as to costs; pray only for orders the court has jurisdiction to grant on the basis invoked; verify the rule-number basis stated in the heading.
@@ -72,13 +69,13 @@ APPLICATION FOR LEAVE TO APPEAR AND DEFEND
 ### 3. Grounds
 
 ```text
-1. The applicant is a proper party to bring this application and the respondent is the proper party to answer it.
+1. The defendant has an arguable defence/triable issues on the merits, disclosed in the supporting affidavit and exhibited documents: [the triable issue, e.g. the goods were defective; payment was made; the claim is barred; the instrument is not the defendant’s].
 
-2. The facts out of which the application arises are set out in the affidavit in support of the application, which shall be read and relied upon at the hearing, together with the annexures thereto.
+2. The defence is not frivolous or vexatious; the defendant has a real prospect of success (or at least arguable points of law/fact deserving a hearing).
 
-3. The applicant shows sufficient cause for the orders sought, and it is just and equitable that the orders be granted.
+3. The defendant is solvent/amenable to terms, and any prejudice to the plaintiff can be compensated by payment into court or security.
 
-4. No prejudice is occasioned to the respondent that cannot be compensated in costs.
+4. The application is made within the prescribed time from service, and no undue prejudice is occasioned.
 ```
 
 → **Fill / review:** Each ground must be supported by the affidavit in support; state facts, not conclusions; verify the procedural basis (inherent jurisdiction, specific rule, or enabling enactment) invoked before filing.

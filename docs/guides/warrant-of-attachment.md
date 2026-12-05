@@ -10,21 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 
 ## Drafting directions
 
-- This instrument may only be signed, sealed and issued by the authorised officer of the court; never sign, seal, pre-date or issue it yourself.
-- Verify the underlying judgment, decree, order or application on which the instrument rests, and the current rules (and their numbering) before presenting it for issue or execution.
-- Do not enforce beyond the tenor of the instrument; any variance requires an application to the court.
-- Service and execution are effected by the proper officer (sheriff/bailiff) or as directed by the court, with a return in writing.
-- Check that the decretal sums, interest and costs figures match the certificate/taxation before applying for execution.
-- Do not enforce against persons or property outside the scope of the decree or the warrant.
+- The warrant attaches property of the judgment-debtor only; verify title/registration/ownership from the search before presenting.
+- Register/seize per the prescribed mode; keep the attached property safe; no sale except by order.
+- For immovable property, attachment takes effect on registration; file the registered instrument.
+- Third parties claiming the property may object; attachment does not defeat prior interests.
+- The return shows attachment effected; diarize it.
+- Satisfaction of the decree discharges the attachment; file the satisfaction and release.
 - Civil corpus format: warrant of attachment of property (movable or immovable) directed to the appropriate officer to seize, attach and keep under attachment pending further orders; may only be issued, signed and sealed by the court.
 
 ## Working checklist
 
-- [ ] Instrument requested (not self-issued) from the authorised officer.
-- [ ] Underlying judgment/decree/order verified and attached.
-- [ ] Current rule numbering verified before issue.
-- [ ] Scope of enforcement matches the instrument exactly.
-- [ ] Returns filed by the executing officer; application to set aside filed if over-reached.
+- [ ] Decree extracted; balance verified.
+- [ ] Ownership/title verified by search.
+- [ ] Schedule of property complete.
+- [ ] Registration/seizure per mode fixed.
+- [ ] No sale without further order.
+- [ ] Return filed; discharge on satisfaction.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -54,14 +55,20 @@ WARRANT OF ATTACHMENT
 ### 2. Instrument and directions
 
 ```text
-1. It is ORDERED that, in satisfaction of the decree in the above suit, the movable and immovable property of the judgment debtor identified in the attachment schedule to this warrant be attached and kept under attachment until the decree is satisfied or this Honourable Court otherwise orders.
+1. WHEREAS a decree was entered in this court on [date] in favour of {{plaintiff}} and against {{defendant}} for UGX [amount] together with interest and costs, and the decree remains unsatisfied,
 
-2. Notice of this attachment is to be served on the judgment debtor and, in the case of immovable property, proclaimed and registered in the manner prescribed by law.
+2. YOU ARE HEREBY COMMANDED to attach the immovable/moveable property described in the schedule below (property of the judgment-debtor), by [registration of this warrant with the relevant registry / seizure and safekeeping], and to keep the same under attachment pending further order of this Honourable Court or satisfaction of the decree.
 
-3. This warrant remains in force for the period fixed by this Honourable Court, and the attaching officer is to make a return of attachment before this court within the time fixed.
+3. SCHEDULE: [description of property - location/title/registration number/moveables]
+
+YOU ARE FURTHER COMMANDED to file a return of this warrant within [x] days, showing the attachment effected and the condition of the property attached.
+
+4. NO SALE shall take place except under further order of this Honourable Court and upon publication as prescribed.
 ```
 
 → **Fill / review:** This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 3. Given under hand and seal
 
