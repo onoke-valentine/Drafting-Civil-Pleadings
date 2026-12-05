@@ -160,7 +160,7 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 
 ## ECCMIS civil corpus (2026)
 
-Anonymised exemplars for the civil document families identified in the 2026-12-04 ECCMIS pleadings OCR checkpoint (civil matters only; parts 01-03 in order). ~2,041 civil filings were identified in part 02 (civil court codes, e.g. 00-CV, 05-CV); every filing type in the civil bucket is published here - nothing is screened out for being a duplicate or out of scope. Confidential or unresolvable filenames and OCR-garbled stems are covered by the nearest archetype below; where the corpus shows a type with no dedicated format above, the counterpart guide here is the reference format for it.
+Anonymised exemplars for the civil document families identified in the 2026-12-04 ECCMIS pleadings OCR checkpoint, covering the complete civil population of **part 02 of 3** (6,994 documents, **2,041 civil (-CV-) matters**; criminal and other matters are outside this library). Every filing type identified is published here - nothing is screened out for being a duplicate. OCR-garbled, single-word or untyped filenames (124 civil filings) are covered by the catch-all guide above, and otherwise by the nearest archetype; each guide records the checkpoint tally and the most-cited provisions for its family under 'Corpus practice notes'. Parts 01 and 03 of the checkpoint are not present in the connected Google Drive and cannot be processed; part 02 is complete and final.
 
 ### Starting suits and petitions
 
@@ -269,4 +269,8 @@ Anonymised exemplars for the civil document families identified in the 2026-12-0
 - [Consent (general civil corpus format)](guides/consent-civil.md) | Filed consent for adoption as a consent order.
 - [Licence (general civil corpus format)](guides/licence-civil.md) | Licence/permit filed as evidence of rights.
 
-Coverage note: filenames in the corpus that are OCR-garbled, single-word or missing an application type signal are covered by the nearest archetype above rather than by dedicated forms; the mapping is documented in the pull request for this batch. Nothing is screened out for being a duplicate.
+### Untyped / OCR-garbled filings
+
+- [Untyped / OCR-garbled filing (catch-all civil corpus format)](guides/unclassified-filing.md) | Catch-all for the 124 civil filings whose titles cannot be resolved (untyped index entries, garbled stems, unreadable headings); read the actual filing and apply the nearest archetype.
+
+Coverage note: filenames in the corpus that are OCR-garbled, single-word or missing an application type signal are covered by the nearest archetype above rather than by dedicated forms; the mapping is documented in the pull request for this batch; the catch-all guide publishes the generic component blocks such filings carry, so every civil filing in part 02 has a corresponding published exemplar. Nothing is screened out for being a duplicate.

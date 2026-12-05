@@ -1,6 +1,6 @@
 """ECCMIS civil corpus: Petition (civil corpus format).
 
-Observed approximately 16 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
+Observed approximately 17 civil filings of this type in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3).
 Anonymised AAAA/BBBB exemplar; no private party, advocate, firm or judge names or facts are reproduced.
 plaint archetype; part of the ECCMIS civil corpus batch merged for 2026.
 """

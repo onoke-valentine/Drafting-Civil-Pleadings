@@ -83,8 +83,9 @@ from . import eccmis_letter_civil
 from . import eccmis_agreement_civil
 from . import eccmis_consent_civil
 from . import eccmis_licence_civil
+from . import eccmis_unclassified_filing
 
-ECCMIS_SLUGS = ['eccmis-plaint', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'eccmis-default-judgment', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil']
+ECCMIS_SLUGS = ['eccmis-plaint', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'eccmis-default-judgment', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'unclassified-filing']
 
 ECCMIS_SECTIONS = {
     'eccmis-plaint': eccmis_eccmis_plaint.SECTIONS,
@@ -164,6 +165,7 @@ ECCMIS_SECTIONS = {
     'agreement-civil': eccmis_agreement_civil.SECTIONS,
     'consent-civil': eccmis_consent_civil.SECTIONS,
     'licence-civil': eccmis_licence_civil.SECTIONS,
+    'unclassified-filing': eccmis_unclassified_filing.SECTIONS,
 }
 
 ECCMIS_SAFETY = {
@@ -244,6 +246,7 @@ ECCMIS_SAFETY = {
     'agreement-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'consent-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'licence-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
+    'unclassified-filing': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
 }
 
 ECCMIS_TEMPLATES = {
@@ -630,6 +633,11 @@ ECCMIS_TEMPLATES = {
     'licence-civil': {
         'title': 'Licence (general civil corpus format)',
         'description': 'Civil corpus format: licence or permit relevant to the subject matter (occupation, use, practice), filed as evidence of the parties’ rights and obligations; produced as annexure or exhibit as directed. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'unclassified-filing': {
+        'title': 'Untyped / OCR-garbled filing (catch-all civil corpus format)',
+        'description': 'Civil corpus format: catch-all format for civil filings in the checkpoint whose title cannot be resolved by OCR (untyped index entries, OCR-garbled stems or filings with no discernible heading); publishes the generic caption, component blocks and signature/service block such filings carry. Cannot be safely attributed to one family; read the actual filing and apply the nearest archetype before acting. Party/advocate-drawn unless it is a court-issued instrument.',
         'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
 }
