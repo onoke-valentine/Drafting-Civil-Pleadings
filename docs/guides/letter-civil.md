@@ -39,8 +39,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -51,7 +50,7 @@ LETTER TO THE COURT ON THE CONDUCT OF THE MATTER
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
 ### 2. Letter to the court
 

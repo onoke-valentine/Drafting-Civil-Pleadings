@@ -10,24 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- Confine the reply to points properly taken in the opposite party’s submissions; do not repeat the main submissions.
+- No new evidence, new issues or new authorities without leave.
+- Answer each new point with a record reference; distinguish new authorities on their ratio.
+- Address any burden-of-proof or standard-of-proof argument taken in reply directly.
+- File within the time fixed; serve with proof.
 - Civil corpus format: written submissions in reply, answering the written submissions of the opposite party, confined to points properly taken and raising no new ground; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Points in reply identified one by one.
+- [ ] No new evidence/issues/authorities.
+- [ ] Each point answered with record references.
+- [ ] New authorities distinguished on the ratio.
+- [ ] Costs prayer included; filed in time.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +72,15 @@ Reply written submissions are filed answering the written submissions of the opp
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. THESE SUBMISSIONS IN REPLY answer the written submissions filed on behalf of the opposite party; they are confined to the points properly taken in those submissions and introduce no new grounds, no new evidence and no new issues.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. POINT 1: the opposite party submits that [point 1]. That submission misstates [the record/the provision]; the correct position, on [record reference], is [the correct position], for the reasons in [authority].
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. POINT 2: the authorities cited in reply are distinguishable: [authority] decides [what it decided] but is distinguishable because [ground]; [authority] is of no assistance because [reason].
+
+4. POINT 3: the opposite party’s treatment of the burden of proof is inverted; on the authorities relied on in the main submissions, the burden on [this issue] lies on the opposite party, and the record does not discharge it.
+
+5. CONCLUSION: the points taken in reply are answered, the issues identified in the main submissions remain dispositive, and the party prays for the orders there sought, with costs of these reply submissions.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.

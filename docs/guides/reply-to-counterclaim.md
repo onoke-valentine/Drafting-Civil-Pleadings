@@ -10,26 +10,21 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- Answer each paragraph of the counterclaim in order; do not answer the counterclaim by cross-reference to the plaint alone.
+- Plead the documentary basis for every positive answer; attach annexures and label consistently.
+- If set-off is conceded in part, quantify it; do not leave the court to do arithmetic.
+- The reply to counterclaim is not the place for a new claim; seek amendment instead.
+- File within the time fixed; serve with proof.
 - Civil corpus format: reply to counterclaim, answering the counterclaim in confession, denial or avoidance, and stating the relief claimed on the reply; may amount to a full defence of the counterclaim. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Each counterclaim paragraph answered in order.
+- [ ] Annexures attached and labelled.
+- [ ] Computation corrections quantified.
+- [ ] Set-off concessions quantified.
+- [ ] No new claim introduced.
+- [ ] Filed and served in time.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,25 +65,25 @@ The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carry
 ### 3. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. The plaintiff joins issue with the defendant on the counterclaim and puts the defendant to strict proof of every allegation therein, save as admitted below.
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. The plaintiff admits that [the admitted matter, if any], but denies that [the qualification], and avers that [the positive reply with documents].
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. As to the quantum alleged in the counterclaim, the plaintiff contends that [the computation is wrong because ...] and that the correct sum, if any, is UGX [amount].
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. The plaintiff maintains the claims in the plaint and requires the defendant to prove the counterclaim strictly.
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the counterclaim paragraphs admitted, denied or not admitted, in order;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the positive factual answer to each admitted-limited part;
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the documentary basis for the reply, with annexures;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the correction to the computation, with figures;
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the plaintiff’s maintained relief and costs prayer.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

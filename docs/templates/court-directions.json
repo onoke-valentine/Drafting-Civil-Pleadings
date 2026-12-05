@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nCOURT DIRECTIONS",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nCOURT DIRECTIONS",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,10 +34,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Notice",
-      "text": "1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.\n\n2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.\n\n3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.",
-      "fields": [],
-      "instruction": "State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required."
+      "heading": "Directions of the court",
+      "text": "DIRECTIONS OF THIS HONOURABLE COURT\nCIVIL SUIT NO. {{suit number}} OF {{year}}\nDIRECTIONS GIVEN ON [date] AT [place]\n\nBEFORE: [Registrar/Judge]\nPARTIES PRESENT: [names/advocates]\n\n1. [Directions as recorded, numbered, e.g. WSD to be filed and served by [date]; reply by [date]; mediation by [date]; hearing fixed for [date].]\n2. [Further directions]\n3. [Costs of today: ...]\n\n(These directions are recorded on the record; compliance is mandatory; non-compliance may attract sanctions including strike-out or costs.)",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Directions are recorded by the court; the party/advocate confirms accuracy before adoption; obtain a copy from the registry; diarize every deadline fixed; apply promptly for any variation with reasons."
     },
     {
       "id": "section-3",

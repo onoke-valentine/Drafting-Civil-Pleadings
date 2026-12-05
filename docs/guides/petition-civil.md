@@ -10,26 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were 
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- Confirm the enabling enactment conferring the right to petition exists and confers standing; attach or quote it precisely.
+- Plead the impugned conduct chronologically with documents; a petition without particulars cannot be granted.
+- Satisfy every pre-condition (notice, locus, exhaustion of remedies, leave where required); a petition ignoring them is struck out.
+- Plead the limitation position with accrual date and expiry; if out of time, apply for extension and show cause.
+- Pray only for reliefs the enabling enactment contemplates; costs as the enactment/court directs.
+- Verify the court of competent jurisdiction (constitutional, judicial review, land, family, company) before filing; the petition must be in the right forum.
 - Civil corpus format: petition commencing special jurisdiction proceedings (e.g. election, company, matrimonial, land or public law matters), pleading standing, the material facts, the grounds and the relief sought. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Enabling provision and standing identified.
+- [ ] Pre-conditions satisfied/pleaded with proof.
+- [ ] Impugned conduct pleaded chronologically with documents.
+- [ ] Limitation position pleaded (or extension sought).
+- [ ] Relief confined to the enactment; forum correct.
+- [ ] Annexures labelled and cross-referenced.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,31 +66,35 @@ The petitioner is {{plaintiff}}, the person entitled to present this petition by
 ### 3. Material facts and grounds
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That the petitioner is {{plaintiff}}, the person entitled to present this petition under [the enabling enactment], having the capacity and standing particularised below; the respondent is {{defendant}}, the person whose conduct/office is the subject of this petition.
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That on [date], [the impugned act/decision/conduct occurred], and the petitioner [took the steps required: notice/demand/objection/exhaustion of remedies], as shown by annexure “A”.
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That the impugned act/decision is unlawful/invalid/irrational/procedurally improper in that [the grounds, chronologically].
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That the petitioner has suffered and continues to suffer loss and prejudice, and no equally convenient, beneficial and effective alternative remedy is available or has yielded relief.
+
+5. That the petition is presented within the prescribed time from the impugned act/decision, or upon [extension/leave granted on [date]].
 ```
 
 → **Fill / review:** Plead the material facts specifically and chronologically; identify the dates, documents and acts complained of; information whose source is not stated is to be verily believed.
+
+→ **Placeholders:** `{{plaintiff}}`, `{{defendant}}`.
 
 ### 4. Particulars of the petition
 
 ```text
 The petitioner provides the following particulars:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the enabling provision conferring the right to petition and the standing/capacity relied on;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the impugned decision/conduct, with dates, instruments and authorities involved;
 
-(c) the loss, damage or liability suffered, itemised;
+(c) the grounds of challenge, each with its factual basis and its legal limb;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the pre-filing steps taken (notice, demand, objection, exhaustion), with dates and annexures;
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the relief sought and its statutory basis; the limitation position with accrual/expiry dates.
 ```
 
 → **Fill / review:** Attach documentary proof: the declaration, the result, the returns, the certificates or the records relied on; each annexure must be genuine and labelled consistently.

@@ -10,21 +10,20 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 
 ## Drafting directions
 
-- State who is to act, what is to be done, by when, and the consequences of non-compliance; be precise about the matter and the dates.
-- Keep the notice strictly within the power invoked; a notice cannot enlarge time or confer jurisdiction.
-- Do not use a notice where an order is required; move by application instead, with an affidavit.
-- Serve the notice in the time and manner prescribed and retain proof of service.
-- If the recipient fails to comply, state the next step and the timeline for it.
-- Verify the standing of the notice against the current rules and practice directions before issuing or serving it.
+- State the mention date/time/place exactly as fixed; confirm with the registry/ECCMIS.
+- State the specific purpose (directions/compliance/listing); a mention without purpose is not actioned.
+- Serve on all parties; attendance is required even for mention.
+- Absence may lead to the matter being struck out or orders made in absence; diarize the date.
+- If the purpose has been achieved before the date, inform the registry in writing; do not simply fail to attend.
 - Civil corpus format: notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Recipient, action, date and consequence clearly stated.
-- [ ] Notice within the power invoked; no enlargement of time attempted.
-- [ ] Service effected and proof retained.
-- [ ] Matter/dates cross-checked against the registry/ECCMIS record.
-- [ ] Next step timeline identified if non-compliance.
+- [ ] Mention date/time/place verified with registry/ECCMIS.
+- [ ] Purpose stated.
+- [ ] Service effected; all parties notified.
+- [ ] Attendance diarized.
+- [ ] Registry informed if purpose achieved early.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -38,8 +37,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 ```text
 THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
-MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
-(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})
+CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{applicant}} .................................. APPLICANT
 VERSUS
@@ -50,19 +48,19 @@ NOTICE THAT THE MATTER IS FIXED FOR MENTION
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{application number}}`, `{{year}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{applicant}}`, `{{respondent}}`.
 
-### 2. Notice
+### 2. Notice of mention
 
 ```text
-1. TAKE NOTICE that in the above-referenced matter the party to whom this notice is addressed is required to act in the manner indicated in this notice, within the time stated, in accordance with the rules of this Honourable Court.
+TAKE NOTICE that the above-referenced matter is fixed for MENTION before this Honourable Court on [day] [month] 20XX at [time] at {{station}}, for the purpose of [giving directions / confirming compliance / updating the court on [the outstanding step]].
 
-2. The particulars of the matter to which this notice relates, and the action required of the recipient, are set out below; any party affected by this notice is entitled to appear and be heard subject to those rules.
-
-3. This notice is issued in good faith and may not be used for any purpose other than the matter identified herein.
+The parties or their advocates are required to attend on the date so fixed. Any party who fails to attend may be proceeded against in absence, or the matter may be struck out for want of prosecution, as this Honourable Court considers just.
 ```
 
-→ **Fill / review:** State the matter, the date and time (if any) fixed, the action required and the consequences of non-compliance; serve in the time and manner prescribed; a notice is not a substitute for an application where an order is required.
+→ **Fill / review:** State the mention date/time/place and its specific purpose; state the attendance requirement and the consequence of non-attendance; serve on all parties; diarize; do not treat mention as the hearing date.
+
+→ **Placeholders:** `{{station}}`.
 
 ### 3. Execution and filing
 

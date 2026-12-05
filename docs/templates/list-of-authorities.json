@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nLIST OF AUTHORITIES",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nLIST OF AUTHORITIES",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,10 +34,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "List of authorities",
+      "text": "LIST OF AUTHORITIES RELIED ON BEHALF OF [PARTY]\nCIVIL SUIT / APPEAL NO. {{suit number}} OF {{year}}\n\nENACTMENT\n1. The Constitution of the Republic of Uganda, 1995, Article [xx].\n2. The [Act], Cap. [xxx], section(s) [xx].\n3. The Civil Procedure Rules, S.I. 71-1, Order [x] rule [x].\n\nDECISIONS\n4. [Party v Party, Citation], [year], [court] - [one line: proposition].\n5. [Party v Party, Citation], [year] - [proposition].\n6. [Party v Party, Citation], [year] - [proposition].\n\nPRACTICE DIRECTIONS / CIRCULARS\n7. [Practice Direction No. x of xxxx].\n\n(Every authority listed has been read, verified and is binding or persuasive on the proposition stated; copies are provided to the court and the opposite party as directed.)",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "List enactments first (current Cap. numbers), then decisions (verified citations), then practice directions; one line stating the proposition for which each authority is cited; provide copies as directed."
     },
     {
       "id": "section-3",

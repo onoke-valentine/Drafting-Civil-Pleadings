@@ -358,32 +358,32 @@ ECCMIS_TEMPLATES = {
     'joint-scheduling-memorandum': {
         'title': 'Joint scheduling memorandum',
         'description': 'Civil corpus format: joint scheduling memorandum recording the parties’ agreement or contention on the issues, the witnesses, the documents, the timelines and the hearing, as contemplated by case-management practice; endorsed by both counsel. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'conferencing-notes': {
         'title': 'Conferencing notes',
         'description': 'Civil corpus format: counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'mediation-summary': {
         'title': 'Mediation case summary',
         'description': 'Civil corpus format: concise mediation statement summarising the facts, the issues, each party’s position, the relief sought and the costs, for the assistance of the mediator at the mediation session. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'trial-bundle': {
         'title': 'Trial bundle (civil corpus format)',
         'description': 'Civil corpus format: indexed and paginated trial bundle of pleadings, evidence and authorities for the hearing, prepared in accordance with the directions of the court; an additional worked format alongside the trial bundle document list guide. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'list-of-authorities': {
         'title': 'List of authorities (civil corpus format)',
         'description': 'Civil corpus format: party’s list of authorities relied on at the hearing, each citation verified as good law and correctly reported, together with copies for the court and the opposite party. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'summary-of-evidence-additional': {
         'title': 'Summary of evidence (civil corpus format)',
         'description': 'Civil corpus format: concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'witness-statement-civil': {
         'title': 'Witness statement (civil corpus format)',
@@ -508,7 +508,7 @@ ECCMIS_TEMPLATES = {
     'bill-of-costs-additional': {
         'title': 'Bill of costs (civil corpus format)',
         'description': 'Civil corpus format: bill of costs itemising instructions fees, appearance fees and disbursements for taxation by the taxing officer; an additional worked format to the bill of costs guide. Advocate-drawn (taxed by the court).',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'application-for-taxation': {
         'title': 'Application for taxation',
@@ -528,7 +528,7 @@ ECCMIS_TEMPLATES = {
     'bill-of-quantities': {
         'title': 'Bill of quantities',
         'description': 'Civil corpus format: bill of quantities itemising units, measurements and rates for construction or valuation-related relief or costs, prepared and signed by the author; commonly an annexure to expert evidence. Party/expert-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'decree': {
         'title': 'Decree (civil corpus format)',
@@ -558,7 +558,7 @@ ECCMIS_TEMPLATES = {
     'notice-of-appeal-civil': {
         'title': 'Notice of appeal (civil corpus format)',
         'description': 'Civil corpus format: notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the whole or part appealed against, and the appellate court; party/advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'appeal number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'memorandum-of-appeal': {
         'title': 'Memorandum of appeal',
@@ -568,72 +568,72 @@ ECCMIS_TEMPLATES = {
     'record-of-appeal': {
         'title': 'Record of appeal',
         'description': 'Civil corpus format: record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'appeal number', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-withdrawal-of-appeal': {
         'title': 'Notice of withdrawal of appeal',
         'description': 'Civil corpus format: notice of withdrawal of an appeal under the withdrawal provisions of the appellate rules, identifying the appeal and praying for the appeal to be withdrawn subject to any order as to costs. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'appeal number', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-withdrawal-civil': {
         'title': 'Notice of withdrawal (civil corpus format)',
         'description': 'Civil corpus format: notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'eccmis-hearing-notice': {
         'title': 'Hearing notice',
         'description': 'Civil corpus format: hearing notice requiring the named party to attend the hearing at the time and place stated, issued/served in accordance with the timelines and practice of the court. Party/court/advocate as directed; not to be issued with an unauthorised date.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'fixed-for-mention': {
         'title': 'Notice that the matter is fixed for mention',
         'description': 'Civil corpus format: notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'request-for-hearing-date': {
         'title': 'Request for hearing date',
         'description': 'Civil corpus format: written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'court-directions': {
         'title': 'Court directions',
         'description': 'Civil corpus format: directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-instructions': {
         'title': 'Notice of instructions',
         'description': 'Civil corpus format: advocate’s notice to the former advocate and/or the court of instructions to act or to cease to act, and to the client, preserving the rights of the parties as to service and correspondence. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-of-change-of-advocates': {
         'title': 'Notice of change of advocates',
         'description': 'Civil corpus format: notice of change of advocates, stating the incoming advocate’s name and address for service and revoking the former advocate, as required by the rules on change and retirement of advocates. Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'notice-civil': {
         'title': 'Notice of hearing and service (civil corpus format)',
         'description': 'Civil corpus format: notice in a civil matter stating the fixed hearing date, time and place and the documents served with proof of service; requires attendance; does not enlarge or shorten time. Party/advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'letter-civil': {
         'title': 'Letter to the court on the conduct of the matter (civil corpus format)',
         'description': 'Civil corpus format: one-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'agreement-civil': {
         'title': 'Agreement in settlement filed in the proceedings (civil corpus format)',
         'description': 'Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'consent-civil': {
         'title': 'Consent for adoption as consent order (civil corpus format)',
         'description': 'Civil corpus format: signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'licence-civil': {
         'title': 'Licence relied on in the proceedings (civil corpus format)',
         'description': 'Civil corpus format: licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+        'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'unclassified-filing': {
         'title': 'Untyped / OCR-garbled filing (catch-all civil corpus format)',

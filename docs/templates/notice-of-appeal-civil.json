@@ -7,7 +7,7 @@
   "fields": [
     "court",
     "station",
-    "application number",
+    "appeal number",
     "year",
     "suit number",
     "applicant",
@@ -22,11 +22,11 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF APPEAL",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL APPEAL NO. {{appeal number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF APPEAL",
       "fields": [
         "court",
         "station",
-        "application number",
+        "appeal number",
         "year",
         "suit number",
         "year",

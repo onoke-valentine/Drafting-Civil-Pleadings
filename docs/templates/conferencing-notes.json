@@ -7,9 +7,8 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
     "day",
@@ -22,12 +21,10 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nCONFERENCING NOTES",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nCONFERENCING NOTES",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -37,10 +34,13 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Conferencing notes",
+      "text": "CONFERENCING NOTES\nCIVIL SUIT NO. {{suit number}} OF {{year}}\nCOUNSEL CONFERENCE HELD ON [date] AT [place]\n\nPresent: [names and capacities - with clients’ authority]\nPurpose: [case management / settlement assessment / hearing preparation]\n\n1. MATTERS AGREED:\n   1.1 [agreed point 1]\n   1.2 [agreed point 2]\n\n2. MATTERS DISPUTED AND HOW TO BE RESOLVED:\n   2.1 [disputed point - position of each side]\n\n3. ACTION POINTS AND TIMELINES:\n   3.1 [who does what by when]\n\n4. SETTLEMENT: [not discussed / discussed - position of each party]\n5. NEXT STEP: [filing / inspection / pre-trial conference / hearing]",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "These are counsel’s working notes for the advocate’s file and, where intended, for the record with the parties’ consent; record attendance and authority; do not record without the client’s authority what the client instructed in confidence."
     },
     {
       "id": "section-3",

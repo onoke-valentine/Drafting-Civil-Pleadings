@@ -10,26 +10,22 @@ No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3
 
 ## Drafting directions
 
-- Identify the court with territorial and pecuniary jurisdiction and plead the docket number exactly as it appears on the court file; leave the number unresolved if none has been allocated.
-- Plead material facts, not evidence, law or argument; keep each fact in a separate numbered paragraph and annex documentary proof with consistent annexure labels.
-- Plead particulars specifically: dates, amounts, parties, documents and the basis of every computation; verify arithmetic before filing.
-- Plead the cause of action and the limitation position, and satisfy yourself that any pre-conditions to suit (notice, demand, mediation or compliance with the rules) have been met.
-- Claim interest specifically, with the rate, the date from which it runs and the basis (agreement, statute, or the court’s discretion).
-- Pray for every relief sought; a court cannot grant what is not prayed for, and prayed reliefs must match the claim.
-- Verify the capacity of the signatory (advocate, party or corporate officer) and attach the authority (resolution or power of attorney) where required.
-- Verify the current Civil Procedure Rules and any practice directions on page limits and formatting before lodging.
+- A counterclaim is the defendant’s own suit; it must be pleaded as a counterclaim, with its own statement of facts, particulars and relief - not merely as a set-off or cross-action in disguise.
+- It may be joined only where the claim arises out of the same transaction or series of transactions as the suit; plead the connecting facts.
+- Verify the limitation position for the counterclaim independently; it does not inherit the plaint’s accrual date.
+- State the relief separately and pray for it expressly; a counterclaim not prayed for is not before the court.
+- Leave to counterclaim after the WSD is filed generally requires leave of the court; attach the order if applicable.
+- Serve the counterclaim on the plaintiff with the WSD; the plaintiff replies within the time fixed.
 - Civil corpus format: counterclaim by a defendant, pleading the defendant’s own claim arising out of or connected with the transactions in the plaint, with particulars and the relief claimed; joins with the defence in one pleading. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Court identified and jurisdiction verified (territorial, pecuniary and subject-matter).
-- [ ] Docket number and year correct; nature of suit correct.
-- [ ] Parties fully named with addresses and capacities; service address provided.
-- [ ] Material facts pleaded in numbered paragraphs; no evidence or argument pleaded.
-- [ ] Particulars complete (dates, amounts, documents, computations).
-- [ ] Cause of action, limitation and pre-conditions checked.
-- [ ] Interest claimed specifically; relief prayed for in full and matching the claim.
-- [ ] Annexures labelled consistently; signature and capacity verified.
+- [ ] Pled as counterclaim, with own facts/particulars/relief.
+- [ ] Same-transaction nexus pleaded.
+- [ ] Limitation verified independently.
+- [ ] Quantum itemised; instrument attached.
+- [ ] Relief prayed expressly.
+- [ ] Leave order attached (if required); served with WSD.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -70,25 +66,25 @@ The plaintiff is {{plaintiff}}, an adult Ugandan / body corporate resident/carry
 ### 3. Statement of claim
 
 ```text
-1. That the parties were at all material times in the relationship, contract or transaction particularised in the correspondence and documents annexed to this pleading.
+1. That by way of counterclaim the defendant repeats paragraphs [x-y] of the written statement of defence filed herein and claims against the plaintiff the relief particularised below.
 
-2. That on the dates set out in the pleading the parties entered into, performed or breached the obligations particularised therein.
+2. That on [date], arising out of the same transaction and dealing between the parties, the defendant supplied [goods/services] to the plaintiff and the plaintiff failed to pay the sum of UGX [amount] due on [date].
 
-3. That, by reason of the matters pleaded, the pleading party has suffered the loss, damage or liability particularised below, for which the opposite party is responsible in law.
+3. That the defendant has suffered loss and damage in the sum of UGX [amount], being [the head of loss], for which the plaintiff is liable in law, together with interest at [rate] per centum per annum.
 
-4. That the pleading party made lawful demand upon the opposite party, which demand has not been satisfied, and the cause of action has accrued and is subsisting.
+4. That the counterclaim is brought within the prescribed limitation period and is properly triable in this suit.
 
 Particulars of the claim:
 
-(a) the date and nature of the transaction, agreement or relationship out of which the cause of action arose;
+(a) the transaction or dealing out of which the counterclaim arises;
 
-(b) the specific act, omission or breach complained of, with dates;
+(b) the quantum claimed, with the basis of computation and the instrument relied on;
 
 (c) the loss, damage or liability suffered, itemised;
 
-(d) the quantum claimed, with the basis of computation;
+(d) the demands made and the plaintiff’s responses;
 
-(e) the particulars of the demand served and the response (or non-response).
+(e) the interest claimed: rate, date of commencement and basis.
 ```
 
 → **Fill / review:** Plead facts, not evidence; avoid conclusions and arguments; verify every date and figure against the annexures; amendments require leave or a court order where not contemplated by the rules.

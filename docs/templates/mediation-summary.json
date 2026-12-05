@@ -7,23 +7,24 @@
   "fields": [
     "court",
     "station",
-    "application number",
-    "year",
     "suit number",
+    "year",
     "applicant",
     "respondent",
+    "day",
+    "month",
+    "signature",
+    "capacity",
     "filing details"
   ],
   "sections": [
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nMEDIATION CASE SUMMARY",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nMEDIATION CASE SUMMARY",
       "fields": [
         "court",
         "station",
-        "application number",
-        "year",
         "suit number",
         "year",
         "applicant",
@@ -33,19 +34,28 @@
     },
     {
       "id": "section-2",
-      "heading": "Schedule of documents",
-      "text": "1. All pleadings, applications, affidavits, rulings and orders forming the record of the above matter.\n\n2. All documents referred to in the pleadings or in any affidavit on the record, whether annexed or exhibited.\n\n3. All authorities relied upon, together with copies provided to the court and to the opposite party.",
-      "fields": [],
-      "instruction": "Identify each document by description and date; index and paginate if it forms part of a record or bundle; the originals shall be availed for inspection or proof as the court directs; never file a document not genuinely required."
+      "heading": "Mediation case summary",
+      "text": "MEDIATION CASE SUMMARY\nCIVIL SUIT NO. {{suit number}} OF {{year}}\nMEDIATOR: [name]   DATE OF MEDIATION: [date]\n\n1. PARTIES AND REPRESENTATIVES: [names and capacities]\n2. NATURE OF THE DISPUTE (one paragraph): [the dispute]\n3. THE PARTIES’ POSITIONS IN SUMMARY:\n   3.1 Plaintiff: [position]\n   3.2 Defendant: [position]\n4. THE SETTLEMENT TERMS EXPLORED: [terms]\n5. OUTCOME: [settlement reached on [terms] / partial settlement / no agreement - referral back to court]\n6. IF SETTLEMENT WAS REACHED: the consent terms are annexed as annexure “A”; the matter shall be withdrawn/marked settled on filing the consent.\n7. IF NO SETTLEMENT: the mediator’s certificate is annexed as annexure “B”; the matter proceeded to [directions/hearing].",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "The summary is a record of the mediation outcome, not advocacy; keep positions short and neutral; annex only the consent/certificate; never purport to record anything said in mediation beyond the terms agreed."
     },
     {
       "id": "section-3",
-      "heading": "Drawn and filed by",
-      "text": "DRAWN AND FILED BY:\n{{filing details}}",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
         "filing details"
       ],
-      "instruction": "Identify the actual drafter and filing party; attach the supporting documents identified in the schedule."
+      "instruction": "Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; serve with proof of service as applicable."
     }
   ],
   "safety": "Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.",

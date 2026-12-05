@@ -10,24 +10,22 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 
 ## Drafting directions
 
-- Confine the submissions to the issues fixed by the court or properly arising on the record; answer the points taken by the opposite party; do not introduce new evidence.
-- State each proposition of law with a verified citation; never cite a decision you have not read, and confirm it is binding or persuasive on the point.
-- Apply the authorities to the record; quote or cite the material passage; distinguish adverse authority instead of ignoring it.
-- Structure the submissions: introduction, issues, submissions issue-by-issue, list of authorities, and a prayer.
-- Where citations are mandatory under practice directions, ensure every citation is complete (party, volume, page, paragraph) and current.
-- Pray for costs of the application/appeal/petition, or indicate the basis on which costs should follow the event.
-- Respect any page limits or word counts fixed by the court or the rules.
+- Identify the arbitration agreement, the seat, the governing law and the rules (institutional/ad hoc); modify the template to those facts.
+- Frame the issues as agreed or as fixed by the tribunal/court; do not argue beyond the reference.
+- For enforcement/setting-aside, cite the specific grounds in the applicable Act; do not re-argue the merits.
+- Challenges on jurisdiction must be taken in limine or they are waived.
+- Pray specifically for the relief; costs per the rules/against the unsuccessful party.
+- File within the time fixed by the tribunal/court; respect any page limits; provide copies to all parties.
 - Civil corpus format: written submissions in arbitral or arbitration-related proceedings, confined to the reference, the agreed issues and the authorities on the seat, the procedure and the tribunal’s jurisdiction; modify per the arbitration agreement. Party-drawn; not court-issued.
 
 ## Working checklist
 
-- [ ] Issues fixed/arising are stated and mirrored from the record.
-- [ ] Every citation read and verified (current, binding/persuasive, correct).
-- [ ] Per-issue structure: law → application to record → conclusion.
-- [ ] Adverse authorities distinguished.
-- [ ] List of authorities complete and copies filed if directed.
-- [ ] Page/time limits respected.
-- [ ] Prayer matches the substantive application and includes costs.
+- [ ] Arbitration agreement, seat, governing law and rules identified.
+- [ ] Issues as agreed/fixed; not exceeded.
+- [ ] Specific statutory grounds cited (setting aside/enforcement).
+- [ ] Jurisdiction objections taken in limine.
+- [ ] Relief prayed specifically; costs addressed.
+- [ ] Time limits and copies complied with.
 
 <!-- illustration:start -->
 ## Annotated document illustration
@@ -76,11 +74,16 @@ Written submissions in arbitral/arbitration-related proceedings are filed in acc
 ### 4. Submissions
 
 ```text
-1. The court is invited to have regard to the pleadings, the affidavit evidence or the record of appeal, and to the authorities cited herein. The applicable principles are that a party who invokes the jurisdiction of this Honourable Court must establish, to the requisite standard, the legal and factual basis for the relief sought; that the court retains inherent jurisdiction to make such orders as are necessary for the ends of justice and to prevent abuse of its process; and that costs follow the event unless the court, for good reason, otherwise orders. Each citation stated here must be checked for currency, binding force and correctness before filing.
+1. NATURE OF THE REFERENCE: these submissions are filed in the arbitration-related proceedings (reference/enforcement/setting aside/stay), in accordance with the procedure fixed by the tribunal or the court; they are confined to the reference, the agreed issues and the applicable law of the seat and of the arbitration agreement.
 
-2. On the record before this court, the grounds advanced for the party filing these submissions are supported by the pleadings, the affidavit evidence and the annexed documents, and counsel relies on the decisions cited for the propositions stated in respect of each ground.
+2. APPLICABLE LAW: the seat is [seat]; the law governing the arbitration agreement is [law]; the supervisory jurisdiction is that of [court] under [the Arbitration and Conciliation Act / the applicable enactment]; the rules of the arbitration (institutional/ad hoc) are [rules].
 
-3. In all the circumstances, the submissions favour the orders prayed for, and the court is invited so to hold, with costs to the party who succeeds.
+3. ISSUE 1 - [jurisdiction/scope/validity of the arbitration agreement / enforcement of the award / stay of court proceedings]: [the position with authorities - e.g. the competence-competence principle; the separability of the arbitration agreement; the grounds in the Act].
+
+4. ISSUE 2 - [the merits of the reference / the ground for setting aside / the enforcement opposition]: [the position with authorities].
+ISSUE 3 - [costs / interest / relief]: [the position].
+
+5. RELIEF: the party prays that this Honourable Tribunal/Court be pleased to [the relief sought - enforce/set aside/stay/dismiss the reference] with costs, or as this Honourable Tribunal/Court considers just.
 ```
 
 → **Fill / review:** Take each issue in turn; state the legal proposition with a verified citation; apply it to the record; distinguish the authorities relied on by the opposite party; never cite a decision without reading it and confirming it is good law.
