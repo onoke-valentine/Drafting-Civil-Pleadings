@@ -2,7 +2,8 @@
 """AI-redraft an anonymised part-02 pleading with the Gemini API.
 
 One filing at a time, per the standing direction. For every page in
-docs/corpus/ that still carries the machine-normalised OCR body (a fenced
+docs/guides/ (the filings moved there from docs/corpus/) that still carries the
+machine-normalised OCR body (a fenced
 ```text block), this script:
 
 1. sends the anonymised text to the Gemini API with a strict instruction;
@@ -32,7 +33,7 @@ import urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ROOT / 'docs' / 'corpus'
+PAGES = ROOT / 'docs' / 'guides'
 
 OLD_NOTE = "_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._"
 NEW_NOTE = "_AI-redrafted from the OCR of the filed document into clean plain text (Gemini). Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._"
@@ -98,7 +99,7 @@ def main():
             sys.exit('Set GEMINI_API_KEY (or pass --key-file). Never commit the key.')
 
     done = failed = 0
-    for page in sorted(PAGES.glob('ECCMIS-P02-*.md')):
+    for page in sorted(PAGES.glob('eccmis-p02-*.md')):
         text = page.read_text(encoding='utf-8')
         already = 'AI-redrafted' in text
         if already and not args.force:
