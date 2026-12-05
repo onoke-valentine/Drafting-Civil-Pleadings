@@ -20,25 +20,28 @@ Read against the numbers above — this filing runs to ≈ 1 page with 0 numbere
 
 ## The filing, redrafted (anonymised)
 
-_Plain text, normalised from the OCR of the filed document so it can be read as it was filed. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
+_AI-redrafted from the OCR of the filed document into clean plain text. Identifiers remain withheld; the facts, chronology, amounts, issues and dates are unchanged. This is a drafting-structure reference, not legal advice._
 
-```text
 22/9/2026
+
 To:
 THE MAGISTRATE
 MBARARA COURT
-Your Worship
-RE: [NAME] [CASE-NUMBER],BBBB &ANOTHER
-Reference is made to the above quoted suit wherein the plaintiffwas the successful party and court passed
-judgment against the defendants by way ofa default judgment.
-That on the same daycourt decreed that the defendants pay to the plaintiffthe claimed amount and the
-taxed costs ofthe suit.
-I hereby pray that the plaintiffs bill ofcosts on file be taxed CCCC to enable the plaintiff proceed with
-the execution process.
+
+Your Worship,
+
+RE: [NAME] [CASE-NUMBER], BBBB & ANOTHER
+
+Reference is made to the above quoted suit wherein the plaintiff was the successful party and court passed judgment against the defendants by way of a default judgment.
+
+On the same day court decreed that the defendants pay to the plaintiff the claimed amount and the taxed costs of the suit.
+
+I hereby pray that the plaintiff's bill of costs on file be taxed CCCC to enable the plaintiff proceed with the execution process.
+
 Much obliged.
+
 [NAME]
 PLAINTIFF
-```
 
 ## Checks before relying on this exemplar
 
