@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-appeal-public-authority",
+  "title": "Notice of appeal (public authority; property-interest orders)",
+  "jurisdiction": "Uganda",
+  "purpose": "Notice of appeal by a public authority against orders protecting stallholders’ proprietary and beneficial interests in a public market, with a schedule of the many respondents and service on every respondent and the Registrar of the appellate court; party/advocate-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "appeal number",
+    "year",
+    "application number",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "signature",
+    "capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL APPEAL NO. {{appeal number}} OF {{year}}\n(ARISING FROM MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}})\n\n{{applicant}} .................................. APPELLANT\nVERSUS\n{{respondent}} .................................. RESPONDENT(S)\n\nNOTICE OF APPEAL",
+      "fields": [
+        "court",
+        "station",
+        "appeal number",
+        "year",
+        "application number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; identify the miscellaneous application the appeal arises from; where there are many respondents (for example, a large class of stallholders), list each respondent exactly as it appears on the record, using a schedule where the caption cannot accommodate all parties, with leave or as the rules direct; leave the appeal number unresolved if none has been allocated; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Notice of appeal",
+      "text": "TAKE NOTICE that the appellant, being dissatisfied with the ruling and orders of the court delivered on [date] in the above-referenced miscellaneous application, hereby gives notice of its intention to appeal to the Court of Appeal of Uganda against the said decision, namely:\n\n1. [the declaration/finding(s) challenged - e.g., on the proprietary or beneficial interests subsisting in the stalls independent of the appellant’s statutory mandate];\n\n2. [the direction for a verification exercise and restoration arrangements within the period fixed];\n\n3. [the permanent injunction restraining reallocation, transfer, cancellation or extinguishment of the established interests];\n\n4. [the order as to costs - e.g., each party to bear its own costs].\n\nThe grounds of appeal will be set out in the memorandum of appeal to be lodged together with the record of appeal within the time fixed by the appellate rules.\n\nThe appellant prays that the appeal be allowed, the decision of the court below be set aside and the reliefs sought below be refused, with costs, or as this Honourable Court considers just.",
+      "fields": [],
+      "instruction": "Identify each order challenged separately - declarations, verification directions, injunctions and costs directions are appealed together or not at all; an appellant cannot attack what the court did not decide; if the appeal is against part of the decision, name the parts precisely; if leave to appeal is required (as may be the case for interlocutory orders), obtain and attach it before filing."
+    },
+    {
+      "id": "section-3",
+      "heading": "Address for service",
+      "text": "The address for service of the appellant is {{filing details}}.\n\nIt is intended to serve this notice on each of the respondent(s) and their advocates at the address(es) for service recorded in the proceedings, and on the Registrar of the Court of Appeal, within the time fixed by the appellate rules.",
+      "fields": [
+        "filing details"
+      ],
+      "instruction": "Serve every respondent, not only the first-named, and any advocate on record; where the respondents are numerous, settle and file a schedule of service; serve the Registrar of the Court of Appeal as the rules direct; keep proof of service of the notice and of the record; late service may be fatal to the appeal."
+    },
+    {
+      "id": "section-4",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nLODGED IN THE COURT THIS {{day}} DAY OF {{month}}, 20{{year}}\n\n____________________________\nREGISTRAR / OFFICER OF THE COURT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; the lodged endorsement and the registrar’s signature are completed by the court at lodgement and must never be completed by the advocate, the party or any other person; a placeholder is not a signature; do not execute, lodge or serve any instrument on behalf of another person without due authority."
+    }
+  ],
+  "safety": "Notice template only. Not legal advice; verify the orders appealed against, whether leave is required, the time limits and service on every respondent and the Registrar of the appellate court before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

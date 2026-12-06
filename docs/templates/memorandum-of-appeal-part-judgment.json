@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.1",
+  "id": "memorandum-of-appeal-part-judgment",
+  "title": "Memorandum of appeal (appeal against part of a judgment)",
+  "jurisdiction": "Uganda",
+  "purpose": "Memorandum of appeal against part of a judgment: the findings on cause of action, on evaluation of the evidence and on costs; numbered grounds and prayers including costs in the courts below; party/advocate-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "appeal number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "signature",
+    "capacity",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL APPEAL NO. {{appeal number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPELLANT(S)\nVERSUS\n{{respondent}} .................................. RESPONDENT(S)\n\nMEMORANDUM OF APPEAL",
+      "fields": [
+        "court",
+        "station",
+        "appeal number",
+        "year",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; identify the appeal and the suit from which it arises; leave the appeal number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "The appeal",
+      "text": "The above-named appellant(s), being dissatisfied with part of the judgment, orders and decree of the court delivered on [date] in civil suit No. {{suit number}} of {{year}}, hereby appeal to the Court of Appeal of Uganda on the following grounds, namely:",
+      "fields": [
+        "suit number",
+        "year"
+      ],
+      "instruction": "Identify precisely the part of the judgment appealed against (for example, the findings on cause of action, on evaluation of the evidence, and on costs); state expressly what is not appealed; every appellant must join; if leave is required for any interlocutory aspect, obtain and attach it first."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds of appeal",
+      "text": "1. The court below erred in law when it held that the plaint did not disclose a cause of action against the respondents.\n\n2. The court below erred in law in failing to critically analyse and evaluate the evidence on record, thereby dismissing the claim that the plaint disclosed a cause of action.\n\n3. The court below erred in law when it awarded the respondents [percentage] of the taxed costs of the proceedings in the court below.",
+      "fields": [],
+      "instruction": "Each ground must be a distinct, arguable proposition tied to a specific finding or ruling in the judgment, and to the record; do not argue the grounds here; number them discretely; tie each to the findings and passages appealed; verify the costs direction appealed (amount, basis, apportionment)."
+    },
+    {
+      "id": "section-4",
+      "heading": "Orders prayed for",
+      "text": "It is proposed to ask this Honourable Court for orders that:\n\na. The appeal is allowed.\n\nb. The decision of the court below be set aside insofar as it holds that the plaint did not disclose a cause of action against the respondents.\n\nc. A declaration that the plaint disclosed a cause of action against the respondents.\n\nd. The appellant(s) be awarded the costs of this appeal and of the proceedings in the courts below.\n\ne. Any other relief this Honourable Court considers just.",
+      "fields": [],
+      "instruction": "Pray only for orders that follow from the grounds; if the appeal is filed against part of the decision, say so; if costs are sought in the courts below, say so expressly; any remaining relief must be formally pleaded; do not waive interest without instruction."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nLODGED IN THE COURT THIS {{day}} DAY OF {{month}}, 20{{year}}\n\n____________________________\nASSISTANT / DEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "capacity",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; the lodged endorsement and the registrar’s signature are completed by the court at lodgement; a placeholder is not a signature; the memorandum must be served on every respondent within the time fixed by the appellate rules; non-compliance may be fatal to the appeal."
+    }
+  ],
+  "safety": "Memorandum template only. Not legal advice; verify the precise parts appealed, the tie between each ground and the findings below, leave for interlocutory aspects, the time limits and service before filing. The lodged endorsement is completed by the court officer.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
