@@ -33,7 +33,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 
 ```text
 THE REPUBLIC OF UGANDA
-IN THE {{court}} AT {{station}}
+IN {{court}} AT {{station}}
 CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{plaintiff}} : PLAINTIFF
@@ -186,7 +186,7 @@ LIST OF AUTHORITIES
 SUMMONS TO FILE A DEFENCE
 
 THE REPUBLIC OF UGANDA
-IN THE {{court}} AT {{station}}
+IN {{court}} AT {{station}}
 CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{plaintiff}}: PLAINTIFF
