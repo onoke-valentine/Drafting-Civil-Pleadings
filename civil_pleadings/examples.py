@@ -421,6 +421,37 @@ def example_values(slug):
         }
         values.update(specific[slug])
         return {field: values[field] for field in fields}
+    if slug in {'joint-scheduling-memorandum-mortgage-restructure', 'submissions-enlarge-time-defence-counterclaim', 'plaint-commodity-supply', 'plaint-letters-of-administration', 'written-statement-of-defence-letters-of-administration', 'submissions-security-for-costs', 'plaint-parking-access-control'}:
+        fields = get_template(slug)['fields']
+        values = {field: '[detail from the filed record to be verified]' for field in fields}
+        batch_nine = {
+            'station': 'JINJA', 'suit number': 'XXX', 'application number': 'XXX', 'year': '20XX',
+            'plaintiff-1': 'AAAA', 'plaintiff-2': 'BBBB', 'plaintiff-3': 'CCCC',
+            'defendant-1': 'DDDD BANK (U) LIMITED', 'defendant-2': 'B&B EEEE COMPANY LIMITED', 'defendant-3': 'FFFF T/A NNNN (AUCTIONEER)',
+            'applicant': 'AAAA', 'respondent': 'AAAA', 'respondent-1': 'BBBB', 'respondent-2': 'CCCC',
+            'deceased': 'FFFF', 'trade-name': 'BBBB', 'plaintiff': 'AAAA', 'defendant': 'BBBB',
+            'region': '[NAME NAME]', 'transaction day': '[day]', 'unit price': '[UNIT PRICE]',
+            'translator': '[TRANSLATOR]', 'witness-1': '[WITNESS]', 'witness-2': '[WITNESS]',
+            'grant day': '[day]', 'report day': '[day]', 'village': '[VILLAGE]', 'parish': '[PARISH]', 'town': '[TOWN]', 'district': '[DISTRICT]',
+            'visit day': '[day]', 'police station': '[POLICE STATION]', 'inventory day': '[day]',
+            'plot': '[PLOT]', 'service date': '[date]', 'instructions date': '[date]',
+            'contract date': '7th December 20XX', 'notice date': '16th September 20XX', 'removal date': '18th September 20XX', 'disputed sum': '30,417,128/=',
+            'day': '[day]', 'month': '[month]',
+            'counsel': 'HHHH',
+            'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA',
+        }
+        specific = {
+            'joint-scheduling-memorandum-mortgage-restructure': {'station': 'JINJA', 'filing details': '[FIRM] & [ADVOCATES] (Kampala Branch), Plot [ADDRESS], [ROAD] Road, P.O. Box [NUMBER], KAMPALA', 'counsel': 'HHHH'},
+            'submissions-enlarge-time-defence-counterclaim': {'station': 'MBARARA', 'filing details': '[FIRM] & [ADVOCATES], P.O. Box [NUMBER], MBARARA'},
+            'plaint-commodity-supply': {'station': 'MUKONO', 'region': '[SUB-COUNTY] Sub-County, [NAME OF] District and other parts of greater Masaka', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], MUKONO'},
+            'plaint-letters-of-administration': {'station': 'MUKONO', 'town': '[TOWN]', 'district': 'Mukono District', 'filing details': '[FIRM] & [ADVOCATES], P.O. Box [NUMBER], MUKONO'},
+            'written-statement-of-defence-letters-of-administration': {'station': 'MUKONO', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], MUKONO'},
+            'submissions-security-for-costs': {'station': 'MUKONO', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], 3rd Floor, [BUILDING] House, P.O. Box [NUMBER], MUKONO'},
+            'plaint-parking-access-control': {'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA'},
+        }
+        values.update(batch_nine)
+        values.update(specific[slug])
+        return {field: values[field] for field in fields}
     if slug in {'joint-scheduling-memorandum-estate-property', 'election-petition-local-government-results', 'written-submissions-opposition-leave-to-appear-defend', 'written-submissions-strike-out-appeal-out-of-time', 'specially-endorsed-plaint-import-contract', 'affidavit-in-support-injunction-swearing-in', 'chamber-summons-injunction-swearing-in'}:
         fields = get_template(slug)['fields']
         values = {field: '[detail from the filed record to be verified]' for field in fields}

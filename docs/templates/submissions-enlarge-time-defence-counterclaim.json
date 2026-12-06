@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.1",
+  "id": "submissions-enlarge-time-defence-counterclaim",
+  "title": "Written submissions (enlarge time to file defence to the counterclaim)",
+  "jurisdiction": "Uganda",
+  "purpose": "Applicant (defendant in the main suit, respondent in the counterclaim) seeks enlargement of time to file the defence to the counterclaim under Order 8 rule 18(3), Order 49 rule 6 CPR and section 96 CPA: default occasioned by counsel’s inadvertence; prompt reaction once aware; proposed defence annexed (Annexure A); arguable defence; no prejudice that costs cannot cure; refusal would shut the applicant out; no default judgment entered; sufficient cause. Authorities are recorded as filed and must be verified.",
+  "fields": [
+    "station",
+    "suit number",
+    "year",
+    "applicant",
+    "respondent-1",
+    "respondent-2",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and summary of the application",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n(ARISING OUT OF THE COUNTERCLAIM)\n\n{{applicant}} ........ APPLICANT\nVERSUS\n{{respondent-1}}\n{{respondent-2}}\n    ........ RESPONDENTS\n\nAPPLICANT’S WRITTEN SUBMISSIONS\n\nThis application seeks an order granting the applicant leave to file his Reply/Defence to the Counterclaim out of time. It is supported by the affidavit of the applicant entirely relying on and the annexed proposed Defence to the Counterclaim.\n\nThe Applicant’s case in summary is that the failure to file the Defence to the Counterclaim within the prescribed time was occasioned by the inadvertence and/or omission of his former advocates whom he had instructed to conduct the matter on his behalf and genuinely believed had duly filed all necessary pleadings.\n\nUpon instructing his present advocates, the Applicant was informed, following perusal of the court record, that the Defence to the Counterclaim had not been filed.\n\nThe Applicant moved the court promptly upon becoming aware of the omission and now seeks leave to regularise the position and place his Defence to the Counterclaim on the court record.\n\nThe Applicant further states that no judgment in default has been entered in respect of the Counterclaim and that he has a good and arguable defence raising serious questions of fact and law.",
+      "fields": [
+        "station",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent-1",
+        "respondent-2"
+      ],
+      "instruction": "Caption and arising-out-of line follow the application, not the main suit; the summary frames the omission as counsel’s inadvertence, the prompt reaction, and the regularisation sought; the position that no default judgment has been entered is pleaded expressly because it is material to the discretion."
+    },
+    {
+      "id": "section-2",
+      "heading": "Issues for determination",
+      "text": "ISSUES FOR DETERMINATION\n\n1. Whether the Applicant has shown sufficient cause to warrant this Honourable Court exercising its discretion to enlarge time and grant leave to file the Defence to the Counterclaim out of time.\n\nThe power of court to enlarge time is expressly provided for. Order 8 rule 18(3) of the Civil Procedure Rules provides that where a counterclaim is pleaded, a defence to the counterclaim shall be subject to the rules applicable to defences. Order 49 rule 6 provides that where a limited time has been fixed for doing an act or taking proceedings, the court has power to enlarge the time upon such terms as the justice of the case may require, and such enlargement may be ordered even after the expiry of the prescribed period. Section 96 of the Civil Procedure Act provides that where a period has been fixed or granted by court for doing an act prescribed or allowed by the Act, the court may in its discretion enlarge that period notwithstanding that the period originally fixed or granted may have expired.",
+      "fields": [],
+      "instruction": "The issue is framed once, as the only question in the application; the three provisions relied on are recited, not annotated; every rule reference must be checked against the current S.I. 71-1 before filing."
+    },
+    {
+      "id": "section-3",
+      "heading": "Sufficient cause",
+      "text": "There is sufficient cause. The explanation for the default is set out in the supporting affidavit, paragraphs 7 and 8. The Applicant did not personally or deliberately elect not to respond to the Counterclaim; the omission occurred in the course of the conduct of the proceedings by his former advocates.\n\nUgandan courts have repeatedly recognised that an inadvertent mistake, omission or lapse by counsel may constitute sufficient reason for enlargement of time. In the case recorded as filed, the Supreme Court considered whether inadvertence of counsel could constitute sufficient reason for extending time and granted the application; similarly, in a further decision recorded as filed, the Supreme Court held that the inadvertence of counsel may constitute sufficient reason for extension of time. We therefore implore this court not to shut out the applicant from defending the Counterclaim merely because of an inadvertent omission by his former advocates.\n\nIn a third decision recorded as filed, the Supreme Court granted an extension where the delay arose from the mistake, error or inadvertence of former counsel and recognised the principle that such an error should not in appropriate circumstances be visited upon the litigant. We respectfully invite this Honourable Court to adopt the same approach.\n\nThere has been no deliberate or unexplained delay on the part of the applicant. Upon becoming aware of the omission, after his present advocates took over the conduct of the matter and perused the court record, he has taken the necessary steps to regularise the position. In the first-cited case recorded as filed, the Supreme Court considered the applicants’ conduct after becoming aware of the omission and recognised the significance of acting promptly and vigilantly.\n\nThe Applicant’s conduct in the present case demonstrates that he is desirous of having the matter proceed and be determined on its merits rather than using the omission as a means of delaying the proceedings.",
+      "fields": [],
+      "instruction": "Sufficient cause is argued in two limbs only: (a) counsel’s inadvertence, supported by the affidavit; (b) prompt reaction once aware; authorities are recorded as filed and must be verified before use; do not restate facts not in the supporting affidavit."
+    },
+    {
+      "id": "section-4",
+      "heading": "Good and arguable defence",
+      "text": "My lord, it is imperative to note that the applicant has a good and arguable defence. The Applicant has attached a proposed Defence to the Counterclaim marked “Annexure A”. The proposed Defence raises substantive issues of fact and law which in our submission deserve to be considered and determined by this Honourable Court.\n\nWe hereby submit that where a party demonstrates that he has a substantive response to a claim, it is in the interests of justice that the dispute be determined after both sides have been afforded a reasonable opportunity to present their respective cases.",
+      "fields": [],
+      "instruction": "Good and arguable defence is shown by Annexure A, not by argument; the annexure must be attached to the affidavit and identified consistently; the test is arguability, not success."
+    },
+    {
+      "id": "section-5",
+      "heading": "No irreparable prejudice",
+      "text": "My lord, in light of the above no irreparable prejudice will be caused to the respondents. The granting of the application will not occasion any prejudice to the respondents that cannot adequately be addressed by an award of costs or appropriate directions of court. The respondents will still have an opportunity to respond to the Defence to the Counterclaim and to present their case at trial.\n\nOn the other hand, refusal of the application would have a substantially different consequence for the applicant because he would be deprived of an opportunity to formally respond to the Counterclaim despite having a proposed defence raising substantive issues for determination.\n\nThe balance of procedural fairness favours allowing the applicant to place his Defence on the record, subject to any appropriate terms that this Honourable Court may deem fit.\n\nThe rules of procedure are intended to facilitate the fair and orderly determination of disputes and should not in appropriate circumstances be applied in a manner that prevents a party from being heard where the default can be regularised without causing substantial prejudice to the opposing party.\n\nIn the circumstances we submit that the interests of justice would be better served by allowing the matter to proceed with the applicant’s Defence to the Counterclaim properly on the record.",
+      "fields": [],
+      "instruction": "Prejudice is argued both ways: the respondents are made whole by costs or directions; the applicant loses the right to be heard altogether; the balance is pleaded as procedural fairness, not as sympathy."
+    },
+    {
+      "id": "section-6",
+      "heading": "No default judgment; prayer",
+      "text": "The absence of a default judgment is material. The Applicant states in his affidavit, paragraph 10, that to the best of his knowledge no judgment in default has been entered on the Counterclaim. This is significant because the applicant is approaching the court before the Counterclaim has been finally determined against him.\n\nThe application therefore seeks to regularise the pleadings at a stage when the substantive dispute remains capable of being determined after both parties have been heard. We respectfully submit that allowing the Defence to be filed at this stage would enable the court to have before it the respective cases of all parties and would facilitate the proper adjudication of the issues raised in the Counterclaim.\n\nIn the circumstances we pray that the court finds that sufficient cause has been demonstrated for this Honourable Court to enlarge the time within which the Applicant may file his Defence to the Counterclaim. We hence pray that this application is granted.\n\nDATED at {{station}} this {{day}} day of {{month}}, 20XX.\n\n[SEAL]\nCOUNSEL FOR THE APPLICANT\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "filing details"
+      ],
+      "instruction": "The absence of default judgment is pleaded as a discrete point; the prayer mirrors the issue; the filing details block carries the advocate’s address; verify the application number and the record before dating."
+    }
+  ],
+  "safety": "Written submissions template only. Not legal advice; verify every citation and its standing and currency; the submissions must rest on the record, not on extraneous matters.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

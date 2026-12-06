@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.1",
+  "id": "plaint-parking-access-control",
+  "title": "Plaint (parking access-control services - breach and interference with goods)",
+  "jurisdiction": "Uganda",
+  "purpose": "Commercial Division plaint by the operator of automated car-park barriers and access-control systems against the host premises: Parking Management Agreement of 7 December 20XX; performance (barriers, ticket/card machines, sensors); repudiation and removal notice by the defendants’ advocates authorising removal on 18 September 20XX with police presence; conversion, detinue and trespass to goods (Contracts Act, 2010; common law); alternative set-off; declarations that the disputed UGX 30,417,128/= follows the dispute-resolution clause; temporary and permanent injunctions; Commercial Division.",
+  "fields": [
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "filing details",
+    "contract date",
+    "notice date",
+    "removal date",
+    "disputed sum",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and parties",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT KAMPALA\n(COMMERCIAL DIVISION)\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} ........ PLAINTIFF\nVERSUS\n{{defendant}} ........ DEFENDANT\n\nPLAINT\n\n1. The Plaintiff is a private limited liability company duly incorporated in accordance with the laws of Uganda, with capacity to sue and be sued, and its address for the purposes of this suit shall be care of {{filing details}}.\n\n2. The Defendant is a company incorporated in accordance with the applicable laws; the Plaintiff undertakes to effect service of court process upon the Defendant.\n\n3. The Plaintiff’s claims against the Defendant are for:\n\na) A declaration that the contract between the Plaintiff and the 1st Defendant subsists and is binding upon the parties, and that the disputed sum of UGX {{disputed sum}} is not immediately due and payable but is subject to determination in accordance with the parties’ agreement;\n\nb) A declaration that the parties are bound by the dispute-resolution clause contained in their agreement;\n\nc) [Claims as pleaded: breach of contract; unlawful interference with the Plaintiff’s possession and/or use of the premises; removal, destruction and demolition of the Plaintiff’s parking equipment; interference with the Plaintiff’s contractual and business rights].",
+      "fields": [
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant",
+        "filing details",
+        "disputed sum"
+      ],
+      "instruction": "Caption in the Commercial Division; corporate capacity; service undertaking; the reliefs open with the declarations that fix the disputed sum to the dispute-resolution clause before any breach is pleaded."
+    },
+    {
+      "id": "section-2",
+      "heading": "The facts",
+      "text": "4. The facts giving rise to the Plaintiff’s cause of action arise as follows:\n\n5. On or about {{contract date}} the Plaintiff and the 1st Defendant executed a written Parking Management Agreement (the “Agreement”) by which the Plaintiff was to install, operate and maintain automated car-park management and access-control systems at the premises, upon the terms and conditions contained therein (attached is the contract marked “A”).\n\n6. On or about 2022 and in performance of the Agreement the Plaintiff at its own cost installed and placed at the premises certain equipment, namely car-park barriers, access-control systems, ticket/card machines, sensors, installations and related fixtures (the “Equipment”), particulars whereof are set out in the Schedule to this Plaint.\n\n7. At all material times, the Equipment was and remains the property of the Plaintiff and the Plaintiff retains the right to possession thereof unless and until the Agreement is validly terminated and its obligations discharged in accordance with its terms.\n\n8. Under the Agreement, the Defendant was obliged to, inter alia:\n\n(a) grant the Plaintiff quiet access to and possession of the designated parking areas and equipment room for the purpose of installing, operating, maintaining and upon termination removing the Equipment;\n\n(b) remit to the Plaintiff the agreed share of parking revenue and/or the agreed service sums at the agreed intervals;\n\n(c) refrain from interfering with the Equipment and the Plaintiff’s rights thereunder;\n\n(d) abide by the notice, default, termination, dispute-resolution and dispute-handling provisions of the Agreement before taking any step adverse to the Plaintiff.",
+      "fields": [
+        "contract date"
+      ],
+      "instruction": "The contract date and annexure “A” fix the regime; the Equipment schedule is incorporated expressly; the four obligations plead both the positive duties (access, payment) and the negative ones (non-interference, dispute-resolution first)."
+    },
+    {
+      "id": "section-3",
+      "heading": "The breach",
+      "text": "9. Contrary to the Agreement, the Defendant without any lawful excuse, mutual termination, valid notice or compliance with the Agreement’s termination and dispute-resolution provisions:\n\n(a) failed, denied and obstructed the Plaintiff’s access to the premises and the equipment room thereby preventing the Plaintiff from operating, servicing and maintaining the Equipment and from performing its obligations under the Agreement;\n\n(b) purported to treat the Agreement as at an end and threatened to remove the Equipment without any lawful basis and without compliance with the notice and dispute-resolution provisions of the Agreement;\n\n(c) threatened to dismantle, remove and dispose of the Equipment as evidenced by its advocates’ notice dated {{notice date}}, which purports to authorise removal on {{removal date}} with police presence.\n\n10. The Plaintiff pleads in the alternative that whatever sums are found due between the parties are to be set off against any sum the 1st Defendant alleges, such that no net sum is payable by the Plaintiff.\n\n11. The Defendant’s conduct aforesaid amounts to a breach and repudiation of the Agreement.\n\n12. The Plaintiff accepted the Defendant’s repudiation, or in the alternative pleads that the Agreement is valid and subsisting and that the Defendant is not entitled to treat it as terminated or to interfere with the Equipment.\n\n13. The Plaintiff further avers that the Equipment is its property and its continued presence at the premises is lawful under the Agreement and that the Defendant has no right, title, authority or legal basis to dismantle, remove, retain or dispose of the same.\n\n14. The Defendant’s threatened removal and disposal of the Equipment constitutes:\n\n(a) wrongful interference with goods and trespass to goods contrary to the common law and the Contracts Act, 2010;\n\n(b) unlawful conversion and detinue should the Equipment be removed or retained;\n\n(c) a breach of the Agreement including the implied duty to co-operate and to refrain from defeating the Plaintiff’s rights thereunder.\n\n15. The Plaintiff avers that the threatened removal is imminent, unlawful and calculated to occasion irreparable loss and damage to the Plaintiff for which damages would not be an adequate remedy, in that the Equipment is specialised, customised to the premises, difficult and costly to reinstall and relocate, and its removal would disrupt the Plaintiff’s business and expose it to claims from third parties.\n\n16. The Plaintiff avers that the purported removal is being threatened without any court order, and that the mere presence of police officers as “witnesses” does not confer any legal authority on the Defendant to take, dismantle or dispose of the Plaintiff’s property.\n\n17. The Plaintiff avers that unless the 1st Defendant is restrained by this Honourable Court, the Defendant will proceed with the threatened removal on {{removal date}} or at any other time, thereby rendering this suit nugatory.\n\n18. It is therefore just and equitable that the status quo be preserved pending determination of the dispute between the parties.\n\n19. The cause of action arose at Kampala, within the jurisdiction of this Honourable Court.",
+      "fields": [
+        "notice date",
+        "removal date",
+        "removal date"
+      ],
+      "instruction": "The breach is pleaded in the contract’s own sequence (access denied, repudiation threatened, removal notice); the set-off plea is alternative; repudiation accepted in the alternative to subsistence; the conversion/detinue plea is confined to the threatened final act; irreparable loss and the police-presence point are both pleaded to found the interim injunction."
+    },
+    {
+      "id": "section-4",
+      "heading": "Wherefore, prayer and signing",
+      "text": "WHEREFORE the Plaintiff prays that this Honourable Court be pleased to grant the following orders:\n\na. A declaration that the sum of UGX {{disputed sum}} demanded by the Defendant is disputed by the Plaintiff and is subject to determination in accordance with the parties’ agreement;\n\nb. A declaration that the parties are bound by the dispute-resolution clause contained in their agreement;\n\nc. A declaration that the contractual dispute-resolution mechanism ought to be invoked or followed in accordance with the terms of the agreement before the parties take steps in relation to the disputed matter, to the extent provided by the agreement and applicable law;\n\nd. A temporary injunction restraining the Defendant, its agents, servants, employees, representatives and/or persons acting under its authority from removing, damaging, demolishing, destroying, disconnecting or otherwise interfering with the Plaintiff’s parking equipment and installations pending determination of this suit;\n\ne. A temporary injunction restraining the Defendant, its agents, servants, employees, representatives and/or persons acting under its authority from evicting, removing or otherwise interfering with the Plaintiff’s possession and use of the premises pending determination of this suit;\n\nf. A permanent injunction restraining the Defendant, its agents, servants, employees, representatives and/or persons acting under its authority from unlawfully removing, damaging, demolishing, destroying or interfering with the Plaintiff’s parking equipment;\n\ng. An order directing the parties to invoke and submit to the dispute-resolution mechanism provided for under their agreement in respect of the dispute concerning UGX {{disputed sum}};\n\nh. General damages for breach of contract and unlawful interference with the Plaintiff’s contractual and business rights;\n\ni. Special damages where specifically pleaded and proved;\n\nj. Interest on the damages awarded at such rate and for such period as this Honourable Court may deem fit;\n\nk. Costs of the suit;\n\nl. Any other relief that this Honourable Court may deem fit and just to grant.\n\nDATED at KAMPALA this {{day}} day of {{month}}, 20XX.\n\n________________________\nCOUNSEL FOR THE PLAINTIFF\n{{filing details}}",
+      "fields": [
+        "disputed sum",
+        "disputed sum",
+        "day",
+        "month",
+        "filing details"
+      ],
+      "instruction": "The prayer opens with the three declarations (sum, clause, mechanism) then the two interim injunctions and the permanent injunction, then the reference to dispute resolution, damages, interest and costs; the prayer is the operative document for the temporary-injunction hearing that usually follows filing."
+    },
+    {
+      "id": "section-5",
+      "heading": "Schedule and summary of evidence",
+      "text": "SCHEDULE TO THE PLAINT (EQUIPMENT)\n\n- Car-park boom barriers (entry and exit)\n- Access-control system (central unit and lane controllers)\n- Ticket/card dispensers and readers\n- Vehicle detection sensors and loop detectors\n- Entry/exit booth installations and related fixtures\n- Spares and ancillary equipment held at the site\n\nSUMMARY OF EVIDENCE\n\nLIST OF WITNESSES\n1. The Plaintiff\n2. Any other with leave of court\n\nLIST OF DOCUMENTS\n1. The Parking Management Agreement and the contract annexure (Annexure “A”)\n2. The advocates’ notice of {{notice date}}\n3. Any other with leave of court\n\nLIST OF AUTHORITIES\n1. The Contracts Act, 2010\n2. The Civil Procedure Act, Cap. 282\n3. The Civil Procedure Rules, S.I. 71-1\n4. Case law (as cited in the filing; verify the current authorities)\n5. Any other with leave of court",
+      "fields": [
+        "notice date"
+      ],
+      "instruction": "The schedule must mirror the equipment actually installed; the evidence and authorities lists are the skeleton of the allocation/directions hearing; authorities are stated as recorded as filed and must be verified."
+    }
+  ],
+  "safety": "Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
