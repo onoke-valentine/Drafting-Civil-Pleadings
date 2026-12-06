@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-motion-mobile-money-reversal",
+  "title": "Notice of motion (erroneous mobile money transfers - verification, reversal and redirection)",
+  "jurisdiction": "Uganda",
+  "purpose": "Application by a registered Mobile Money line holder (Makindye chief magistrate station) under section 98 CPA and Order 52 rules 1 and 2 CPR for orders directing the Mobile Money service provider to verify and reverse and redirect erroneously transferred funds (transaction schedule attached; TOTAL UGX 1,170,000/=), to credit recovered funds back to the applicant’s registered lines, and to provide the transaction records necessary to identify, trace and facilitate recovery; with supporting affidavit (registered-line status; erroneous/inadvertent-transfer contention; respondent’s exclusive access to the records). Advocate/applicant-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "time",
+    "line-1",
+    "line-2",
+    "schedule",
+    "amount-total",
+    "amount-words",
+    "residence",
+    "place",
+    "registry",
+    "filing details",
+    "line-1-international",
+    "line-2-international",
+    "jurat place"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and parties",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n\nIN THE MATTER OF THE COMMUNICATIONS REGULATORY FRAMEWORK (AS CITED IN THE FILING; VERIFY) AND CAP. 59 AS CITED\nAND\nIN THE MATTER OF AN APPLICATION FOR ORDERS FOR THE VERIFICATION, REVERSAL AND REDIRECTION OF MOBILE MONEY FUNDS\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF MOTION\n\n(Under section 98 of the Civil Procedure Act, Cap. 282, Order 52 rules 1 and 2 of the Civil Procedure Rules, S.I. 71-1, and all other enabling provisions of the law.)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Keep the caption bare until the registry allocates the number; the \"IN THE MATTER OF\" lines recite the regulator’s statute only as cited in the filing (Cap. 59) and must be checked against the current revised edition before filing; the motion is brought under section 98 CPA and Order 52 rules 1 and 2 CPR."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}} at {{time}} o’clock in the forenoon or soon thereafter as counsel for the Applicant may be heard for orders that:\n\na) The Respondent be directed to verify and reverse and redirect the Mobile Money funds erroneously transferred from the Applicant’s registered Mobile Money lines, namely {{line-1}} and {{line-2}}, to the respective recipients identified in the transaction schedule below;\n\nb) The Respondent be directed, upon verification and subject to applicable law and procedure, to credit the recovered funds back to the Applicant’s registered Mobile Money lines, namely {{line-1}} and {{line-2}};\n\nc) The Respondent be directed to provide the Applicant and/or this Honourable Court with the relevant transaction records and information necessary to identify, trace and facilitate recovery of the funds;\n\nd) The costs of this application be provided for.",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "line-1",
+        "line-2",
+        "line-1",
+        "line-2"
+      ],
+      "instruction": "Orders (a) and (b) are restorative and expressly conditional on verification; order (c) is the tracing/disclosure limb; costs are left to the court; do not plead the prayers as a money decree before the application is heard; the lines must match the statement exactly, including international (+256) rendering."
+    },
+    {
+      "id": "section-3",
+      "heading": "Transaction schedule",
+      "text": "The transactions complained of by the Applicant are as follows:\n\n{{schedule}}\n\nTOTAL: UGX {{amount-total}} ({{amount-words}})\n\nThe recipients corresponding to the recipient numbers in the schedule should be verified against the original transaction statement before filing; any figure that cannot be traced to the statement must be corrected or dropped.",
+      "fields": [
+        "schedule",
+        "amount-total",
+        "amount-words"
+      ],
+      "instruction": "The schedule is pleaded as filed: each row must carry the date and time, the recipient line, the amount in UGX and the transaction ID, exactly as printed on the applicant’s own statement; the filing’s own working note requires verification of the recipients against the statement before filing; the total must re-add exactly; do not add rows from memory or estimation."
+    },
+    {
+      "id": "section-4",
+      "heading": "Grounds of the application",
+      "text": "TAKE FURTHER NOTICE that this application is supported by the affidavit of the Applicant, which shall be read and relied on at the hearing, but the grounds briefly are:\n\na) The Applicant is {{applicant}}, a holder of a national identity number (withheld in this exemplar), of {{residence}}, {{station}} Division.\n\nb) The Applicant is the registered holder of Mobile Money lines {{line-1}} and {{line-2}}, both registered in the Applicant’s names.\n\nc) The transactions set out in the schedule above were made from the Applicant’s two registered Mobile Money lines to the respective recipient numbers.\n\nd) The Applicant contends that the said funds were transferred erroneously and/or inadvertently and were not intended for the respective recipients.\n\ne) The total value of the transactions particularised above is UGX {{amount-total}} ({{amount-words}}).\n\nf) The Respondent is the Mobile Money service provider through whose system the transactions were effected and has access to the relevant transaction records.\n\ng) The Respondent is accordingly in a position to verify the transactions and, where legally and technically permissible, facilitate their recovery.\n\nh) It is in the interests of justice that the Respondent be directed to verify and facilitate recovery and/or reversal of the disputed funds and that recovered funds be redirected to the Applicant’s registered Mobile Money lines.\n\nWHEREFORE, the Applicant prays that this Honourable Court grants the orders sought herein.",
+      "fields": [
+        "applicant",
+        "residence",
+        "station",
+        "line-1",
+        "line-2",
+        "amount-total",
+        "amount-words"
+      ],
+      "instruction": "Each ground is pleaded as filed; the national identity number and full addresses are withheld in this exemplar; the erroneous/inadvertent-transfer contention is a fact for the affidavit and the statement to carry  -  it is not an admission of fraud by anyone; the respondent’s duty is pleaded as verification capacity and custody of records, not as an insurer of the Applicant’s loss."
+    },
+    {
+      "id": "section-5",
+      "heading": "Execution and filing",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\n{{applicant}}\nAPPLICANT\n\nLodged in the Court {{registry}}, this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nMAGISTRATE\n\nFiled by:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "applicant",
+        "registry",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The motion is party/applicant-drawn; the registry completes the lodging date and the magistrate endorses the fixed hearing date; no one else signs or seals the court’s endorsement; signature blocks are completed only on the executed original."
+    },
+    {
+      "id": "section-6",
+      "heading": "Companion affidavit in support",
+      "text": "AFFIDAVIT IN SUPPORT OF THE APPLICATION\n\nI, {{applicant}}, do hereby solemnly swear and state as follows:\n\n1) THAT I am the Applicant herein and therefore competent to swear this affidavit.\n\n2) THAT I am the registered holder and user of Mobile Money telephone numbers {{line-1}} and {{line-2}}, both of which are registered in my names.\n\n3) THAT the said telephone numbers appear in certain transaction records in international format as {{line-1-international}} and {{line-2-international}}, respectively.\n\n4) THAT I make this affidavit in support of my application seeking orders directing the Respondent to verify, reverse, recover and/or redirect funds which I contend were transferred erroneously and/or inadvertently from my said Mobile Money lines.\n\n5) THAT upon reviewing my Mobile Money transaction records, I identified the transactions which I seek to have verified and, where appropriate, reversed and recovered (see the schedule attached to the notice of motion).\n\n6) THAT the total value of the transactions set out in the schedule is UGX {{amount-total}} ({{amount-words}}).\n\n7) THAT the transactions were made from my two registered Mobile Money lines, namely {{line-1}} and {{line-2}}.\n\n8) THAT I contend that the funds particularised were transferred erroneously and/or inadvertently and were not intended for the respective recipients.\n\n9) THAT I accordingly seek the intervention of this Honourable Court to facilitate verification, recovery and/or reversal of the said funds.\n\n10) THAT the Respondent has access to the complete Mobile Money transaction records, including the registered names and details of the recipients, and is therefore able to verify the transactions.\n\n11) THAT the transaction identification numbers and other details contained in the schedule are derived from my transaction records and may be further verified by the Respondent.\n\n12) THAT I respectfully pray that this Honourable Court directs the Respondent to verify the transactions and, where legally and technically permissible, reverse and/or recover the funds.\n\n13) THAT I further pray that any funds successfully recovered be redirected and credited back to my registered Mobile Money lines {{line-1}} and/or {{line-2}}, as appropriate to the transaction from which each amount originated.\n\n14) THAT I further pray that the Respondent provide the Applicant and/or this Honourable Court with the necessary transaction information to facilitate tracing and recovery of the funds.\n\n15) THAT what is stated herein is true and correct to the best of my knowledge and belief.",
+      "fields": [
+        "applicant",
+        "line-1",
+        "line-2",
+        "line-1-international",
+        "line-2-international",
+        "amount-total",
+        "amount-words",
+        "line-1",
+        "line-2",
+        "line-1",
+        "line-2"
+      ],
+      "instruction": "The affidavit is the evidentiary foundation and is pleaded as filed: the registered-line status (2–3), the erroneous/inadvertent contention (5–8) and the respondent’s exclusive access to the records (10–11) are the three load-bearing facts; attach the statement as an annexure and mark it correctly; paragraph 3 explains the +256 rendering; the affidavit repeats the motion line by line and adds the supporting detail, nothing more."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat",
+      "text": "SWORN at {{jurat place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nFiled by:\n{{filing details}}",
+      "fields": [
+        "jurat place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only upon an actual oath or affirmation before an authorised commissioner; annex the transaction statement to the affidavit; verify the Cap. 59 regulator-name recitation and the current Order 52 citations before filing; the commissioner’s stamp (notary’s block) is completed only at the swearing."
+    }
+  ],
+  "safety": "Notice of motion template only. Not legal advice and not a filed document; verify the procedural basis (section 98 CPA, Order 52 rules 1 and 2 CPR), the Cap. 59 regulator-name recitation, the statutory and technical basis for reversal of mobile money transactions, the transaction schedule against the applicant’s own statement, and the current rules before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
