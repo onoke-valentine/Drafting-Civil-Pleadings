@@ -159,6 +159,7 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 - [Written submissions in support of an application to strike out and expunge unserved affidavits in an election petition](guides/election-petition-expunge-affidavits-submissions.md)
 - [Answer (election petition - LC I Chairperson)](guides/answer-election-petition-lc1.md) | Declared winner’s Answer: Return Form votes 173/81/76; denial of unqualified voters and illegal practice; qualification challenge denied; dismissal and costs.
 - [Notice of motion (enlargement of time to serve an election petition - registry omission)](guides/notice-of-motion-extension-time-serve-election-petition.md) | ECCMIS upload; Notice of Presentation never signed or sealed; 7-day timeline; special circumstance; Art. 126(2)(e); s.33 Judicature Act.
+- [Election petition (local government - declared results challenged)](guides/election-petition-local-government-results.md) | Woman Councillor; declaration forms 503/267 vs declared 740/337; tally alteration; forged signatures; substantial effect; stations withheld.
 
 ## Worked formats (2026)
 
@@ -171,6 +172,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Plaint (loan facility - unlawful sale of the collateral vehicle)](guides/plaint-loan-collateral-sale.md) | 44% p.a.; sale of the collateral without notice or auction; valuations vs sale price; declaration, indemnity, UGX 7,619,132.43/= difference; damages and costs.
 - [Plaint (money lender’s claim)](guides/plaint-money-lending.md) | Money-lender’s suit against a defaulting borrower.
 - [Specially endorsed plaint](guides/specially-endorsed-plaint.md) | Specially endorsed plaint for liquidated demands.
+- [Specially endorsed plaint (import contract - foreign currency claim)](guides/specially-endorsed-plaint-import-contract.md) | USD 22,154 (UGX 82,584,839/=); English translation annexed; performed design-and-supply; translation fees special damages.
 - [Plaint under summary procedure](guides/plaint-under-summary-procedure.md) | Plaint under summary procedure.
 - [Amended plaint](guides/amended-plaint.md) | Amended plaint after amendment or by order.
 - [Summons to file defence](guides/summons-to-file-defence.md) | Court-issued summons to file a defence.
@@ -197,7 +199,9 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written submissions (strike out election petition - collusion and non-adversarial proceedings)](guides/submissions-collusive-petition.md) | s.98 CPA; Hunter [1982] AC 539; collusion by inference; dismissal and costs.
 - [Written submissions (joint bank account mandate - s.98 CPA)](guides/submissions-joint-account-mandate.md) | Employee savings group; joint account linked to the 2nd Respondent’s phone; UGX 9,530,000/= withdrawn; bank refunded and demands a court order to vary the mandate; inherent jurisdiction.
 - [Written submissions (leave to appear and defend - unattached agreement)](guides/written-submissions-leave-to-appear-defend.md) | Order 36 rules 1, 4 and 8; Order 52 rules 2 and 3; bona fide triable issue; ss.101 and 103 Evidence Act; unconditional leave.
+- [Written submissions in opposition to leave to appear and defend](guides/written-submissions-opposition-leave-to-appear-defend.md) | Order 1 rule 12(2) written-authority objection; no alternative account pleaded; audit assertion a sham; Post Bank recorded as filed; judgment for the pleaded claim upon refusal of leave.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
+- [Written submissions (strike out - appeal instituted out of time)](guides/written-submissions-strike-out-appeal-out-of-time.md) | Rule 79(1) 60 days; Rule 79(2) excludes court-preparation time only; Rules 78 and 80(a); Record lodged without extension of time; strike out and costs.
 
 ### Responding and preparing for hearing
 
@@ -209,6 +213,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Counterclaim](guides/counterclaim.md) | Counterclaim by a defendant.
 - [Joint scheduling memorandum](guides/joint-scheduling-memorandum.md) | Joint scheduling memorandum.
 - [Joint scheduling memorandum (friendly loan - competing agreements and audio)](guides/joint-scheduling-memorandum-friendly-loan.md) | UGX 3,500,000/= vs UGX 360,000/= account; agreements dated 9 July and 16 September 20XX; audio transcription; three issues; signed lists.
+- [Joint scheduling memorandum (estate property - minor plaintiffs and counterclaim)](guides/joint-scheduling-memorandum-estate-property.md) | Suit property in Nansana Municipality; broken 2015 renovate-and-vacate undertaking; 3rd plaintiff by next friend; UGX 15,000,000/= renovation counterclaim; agreed and disputed facts; both witness and authorities lists.
 - [Conferencing notes](guides/conferencing-notes.md) | Counsel’s conferencing notes.
 - [Mediation case summary](guides/mediation-summary.md) | Mediation case summary.
 - [Trial bundle (worked format)](guides/trial-bundle.md) | Indexed and paginated trial bundle.
@@ -233,6 +238,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Notice of motion for stay of execution](guides/notice-of-motion-stay-execution.md) | Stay of execution pending appeal or other event.
 - [Notice of motion (recall warrant of arrest; stay and set aside execution)](guides/notice-of-motion-execution-stay.md) | Defective warrant omitting UGX 3,000,000/= part payment; decree UGX 9,565,750/= plus 8%; committal to civil prison; s.34(1) and s.98 CPA; Order 52 CPR.
 - [Chamber summons (worked format)](guides/chamber-summons-civil.md) | Generic chamber summons.
+- [Chamber summons (temporary injunction - swearing-in blocked; under seal of court)](guides/chamber-summons-injunction-swearing-in.md) | Party-drafted, registry seals; temporary alternatively interim relief; communication to CAO and Clerk to Council; prima facie case on 470/27/549 vs 387/27/124; status quo.
 - [Notice of motion for an interim injunction](guides/interim-injunction.md) | Interim injunction pending the hearing.
 - [Notice of motion (interim injunction - franchise dispute; eviction)](guides/notice-of-motion-injunction-franchise.md) | s.98 CPA; s.33 Judicature Act; Order 52 rules 1 and 3; s.41 Landlord and Tenant Act 2022; 5 September 20XX termination notice quashed; sub-tenant letter annexed.
 - [Application for revision](guides/application-for-revision.md) | Revision for patent illegality or material irregularity.
@@ -252,6 +258,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Affidavit in rejoinder](guides/affidavit-in-rejoinder.md) | Affidavit confined to answering new matter in rejoinder.
 - [Affidavit in rejoinder (estate administration - Administrator General; pedigree)](guides/affidavit-in-rejoinder-administrator-general.md) | 1961 household pedigree; certified titles; LC I Village Report; Art. 41(1) Constitution; Cap 95 Information Act; funeral-rites distribution sheet; certificate of translation.
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
+- [Affidavit in support (temporary injunction - swearing-in blocked pending election petition)](guides/affidavit-in-support-injunction-swearing-in.md) | LC 1 petition; declared 470/27/549 vs agents’ count 387/27/124; EC clearance letter Ref; schedule A and B; manuscript Clerk to Council notation; irreparable injury.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
 - [Supplementary affidavit](guides/supplementary-affidavit.md) | Supplementary affidavit.
 - [Supplementary affidavit (occupation certificate - suit said to be premature and moot)](guides/supplementary-affidavit-occupation-certificate.md) | s.44(4) Physical Planning Act certificate; academic suit to be struck out.
