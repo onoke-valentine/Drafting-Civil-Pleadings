@@ -33,7 +33,7 @@ This is a **schematic, unexecuted example**, not a prescribed form or a complete
 
 ```text
 THE REPUBLIC OF UGANDA
-IN THE [COURT] AT {{station}}
+IN THE {{court}} AT {{station}}
 CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{plaintiff}} : PLAINTIFF
@@ -116,7 +116,7 @@ Drawn and filed by the Plaintiff.
 
 → **Fill / review:** Plead the parties and the claim in paragraphs 1-3; the cause of action in paragraphs 4(a)-(i) chronologically; annex the title, the LC letter, the police report and the assessor’s report; particularise the negligence; serve notice of intention to sue before filing; prayer mirrors the claim.
 
-→ **Placeholders:** `{{station}}`, `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 ### 2. Summary of evidence
 
@@ -186,7 +186,7 @@ LIST OF AUTHORITIES
 SUMMONS TO FILE A DEFENCE
 
 THE REPUBLIC OF UGANDA
-IN THE [COURT] AT {{station}}
+IN THE {{court}} AT {{station}}
 CIVIL SUIT NO. {{suit number}} OF {{year}}
 
 {{plaintiff}}: PLAINTIFF
@@ -204,7 +204,7 @@ IF you fail to file a defence on or before the date mentioned, the Court may pro
 GIVEN UNDER my hand and the seal of this Court on the {{day}} day of {{month}}, {{year}}.
 
 ________________________
-THE [COURT OFFICER]
+THE {{court officer}}
 
 Served: the defendant.
 
@@ -213,7 +213,7 @@ Done at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 → **Fill / review:** The summons is a court-issued instrument: only the authorised officer of the court may sign and seal it; it must state the 15-day limit and the Order 9 rule 1 basis; it warns of ex parte judgment; never sign, backdate or issue it; attach the plaint copy for service.
 
-→ **Placeholders:** `{{station}}`, `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{day}}`, `{{month}}`, `{{year}}`, `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant}}`, `{{day}}`, `{{month}}`, `{{year}}`, `{{court officer}}`, `{{station}}`, `{{day}}`, `{{month}}`, `{{year}}`.
 
 <!-- illustration:end -->
 

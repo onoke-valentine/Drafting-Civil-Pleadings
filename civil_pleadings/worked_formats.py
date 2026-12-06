@@ -880,7 +880,7 @@ WORKED_FORMAT_TEMPLATES = {
     'commencement-bundle-cattle-trespass': {
         'title': 'Commencement set (plaint, summary of evidence, lists and summons)',
         'description': 'Crop-destruction claim commencement set: the plaint (recovery of UGX 11,250,000/=, declarations, general and exemplary damages, mesne profits, costs; the s.98 cause of action pleaded by incident), the summary of evidence, the lists of witnesses, documents and authorities, and the summons to file a defence (15 days, Order 9 rule 1; signed and sealed by the court only). Party-drawn; the summons is court-issued only.',
-        'fields': ['station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month'],
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'court officer'],
     },
     'unclassified-filing': {
         'title': 'Untyped / OCR-garbled filing (catch-all worked format)',
