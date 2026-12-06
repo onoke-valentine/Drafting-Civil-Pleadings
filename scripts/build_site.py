@@ -119,6 +119,7 @@ from civil_pleadings.shop_goods_trespass import EXAMPLE as SHOP_GOODS_EXAMPLE
 from civil_pleadings.agency_marketing_refund import EXAMPLE as AGENCY_MARKETING_EXAMPLE
 from civil_pleadings.fatal_security_shooting import EXAMPLE as FATAL_SECURITY_EXAMPLE
 from civil_pleadings.treatment_misrepresentation import EXAMPLE as TREATMENT_MISREPRESENTATION_EXAMPLE
+from civil_pleadings.worked_witness_statement_defamation_clinic import EXAMPLE as WITNESS_DEFAMATION_CLINIC_EXAMPLE
 from civil_pleadings.pledged_vehicle_loan import EXAMPLE as PLEDGED_LOAN_EXAMPLE
 from civil_pleadings.undelivered_vehicle import EXAMPLE as UNDELIVERED_VEHICLE_EXAMPLE
 from civil_pleadings.electronic_service_affidavit import EXAMPLE as ELECTRONIC_SERVICE_EXAMPLE
@@ -369,6 +370,8 @@ def guide(slug, item):
         example.append(f'<div class="draft-section {"caption" if sec["heading"] == "Caption" else ""}">{example_text(sec["text"], values)}</div>')
         fields = ', '.join('[' + f + ']' for f in sec['fields'])
         notes.append(f'<div class="note" id="note-{idx}"><span class="note-num">{idx}</span><div><strong>{escape(sec["heading"])}</strong><p>{escape(sec["instruction"])}</p><small>↳ {escape(fields)}</small></div></div>')
+    if slug == 'witness-statement-defamation-clinic':
+        example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in WITNESS_DEFAMATION_CLINIC_EXAMPLE]
     if slug == 'treatment-misrepresentation-plaint':
         example = [f'<div class="draft-section {"caption" if heading == "Caption" else ""}">{escape(text)}</div>' for heading, text in TREATMENT_MISREPRESENTATION_EXAMPLE]
     if slug == 'fatal-security-shooting-plaint':
