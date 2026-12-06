@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.1",
+  "id": "affidavit-in-reply-sound-level",
+  "title": "Affidavit in reply (sound-level compliance - licensed premises after court injunction)",
+  "jurisdiction": "Uganda",
+  "purpose": "Respondent t/a his licensed business premises deposes in reply in an application arising from a prior ruling on sound levels: after the ruling he bought sound-level measurement equipment and uses it at all times (especially at night); both regulators checked and found the premises compliant; no complaints received; only the regulators can competently and lawfully determine a breach; the applicant’s paragraphs 4-10 are lies and malicious; the rival-operators allegation; the applicant’s allegations seek an injustice against a properly licensed and regularly inspected business; photograph of the equipment annexed as A. Respondent-drawn.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "business",
+    "filing details",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and deponent",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM MA NO. {{application number}} OF 20XX)\n(ARISING OUT OF CIVIL SUIT NO. {{suit number}} OF 20XX)\n\n{{applicant}} ........ APPLICANT/PLAINTIFF\nVERSUS\n{{respondent}} t/a {{business}} ........ RESPONDENT/DEFENDANT\n\nAFFIDAVIT IN REPLY\n\nI, {{respondent}}, c/o {{filing details}}, do solemnly swear and state as follows:\n\n1. That I am a male adult Ugandan citizen of sound mind, the Respondent herein, and in which capacity I depone to the contents of this affidavit.",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "application number",
+        "suit number",
+        "applicant",
+        "respondent",
+        "business",
+        "respondent",
+        "filing details"
+      ],
+      "instruction": "Head the affidavit in the pending application with both preceding application numbers; the deponent identifies himself and the business he operates; the reply answers the applicant’s affidavit point by point."
+    },
+    {
+      "id": "section-2",
+      "heading": "Compliance with the ruling",
+      "text": "2. That a copy of the Application was delivered to my business premises on the 22nd day of September, 20XX, and I could only instruct my lawyers to respond today, the 23rd day of September, 20XX.\n\n3. That there is no merit in the grounds of the application and the affidavit of the Applicant.\n\n4. That after the Ruling in MA NO. {{application number}} of 20XX, my lawyers advised me to use the sound level measurement equipment I had bought, in order to ensure compliance with the court Ruling. A photograph of the equipment is attached hereto and marked \"A\".\n\n5. That I have since used the equipment at all times, especially at night, to ensure that the sound levels at my business premises comply with the Ruling of the court.\n\n6. That by using the sound level measuring equipment, the sound levels at my business premises have always remained compliant with the Ruling of the court and the law.\n\n7. That it is because of the use of the sound level measuring equipment that both [REGULATOR-1] and [REGULATOR-2] have always checked and found that my business premises are compliant with the law.\n\n8. That I have never received any complaint from [REGULATOR-1] or [REGULATOR-2] regarding sound levels at my business premises.\n\n9. That I am advised by my lawyers, whose advice I verily believe to be correct, that it is only [REGULATOR-1] and [REGULATOR-2] that can competently determine if my business premises have violated the Ruling of the court, and provide evidence in court.\n\n10. That the Applicant has elected to tell lies to the court because he has been compromised and used by competing nearby business operators who simply wish for my arrest and for closure of my business premises.\n\n11. That the contents of paragraphs 4, 5, 6, 7, 8, 10 of the Applicant’s affidavit are outright lies and are also malicious.\n\n12. That the contents of paragraphs 11 seek for the court to do injustice to me and my business, which is properly licensed and regulated by [REGULATOR-1] and [REGULATOR-2] who regularly visit the premises for inspection.\n\n13. That whatever is stated herein above is true and correct to the best of my knowledge and belief, save for advice in paragraph 9 whose source is disclosed herein.\n\n14. That I swear this affidavit in reply, opposing this application.",
+      "fields": [
+        "application number"
+      ],
+      "instruction": "Annex the equipment photograph as A; name the two regulators exactly; state the on-site inspections affirmatively without overstating them; the competing-operators allegation is pleaded as a defence narrative, not as a fact proven; disclose the advice source in paragraph 9 verbatim."
+    },
+    {
+      "id": "section-3",
+      "heading": "Jurat and filing",
+      "text": "SWORN at {{station}} this {{day}} day of {{month}}, {{year}}.\n\nBy the said {{respondent}}\n\n________________________\nDEPONENT\n\nBEFORE ME:\n\n________________________\nAUTHORISED COMMISSIONER FOR OATHS\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "respondent",
+        "filing details"
+      ],
+      "instruction": "The jurat is completed before a commissioner for oaths; service on the applicant follows the usual rules for affidavits in reply; do not annex material not relied on."
+    }
+  ],
+  "safety": "Affidavit template only. Do not complete the jurat or a completed oath; swearing takes place before an authorised commissioner for oaths. Every second-hand fact must identify its source; annexures must be genuine, complete and labelled consistently.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

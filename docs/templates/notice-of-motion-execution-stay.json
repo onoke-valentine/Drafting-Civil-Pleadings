@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-motion-execution-stay",
+  "title": "Notice of motion (recall warrant of arrest; stay and set aside execution)",
+  "jurisdiction": "Uganda",
+  "purpose": "Judgment debtor (guarantor) applies under s.34(1) and s.98 CPA and Order 52 rules 1 and 2 CPR to set aside the execution against him, recall the warrant of arrest issued on 7th September 20XX and stay execution of the decree (UGX 9,565,750/= plus 8% interest): his UGX 3,000,000/= part payment was not disclosed; the warrant is incurably defective; UGX 11,931,370/= was misstated as outstanding; he was committed to civil prison. Annexures are the decree, payment agreement, warrant and warrant-request letter as A to D. Advocate-drawn; the court fixes the return date.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "execution application number",
+    "suit number",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "filing details",
+    "officer"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and orders sought",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING OUT OF EXECUTION APPLICATION NO. {{execution application number}} OF 20XX)\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF 20XX)\n\n{{applicant}} ........ APPLICANT\nVERSUS\n{{respondent}} ........ RESPONDENT\n\nNOTICE OF MOTION\n(Under Sections 34(1) and 98 of the Civil Procedure Act (Cap. 282) and Order 52 rules 1 and 2 of the Civil Procedure Rules (S.I. 71-1))\n\nTAKE NOTICE that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}} at 10:00 o’clock in the forenoon or so soon thereafter as Counsel for the Applicant may be heard, on an Application for orders that:\n\na) An order do issue setting aside the execution proceedings against the Applicant and recalling the warrant of arrest issued on 7th September 20XX;\n\nb) An order for release of the Applicant from custody be issued;\n\nc) An order do issue for stay of execution of the Decree in Civil Suit No. {{suit number}} of 20XX pending the hearing and determination of this Application; and\n\nd) Costs of this Application be provided for.",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "execution application number",
+        "suit number",
+        "applicant",
+        "respondent",
+        "day",
+        "month",
+        "year",
+        "suit number"
+      ],
+      "instruction": "Head the motion in the same court and suit the decree issues from; the grounds must mirror the prayer; the return date is fixed by the court, not by counsel; sections 34 and 98 CPA are the enabling provisions pleaded; do not state a date of hearing that has not been endorsed by the court."
+    },
+    {
+      "id": "section-2",
+      "heading": "Grounds (briefly stated)",
+      "text": "TAKE FURTHER NOTICE that the grounds of this Application, read and relied upon at the hearing, are contained in the Affidavit of the Applicant and briefly are:\n\na) A default judgment was entered against the Applicant and two others for payment of a sum of UGX 9,565,750/= (Nine Million Five Hundred Sixty-Five Thousand Seven Hundred Fifty Uganda shillings) plus interest of 8% from the day of judgment.\n\nb) The Applicant has since paid UGX 3,000,000/= (Three Million Uganda shillings only) out of UGX 4,000,000/= (Four Million Uganda shillings), the Applicant’s portion of the judgment debt, since the Decree directed all three Defendants to pay jointly.\n\nc) The Applicant made payment to the person effecting the arrest, of UGX 1,500,000/=, which was never acknowledged.\n\nd) On the 7th day of September 20XX, the court issued a warrant of arrest against the Applicant and two other defendants in the said suit, on the application of the Respondent.\n\ne) The purported warrant of arrest is defective, as it does not capture the UGX 3,000,000/= already paid by the Applicant.\n\nf) The Respondent misled Court that the total sum of the judgment debt is still UGX 11,931,370/= (Eleven Million Nine Hundred Thirty-One Thousand Three Hundred Seventy Uganda shillings).\n\ng) The Applicant has since been arrested and remanded to civil prison on the basis of an incurably defective warrant of arrest.\n\nh) It is in the interest of justice that the invalid warrant of arrest is recalled.\n\ni) It is in the interest of justice that execution proceedings against the Applicant are stayed by this Honourable Court.\n\nDATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The grounds must be provable on the affidavit; state the part-payment and the outstanding balance exactly; the defective-warrant ground is a jurisdiction-type objection; do not add grounds not covered by the affidavit; the signature block is counsel’s, never the court’s."
+    },
+    {
+      "id": "section-3",
+      "heading": "Court endorsement (return date)",
+      "text": "GIVEN under my hand and seal of this Honourable Court this {{day}} day of {{month}}, {{year}}.\n\n________________________\nMAGISTRATE",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The endorsement and seal fixing the return date are completed by the court only; counsel and the parties never sign, seal, date or backdate the endorsement; without the court’s endorsement the motion is not ready for hearing."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit in support of the Notice of Motion",
+      "text": "AFFIDAVIT IN SUPPORT OF NOTICE OF MOTION\n\nI, {{applicant}}, c/o {{filing details}}, do solemnly affirm and sincerely state as hereunder:\n\n1. That I am an adult male Ugandan of sound mind, conversant with the facts pertaining to this matter, and I swear this affidavit in support of my application, in which capacity I state as hereunder.\n\n2. That on the 6th day of February 20XX, a decree was issued against me (Guarantor) and 2 others, to pay a sum of UGX 9,565,750/= (Nine Million Five Hundred Sixty-Five Thousand Seven Hundred Fifty Uganda shillings) and interest of 8% from the day of judgment. (Copy of the decree is hereto attached and marked \"A\".)\n\n3. That the said decree directed that the Defendants, who are three, pay the sums mentioned in the decree.\n\n4. That in February 20XX I was arrested and brought to the court premises (waiting area) pursuant to a warrant of arrest dated 9th February 20XX, and I paid UGX 3,000,000/= to the Respondent as part of my portion of the judgment debt. (Copy of the agreement is hereto attached and marked \"B\".)\n\n5. That the said agreement was drafted at a time I was under financial pressure and did not have a lawyer advising me, which advantage was used to make the agreement reflect UGX 3,000,000/=, yet I paid UGX 4,500,000/= including money to the person effecting the arrest.\n\n6. That I am also unable to read, yet the agreement was made in English, which was used to an advantage to make the agreement bear what was not agreed upon.\n\n7. That the said agreement was signed by Ms {{officer}}, the Legal Officer of the judgment creditor, and the sums paid therein admitted in court on the 21st day of September 20XX before I was committed to civil prison.\n\n8. That on the 7th day of September 20XX, court issued another warrant of arrest against me and 2 other defendants in Civil Suit No. {{suit number}} of 20XX, for the payment of UGX 11,931,370/= (Eleven Million Nine Hundred Thirty-One Thousand Three Hundred Seventy Uganda shillings) of judgment debt. (Copy of the warrant of arrest is hereto attached and marked \"C\".)\n\n9. That at the time of application for the warrant, the judgment creditor, through his lawyers, misled this court by not disclosing the sums paid, and instead alleged before court that no judgment creditor had been arrested, neither had any money been paid. (A copy of the letter requesting the warrant is hereto attached and marked \"D\".)\n\n10. That I believe this is a deliberate omission by the judgment creditor, to unjustly enrich themselves at my detriment, to sums greater than those contained in the decree.\n\n11. That I am advised by my lawyers whose advice I believe to be true, that the purported warrant of arrest dated 7th September 20XX is incurably defective and ought to be recalled, and execution set aside, as it does not disclose the UGX 3,000,000/= that I paid to the Respondent.\n\n12. That I was advised by my lawyers whose advice I believe to be true, that the Respondent misled court that the total sum of the judgment debt is still UGX 11,931,370/=, yet I had paid UGX 3,000,000/=, part of my judgment debt.\n\n13. That I have since been arrested and remanded to civil prison on the basis of an invalid warrant of arrest which was not valid.\n\n14. That I have been advised by my lawyers whose advice I verily rely on and believe to be true, that it was irregular for court to commit me to civil prison based on a defective warrant of arrest that contains falsehoods.\n\n15. That I have been advised by my lawyers whose advice I believe to be true, that court ordered that the Defendants pay the decretal sums, which meant that all of us had to pay the sums equally, and not just me alone.\n\n16. That it is in the interest of justice that the invalid warrant of arrest is recalled by this Honourable Court.\n\n17. That it is in the interest of justice that execution proceedings against me are stayed by this Honourable Court.\n\n18. That I have been advised by my lawyers whose advice I rely on and believe to be true, that there are sufficient reasons or grounds to warrant this Honourable Court to stay execution and set aside the execution proceedings.\n\n19. That I swear this affidavit in support of my application for stay of execution in the said suit and to set aside the execution proceedings.\n\n20. That whatever is stated hereinabove is true and correct to the best of my knowledge and belief, save for paragraphs whose sources have been disclosed.",
+      "fields": [
+        "applicant",
+        "filing details",
+        "officer",
+        "suit number"
+      ],
+      "instruction": "The affidavit is the evidential base of the motion; every ground in the notice must trace to a paragraph here; annex the decree, the payment agreement, the warrant and the letter requesting the warrant as A to D; identify every depended-on advice paragraph with its source; execution challenge requires particularity, not general phrases."
+    },
+    {
+      "id": "section-5",
+      "heading": "Affirmation and commissioner for oaths",
+      "text": "AFFIRMED by the said {{applicant}} on this {{day}} day of {{month}}, {{year}}.\n\n________________________\nDEPONENT\n\nBEFORE ME:\n\n________________________\nAUTHORISED COMMISSIONER\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "applicant",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Affirmation or oath is before the authorised commissioner; the filing block names the firm acting; service of the application with the affidavit and annexures on every respondent follows the rules; do not depose to matters not within the deponent’s own knowledge."
+    }
+  ],
+  "safety": "Application template only. Not legal advice and not a filed document; verify the decree, the execution application, the warrant of arrest and the payments before filing; the return date is fixed by the court; never sign, seal or backdate any court endorsement on the motion.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

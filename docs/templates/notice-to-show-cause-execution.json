@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-to-show-cause-execution",
+  "title": "Notice to show cause why execution should not issue (mesne profits; committal)",
+  "jurisdiction": "Uganda",
+  "purpose": "Court-issued notice to the judgment debtor in the execution application (arising from the civil suit): attendance before this Court on the return day to show cause against execution by eviction from the encroached portion of the land at [PLACE], [DISTRICT] District described in the extracted decree as Block 517 Plot [NUMBER] excluding the judgment debtor’s kibanja of 198 feet by 735 feet, and by committal to civil prison for failure to pay the decretal mesne profits and costs; signed and sealed by the Chief Magistrate only; never by a party or advocate.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "counsel for the decree holder",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and the notice",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF 20XX)\n\n{{applicant}} ........ APPLICANT\nVERSUS\n{{respondent}} ........ RESPONDENT\n\nNOTICE TO SHOW CAUSE\n\nTO: {{counsel for the decree holder}}\n\nTAKE NOTICE that the Decree-Holder in the above suit has applied to this court for execution of the Decree No. XXX of 20XX.\n\nYou are hereby given NOTICE to appear before this Honourable Court on the {{day}} day of {{month}}, {{year}}, at 9:00 o’clock in the forenoon/afternoon, or as soon thereafter as you may be heard to show cause why execution should not issue against you by way of:\n\n1. Eviction from the encroached portion of the land at [PLACE], [DISTRICT] District, described in the extracted decree as Block [NUMBER] Plot [NUMBER], excluding the Respondent’s kibanja bounded by the dimensions recognised in the judgment and decree, as recognised in the judgment and decree; and\n\n2. Committal to civil prison for failure to pay UGX [AMOUNT]/= ([AMOUNT IN WORDS]), being mesne profits and costs of the suit.\n\nFAILURE TO HONOUR THIS NOTICE.",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "applicant",
+        "respondent",
+        "counsel for the decree holder",
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "Head the notice in the court seized of the decree application; describe the encroached portion exactly as the decree describes it; quantify the mesne profits exactly as the decree states; state the chamber date exactly as endorsed by the court; never insert a figure not in the decree."
+    },
+    {
+      "id": "section-2",
+      "heading": "Court signature and seal",
+      "text": "GIVEN under my hand and seal of the Court this {{day}} day of {{month}}, {{year}}.\n\n________________________\nCHIEF MAGISTRATE",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "This is a court-issued instrument; only the authorised officer of the court signs and seals it; advocates and parties never sign, seal, date or backdate it; if the chamber date cannot be kept, apply for a fresh date with reasons."
+    }
+  ],
+  "safety": "Court-issued instrument template only. Never sign, seal, date or issue it; only the authorised officer of the court does so. Verify the extracted decree, the mesne-profits figure, the land description and the return day before lodging; serve with proof of service.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
