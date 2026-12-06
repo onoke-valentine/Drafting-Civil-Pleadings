@@ -1,13 +1,5 @@
 # Memorandum of appeal
 
-## ECCMIS corpus profile
-
-Approximately 73 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 73 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (34), LAND ACT (29), CIVIL PROCEDURE RULES (25), SECTION 63 (16), CAP 282 (15). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - State each ground as a distinct, arguable proposition tied to the record (page/paragraph) and the law; do not argue evidence in the grounds.
@@ -17,7 +9,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 73 civil filings of this type were 
 - Confirm the appeal lies as of right or by leave; if leave is required, attach the leave order.
 - Verify the appellate rules on lodging the record, the time-lines and the form of the memorandum before filing.
 - Attach the record of appeal or confirm its lodging simultaneously, as directed.
-- Civil corpus format: memorandum of appeal setting out the grounds of appeal in numbered propositions with the orders sought, the parties and the decision below; appeals not called for and heard on a point of law saved from the memorandum alone. Advocate-drawn; not court-issued.
+- Memorandum of appeal setting out the grounds of appeal in numbered propositions with the orders sought, the parties and the decision below; appeals not called for and heard on a point of law saved from the memorandum alone. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

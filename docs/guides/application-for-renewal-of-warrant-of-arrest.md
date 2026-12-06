@@ -1,13 +1,5 @@
 # Application for renewal of warrant of arrest
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3) for this document; it appears rarely, is court-issued with no title text, or is folded into the tallies of related families. Treat the skeleton below as a standard-form guide and verify the current rules before filing.
-
 ## Drafting directions
 
 - Attach the unexecuted warrant, the sheriff’s/bailiff’s returns and the proof of the decretal balance; renewal follows the record, not the application.
@@ -16,7 +8,7 @@ No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3
 - Confirm the decree is final, executable and unsatisfied; confirm no stay is in force.
 - Draft the proposed renewed warrant for the court’s approval; state the period sought (usually short) and the executing officer.
 - Costs of the application and execution are part of execution costs; state them.
-- Civil corpus format: application for renewal of an expired or unexecuted warrant of arrest, showing diligent but unsuccessful attempts to execute and praying for renewal and re-issue; costs prayer included. Advocate-drawn; not court-issued.
+- Application for renewal of an expired or unexecuted warrant of arrest, showing diligent but unsuccessful attempts to execute and praying for renewal and re-issue; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

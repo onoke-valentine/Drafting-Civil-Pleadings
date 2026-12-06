@@ -1,13 +1,5 @@
 # Application for leave to appeal
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP 282 (2), SECTION 98 (1), CIVIL PROCEDURE ACT (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify whether the appeal is as of right or by leave (statute/rules); if by leave, state the specific provision.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - Apply promptly and within time; if out of time, apply to enlarge time and state the reason and prejudice.
 - Leave, if granted, is limited to the point(s) shown; frame the point(s) carefully and seek enlargement of time separately if needed.
 - File the notice of appeal within the time fixed after leave is granted; diarize it.
-- Civil corpus format: application for leave to appeal where leave is required by statute or rules, identifying the decision complained of, the grounds of appeal and the proposed question of law or fact meriting appellate consideration. Advocate-drawn; not court-issued.
+- Application for leave to appeal where leave is required by statute or rules, identifying the decision complained of, the grounds of appeal and the proposed question of law or fact meriting appellate consideration. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

@@ -1,13 +1,5 @@
 # Application for taxation
 
-## ECCMIS corpus profile
-
-Approximately 15 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 15 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 27 (1), SECTION 27O (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Attach the judgment/decree/order giving the right to costs; without it taxation cannot proceed.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 15 civil filings of this type were 
 - Serve the application and the bill on the party to pay with notice of taxation; file proof.
 - Attend the taxation hearing with the original receipts and the papers; be ready to prove each item.
 - After taxation, obtain the allocatur; enforcement lies on the certificate.
-- Civil corpus format: application for taxation of a bill of costs by the taxing officer, specifying the items, the scales relied on and the grounds for the taxation; costs of taxation included. Advocate-drawn; not court-issued.
+- Application for taxation of a bill of costs by the taxing officer, specifying the items, the scales relied on and the grounds for the taxation; costs of taxation included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

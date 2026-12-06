@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "order-civil",
-  "title": "Order (civil corpus format)",
+  "title": "Order (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.",
+  "purpose": "Formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

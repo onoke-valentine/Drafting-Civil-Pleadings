@@ -3,7 +3,7 @@
   "id": "certificate-of-taxation",
   "title": "Certificate of taxation",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: certificate of taxation recording the items allowed on taxation and the total taxed costs; may only be issued, signed and sealed by the taxing officer of the court.",
+  "purpose": "Certificate of taxation recording the items allowed on taxation and the total taxed costs; may only be issued, signed and sealed by the taxing officer of the court.",
   "fields": [
     "court",
     "station",

@@ -3,7 +3,7 @@
   "id": "warrant-of-attachment",
   "title": "Warrant of attachment",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: warrant of attachment of property (movable or immovable) directed to the appropriate officer to seize, attach and keep under attachment pending further orders; may only be issued, signed and sealed by the court.",
+  "purpose": "Warrant of attachment of property (movable or immovable) directed to the appropriate officer to seize, attach and keep under attachment pending further orders; may only be issued, signed and sealed by the court.",
   "fields": [
     "court",
     "station",

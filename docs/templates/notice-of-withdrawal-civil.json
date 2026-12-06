@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "notice-of-withdrawal-civil",
-  "title": "Notice of withdrawal (civil corpus format)",
+  "title": "Notice of withdrawal (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.",
+  "purpose": "Notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

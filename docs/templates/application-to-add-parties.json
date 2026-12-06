@@ -3,7 +3,7 @@
   "id": "application-to-add-parties",
   "title": "Application to add parties",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application to add, join or substitute parties, under the Civil Procedure Rules, showing the interest of the party to be added and the prejudice or convenience served by the order; costs prayer included. Advocate-drawn; not court-issued.",
+  "purpose": "Application to add, join or substitute parties, under the Civil Procedure Rules, showing the interest of the party to be added and the prejudice or convenience served by the order; costs prayer included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

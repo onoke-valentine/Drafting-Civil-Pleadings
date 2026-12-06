@@ -3,7 +3,7 @@
   "id": "application-for-execution",
   "title": "Application for execution of decree",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application for execution of a decree by the appropriate mode (attachment, arrest, delivery, possession, or prohibitory orders), adducing the decree sought to be executed and the certificate of costs; costs prayer included. Advocate-drawn; not court-issued.",
+  "purpose": "Application for execution of a decree by the appropriate mode (attachment, arrest, delivery, possession, or prohibitory orders), adducing the decree sought to be executed and the certificate of costs; costs prayer included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

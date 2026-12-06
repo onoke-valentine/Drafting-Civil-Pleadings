@@ -1,12 +1,4 @@
-# Affidavit (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 7 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 7 civil filings of this type were identified. The most-cited legal bases across those filings are: ORDER 6 (5), ORDER 3 (3), ORDER 5 (2), CAP 8 (1), CAP 177 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Affidavit (worked format)
 
 ## Drafting directions
 
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 7 civil filings of this type were i
 - Separate own knowledge from information; identify every source.
 - Attach and authenticate all annexures; redact where publication is restricted.
 - Swear before an authorised commissioner; file within the time fixed; serve with proof.
-- Civil corpus format: affidavit in a civil matter whose subject is not caught by the specific affidavit guides (support, reply, rejoinder, supplementary), sworn before an authorised commissioner; an additional worked format. Deponent-sworn; not court-issued.
+- Affidavit in a civil matter whose subject is not caught by the specific affidavit guides (support, reply, rejoinder, supplementary), sworn before an authorised commissioner; an additional worked format. Deponent-sworn; not court-issued.
 
 ## Working checklist
 

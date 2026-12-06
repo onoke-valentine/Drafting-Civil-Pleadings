@@ -3,7 +3,7 @@
   "id": "submissions-on-arbitration",
   "title": "Submissions on arbitration",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: written submissions in arbitral or arbitration-related proceedings, confined to the reference, the agreed issues and the authorities on the seat, the procedure and the tribunal’s jurisdiction; modify per the arbitration agreement. Party-drawn; not court-issued.",
+  "purpose": "Written submissions in arbitral or arbitration-related proceedings, confined to the reference, the agreed issues and the authorities on the seat, the procedure and the tribunal’s jurisdiction; modify per the arbitration agreement. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

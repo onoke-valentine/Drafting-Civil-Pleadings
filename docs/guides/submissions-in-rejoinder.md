@@ -1,13 +1,5 @@
 # Written submissions in rejoinder
 
-## ECCMIS corpus profile
-
-Approximately 81 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 81 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (56), LOCAL GOVERNMENTS ACT (47), CIVIL PROCEDURE ACT (47), CAP 138 (36), CAP 177 (34). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify the written submissions in reply and confine the rejoinder to the new points taken in it; do not re-argue the main submissions.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 81 civil filings of this type were 
 - Distinguish carefully any new authority introduced in reply; state its ratio and why it does not apply.
 - File within the time fixed by the court; if time has lapsed, apply to enlarge time first.
 - Pray for costs of the rejoinder or state the basis on which costs should follow the event.
-- Civil corpus format: written submissions in rejoinder, confined to answering matters raised in reply, introducing no new case, and replying on both law and fact with the authorities restated; costs prayer included. Party-drawn; not court-issued.
+- Written submissions in rejoinder, confined to answering matters raised in reply, introducing no new case, and replying on both law and fact with the authorities restated; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 

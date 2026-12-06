@@ -1,13 +1,5 @@
 # Submissions on preliminary objections
 
-## ECCMIS corpus profile
-
-Approximately 10 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 10 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (33), CIVIL PROCEDURE ACT (14), CAP 138 (7), SECTION 15O (7), SECTION 7 (7). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - A preliminary objection is a point of law on the pleadings/record; it must be capable of disposal without fact-finding; frame it as such, or it will be treated as evidence in disguise.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 10 civil filings of this type were 
 - State the consequence sought (struck out / dismissed / stayed / costs).
 - Objections to jurisdiction and limitation are never waived by delay in the same way; still raise them in limine.
 - If the objection fails, note that and state readiness to proceed on the merits.
-- Civil corpus format: written submissions on preliminary objections (e.g. jurisdiction, competence, res judicata, prematureness, or abuse of process), arguing points of law capable of disposing of the matter without fact-finding. Party-drawn; not court-issued.
+- Written submissions on preliminary objections (e.g. jurisdiction, competence, res judicata, prematureness, or abuse of process), arguing points of law capable of disposing of the matter without fact-finding. Party-drawn; not court-issued.
 
 ## Working checklist
 

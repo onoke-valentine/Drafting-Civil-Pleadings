@@ -3,7 +3,7 @@
   "id": "mediation-summary",
   "title": "Mediation case summary",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: concise mediation statement summarising the facts, the issues, each party’s position, the relief sought and the costs, for the assistance of the mediator at the mediation session. Party-drawn; not court-issued.",
+  "purpose": "Concise mediation statement summarising the facts, the issues, each party’s position, the relief sought and the costs, for the assistance of the mediator at the mediation session. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

@@ -3,7 +3,7 @@
   "id": "application-for-taxation",
   "title": "Application for taxation",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application for taxation of a bill of costs by the taxing officer, specifying the items, the scales relied on and the grounds for the taxation; costs of taxation included. Advocate-drawn; not court-issued.",
+  "purpose": "Application for taxation of a bill of costs by the taxing officer, specifying the items, the scales relied on and the grounds for the taxation; costs of taxation included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

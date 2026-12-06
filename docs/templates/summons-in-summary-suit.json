@@ -3,7 +3,7 @@
   "id": "summons-in-summary-suit",
   "title": "Summons in summary suit",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.",
+  "purpose": "Court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

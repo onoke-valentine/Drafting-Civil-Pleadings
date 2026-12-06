@@ -1,13 +1,5 @@
 # Writ of fieri facias
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - The writ issues from the extracted, sealed decree; verify the decree, interest computation and any payments before presenting.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 - The sheriff/bailiff files a return; enforcement requires the return - diarize and follow up.
 - If the decree is satisfied midway, withdrawals/returns must be made; do not over-execute.
 - Costs of the writ are execution costs recoverable by the writ.
-- Civil corpus format: writ of fieri facias for levy of the judgment debtor’s movable property to satisfy a money decree, directing the appropriate officer to seize and sell; may only be issued, signed and sealed by the court; not to be served by a party.
+- Writ of fieri facias for levy of the judgment debtor’s movable property to satisfy a money decree, directing the appropriate officer to seize and sell; may only be issued, signed and sealed by the court; not to be served by a party.
 
 ## Working checklist
 

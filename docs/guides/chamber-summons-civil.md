@@ -1,12 +1,4 @@
-# Chamber summons (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 53 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 53 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (43), CIVIL PROCEDURE ACT (32), CAP 71 (15), CAP 282 (14), CAP 230 (13). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Chamber summons (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 53 civil filings of this type were 
 - Propose realistic timelines in the draft order; an unworkable timetable is worse than none.
 - Serve all parties; chamber summonses may be heard ex parte only where the rules allow it - generally they require service.
 - Bring a chamber summons, not a notice of motion, where the order sought is procedural/directions in nature; reserve motions to contested interlocutory relief.
-- Civil corpus format: chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.
+- Chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

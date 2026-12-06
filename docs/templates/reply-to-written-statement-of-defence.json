@@ -3,7 +3,7 @@
   "id": "reply-to-written-statement-of-defence",
   "title": "Reply to written statement of defence",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: reply to written statement of defence, confined to answering new matter raised in the defence and not re-pleading the plaint, with the particulars of the reply and the confirmation of the claim. Advocate-drawn; not court-issued.",
+  "purpose": "Reply to written statement of defence, confined to answering new matter raised in the defence and not re-pleading the plaint, with the particulars of the reply and the confirmation of the claim. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

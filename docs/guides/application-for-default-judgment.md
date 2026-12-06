@@ -1,13 +1,5 @@
 # Application for default judgment
 
-## ECCMIS corpus profile
-
-Approximately 64 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 64 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (70), ORDER 36 RULE 3 (24), ORDER 36 (14), ORDER 9 RULE 6 (5), ORDER 9 (4). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Attach the proof of service of the summons (affidavit of service, or the court’s return); an unsupported assertion of service is not proof of service.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 64 civil filings of this type were 
 - Attach the instrument establishing the sum due (agreement, invoice, statement of account, certificate) certified true.
 - Confirm no WSD has been filed (registry search) and annex the search result or state the registry confirmation.
 - Draft the proposed decree/judgment and lodge it for settlement with notice to the opposite party if directed.
-- Civil corpus format: application for default judgment upon failure to file a defence or appearance, adducing proof of service and praying for the judgment appropriate to the nature of the claim; costs prayer included. Advocate-drawn; not court-issued.
+- Application for default judgment upon failure to file a defence or appearance, adducing proof of service and praying for the judgment appropriate to the nature of the claim; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

@@ -3,7 +3,7 @@
   "id": "request-for-hearing-date",
   "title": "Request for hearing date",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.",
+  "purpose": "Written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

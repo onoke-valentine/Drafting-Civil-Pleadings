@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "agreement-civil",
-  "title": "Agreement in settlement filed in the proceedings (civil corpus format)",
+  "title": "Agreement in settlement filed in the proceedings (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.",
+  "purpose": "Settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.",
   "fields": [
     "court",
     "station",

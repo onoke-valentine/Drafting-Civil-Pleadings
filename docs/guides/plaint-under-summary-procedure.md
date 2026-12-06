@@ -1,13 +1,5 @@
 # Plaint under summary procedure
 
-## ECCMIS corpus profile
-
-Approximately 24 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (36), CIVIL PROCEDURE ACT (17), CAP 282 (12), ORDER 36 (11), CAP 284 (10). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Confirm eligibility for summary procedure (liquidated debt on agreement/instrument/statutory demand) before electing this route; election is irrevocable without leave.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were 
 - State precisely any admitted sum or defence to part, and quantify it; do not overstate.
 - File and serve the plaint, verifying affidavit and annexures together; diarize the leave-to-defend window and be ready to respond to the affidavit in reply.
 - If the defendant obtains leave to defend, the matter proceeds as an ordinary suit; prepare the case on the pleadings as filed.
-- Civil corpus format: plaint under summary procedure, incorporating a verifying affidavit and the grounds for summary disposal; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
+- Plaint under summary procedure, incorporating a verifying affidavit and the grounds for summary disposal; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

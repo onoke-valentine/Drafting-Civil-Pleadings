@@ -3,7 +3,7 @@
   "id": "fixed-for-mention",
   "title": "Notice that the matter is fixed for mention",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.",
+  "purpose": "Notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

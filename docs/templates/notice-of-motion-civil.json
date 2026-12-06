@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "notice-of-motion-civil",
-  "title": "Notice of motion (civil corpus format)",
+  "title": "Notice of motion (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.",
+  "purpose": "Notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

@@ -1,13 +1,5 @@
 # Application to add parties
 
-## ECCMIS corpus profile
-
-Approximately 3 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (4), JUDICATURE ACT (4), CIVIL PROCEDURE RULES (4), CAP 282 (3), SECTION 98 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify the proposed party by full name, address and capacity; state the interest (necessary vs proper party) precisely.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 - State whether joinder is before or after the hearing begins; after hearing begins leave is required and rarer.
 - Propose the directions consequent on joinder (amendment timeline, service, defence filing).
 - Serve the proposed party and all existing parties; hear them on the application if required.
-- Civil corpus format: application to add, join or substitute parties, under the Civil Procedure Rules, showing the interest of the party to be added and the prejudice or convenience served by the order; costs prayer included. Advocate-drawn; not court-issued.
+- Application to add, join or substitute parties, under the Civil Procedure Rules, showing the interest of the party to be added and the prejudice or convenience served by the order; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

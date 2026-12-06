@@ -3,7 +3,7 @@
   "id": "amended-plaint",
   "title": "Amended plaint",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: amended plaint superseding the pleading originally filed, with the proposed amendments identified and leave (where required) alleged; grounding the procedural basis for amendment by the court or by leave. Advocate-drawn; not court-issued.",
+  "purpose": "Amended plaint superseding the pleading originally filed, with the proposed amendments identified and leave (where required) alleged; grounding the procedural basis for amendment by the court or by leave. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

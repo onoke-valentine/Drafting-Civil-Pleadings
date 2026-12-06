@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "unclassified-filing",
-  "title": "Untyped / OCR-garbled filing (catch-all civil corpus format)",
+  "title": "Untyped / OCR-garbled filing (catch-all worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: catch-all format for civil filings in the checkpoint whose title cannot be resolved by OCR (untyped index entries, OCR-garbled stems or filings with no discernible heading); publishes the generic caption, component blocks and signature/service block such filings carry. Cannot be safely attributed to one family; read the actual filing and apply the nearest archetype before acting. Party/advocate-drawn unless it is a court-issued instrument.",
+  "purpose": "Catch-all format for civil filings whose title cannot be resolved by OCR (untyped index entries, OCR-garbled stems or filings with no discernible heading); publishes the generic caption, component blocks and signature/service block such filings carry. Cannot be safely attributed to one family; read the actual filing and apply the nearest archetype before acting. Party/advocate-drawn unless it is a court-issued instrument.",
   "fields": [
     "court",
     "station",
@@ -22,7 +22,7 @@
     {
       "id": "section-1",
       "heading": "Caption",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nUNTYPED / OCR-GARBLED FILING (CATCH-ALL CIVIL CORPUS FORMAT)",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nUNTYPED / OCR-GARBLED FILING (CATCH-ALL WORKED FORMAT)",
       "fields": [
         "court",
         "station",

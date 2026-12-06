@@ -1,12 +1,4 @@
-# Summons (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 11 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (8), CIVIL PROCEDURE ACT (5), SECTION 98 (3), CAP 282 (3), CAP 106 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Summons (worked format)
 
 ## Drafting directions
 
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were 
 - Serve in the prescribed manner; file proof before the date; non-service invalidates any hearing.
 - In default of appearance the matter may proceed; no one may be heard without it.
 - If a specific summons type applies (defence, summary suit, directions), use that type instead.
-- Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.
+- Court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.
 
 ## Working checklist
 

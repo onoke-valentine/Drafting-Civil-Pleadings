@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "summons-civil",
-  "title": "Summons (civil corpus format)",
+  "title": "Summons (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.",
+  "purpose": "Court-issued summons in a civil matter of a class not indicated on the face of the instrument, directing the named party to appear and answer within the prescribed period; may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

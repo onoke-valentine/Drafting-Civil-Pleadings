@@ -3,7 +3,7 @@
   "id": "bill-of-quantities",
   "title": "Bill of quantities",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: bill of quantities itemising units, measurements and rates for construction or valuation-related relief or costs, prepared and signed by the author; commonly an annexure to expert evidence. Party/expert-drawn; not court-issued.",
+  "purpose": "Bill of quantities itemising units, measurements and rates for construction or valuation-related relief or costs, prepared and signed by the author; commonly an annexure to expert evidence. Party/expert-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

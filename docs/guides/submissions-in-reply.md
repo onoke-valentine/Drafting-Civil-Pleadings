@@ -1,13 +1,5 @@
 # Written submissions in reply
 
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: LOCAL GOVERNMENTS ACT (6), SECTION 183 (6), SECTION 150(4) (5), SECTION 168 (5), SECTION 137 (5). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Confine the reply to points properly taken in the opposite party’s submissions; do not repeat the main submissions.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - Answer each new point with a record reference; distinguish new authorities on their ratio.
 - Address any burden-of-proof or standard-of-proof argument taken in reply directly.
 - File within the time fixed; serve with proof.
-- Civil corpus format: written submissions in reply, answering the written submissions of the opposite party, confined to points properly taken and raising no new ground; costs prayer included. Party-drawn; not court-issued.
+- Written submissions in reply, answering the written submissions of the opposite party, confined to points properly taken and raising no new ground; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 

@@ -1,12 +1,4 @@
-# Notice of appeal (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 55 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 55 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP 138 (2), CAP138 (2), ORDER 4 (1), SECTION 27 (1), CIVIL PROCEDURE ACT (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Notice of appeal (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 55 civil filings of this type were 
 - Serve on every party to the proceedings below; proof of service accompanies the record.
 - State the appellate court and the relief prayed for (set aside/vary/restore), and confirm the costs prayer.
 - Verify the appellate rules on the memorandum and record (form, copies, lodging) before filing this notice.
-- Civil corpus format: notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the whole or part appealed against, and the appellate court; party/advocate-drawn; not court-issued.
+- Notice of appeal to an appellate court within the prescribed time, identifying the decision appealed from, the whole or part appealed against, and the appellate court; party/advocate-drawn; not court-issued.
 
 ## Working checklist
 

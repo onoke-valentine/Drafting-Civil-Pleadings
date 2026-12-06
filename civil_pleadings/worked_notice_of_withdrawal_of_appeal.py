@@ -1,0 +1,15 @@
+"""Worked format: Notice of withdrawal of appeal.
+
+Anonymised AAAA/BBBB exemplar; no private party, advocate, firm or judge names or facts are reproduced.
+notice archetype.
+"""
+
+SECTIONS = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{applicant}} .................................. APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nNOTICE OF WITHDRAWAL OF APPEAL', 'Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.'),
+ ('Notice of withdrawal of appeal', 'TAKE NOTICE that the appellant, having considered the decision appealed from and the advice received, hereby gives notice of the withdrawal of this appeal, namely [Appeal No. {{appeal number}} of {{year}}], which is withdrawn:\n\n(a) wholly, on the merits, subject to any order as to costs as this Honourable Court considers just; and\n(b) with liberty to the appellant to pay the costs taxed or agreed, and to the respondent to enforce any such order.\n\nPlease acknowledge receipt and take necessary steps to have the matter struck out/notice recorded as withdrawn on the record.', 'Identify the appeal by number, parties and the decision below; state whether withdrawal is wholly or in part; state the position on costs; serve on all parties and the appellate registry; obtain acknowledgment or proof of filing.'),
+ ('Execution and filing', 'DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}', 'Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; serve with proof of service as applicable.')]
+
+EXAMPLE = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT KAMPALA AT KAMPALA\nCIVIL SUIT NO. XXX OF 20XX OF 20XX\n\nAAAA .................................. APPLICANT\nVERSUS\nBBBB .................................. RESPONDENT\n\nNOTICE OF WITHDRAWAL OF APPEAL'),
+ ('Notice of withdrawal of appeal', 'TAKE NOTICE that the appellant, having considered the decision appealed from and the advice received, hereby gives notice of the withdrawal of this appeal, namely [Appeal No. [number] OF 20XX of 20XX], which is withdrawn:\n\n(a) wholly, on the merits, subject to any order as to costs as this Honourable Court considers just; and\n(b) with liberty to the appellant to pay the costs taxed or agreed, and to the respondent to enforce any such order.\n\nPlease acknowledge receipt and take necessary steps to have the matter struck out/notice recorded as withdrawn on the record.'),
+ ('Execution and filing', 'DATED at KAMPALA this [day] day of [month], 2020XX.\n\n____________________________\n[unsigned illustration]\n[capacity of signer]\n\nDRAWN AND FILED BY:\n[FIRM] Advocates, [address withheld]')]

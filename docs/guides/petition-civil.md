@@ -1,12 +1,4 @@
-# Petition (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 17 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were identified. The most-cited legal bases across those filings are: LOCAL GOVERNMENTS ACT (24), INSOLVENCY ACT (18), CAP 138 (17), CAP 108 (12), CAP 177 (12). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Petition (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were 
 - Plead the limitation position with accrual date and expiry; if out of time, apply for extension and show cause.
 - Pray only for reliefs the enabling enactment contemplates; costs as the enactment/court directs.
 - Verify the court of competent jurisdiction (constitutional, judicial review, land, family, company) before filing; the petition must be in the right forum.
-- Civil corpus format: petition commencing special jurisdiction proceedings (e.g. election, company, matrimonial, land or public law matters), pleading standing, the material facts, the grounds and the relief sought. Advocate-drawn; not court-issued.
+- Petition commencing special jurisdiction proceedings (e.g. election, company, matrimonial, land or public law matters), pleading standing, the material facts, the grounds and the relief sought. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

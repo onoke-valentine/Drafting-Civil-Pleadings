@@ -1,13 +1,5 @@
 # Submissions in support of the application
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: SI 13 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - These submissions travel with the application; they must mirror the orders sought, the grounds stated and the affidavit evidence filed.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - If the application is urgent, lead with the urgency facts and the irremediable step; attach the proof.
 - Pray for costs of the application and of these submissions.
 - File within the time fixed by the court; respect page limits; serve with proof.
-- Civil corpus format: written submissions in support of an application, setting out the grounds, the supporting evidence and the authorities for the orders prayed for, with the costs prayer. Party-drawn; not court-issued.
+- Written submissions in support of an application, setting out the grounds, the supporting evidence and the authorities for the orders prayed for, with the costs prayer. Party-drawn; not court-issued.
 
 ## Working checklist
 

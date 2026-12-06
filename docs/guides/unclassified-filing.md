@@ -1,12 +1,4 @@
-# Untyped / OCR-garbled filing (catch-all civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 124 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 124 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (77), CIVIL PROCEDURE ACT (57), CAP 282 (26), SECTION 15 (18), SECTION 98 (13). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Untyped / OCR-garbled filing (catch-all worked format)
 
 ## Drafting directions
 
@@ -17,7 +9,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 124 civil filings of this type were
 - If the document cannot be safely attributed to any known family, describe it neutrally (matter, parties, type, date) and seek directions from the registry or the court before acting on it.
 - Never file, serve, act on or rely on a document only because it exists on the record; verify its authenticity, its completeness and its currency first.
 - Personal identifiers in the OCR text (names, NIN/registration numbers, phone numbers) must not be copied into new documents; redact where publication is not permitted.
-- Civil corpus format: catch-all format for civil filings in the checkpoint whose title cannot be resolved by OCR (untyped index entries, OCR-garbled stems or filings with no discernible heading); publishes the generic caption, component blocks and signature/service block such filings carry. Cannot be safely attributed to one family; read the actual filing and apply the nearest archetype before acting. Party/advocate-drawn unless it is a court-issued instrument.
+- Catch-all format for civil filings whose title cannot be resolved by OCR (untyped index entries, OCR-garbled stems or filings with no discernible heading); publishes the generic caption, component blocks and signature/service block such filings carry. Cannot be safely attributed to one family; read the actual filing and apply the nearest archetype before acting. Party/advocate-drawn unless it is a court-issued instrument.
 
 ## Working checklist
 
@@ -49,7 +41,7 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 VERSUS
 {{respondent}} .................................. RESPONDENT
 
-UNTYPED / OCR-GARBLED FILING (CATCH-ALL CIVIL CORPUS FORMAT)
+UNTYPED / OCR-GARBLED FILING (CATCH-ALL WORKED FORMAT)
 ```
 
 → **Fill / review:** Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.

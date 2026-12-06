@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "affidavit-civil",
-  "title": "Affidavit (civil corpus format)",
+  "title": "Affidavit (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: affidavit in a civil matter whose subject is not caught by the specific affidavit guides (support, reply, rejoinder, supplementary), sworn before an authorised commissioner; an additional worked format. Deponent-sworn; not court-issued.",
+  "purpose": "Affidavit in a civil matter whose subject is not caught by the specific affidavit guides (support, reply, rejoinder, supplementary), sworn before an authorised commissioner; an additional worked format. Deponent-sworn; not court-issued.",
   "fields": [
     "court",
     "station",

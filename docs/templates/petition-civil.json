@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "petition-civil",
-  "title": "Petition (civil corpus format)",
+  "title": "Petition (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: petition commencing special jurisdiction proceedings (e.g. election, company, matrimonial, land or public law matters), pleading standing, the material facts, the grounds and the relief sought. Advocate-drawn; not court-issued.",
+  "purpose": "Petition commencing special jurisdiction proceedings (e.g. election, company, matrimonial, land or public law matters), pleading standing, the material facts, the grounds and the relief sought. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

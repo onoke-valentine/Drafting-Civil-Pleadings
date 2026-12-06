@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "chamber-summons-civil",
-  "title": "Chamber summons (civil corpus format)",
+  "title": "Chamber summons (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.",
+  "purpose": "Chamber summons for orders or directions in chambers, identifying the application, the order sought and the supporting evidence and time fixed; chamber matters are heard with reduced formality. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

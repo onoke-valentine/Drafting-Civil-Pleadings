@@ -1,13 +1,5 @@
 # Joint scheduling memorandum
 
-## ECCMIS corpus profile
-
-Approximately 6 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 6 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (4), CIVIL PROCEDURE RULES (4), CAP 282 (3), CAP 8 (2), CAP 284 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Produce jointly: both advocates confer and sign; a unilateral memo is of no effect.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 6 civil filings of this type were i
 - State the real witness list and the real time estimate; over-estimation is for the court to forgive, not to endorse.
 - Attach the agreed bundle index or the filed documents list; identify outstanding discovery expressly.
 - If ADR was attempted or is agreed, record the outcome; fix the next step.
-- Civil corpus format: joint scheduling memorandum recording the parties’ agreement or contention on the issues, the witnesses, the documents, the timelines and the hearing, as contemplated by case-management practice; endorsed by both counsel. Party-drawn; not court-issued.
+- Joint scheduling memorandum recording the parties’ agreement or contention on the issues, the witnesses, the documents, the timelines and the hearing, as contemplated by case-management practice; endorsed by both counsel. Party-drawn; not court-issued.
 
 ## Working checklist
 

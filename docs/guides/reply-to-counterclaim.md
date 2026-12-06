@@ -1,13 +1,5 @@
 # Reply to counterclaim
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP 238 (1), CAP 282 (1), CIVIL PROCEDURE RULES (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Answer each paragraph of the counterclaim in order; do not answer the counterclaim by cross-reference to the plaint alone.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - If set-off is conceded in part, quantify it; do not leave the court to do arithmetic.
 - The reply to counterclaim is not the place for a new claim; seek amendment instead.
 - File within the time fixed; serve with proof.
-- Civil corpus format: reply to counterclaim, answering the counterclaim in confession, denial or avoidance, and stating the relief claimed on the reply; may amount to a full defence of the counterclaim. Advocate-drawn; not court-issued.
+- Reply to counterclaim, answering the counterclaim in confession, denial or avoidance, and stating the relief claimed on the reply; may amount to a full defence of the counterclaim. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

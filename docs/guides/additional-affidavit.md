@@ -1,13 +1,5 @@
 # Additional affidavit
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Additional affidavits adduce further evidence with leave or pursuant to directions; attach the order/leave or state the direction permitting it.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 - Authenticate each annexure in the paragraph referencing it.
 - File within the time fixed by the order/directions; serve on all parties with proof.
 - Swear before an authorised commissioner; be available for cross-examination.
-- Civil corpus format: additional affidavit adducing further evidence strictly supplementing what is already of record; admissibility and necessity to be argued before the court on the usual undertakings. Advocate-drawn; not court-issued.
+- Additional affidavit adducing further evidence strictly supplementing what is already of record; admissibility and necessity to be argued before the court on the usual undertakings. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

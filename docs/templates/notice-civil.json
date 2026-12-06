@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "notice-civil",
-  "title": "Notice of hearing and service (civil corpus format)",
+  "title": "Notice of hearing and service (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: notice in a civil matter stating the fixed hearing date, time and place and the documents served with proof of service; requires attendance; does not enlarge or shorten time. Party/advocate-drawn; not court-issued.",
+  "purpose": "Notice in a civil matter stating the fixed hearing date, time and place and the documents served with proof of service; requires attendance; does not enlarge or shorten time. Party/advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

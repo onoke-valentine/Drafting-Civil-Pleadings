@@ -3,7 +3,7 @@
   "id": "application-for-leave-to-appeal",
   "title": "Application for leave to appeal",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application for leave to appeal where leave is required by statute or rules, identifying the decision complained of, the grounds of appeal and the proposed question of law or fact meriting appellate consideration. Advocate-drawn; not court-issued.",
+  "purpose": "Application for leave to appeal where leave is required by statute or rules, identifying the decision complained of, the grounds of appeal and the proposed question of law or fact meriting appellate consideration. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

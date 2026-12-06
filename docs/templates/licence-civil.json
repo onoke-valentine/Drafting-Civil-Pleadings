@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "licence-civil",
-  "title": "Licence relied on in the proceedings (civil corpus format)",
+  "title": "Licence relied on in the proceedings (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.",
+  "purpose": "Licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

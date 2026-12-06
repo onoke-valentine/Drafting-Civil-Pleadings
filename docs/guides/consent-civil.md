@@ -1,12 +1,4 @@
-# Consent for adoption as consent order (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Consent for adoption as consent order (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - State the costs term expressly; consent orders without a costs clause invite satellite litigation.
 - File the consent together with a draft settled by both parties (or registry-settled if required); obtain a sealed copy; enforcement requires the sealed order.
 - After adoption, update ECCMIS and serve the sealed copy as directed; do not enforce an unadopted consent.
-- Civil corpus format: signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.
+- Signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.
 
 ## Working checklist
 

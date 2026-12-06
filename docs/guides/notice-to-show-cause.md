@@ -1,13 +1,5 @@
 # Notice to show cause
 
-## ECCMIS corpus profile
-
-Approximately 11 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 38 (D) (1), CAP 282 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Show-cause grounds must be particular and verified; an unspecified default cannot be answered and the notice fails.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 11 civil filings of this type were 
 - Serve with proof; diarize the show-cause date; the party may file an affidavit in response.
 - Default of appearance may lead to ex parte orders; diarize and attend.
 - Contempt/committal is discretionary; courtesy, promptness and specificity of compliance are assessed.
-- Civil corpus format: notice to show cause directed at conduct said to amount to contempt of court or disobedience of a decree/order, identifying the act complained of and the requirement to show cause on the date specified. Party/advocate-drawn; not court-issued.
+- Notice to show cause directed at conduct said to amount to contempt of court or disobedience of a decree/order, identifying the act complained of and the requirement to show cause on the date specified. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 

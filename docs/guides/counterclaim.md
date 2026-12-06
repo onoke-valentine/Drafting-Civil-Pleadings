@@ -1,13 +1,5 @@
 # Counterclaim
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3) for this document; it appears rarely, is court-issued with no title text, or is folded into the tallies of related families. Treat the skeleton below as a standard-form guide and verify the current rules before filing.
-
 ## Drafting directions
 
 - A counterclaim is the defendant’s own suit; it must be pleaded as a counterclaim, with its own statement of facts, particulars and relief - not merely as a set-off or cross-action in disguise.
@@ -16,7 +8,7 @@ No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3
 - State the relief separately and pray for it expressly; a counterclaim not prayed for is not before the court.
 - Leave to counterclaim after the WSD is filed generally requires leave of the court; attach the order if applicable.
 - Serve the counterclaim on the plaintiff with the WSD; the plaintiff replies within the time fixed.
-- Civil corpus format: counterclaim by a defendant, pleading the defendant’s own claim arising out of or connected with the transactions in the plaint, with particulars and the relief claimed; joins with the defence in one pleading. Advocate-drawn; not court-issued.
+- Counterclaim by a defendant, pleading the defendant’s own claim arising out of or connected with the transactions in the plaint, with particulars and the relief claimed; joins with the defence in one pleading. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

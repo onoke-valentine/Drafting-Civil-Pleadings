@@ -1,13 +1,5 @@
 # Court directions
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Directions are orders; record them accurately; if the recording is wrong, correct it immediately with the registrar.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - Non-compliance may lead to striking out, costs, or proceeding in absence; diarize and comply or apply for variation in time.
 - Obtain a certified/electronic copy of the directions from the registry for the file.
 - If directions conflict with the rules, move promptly for clarification/variation.
-- Civil corpus format: directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.
+- Directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.
 
 ## Working checklist
 

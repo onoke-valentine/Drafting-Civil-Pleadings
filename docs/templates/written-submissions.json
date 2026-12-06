@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "written-submissions",
-  "title": "Written submissions (civil corpus format)",
+  "title": "Written submissions (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: party-drawn written submissions addressed to the court on the issues fixed for argument, marshalled chronologically and by ground, with a costs prayer; furtherance of the right to be heard under Article 28 of the Constitution. Party-drawn; not court-issued.",
+  "purpose": "Party-drawn written submissions addressed to the court on the issues fixed for argument, marshalled chronologically and by ground, with a costs prayer; furtherance of the right to be heard under Article 28 of the Constitution. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

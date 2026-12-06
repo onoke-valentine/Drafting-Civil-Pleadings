@@ -3,7 +3,7 @@
   "id": "interlocutory-judgment",
   "title": "Interlocutory judgment",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: interlocutory judgment upon formal proof or admission, determining a step or issue and directing the assessment of damages or further proceedings; may only be entered and signed by the court.",
+  "purpose": "Interlocutory judgment upon formal proof or admission, determining a step or issue and directing the assessment of damages or further proceedings; may only be entered and signed by the court.",
   "fields": [
     "court",
     "station",

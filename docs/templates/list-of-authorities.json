@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "list-of-authorities",
-  "title": "List of authorities (civil corpus format)",
+  "title": "List of authorities (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: party’s list of authorities relied on at the hearing, each citation verified as good law and correctly reported, together with copies for the court and the opposite party. Party-drawn; not court-issued.",
+  "purpose": "Party’s list of authorities relied on at the hearing, each citation verified as good law and correctly reported, together with copies for the court and the opposite party. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

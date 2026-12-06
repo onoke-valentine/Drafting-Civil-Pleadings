@@ -1,12 +1,4 @@
-# Notice of motion (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 254 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 254 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (164), CIVIL PROCEDURE ACT (154), SECTION 98 (70), ORDER 52 (69), JUDICATURE ACT (57). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Notice of motion (worked format)
 
 ## Drafting directions
 
@@ -18,7 +10,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 254 civil filings of this type were
 - Number the orders sought; include the order as to costs; pray only for what this court can grant on the basis invoked.
 - Confirm the return/hearing date, the record, and serve all parties before the hearing.
 - Any need for leave to enlarge time, amend, or adduce further evidence must be grounded in a specific rule; cite it.
-- Civil corpus format: notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.
+- Notice of motion for interlocutory relief of a class not covered by the specific motion guides, stated with orders sought, grounds and evidence directions; an additional worked format. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

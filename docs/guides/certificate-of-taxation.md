@@ -1,13 +1,5 @@
 # Certificate of taxation
 
-## ECCMIS corpus profile
-
-Approximately 4 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - The certificate follows actual taxation; verify against the allocatur and the bill; no certificate before taxation is held.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 - VAT and disbursements follow proof; items disallowed are not payable.
 - Objections/references within the prescribed time; diary the deadline.
 - The certificate is executable as a judgment sum; no fresh suit is required.
-- Civil corpus format: certificate of taxation recording the items allowed on taxation and the total taxed costs; may only be issued, signed and sealed by the taxing officer of the court.
+- Certificate of taxation recording the items allowed on taxation and the total taxed costs; may only be issued, signed and sealed by the taxing officer of the court.
 
 ## Working checklist
 

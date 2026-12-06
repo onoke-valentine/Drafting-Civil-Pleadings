@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "trial-bundle",
-  "title": "Trial bundle (civil corpus format)",
+  "title": "Trial bundle (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: indexed and paginated trial bundle of pleadings, evidence and authorities for the hearing, prepared in accordance with the directions of the court; an additional worked format alongside the trial bundle document list guide. Party-drawn; not court-issued.",
+  "purpose": "Indexed and paginated trial bundle of pleadings, evidence and authorities for the hearing, prepared in accordance with the directions of the court; an additional worked format alongside the trial bundle document list guide. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

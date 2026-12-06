@@ -277,9 +277,9 @@ MOTIONS = {'substituted-service-motion','leave-defend-motion','set-aside-motion'
 def _get_template(slug):
     """Return a JSON-serializable ordered template and provenance."""
     entry = TEMPLATES[slug]
-    from .eccmis_corpus import ECCMIS_SECTIONS, ECCMIS_SAFETY
-    if slug in ECCMIS_SECTIONS:
-        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(ECCMIS_SECTIONS[slug]), 'safety': ECCMIS_SAFETY[slug]}
+    from .worked_formats import WORKED_FORMAT_SECTIONS, WORKED_FORMAT_SAFETY
+    if slug in WORKED_FORMAT_SECTIONS:
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(WORKED_FORMAT_SECTIONS[slug]), 'safety': WORKED_FORMAT_SAFETY[slug]}
     source_modules = {
         'arrest-warrant-execution': (ARREST_WARRANT_EXECUTION_SECTIONS, 'Court-issued warrant template only. Do not sign, seal or issue it; verify Order 22 rule 35 CPR, the decree, notice to show cause, ability to pay, return date, police assistance and the lawful basis for arrest before the court signs and seals any warrant.'),
         'arrest-warrant-renewal-application': (ARREST_WARRANT_RENEWAL_SECTIONS, 'Court-process request only. Verify the expired warrants, trace report, decree balance, consent-guarantor position, licence and current execution practice; do not represent a renewed warrant as available before the court grants it.'),
@@ -310,7 +310,7 @@ def _get_template(slug):
     }
     if slug in source_modules:
         sections, safety = source_modules[slug]
-        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised Drive corpus document type', 'scope': 'Source-informed structure; private filings and identifiers omitted; independently worded. Verify current law and facts.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(sections), 'safety': safety}
+        return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'source': {'title': 'Anonymised source document type', 'scope': 'Source-informed structure; private filings and identifiers omitted; independently worded. Verify current law and facts.'}, 'purpose': entry['description'], 'fields': entry['fields'], 'sections': section_records(sections), 'safety': safety}
     if slug in PAIRED_APPLICATION_DOCUMENTS:
         return {'schema_version': '1.1', 'id': slug, 'title': entry['title'], 'jurisdiction': 'Uganda', 'purpose': entry['title'] + '.', 'fields': entry['fields'], 'sections': section_records(PAIRED_APPLICATION_DOCUMENTS[slug]), 'related_documents': [APPLICATION_PAIRS[slug]], 'safety': 'Verify the appropriate form, factual grounds, current law, service and execution requirements.'}
     if slug == 'treatment-misrepresentation-plaint':

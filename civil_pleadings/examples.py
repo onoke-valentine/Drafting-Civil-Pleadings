@@ -396,8 +396,8 @@ def example_values(slug):
         if slug != 'land-witness-statement':
             values.update({'witness': 'ZZZZ', 'witness capacity': 'a witness for the plaintiff', 'translator': 'NNNN'})
         return values
-    from .eccmis_corpus import ECCMIS_SLUGS
-    if slug in ECCMIS_SLUGS:
+    from .worked_formats import WORKED_FORMAT_SLUGS
+    if slug in WORKED_FORMAT_SLUGS:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}
         values.update({'court': 'THE HIGH COURT OF UGANDA', 'station': 'KAMPALA', 'application number': 'XXX', 'suit number': 'XXX', 'cause number': 'XXX', 'year': '20XX', 'applicant': 'AAAA', 'respondent': 'BBBB', 'plaintiff': 'AAAA', 'defendant': 'BBBB', 'petitioner': 'AAAA', 'deponent': 'AAAA', 'parties': 'AAAA', 'respondents': 'BBBB & CCCC', 'place': 'Kampala', 'day': '[day]', 'month': '[month]', 'date': '[day] [month] 20XX', 'signature': '[unsigned illustration]', 'capacity': '[capacity of signer]', 'filing details': '[FIRM] Advocates, [address withheld]', 'hearing details': '[date and time fixed by the court]', 'jurat place': 'Kampala', 'jurat date': '[day] [month] 20XX', 'relief': 'the sums particularised in the schedule, with interest and costs', 'claim': 'recovery of the sums particularised', 'facts': 'the documents identified in the plaint/affidavit and annexed hereto', 'security': '[the security fixed by this Honourable Court, if any]', 'record of appeal': 'the record of the proceedings below', 'appeal number': '[number] OF 20XX', 'title': '[Worship / Lordship / Ladyship]', 'reason': '[reason to be verified]', 'party': 'AAAA', 'orders sought': 'the orders set out in the notice of motion', 'grounds': 'the grounds set out in the grounds section above'})
         return {field: values[field] for field in get_template(slug)['fields']}
