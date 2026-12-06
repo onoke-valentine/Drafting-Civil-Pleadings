@@ -67,7 +67,7 @@ c) Costs of this application be provided for in the cause.
 ### 3. The grounds
 
 ```text
-EEEEEE’S MOTION is supported by the affidavit of the deponent {{deponent}}, director of the Applicant, a copy of which is annexed hereto and shall be read and relied upon at the hearing, but briefly the grounds are as follows:
+This Motion is supported by the affidavit of the deponent {{deponent}}, director of the Applicant, a copy of which is annexed hereto and shall be read and relied upon at the hearing, but briefly the grounds are as follows:
 
 a) The plaint and summons were not duly served on the applicant.
 
