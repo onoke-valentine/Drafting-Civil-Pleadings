@@ -205,7 +205,7 @@ GROUPS = [
     ('Execution', ['application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause']),
     ('Taxation and costs', ['bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities']),
     ('Judgments and orders', ['decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil']),
-    ('Appeals', ['notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
+    ('Appeals', ['notice-of-appeal-civil', 'notice-of-appeal-estate', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
     ('Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil']),
     ('Untyped / OCR-garbled filings', ['unclassified-filing'])
 ]
