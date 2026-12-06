@@ -68,6 +68,7 @@ from . import worked_interlocutory_judgment
 from . import worked_order_civil
 from . import worked_notice_of_appeal_civil
 from . import worked_notice_of_appeal_estate
+from . import worked_notice_of_appeal_ruling
 from . import worked_memorandum_of_appeal
 from . import worked_record_of_appeal
 from . import worked_notice_of_withdrawal_of_appeal
@@ -85,7 +86,7 @@ from . import worked_consent_civil
 from . import worked_licence_civil
 from . import worked_unclassified_filing
 
-WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'unclassified-filing']
+WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'unclassified-filing']
 
 WORKED_FORMAT_SECTIONS = {
     'plaint-civil': worked_plaint_civil.SECTIONS,
@@ -151,6 +152,7 @@ WORKED_FORMAT_SECTIONS = {
     'order-civil': worked_order_civil.SECTIONS,
     'notice-of-appeal-civil': worked_notice_of_appeal_civil.SECTIONS,
     'notice-of-appeal-estate': worked_notice_of_appeal_estate.SECTIONS,
+    'notice-of-appeal-ruling': worked_notice_of_appeal_ruling.SECTIONS,
     'memorandum-of-appeal': worked_memorandum_of_appeal.SECTIONS,
     'record-of-appeal': worked_record_of_appeal.SECTIONS,
     'notice-of-withdrawal-of-appeal': worked_notice_of_withdrawal_of_appeal.SECTIONS,
@@ -233,6 +235,7 @@ WORKED_FORMAT_SAFETY = {
     'order-civil': 'Court-issued/court-entered instrument template only. Never sign, seal or issue it; the authorised officer of the court does so. Verify the underlying judgment, decree or order, the current rules and the registry practice before applying for issue or execution.',
     'notice-of-appeal-civil': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
     'notice-of-appeal-estate': 'Notice template only. Not legal advice; verify the decision appealed from, the appellate court, the time limits and the service requirements before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.',
+    'notice-of-appeal-ruling': 'Notice template only. Not legal advice; verify the ruling appealed from, whether leave is required, the time limits and the service requirements (including service on the Registrar of the appellate court) before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.',
     'memorandum-of-appeal': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
     'record-of-appeal': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'notice-of-withdrawal-of-appeal': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
@@ -566,6 +569,11 @@ WORKED_FORMAT_TEMPLATES = {
         'title': 'Notice of appeal (administrator of estate matter)',
         'description': 'Notice of appeal by appellants in an administrator-of-estate suit, identifying the judgment appealed from, the whole or part appealed against and the appellate court, with the address for service and the court lodgement endorsement; party/advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'appeal number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'notice-of-appeal-ruling': {
+        'title': 'Notice of appeal (from a ruling in an application)',
+        'description': 'Notice of appeal by applicants in a miscellaneous application, appealing the ruling and orders to the Court of Appeal, with service on the respondent and the Registrar of the appellate court and the court lodgement endorsement; party/advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'appeal number', 'year', 'application number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
     },
     'memorandum-of-appeal': {
         'title': 'Memorandum of appeal',
