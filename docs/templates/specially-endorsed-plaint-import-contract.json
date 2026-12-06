@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.1",
+  "id": "specially-endorsed-plaint-import-contract",
+  "title": "Specially endorsed plaint (import contract - foreign currency claim)",
+  "jurisdiction": "Uganda",
+  "purpose": "Corporate plaintiff in design-and-supply contract claiming the unpaid balance of USD 22,154 (UGX 82,584,839/=) under Order 36 rule 2 S.I. 71-1: contract with English translation annexed A; performance pleaded with the balance arithmetically reconciled (contract total less the part payment of USD 162,790); repeated demands; notice of intention to sue served; special damages UGX 480,000/= (translation fees) particularised; breach of contract; no defence; commercial-rate interest; costs. The total contract figure in this exemplar is reconstructed and must be verified against Annexure A.",
+  "fields": [
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "filing details",
+    "amount-usd",
+    "amount-ugx",
+    "contract-total",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and parties",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE CHIEF MAGISTRATE’S COURT OF {{station}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} ........ PLAINTIFF\nVERSUS\n{{defendant}} ........ DEFENDANT\n\nSPECIALLY ENDORSED PLAINT\n(Under Order 36 Rule 2 of the Civil Procedure Rules, S.I. 71-1)\n\n1. The Plaintiff is a private limited liability company duly incorporated in accordance with the laws of Uganda, with capacity to sue and be sued.\n\n2. The Plaintiff’s address for purposes of this suit shall be c/o {{filing details}}.\n\n3. The Defendant is a company incorporated in accordance with the applicable laws, and the Plaintiff undertakes to effect service of court process upon the Defendant.",
+      "fields": [
+        "station",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant",
+        "filing details"
+      ],
+      "instruction": "State the corporate capacity of both parties; the address for service is the advocate’s address; the service undertaking replaces a demand in a specially endorsed plaint; nothing may appear that is not in the contract."
+    },
+    {
+      "id": "section-2",
+      "heading": "The claim",
+      "text": "4. The Plaintiff’s claim against the Defendant is for recovery of USD {{amount-usd}} (United States Dollars Twenty-Two Thousand One Hundred Fifty-Four) or its equivalent of UGX {{amount-ugx}}, being the outstanding sum from the contract, special damages of UGX 480,000/=, interest at the commercial rate from the date of default till payment in full and costs of the suit.\n\n5. The Plaintiff will aver that the Defendant is indebted to the Plaintiff to the tune of the sums aforesaid, and that the Defendant has no defence to the suit at all.",
+      "fields": [
+        "amount-usd",
+        "amount-ugx"
+      ],
+      "instruction": "Plead the foreign currency figure with its words and the Uganda Shillings equivalent as at the date of filing; special damages are specifically pleaded with the figure; commercial rate interest follows the default."
+    },
+    {
+      "id": "section-3",
+      "heading": "The facts",
+      "text": "6. The facts giving rise to the above claim are as follows:\n\na) That on 10th December 20XX the Defendant contracted the Plaintiff for the design and supply of FFFFF [scope withheld] for a total cost of USD {{contract-total}} (the contract and its English translation are attached as Annexure “A”).\n\nb) That the Plaintiff duly performed its duties under the contract and completed the work. The Defendant only paid USD 162,790, leaving an outstanding sum of USD {{amount-usd}}.\n\nc) That to date, the Defendant has refused or neglected to pay the said money, despite several repeated reminders and demands.\n\n7. A notice of intention to sue was communicated to the Defendant.\n\n8. The cause of action arose within the jurisdiction of this Honourable Court.",
+      "fields": [
+        "contract-total",
+        "amount-usd"
+      ],
+      "instruction": "The contract is annexure A with its English translation; the part-payment and the balance are pleaded arithmetically; the total cost figure shown in this exemplar is reconstructed as the paid plus the outstanding sum (USD 162,790 + USD 22,154 = USD 184,944); verify the total against Annexure A before filing; reminders and demands are pleaded generally; annexure the contract only, not the reminders."
+    },
+    {
+      "id": "section-4",
+      "heading": "Wherefore, prayer and signing",
+      "text": "WHEREFORE the Plaintiff prays for judgment against the Defendant for:\n\n1. USD {{amount-usd}} (or its equivalent of UGX {{amount-ugx}});\n\n2. Special damages of UGX 480,000/=;\n\n3. Interest at the commercial rate from the date of default till payment in full;\n\n4. Costs of the suit.\n\nDATED at {{station}} this {{day}} day of {{month}}, 20XX.\n\n________________________\nCOUNSEL FOR THE PLAINTIFF\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "amount-usd",
+        "amount-ugx",
+        "station",
+        "day",
+        "month",
+        "filing details"
+      ],
+      "instruction": "The prayer follows the claim exactly; the commercial rate is not arithmetically fixed; the note under the prayer is completed by the registry; service on the defendant company is effected per the service undertaking."
+    }
+  ],
+  "safety": "Pleading template only. Order 36 procedure requires a debt or liquidated demand and documentary proof; verify the total contract figure against Annexure A (the figure shown here is reconstructed), the English translation, the rate and date of the UGX equivalent, the special damages receipt and the governing law and forum clause; not legal advice.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

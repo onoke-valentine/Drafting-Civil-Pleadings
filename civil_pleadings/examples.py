@@ -421,6 +421,39 @@ def example_values(slug):
         }
         values.update(specific[slug])
         return {field: values[field] for field in fields}
+    if slug in {'joint-scheduling-memorandum-estate-property', 'election-petition-local-government-results', 'written-submissions-opposition-leave-to-appear-defend', 'written-submissions-strike-out-appeal-out-of-time', 'specially-endorsed-plaint-import-contract', 'affidavit-in-support-injunction-swearing-in', 'chamber-summons-injunction-swearing-in'}:
+        fields = get_template(slug)['fields']
+        values = {field: '[detail from the filed record to be verified]' for field in fields}
+        batch_eight = {
+            'station': 'MENGO', 'court': 'THE HIGH COURT OF UGANDA', 'suit number': 'XXX', 'application number': 'XXX', 'petition number': '0005', 'year': '20XX',
+            'plaintiff-1': 'AAAA', 'plaintiff-2': 'BBBB', 'plaintiff-3': 'CCCC', 'next-friend': 'NNNN', 'defendant': 'EEEE',
+            'petitioner': 'AAAA', 'applicant': 'AAAA', 'applicant-1': 'BBBB', 'applicant-2': 'INDUSTRIAL BBBB KKKK LIMITED', 'respondent': 'AAAA', 'respondent-1': 'BBBB',
+            'appeal number': '386', 'appeal year': '2022',
+            'notice date': '14th April 2026', 'notification date': '29th April 2026', 'collection date': '22nd June 2026', 'record date': '19th August 2026',
+            'office': 'WOMAN COUNCILLOR', 'ward': '[WARD]', 'village': '[VILLAGE] “A” VILLAGE', 'parish': '[PARISH]', 'sub-county': '[SUB-COUNTY]', 'district': 'WAKISO', 'reference': '[REF]',
+            'election date': '28th July 20XX', 'clearance date': '16th September 20XX', 'time': '9:00 in the forenoon',
+            'plaintiff': 'AAAA LIMITED', 'amount-usd': '22,154', 'amount-ugx': '82,584,839/=', 'contract-total': '184,944',
+            'mother': 'GGGG', 'date-of-death': '9th [month] 2012', 'witness-1': 'CCCC', 'witness-2': 'DDDD', 'witness-3': 'EEEE', 'witness-4': 'FFFF',
+            'witness-pl': 'HHHH', 'witness-def-1': 'IIII', 'witness-def-2': 'KKKK',
+            'case-1': '[authority as cited in the filing]', 'case-2': '[authority as cited in the filing]', 'case-3': '[authority as cited in the filing]',
+            'case-4': '[authority as cited in the filing]', 'case-5': '[authority as cited in the filing]', 'case-6': '[authority as cited in the filing]',
+            'amount': '80,900,000/=',
+            'day': '[day]', 'month': '[month]',
+            'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA',
+            'counsel-2': '[FIRM TWO], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA',
+        }
+        specific = {
+            'joint-scheduling-memorandum-estate-property': {'station': 'MENGO', 'plaintiff-1': 'AAAA', 'plaintiff-2': 'BBBB', 'plaintiff-3': 'CCCC', 'next-friend': 'NNNN', 'defendant': 'EEEE', 'filing details': '[FIRM ONE], Plot [ADDRESS], Ntinda Road, P.O. Box [NUMBER], KAMPALA'},
+            'election-petition-local-government-results': {'station': 'WAKISO', 'office': 'WOMAN COUNCILLOR', 'ward': '[WARD] WARD, [DIVISION] DIVISION, NANSANA MUNICIPALITY', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA'},
+            'written-submissions-opposition-leave-to-appear-defend': {'court': 'THE HIGH COURT OF UGANDA AT MUKONO', 'station': 'MUKONO', 'applicant-1': 'BBBB', 'applicant-2': 'INDUSTRIAL BBBB KKKK LIMITED', 'respondent': 'AAAA', 'amount': '80,900,000/=', 'filing details': '[FIRM] & CO. ADVOCATES, P.O. Box [NUMBER] MUKONO'},
+            'written-submissions-strike-out-appeal-out-of-time': {'station': 'KAMPALA', 'appeal number': '386', 'appeal year': '2022', 'applicant': 'AAAA', 'respondent': 'BBBB', 'filing details': '[FIRM] Advocates, [address withheld]'},
+            'specially-endorsed-plaint-import-contract': {'station': 'WAKISO', 'plaintiff': 'AAAA LIMITED', 'defendant': 'BBBB LIMITED', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA'},
+            'affidavit-in-support-injunction-swearing-in': {'station': 'WAKISO', 'office': 'LC1 CHAIRPERSON', 'village': '[VILLAGE] “A” VILLAGE', 'district': 'WAKISO', 'filing details': '[FIRM] & [ADVOCATES], P.O. Box [NUMBER], KAMPALA'},
+            'chamber-summons-injunction-swearing-in': {'station': 'WAKISO', 'office': 'LC1 CHAIRPERSON', 'village': '[VILLAGE] “A” VILLAGE', 'district': 'WAKISO', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], [ROAD] Road, P.O. Box [NUMBER], KAMPALA'},
+        }
+        values.update(batch_eight)
+        values.update(specific[slug])
+        return {field: values[field] for field in fields}
     from .worked_formats import WORKED_FORMAT_SLUGS
     if slug in WORKED_FORMAT_SLUGS:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}

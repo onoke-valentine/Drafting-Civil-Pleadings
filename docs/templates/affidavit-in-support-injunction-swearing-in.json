@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.1",
+  "id": "affidavit-in-support-injunction-swearing-in",
+  "title": "Affidavit in support (temporary injunction - swearing-in blocked pending election petition)",
+  "jurisdiction": "Uganda",
+  "purpose": "Petitioner or applicant deposes in support of a temporary injunction restraining swearing-in of the declared LC 1 Chairperson pending determination of the election petition: declared 470 / 27 / 549 vs agents count 387 / 27 / 124; independent video and witnesses corroborate; EC clearance letter to the CAO (Ref recorded) upholding the results and submitting the names for necessary management action (annexures A and B, with the manuscript Clerk to Council notation); 1 September disclaimer of jurisdiction; irreparable injury; balance of convenience; undertaking to produce recordings and tallies.",
+  "fields": [
+    "station",
+    "application number",
+    "year",
+    "petition number",
+    "petitioner",
+    "respondent-1",
+    "filing details",
+    "office",
+    "village",
+    "election date",
+    "clearance date",
+    "district",
+    "reference",
+    "parish",
+    "sub-county",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and the deponent",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE CHIEF MAGISTRATE’S COURT OF {{station}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING OUT OF ELECTION PETITION NO. {{petition number}} OF {{year}})\n\n{{petitioner}}: PETITIONER / APPLICANT\nVERSUS\n1. {{respondent-1}}\n2. THE ELECTORAL COMMISSION ........ RESPONDENTS\n\nAFFIDAVIT IN SUPPORT OF THE APPLICATION\n\nI, {{petitioner}}, c/o {{filing details}}, do hereby swear and state as follows:\n\n1. That I am the Petitioner/Applicant herein, an adult Ugandan of sound mind and competent to swear this affidavit from facts within my own knowledge, save where stated to be from information, in which case I state the source and verily believe the same to be true.",
+      "fields": [
+        "station",
+        "station",
+        "application number",
+        "year",
+        "petition number",
+        "year",
+        "petitioner",
+        "respondent-1",
+        "petitioner",
+        "filing details"
+      ],
+      "instruction": "Depose in the first person; identify your capacity as petitioner/applicant; separate own-knowledge paragraphs from information-and-belief paragraphs; c/o the filing firm’s address exactly as it appears."
+    },
+    {
+      "id": "section-2",
+      "heading": "The pending petition and the declared results",
+      "text": "2. That I have filed Election Petition No. {{petition number}} of {{year}} in this Honourable Court, challenging the declared results of the {{office}} election for {{village}} held on {{election date}}, and I repeat the contents of the Petition and my affidavits in support and shall rely on the same at the hearing of this application.\n\n3. That the election official declared the results as 470 votes for myself, 27 votes for the third candidate and 549 votes for the 1st Respondent, whereas my polling agents, who were present throughout and personally and physically counted the voters lining up behind each candidate, arrived at 387, 27 and 124 votes respectively; a discrepancy which I am advised by my lawyers, {{filing details}}, and verily believe to be true, discloses a prima facie case with a probability of success in my Petition.\n\n4. That the said discrepancy is corroborated by independent video recordings, including footage taken by [a journalist (name withheld) with no personal interest in the outcome] and by the evidence of [witness (names withheld), including a police officer], none of whom has any interest in supporting my case beyond what they personally witnessed.",
+      "fields": [
+        "petition number",
+        "year",
+        "office",
+        "village",
+        "election date",
+        "filing details"
+      ],
+      "instruction": "Repeat the petition by reference, not by copying; give the declared figures and the agents’ figures exactly; identify advice as advice; corroborate with video and witness names (withheld) without overstating them."
+    },
+    {
+      "id": "section-3",
+      "heading": "The clearance letter and the impending swearing-in",
+      "text": "5. That on {{clearance date}} I came to learn and verily believe that the 2nd Respondent’s official, the District Election Administrator for {{district}}, wrote to the Chief Administrative Officer, {{district}} District under Ref {{reference}}, informing him that the 2nd Respondent had determined the complaints arising from the elections in the villages listed in the schedule attached to that letter and had upheld the results thereof, and submitting the names of the duly elected LC1 chairpersons, including the 1st Respondent, in respect of {{village}} for “further management and necessary action”. A copy of which letter is attached hereto and marked “A” together with the accompanying schedule showing {{village}} and the 1st Respondent’s name thereon, attached hereto and marked “B”.\n\n6. That the said letter bears a manuscript notation directing it to the “Clerk to Council”, which I am advised and verily believe is consistent with active steps now being taken towards organising the swearing-in of the cleared LC1 chairpersons, the 1st Respondent included.\n\n7. That the said clearance was issued notwithstanding that neither the 2nd Respondent nor any other authority has at any point investigated or determined the substantive grounds of my complaint, namely the vote-count discrepancy and the video and eyewitness evidence available, the 2nd Respondent’s own letter of 1st September 20XX having expressly disclaimed jurisdiction over those very grounds.\n\n8. That I am reliably informed and verily believe that unless this Honourable Court restrains the Respondents, the 1st Respondent is likely to be sworn in and installed as {{office}} of {{village}} imminently and before my Petition is heard and determined.",
+      "fields": [
+        "clearance date",
+        "district",
+        "district",
+        "reference",
+        "village",
+        "village",
+        "office",
+        "village"
+      ],
+      "instruction": "Annexure A is the clearance letter and Annexure B the schedule showing the village; the manuscript notation is pleaded as evidence of active steps, with advice disclosed; the disclaimer in the 2nd Respondent’s earlier letter (1 September 20XX) fixes the non-investigation point."
+    },
+    {
+      "id": "section-4",
+      "heading": "Irreparable injury and the balance of convenience",
+      "text": "9. That if the 1st Respondent is sworn in and installed before the determination of my Petition, I will suffer irreparable injury that cannot be adequately compensated in damages, in that I will be kept out of an elected public office to which I believe I was validly elected for a period of the term of office or a substantial part thereof, notwithstanding a subsequently successful Petition.\n\n10. That the balance of convenience favours the grant of the orders sought in that the village has continued to function without a sworn-in Chairperson since the election, so that maintaining that position pending determination of the Petition occasions no real prejudice to the Respondents, whereas allowing the swearing-in to proceed will render my Petition nugatory.\n\n11. That I am able and willing to avail the video recordings, the tally/count records of my polling agents and any witnesses to this Honourable Court in support of the Petition and this application.",
+      "fields": [],
+      "instruction": "Irreparable injury is pleaded in the public-office limb, not the pecuniary limb; balance of convenience is pleaded both ways (status quo vs nugatory petition); the undertaking to produce recordings and tallies goes to the probability of showing a prima facie case."
+    },
+    {
+      "id": "section-5",
+      "heading": "Undertaking, jurat and annexures",
+      "text": "12. That I swear this affidavit in support of my application for a temporary injunction restraining the Respondents from swearing in, clearing for swearing-in, installing or recognising the 1st Respondent as the validly elected {{office}} of {{village}}, {{parish}} Parish, {{sub-county}}, {{district}} District, pending the hearing and final determination of the Petition or until further order of this Honourable Court.\n\nDATED at {{station}} this {{day}} day of {{month}}, 20XX.\n\n________________________\nDEPONENT\n\nSWORN at {{station}} before me this {{day}} day of {{month}}, 20XX.\n\n________________________\nAUTHORISED COMMISSIONER FOR OATHS\n\nANNEXURES:\nA. The 2nd Respondent’s clearance letter (Ref {{reference}}).\nB. The accompanying schedule of LC1 chairpersons cleared for swearing-in, showing {{village}}.\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "office",
+        "village",
+        "parish",
+        "sub-county",
+        "district",
+        "station",
+        "day",
+        "month",
+        "station",
+        "day",
+        "month",
+        "reference",
+        "village",
+        "filing details"
+      ],
+      "instruction": "The undertaking and the annexures are itemised; the jurat is before an authorised commissioner for oaths; the injunction sought is interlocutory, pending the petition, and never extends beyond what the application asks for."
+    }
+  ],
+  "safety": "Affidavit template only. Swear before an authorised commissioner for oaths; annex the actual clearance letter and schedule (A and B); disclose all sources of information; do not overstate the video evidence; interlocutory relief is discretionary; not legal advice.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
