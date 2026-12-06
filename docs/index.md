@@ -251,6 +251,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 
 - [Notice of appeal (worked format)](guides/notice-of-appeal-civil.md) | Notice of appeal within the prescribed time.
 - [Notice of appeal (administrator of estate matter)](guides/notice-of-appeal-estate.md) | Notice of appeal in an administrator-of-estate suit.
+- [Notice of appeal (from a ruling in an application)](guides/notice-of-appeal-ruling.md) | Notice of appeal against a ruling and orders in a miscellaneous application.
 - [Memorandum of appeal](guides/memorandum-of-appeal.md) | Memorandum of appeal with grounds in numbered propositions.
 - [Record of appeal](guides/record-of-appeal.md) | Record of appeal for lodging/transmission.
 - [Notice of withdrawal of appeal](guides/notice-of-withdrawal-of-appeal.md) | Withdrawal of an appeal.
