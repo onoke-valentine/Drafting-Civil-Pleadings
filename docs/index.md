@@ -209,6 +209,8 @@ Additional anonymised exemplars for common civil filing types, in the same style
 ### Applications and supporting affidavits
 
 - [Notice of motion (worked format)](guides/notice-of-motion-civil.md) | Generic interlocutory notice of motion.
+- [Notice of motion (variation of a child maintenance order)](guides/notice-of-motion-maintenance-variation.md) | Varying a child maintenance order for changed circumstances; arrears; best interests.
+- [Notice of motion (rejection and dismissal of the plaint)](guides/notice-of-motion-dismissal-plaint.md) | Public authority; rejection under Order 7 rule 11 and dismissal under s.98 CPA; filing fees.
 - [Notice of motion (ex parte)](guides/notice-of-motion-ex-parte.md) | Ex parte notice of motion.
 - [Notice of motion for stay of execution](guides/notice-of-motion-stay-execution.md) | Stay of execution pending appeal or other event.
 - [Chamber summons (worked format)](guides/chamber-summons-civil.md) | Generic chamber summons.
@@ -222,6 +224,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Application to add parties](guides/application-to-add-parties.md) | Adding, joining or substituting parties.
 - [Affidavit in reply](guides/affidavit-in-reply.md) | Affidavit confined to answering new matter in reply.
 - [Affidavit in reply (opposing enlargement of time to appeal)](guides/affidavit-in-reply-appeal-enlargement.md) | Opposing enlargement: delay, a withdrawn application and finality.
+- [Affidavit in reply to a notice of motion in an election petition](guides/affidavit-election-petition-reply.md) | Procedural stage, characterisation of filings and ECCMIS e-service.
 - [Affidavit in rejoinder](guides/affidavit-in-rejoinder.md) | Affidavit confined to answering new matter in rejoinder.
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
@@ -252,6 +255,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Default judgment](guides/default-judgment-civil.md) | Court-issued default judgment.
 - [Interlocutory judgment](guides/interlocutory-judgment.md) | Court-issued interlocutory judgment.
 - [Order (worked format)](guides/order-civil.md) | Court-issued/drawn order of court.
+- [Ruling (application to appoint an arbitrator)](guides/ruling-arbitration-appointment.md) | Party autonomy; 20-day window; referral to the designated appointing authority.
 
 ### Appeals
 
