@@ -165,6 +165,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 ### Starting suits and petitions
 
 - [Plaint (worked format)](guides/plaint-civil.md) | Additional worked format for the ordinary plaint.
+- [Plaint (money lender’s claim)](guides/plaint-money-lending.md) | Money-lender’s suit against a defaulting borrower.
 - [Specially endorsed plaint](guides/specially-endorsed-plaint.md) | Specially endorsed plaint for liquidated demands.
 - [Plaint under summary procedure](guides/plaint-under-summary-procedure.md) | Plaint under summary procedure.
 - [Amended plaint](guides/amended-plaint.md) | Amended plaint after amendment or by order.
@@ -183,6 +184,8 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Submissions on preliminary objections](guides/submissions-on-preliminary-objections.md) | Submissions on preliminary objections.
 - [Written preliminary objection](guides/written-preliminary-objection.md) | Written preliminary objection (point of law).
 - [Submissions on arbitration](guides/submissions-on-arbitration.md) | Submissions in arbitration proceedings.
+- [Written submissions (vehicle-security loan appeal)](guides/submissions-vehicle-loan-appeal.md) | Lender’s appeal: valuation, special damages and double compensation.
+- [Written submissions (arbitration-clause jurisdiction objection)](guides/submissions-arbitration-jurisdiction.md) | Mandatory arbitration clause as a jurisdictional bar.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 
 ### Responding and preparing for hearing
@@ -195,6 +198,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Conferencing notes](guides/conferencing-notes.md) | Counsel’s conferencing notes.
 - [Mediation case summary](guides/mediation-summary.md) | Mediation case summary.
 - [Trial bundle (worked format)](guides/trial-bundle.md) | Indexed and paginated trial bundle.
+- [Trial bundle (landlord and tenant rent arrears matter)](guides/trial-bundle-tenancy.md) | Indexed bundle for a rent-arrears suit with computation.
 - [List of authorities (worked format)](guides/list-of-authorities.md) | Party’s list of authorities.
 - [Summary of evidence (worked format)](guides/summary-of-evidence-additional.md) | Summary of evidence for case management.
 
@@ -213,9 +217,11 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Application for inspection](guides/application-for-inspection.md) | Inspection of property or documents.
 - [Application for substituted service](guides/application-for-substituted-service.md) | Substituted service where ordinary service fails.
 - [Application for leave to appear and defend](guides/application-for-leave-to-appear-and-defend.md) | Leave to appear and defend a summary suit.
+- [Notice of motion (leave to appear and defend; wrong joinder)](guides/application-for-leave-to-defend-wrong-joinder.md) | Unconditional leave; wrong joinder; separate affidavits.
 - [Application for leave to appeal](guides/application-for-leave-to-appeal.md) | Leave to appeal where leave is required.
 - [Application to add parties](guides/application-to-add-parties.md) | Adding, joining or substituting parties.
 - [Affidavit in reply](guides/affidavit-in-reply.md) | Affidavit confined to answering new matter in reply.
+- [Affidavit in reply (opposing enlargement of time to appeal)](guides/affidavit-in-reply-appeal-enlargement.md) | Opposing enlargement: delay, a withdrawn application and finality.
 - [Affidavit in rejoinder](guides/affidavit-in-rejoinder.md) | Affidavit confined to answering new matter in rejoinder.
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
@@ -252,6 +258,8 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Notice of appeal (worked format)](guides/notice-of-appeal-civil.md) | Notice of appeal within the prescribed time.
 - [Notice of appeal (administrator of estate matter)](guides/notice-of-appeal-estate.md) | Notice of appeal in an administrator-of-estate suit.
 - [Notice of appeal (from a ruling in an application)](guides/notice-of-appeal-ruling.md) | Notice of appeal against a ruling and orders in a miscellaneous application.
+- [Notice of appeal (public authority; property-interest orders)](guides/notice-of-appeal-public-authority.md) | Public authority appeals property-interest orders; many respondents.
+- [Memorandum of appeal (appeal against part of a judgment)](guides/memorandum-of-appeal-part-judgment.md) | Appeal limited to parts of a judgment, with costs below.
 - [Memorandum of appeal](guides/memorandum-of-appeal.md) | Memorandum of appeal with grounds in numbered propositions.
 - [Record of appeal](guides/record-of-appeal.md) | Record of appeal for lodging/transmission.
 - [Notice of withdrawal of appeal](guides/notice-of-withdrawal-of-appeal.md) | Withdrawal of an appeal.

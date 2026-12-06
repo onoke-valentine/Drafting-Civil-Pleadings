@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.1",
+  "id": "submissions-vehicle-loan-appeal",
+  "title": "Written submissions (vehicle-security loan appeal)",
+  "jurisdiction": "Uganda",
+  "purpose": "Written submissions by a lender-appellant to a first appellate court: vehicle valuation versus depreciation, special damages strictly proved and the prohibition on double compensation; party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "appeal number",
+    "year",
+    "suit number",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "signature",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL APPEAL NO. {{appeal number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{year}})\n\n{{applicant}} .................................. APPELLANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nWRITTEN SUBMISSIONS",
+      "fields": [
+        "court",
+        "station",
+        "appeal number",
+        "year",
+        "suit number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the record; identify the appeal; the heading in block capitals names the instrument; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Background facts",
+      "text": "1.0 The respondent applied for and received a loan from the appellant in or around [month] 20XX, to be used for [purpose].\n\n2.0 Before issuing the loan, the vehicle pledged as security was valued at [valuation figure] open market value and [valuation figure] forced sale value.\n\n3.0 The respondent defaulted; the appellant invoked the loan agreement and appointed a bailiff who impounded the pledged vehicle; the vehicle was subsequently sold and the proceeds deposited on the loan account.\n\n4.0 The respondent sued the appellant (and/or the bailiff) and the court below awarded the respondent, among other things, [award figure] as the estimated market value of the vehicle, [award figure] per week from the date of default as lost earnings, and found that the respondent had proved special damages.\n\n5.0 The appellant lodged this appeal [number of grounds] against the award of damages and the finding on special damages.",
+      "fields": [],
+      "instruction": "Background is a bare chronology tied to the record (pleadings, valuations, agreements, the judgment); cite the record by page and paragraph; do not argue here - the arguments live under the grounds; keep the chronology agreed or agreed subject to objections."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds of appeal",
+      "text": "1. The learned trial judge erred in law and fact by awarding [award figure] to the respondent as the estimated market value of the motor vehicle.\n\n2. The learned trial judge erred in fact by awarding lost earnings to the respondent at [figure] per week from the date of default, without evidence and without a factual basis.\n\n3. The learned trial judge erred in fact when she held that the respondent had proved special damages.\n\n4. The learned trial judge erred in law and fact when she omitted to consider vital evidence adduced by the appellant and thereby arrived at an erroneous finding.",
+      "fields": [],
+      "instruction": "Plead each ground as one discrete error; keep the grounds identical to those set out in the memorandum of appeal; do not add new grounds in submissions; verify the record references in each ground."
+    },
+    {
+      "id": "section-4",
+      "heading": "Resolution of the grounds",
+      "text": "The first appellate court is required to re-evaluate, re-examine and re-weigh all the evidence on record and to arrive at its own independent conclusions of fact and law on the appealed findings.\n\nGROUND 1: [the analysis. Compare the valuation evidence (pre-assessment, expert report) with the award. Address depreciation, the vehicle’s age and use, the countersigned valuation, and the expert evidence. State why the court below was wrong to adopt the pre-assessment value.]\n\nGROUNDS 2 & 3: [the analysis. Special damages must be specifically pleaded and strictly proved; identify the evidence relied on (or absent) - audited books, tax returns, bank statements, operator contracts; address contemporaneous records and cross-examination admissions; address the risk of double compensation where both the asset value and lost earnings are awarded.]\n\nGROUND 4: [the analysis. Identify the omitted vital evidence (financial records, deposits, the valuer’s report) and show how its omission distorted the outcome.]",
+      "fields": [],
+      "instruction": "Cite the record precisely (page, paragraph, exhibit); cite the first appellate court authority for re-evaluation; cite the special-damages authorities (specifically pleaded and strictly proved); do not argue authorities that cannot be verified; address each ground in turn in the order pleaded and no other."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayers sought",
+      "text": "The appellant humbly prays that this Honourable Court be pleased to:\n\n1. Allow the appeal.\n\n2. Substitute the award of [figure] as the market value of the vehicle with an order for refund based on the valuation at disposal, less outstanding liabilities.\n\n3. Set aside the award of [figure] per week as lost earnings for lack of strict proof.\n\n4. Order the respondent to bear the costs of this appeal and of the proceedings in the court below.",
+      "fields": [],
+      "instruction": "Prayers must follow the grounds one-to-one; a successful appellant is entitled to costs unless the court directs otherwise; verify the costs position in the memorandum and here; do not pray for reliefs not grounded in the appeal."
+    },
+    {
+      "id": "section-6",
+      "heading": "Execution and filing",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\nCOUNSEL FOR THE APPELLANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "signature",
+        "filing details"
+      ],
+      "instruction": "Insert the actual date, place, signer and capacity; a placeholder is not a signature; do not execute, file or serve any instrument on behalf of another person without due authority; file within the time and in the form fixed by the appellate rules; serve with proof of service on every party."
+    }
+  ],
+  "safety": "Submissions template only. Not legal advice; verify the first appellate court rule on re-evaluation, the strict-proof authorities for special damages, every authority cited and the record references before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

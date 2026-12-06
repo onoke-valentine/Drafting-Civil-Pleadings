@@ -69,6 +69,14 @@ from . import worked_order_civil
 from . import worked_notice_of_appeal_civil
 from . import worked_notice_of_appeal_estate
 from . import worked_notice_of_appeal_ruling
+from . import worked_notice_of_appeal_public_authority
+from . import worked_memorandum_of_appeal_part_judgment
+from . import worked_submissions_vehicle_loan_appeal
+from . import worked_affidavit_in_reply_appeal_enlargement
+from . import worked_trial_bundle_tenancy
+from . import worked_plaint_money_lending
+from . import worked_application_for_leave_to_defend_wrong_joinder
+from . import worked_submissions_arbitration_jurisdiction
 from . import worked_memorandum_of_appeal
 from . import worked_record_of_appeal
 from . import worked_notice_of_withdrawal_of_appeal
@@ -86,7 +94,7 @@ from . import worked_consent_civil
 from . import worked_licence_civil
 from . import worked_unclassified_filing
 
-WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'unclassified-filing']
+WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'unclassified-filing']
 
 WORKED_FORMAT_SECTIONS = {
     'plaint-civil': worked_plaint_civil.SECTIONS,
@@ -153,6 +161,14 @@ WORKED_FORMAT_SECTIONS = {
     'notice-of-appeal-civil': worked_notice_of_appeal_civil.SECTIONS,
     'notice-of-appeal-estate': worked_notice_of_appeal_estate.SECTIONS,
     'notice-of-appeal-ruling': worked_notice_of_appeal_ruling.SECTIONS,
+    'notice-of-appeal-public-authority': worked_notice_of_appeal_public_authority.SECTIONS,
+    'memorandum-of-appeal-part-judgment': worked_memorandum_of_appeal_part_judgment.SECTIONS,
+    'submissions-vehicle-loan-appeal': worked_submissions_vehicle_loan_appeal.SECTIONS,
+    'affidavit-in-reply-appeal-enlargement': worked_affidavit_in_reply_appeal_enlargement.SECTIONS,
+    'trial-bundle-tenancy': worked_trial_bundle_tenancy.SECTIONS,
+    'plaint-money-lending': worked_plaint_money_lending.SECTIONS,
+    'application-for-leave-to-defend-wrong-joinder': worked_application_for_leave_to_defend_wrong_joinder.SECTIONS,
+    'submissions-arbitration-jurisdiction': worked_submissions_arbitration_jurisdiction.SECTIONS,
     'memorandum-of-appeal': worked_memorandum_of_appeal.SECTIONS,
     'record-of-appeal': worked_record_of_appeal.SECTIONS,
     'notice-of-withdrawal-of-appeal': worked_notice_of_withdrawal_of_appeal.SECTIONS,
@@ -236,6 +252,14 @@ WORKED_FORMAT_SAFETY = {
     'notice-of-appeal-civil': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
     'notice-of-appeal-estate': 'Notice template only. Not legal advice; verify the decision appealed from, the appellate court, the time limits and the service requirements before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.',
     'notice-of-appeal-ruling': 'Notice template only. Not legal advice; verify the ruling appealed from, whether leave is required, the time limits and the service requirements (including service on the Registrar of the appellate court) before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.',
+    'notice-of-appeal-public-authority': 'Notice template only. Not legal advice; verify the orders appealed against, whether leave is required, the time limits and service on every respondent and the Registrar of the appellate court before issuing or serving. The lodged endorsement is completed by the authorised officer of the court.',
+    'memorandum-of-appeal-part-judgment': 'Memorandum template only. Not legal advice; verify the precise parts appealed, the tie between each ground and the findings below, leave for interlocutory aspects, the time limits and service before filing. The lodged endorsement is completed by the court officer.',
+    'submissions-vehicle-loan-appeal': 'Submissions template only. Not legal advice; verify the first appellate court rule on re-evaluation, the strict-proof authorities for special damages, every authority cited and the record references before filing.',
+    'affidavit-in-reply-appeal-enlargement': 'Affidavit template only. Not legal advice; execute only before an authorised commissioner for oaths; verify the enlargement-of-time principles, the disclosed filing history (including any withdrawn application) and the costs position before filing.',
+    'trial-bundle-tenancy': 'Schedule/list template only. Not legal advice; verify the directions on bundles (indexing, pagination, copies), witness and annexure formalities, and every enactment and authority cited before lodging or serving.',
+    'plaint-money-lending': 'Plaint template only. Not legal advice and not a filed document; verify the money-lending legislation in force, limitation, the interest basis, and every enactment cited before filing.',
+    'application-for-leave-to-defend-wrong-joinder': 'Advocate/party-drawn application template only. Not legal advice and not a filed document; verify the summary-suit rules, the service and hearing directions and the required affidavits before filing.',
+    'submissions-arbitration-jurisdiction': 'Submissions template only. Not legal advice and not a filed document; verify the arbitration legislation in force, the mandatory character of the clause, and every authority cited for standing before filing; consider stay versus dismissal.',
     'memorandum-of-appeal': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
     'record-of-appeal': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'notice-of-withdrawal-of-appeal': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
@@ -574,6 +598,46 @@ WORKED_FORMAT_TEMPLATES = {
         'title': 'Notice of appeal (from a ruling in an application)',
         'description': 'Notice of appeal by applicants in a miscellaneous application, appealing the ruling and orders to the Court of Appeal, with service on the respondent and the Registrar of the appellate court and the court lodgement endorsement; party/advocate-drawn; not court-issued.',
         'fields': ['court', 'station', 'appeal number', 'year', 'application number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'notice-of-appeal-public-authority': {
+        'title': 'Notice of appeal (public authority; property-interest orders)',
+        'description': 'Notice of appeal by a public authority against orders protecting stallholders’ proprietary and beneficial interests in a public market, with a schedule of the many respondents and service on every respondent and the Registrar of the appellate court; party/advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'appeal number', 'year', 'application number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'memorandum-of-appeal-part-judgment': {
+        'title': 'Memorandum of appeal (appeal against part of a judgment)',
+        'description': 'Memorandum of appeal against part of a judgment: the findings on cause of action, on evaluation of the evidence and on costs; numbered grounds and prayers including costs in the courts below; party/advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'appeal number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'submissions-vehicle-loan-appeal': {
+        'title': 'Written submissions (vehicle-security loan appeal)',
+        'description': 'Written submissions by a lender-appellant to a first appellate court: vehicle valuation versus depreciation, special damages strictly proved and the prohibition on double compensation; party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'appeal number', 'year', 'suit number', 'applicant', 'respondent', 'day', 'month', 'signature', 'filing details'],
+    },
+    'affidavit-in-reply-appeal-enlargement': {
+        'title': 'Affidavit in reply (opposing enlargement of time to appeal)',
+        'description': 'Respondent’s affidavit in reply to an application to enlarge the time within which to appeal: electronic-filing excuses without proof, a withdrawn earlier application and finality after prolonged litigation; party-drawn; executed before an authorised commissioner.',
+        'fields': ['court', 'station', 'application number', 'suit number', 'year', 'applicant', 'respondent', 'deponent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'trial-bundle-tenancy': {
+        'title': 'Trial bundle (landlord and tenant rent arrears matter)',
+        'description': 'Trial bundle for a landlord and tenant suit: indexed and paginated compilation with tenancy-agreement annexures, arrears computation and an authorities list; party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'filing details'],
+    },
+    'plaint-money-lending': {
+        'title': 'Plaint (money lender’s claim)',
+        'description': 'Plaint by a registered money-lending company against a defaulting borrower: advance, agreed interest and penalties, annexed loan agreement, and prayers for payment with interest and costs; party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'filing details', 'day', 'month', 'signature'],
+    },
+    'application-for-leave-to-defend-wrong-joinder': {
+        'title': 'Notice of motion (leave to appear and defend; wrong joinder)',
+        'description': 'Application under the summary-suit rules for unconditional leave to appear and defend, on grounds including wrong joinder and no dealings with the applicant said to be a manager; party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'submissions-arbitration-jurisdiction': {
+        'title': 'Written submissions (arbitration-clause jurisdiction objection)',
+        'description': 'Defendant’s written submissions contending the court lacks jurisdiction because a mandatory arbitration clause bars court action on civil rights, save legal interpretation; party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'signature', 'filing details'],
     },
     'memorandum-of-appeal': {
         'title': 'Memorandum of appeal',
