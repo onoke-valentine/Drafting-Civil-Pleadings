@@ -54,7 +54,7 @@
     {
       "id": "section-4",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nLODGED IN THE COURT THIS {{day}} DAY OF {{month}}, 20{{year}}\n\n____________________________\nREGISTRAR / OFFICER OF THE COURT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nLODGED IN THE COURT THIS {{day}} DAY OF {{month}}, {{year}}\n\n____________________________\nREGISTRAR / OFFICER OF THE COURT\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

@@ -63,7 +63,7 @@ LLLL:
 ### 3. Signature and seal
 
 ```text
-GIVEN Under my hand and seal of this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN Under my hand and seal of this Honourable Court this {{day}} day of {{month}}, {{year}}.
 
 ________________________
 REGISTRAR

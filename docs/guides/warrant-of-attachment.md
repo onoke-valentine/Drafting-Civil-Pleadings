@@ -65,7 +65,7 @@ YOU ARE FURTHER COMMANDED to file a return of this warrant within [x] days, show
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

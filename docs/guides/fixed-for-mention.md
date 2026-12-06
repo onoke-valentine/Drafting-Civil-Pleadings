@@ -57,7 +57,7 @@ The parties or their advocates are required to attend on the date so fixed. Any 
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

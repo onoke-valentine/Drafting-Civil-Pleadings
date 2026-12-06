@@ -93,7 +93,7 @@ DATED at {{place}} this {{day}} day of {{month}}, {{year}}.
 ____________________________
 COUNSEL FOR THE APPLICANT
 
-GIVEN under my hand and seal of this Honourable Court this ____ day of ____________ 20{{year}}.
+GIVEN under my hand and seal of this Honourable Court this ____ day of ____________ {{year}}.
 
 ____________________________
 {{magistrate or registrar}}

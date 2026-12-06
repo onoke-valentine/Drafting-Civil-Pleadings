@@ -55,7 +55,7 @@ WHEREAS costs are payable by [party] to [party] under the [judgment/decree dated
 3. Items disallowed are: [list, or “none”].
 Remarks: [if any].
 
-4. This certificate is sealed and signed by me as Taxing Officer of this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+4. This certificate is sealed and signed by me as Taxing Officer of this Honourable Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 TAXING OFFICER
@@ -70,7 +70,7 @@ TAXING OFFICER
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

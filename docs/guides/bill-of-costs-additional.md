@@ -77,7 +77,7 @@ TOTAL: UGX [amount]
 ### 3. Certificate
 
 ```text
-I certify that the above is a true and correct bill of the costs properly incurred by [party] in the above matter, and that no disbursement included therein has been allowed in any other bill of costs. Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+I certify that the above is a true and correct bill of the costs properly incurred by [party] in the above matter, and that no disbursement included therein has been allowed in any other bill of costs. Dated at {{station}} this {{day}} day of {{month}}, {{year}}.
 ```
 
 → **Fill / review:** The certifying advocate signs and dates the bill; double recovery across bills is not permitted; the bill must reconcile to the receipts (annexure “B”) to the shilling.
@@ -87,7 +87,7 @@ I certify that the above is a true and correct bill of the costs properly incurr
 ### 4. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

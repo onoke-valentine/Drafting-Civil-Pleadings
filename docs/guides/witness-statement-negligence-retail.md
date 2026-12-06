@@ -258,7 +258,7 @@ v) Interest on (i), (iii) and (iv) above from the date of filing until final pay
 
 vi) Any other relief deemed fit by this honourable court.
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ________________________
 WITNESS

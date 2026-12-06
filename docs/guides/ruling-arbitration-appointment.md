@@ -170,7 +170,7 @@ Accordingly, it is hereby ordered that:
 
 I so order.
 
-Dated, signed and delivered electronically this {{day}} day of {{month}}, 20{{year}}.
+Dated, signed and delivered electronically this {{day}} day of {{month}}, {{year}}.
 
 ________________________
 [JUDGE]

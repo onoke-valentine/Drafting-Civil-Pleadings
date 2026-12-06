@@ -53,7 +53,7 @@ TAKE FURTHER NOTICE that:
 2. The [party] confirms the change and the undersigned holds the original file.
 3. Costs of any work until date of change are a matter between the [party] and the former advocate.
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 INCOMING ADVOCATE
@@ -67,7 +67,7 @@ INCOMING ADVOCATE
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

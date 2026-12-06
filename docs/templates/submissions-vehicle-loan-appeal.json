@@ -65,7 +65,7 @@
     {
       "id": "section-6",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\nCOUNSEL FOR THE APPELLANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\nCOUNSEL FOR THE APPELLANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

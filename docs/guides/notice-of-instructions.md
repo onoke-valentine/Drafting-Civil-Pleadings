@@ -53,7 +53,7 @@ TAKE FURTHER NOTICE that:
 2. All future communications and service in this matter are to be addressed to the undersigned at the address stated below.
 3. The undersigned is authorised to receive service of all documents on behalf of the party.
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 ADVOCATE FOR THE [PARTY]
@@ -67,7 +67,7 @@ ADVOCATE FOR THE [PARTY]
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

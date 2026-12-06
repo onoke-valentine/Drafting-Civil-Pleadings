@@ -72,7 +72,7 @@
     {
       "id": "section-8",
       "heading": "Orders",
-      "text": "Accordingly, it is hereby ordered that:\n\n1. The parties are hereby given twenty (20) days from the date of this Ruling to agree on an arbitrator. In the event of failure, either party shall submit a written request to NNNN as an appointing authority under the Arbitration and Conciliation Act to appoint an arbitrator.\n\n2. Each party shall meet its costs of this application.\n\nI so order.\n\nDated, signed and delivered electronically this {{day}} day of {{month}}, 20{{year}}.\n\n________________________\n[JUDGE]\nJUDGE\n\n[day/month/20XX]\n\nDelivered via ECCMIS - under the Judicature (Electronic Filing, Service and Transmission of Proceedings) Rules, 2025.",
+      "text": "Accordingly, it is hereby ordered that:\n\n1. The parties are hereby given twenty (20) days from the date of this Ruling to agree on an arbitrator. In the event of failure, either party shall submit a written request to NNNN as an appointing authority under the Arbitration and Conciliation Act to appoint an arbitrator.\n\n2. Each party shall meet its costs of this application.\n\nI so order.\n\nDated, signed and delivered electronically this {{day}} day of {{month}}, {{year}}.\n\n________________________\n[JUDGE]\nJUDGE\n\n[day/month/20XX]\n\nDelivered via ECCMIS - under the Judicature (Electronic Filing, Service and Transmission of Proceedings) Rules, 2025.",
       "fields": [
         "day",
         "month",

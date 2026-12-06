@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.1",
+  "id": "affidavit-in-reply-customary-land",
+  "title": "Affidavit in reply (customary land - bona fide occupants and customary heirship)",
+  "jurisdiction": "Uganda",
+  "purpose": "First respondent’s affidavit in reply in a land application: occupation since 1979/1981/1995 (over 12 years before the 1995 Constitution); the ssamba-man cemetery volunteer, not an employee; the coerced 50-decimal offer and thumbprinted document (structure abandoned at wallplate level); the single pre-dispute sale of 57 decimals (9 February 20XX); status quo and balance of convenience pending the head suit. Party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "suit year",
+    "applicants",
+    "respondents",
+    "deponent",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{suit year}})\n\n1. {{applicants}} … APPLICANTS\nVERSUS\n1. {{respondents}} … RESPONDENTS\n\nAFFIDAVIT IN REPLY",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "suit year",
+        "applicants",
+        "respondents"
+      ],
+      "instruction": "Insert the court, the station, the application number and the parties exactly as they appear on the court record; the affidavit is sworn by the 1st respondent for himself and on authority for the 2nd to 4th respondents (Annexure “A”); never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent and authority to swear",
+      "text": "I, {{deponent}}, of c/o [FIRM], 4th Floor, [BUILDING], [ADDRESS], P.O. Box [NUMBER], KAMPALA, do solemnly state on oath that:\n\n1. I am an adult Ugandan male of sound mind and the 1st Respondent in this matter, with knowledge surrounding the facts before this Court, and I swear this affidavit in this capacity.\n\n2. This affidavit is sworn on my own and on behalf of the 2nd, 3rd and 4th Respondents, whose relevant authority is annexed hereto marked “A”. (Annexure “A” is the authority to swear, signed and thumbprinted by the 2nd, 3rd and 4th Respondents, declaring that they have the controverting facts in the matter and authorising the 1st Respondent to swear the affidavit on their behalf.)\n\n3. With the help of our lawyers of [FIRM], I have read and understood the contents of the Chamber Summons and its supporting affidavit. In reply to the same I state as follows:",
+      "fields": [
+        "deponent"
+      ],
+      "instruction": "Identify the deponent; annex the authority-to-swear as “A”; state the translator’s role if the deponent is not a fluent reader of English (Annexure “B”, certificate of translation); never swear for co-respondents without the annexed authority."
+    },
+    {
+      "id": "section-3",
+      "heading": "Reply to the applicants’ account of the cemetery caretakers",
+      "text": "4. The contents of paragraphs 1, 2, 3 and 4 of the affidavit in support are noted.\n\n5. I reply to paragraph 5 of the affidavit in support: our grandfather was not employed as a “ssamba man” by the late [NAME]. The former tended to the cemetery on a voluntary basis as a relative of the Applicants’ grandfather [NAME].\n\n6. In further reply to paragraph 5 of the affidavit in support, [NAME] became a customary heir to his deceased father [NAME] when [NAME] was already on the suit land.\n\n7. In reply to paragraph 6 of the affidavit in support, [NAME] died not in 1988 as alleged, but in or about 1981. The 3rd Respondent and I were born and raised on the suit land with our parents. [NAME], the 4th Respondent under whom we claim an interest in the suit land, lived in a house they took over from the late [NAME].\n\n8. The contents of paragraph 7 of the affidavit in support are denied. In reply, the late [NAME] started visiting the suit land in or about 1979 when his father’s health began deteriorating. [NAME] took over occupation of the suit land upon the demise of his father in or about 1981. None of the Applicants was on Plot [NUMBER] of the suit land by then.\n\n9. In further reply to paragraphs 7 and 9 of the supporting affidavit, [NAME] took over occupation of the suit land upon the demise of his father. He equally took over occupancy of the house in which [NAME] resided. [NAME] simply continued with tending to the said cemetery, as the same contained the remains of his father, and as a good gesture to [NAME], the two being clansmen belonging to the [CLAN] clan. In doing so, [NAME] expected no pay.\n\n10. In response to paragraph 8 of the affidavit in support, I was born when my father [NAME] was already in occupation of the suit land.\n\n11. My father [NAME] passed on in or about 1995. I, being his customary heir, continued to take care of the cemetery as [NAME] helped my deceased father do so in his lifetime. Just like my father, I performed the said role not expecting pay.",
+      "fields": [],
+      "instruction": "Answer paragraph by paragraph in the order the applicants raise them; distinguish employment from volunteer service; fix the dates (1979, 1981, 1995) as the respondents best recall them; state that the volunteer role was never for pay; the customary heirship is the hinge of the claim."
+    },
+    {
+      "id": "section-4",
+      "heading": "Reply on co-existence, the 50-decimal offer and the house",
+      "text": "12. I deny the contents of paragraph 11 of the supporting affidavit. In reply, the 2nd Respondent and I were born on the suit land. The 4th Respondent is our mother, who came onto the suit land together with our elder siblings, including the 2nd Respondent. A majority of our elder siblings have since passed on. At all material times, up until the Applicants started demanding that we vacate the suit land, our two families co-existed harmoniously; in fact we referred to their father [NAME] as an elder brother. This is the impression instilled in us by our parents from childhood.\n\n13. In reply to paragraphs 12, 13 and 14 of the supporting affidavit, the offer of 50 decimals and the accompanying hand-out of UGX 2,000,000/= were pushed down my throat after hesitation on my side. This offer excluded the 2nd, 3rd, 4th and 5th Respondents, with whom we possess the suit land. When I hesitated, the 1st Applicant threatened that I would leave empty-handed if I did not accept the offer, as we would not win them in any Court of law.\n\n14. In further reply to paragraphs 12, 13 and 14 of the supporting affidavit, the 1st, 2nd, 3rd and 4th Applicants isolated me from the 2nd, 3rd and 4th Respondents, read to me a document to which I was asked to append my thumbprint. No sooner had I started building a house on the 50 decimals, as per my agreement with the 1st, 2nd, 3rd and 4th Applicants, than I was advised by a friend, [NAME], that I had been tricked into placing my thumbprint so as to betray my said relatives and leave them stranded.\n\n15. In final reply to paragraphs 12, 13 and 14 of the supporting affidavit, the said offer was conditional, for I was required to vacate the suit land and move on to the 50 decimals, prompting the question: if I vacate the suit land and move to the 50 decimals just a few meters away, what happens to my relatives?\n\n16. In reply to paragraph 15 of the affidavit in support, having received the said advice and suspected bad faith in the entire arrangement, I abandoned the structure I had started building on the 50 decimals. That structure is at wallplate level.",
+      "fields": [],
+      "instruction": "Plead the coercion and isolation story exactly as it happened, paragraph by paragraph; the thumbprint document was read to the deponent, who is a thumb-printer; the abandoned structure at wallplate level is physical evidence; do not embellish; disclose the friend’s advice as a source."
+    },
+    {
+      "id": "section-5",
+      "heading": "Reply on the land, the sale of 57 decimals and bona fide occupancy",
+      "text": "17. It is true that the suit land is part and parcel of Plot [NUMBER], and until the filing of the head suit we were ignorant of this fact. None of our ancestors under whom we claim the suit land were ever informed about this fact by the [NAME] family.\n\n18. In reply to paragraph 16 of the affidavit in support, the 2nd, 3rd, 4th and [NAME] lay a claim to the suit land as bona fide occupants, having taken possession and control of the same over 12 years prior to the coming into force of the 1995 Constitution (as amended).\n\n19. In further reply to paragraph 16 of the supporting affidavit, [NAME] and our ancestors, through whom we came to own and possess the suit land, were never paid servants of [NAME] and subsequently [NAME]. With the latter two, the former clansmen requested to watch over and regularly tend to the common cemetery. According to the cultural norms governing burial [NAME] clans, [NAME] accepted the request out of [NAME], both of the two are buried in the same cemetery.\n\n20. In final response to paragraph 16 of the supporting affidavit, the suit land is where the 2nd and 4th Respondents have called home since their coming thereon, while the 3rd Respondent and I have known the suit land since our being born thereon.\n\n21. In reply to paragraph 18 of the supporting affidavit, apart from selling approximately 57 decimals of the suit land to a one [NAME], which we did on 9th February 20XX, there is nothing new we have done on the suit land, even when the 3rd Applicant family forcibly extended to their favour boundaries separating us from them. The sale agreement marked [ANNEXURE] attached hereto.\n\n22. In further reply to paragraph 18 of the affidavit in support, I wish to note that the sale referred to in paragraph 21 above took place before the dispute between the Applicants and us regarding the suit land started manifesting.\n\n23. I have been advised by our lawyers, the above mentioned, whose advice I verily believe to be true, that, apart from stopping any further sale and subdivision of the suit land, maintaining status quo and the requirement of balance of convenience would require that the 2nd, 3rd and 4th Respondents and I remain in occupation and user of the part of the unsold part of the suit land until determination of the head suit.",
+      "fields": [],
+      "instruction": "Fix the bona fide occupancy window (possession over 12 years before the 1995 Constitution); plead the single sale (57 decimals, 9 February 20XX) as the only dealing and pre-dispute; plead ignorance of the plot number until suit; conclude with status quo and balance of convenience on counsel’s advice."
+    },
+    {
+      "id": "section-6",
+      "heading": "Prayer, translation certificate and authority to swear",
+      "text": "24. Whatever is stated hereinabove is true to the best of my knowledge and belief, save for the information whose sources are disclosed.\n\nSWORN at {{station}} by the said {{deponent}} this {{day}} day of {{month}}, {{year}}.\n\n________________________\nDEPONENT\n(Thumbprint)\n\nDrawn & Filed by:\n{{filing details}}\n\nCERTIFICATE OF TRANSLATION\n\nI, [TRANSLATOR], being fully conversant with and fluent in both the Luganda and English languages, do hereby certify that I have read over and explained the contents of this affidavit to the deponent, who appeared to have fully understood the same before appending his thumbprint thereon.\n\nASSENTED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________\nTRANSLATOR\n\nDrawn & Filed by:\n{{filing details}}",
+      "fields": [
+        "station",
+        "deponent",
+        "day",
+        "month",
+        "year",
+        "filing details",
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The deponent thumbprints before the translator and commissioner; the translation certificate identifies both languages and is signed by the translator; the authority to swear for co-respondents is Annexure “A”; never let the deponent sign for absent co-respondents."
+    }
+  ],
+  "safety": "Affidavit template only. Not legal advice and not a filed document; verify the bona fide occupancy window, the sale particulars, the authority to swear for co-respondents and the translation certificate before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

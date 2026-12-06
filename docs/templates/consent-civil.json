@@ -35,7 +35,7 @@
     {
       "id": "section-2",
       "heading": "Consent for adoption as consent order",
-      "text": "BY CONSENT of the parties, and without any admission of liability by any party, the parties hereby consent to this Honourable Court making the following order in the above-referenced matter:\n\n1. The matter be and is hereby settled/compromised on the terms set out in the attached agreement dated [date], which terms are incorporated in this order.\n2. The [defendant] shall pay [the sum of UGX [amount] by [date] / do the act described], whereupon [the corresponding obligation] shall be treated as satisfied.\n3. In default of compliance by [date], the [party] is at liberty to apply to this Honourable Court for execution of this consent order, or for any other order as may be just.\n4. The costs of the proceedings are [borne by each party / paid by the defendant/plaintiff on the [scale] basis].\n5. The proceedings be and are hereby marked “Settled by consent” and struck out/withdrawn, save for enforcement of this order.\n\nDated at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nAdvocate for the plaintiff/applicant\n____________________________\nAdvocate for the defendant/respondent",
+      "text": "BY CONSENT of the parties, and without any admission of liability by any party, the parties hereby consent to this Honourable Court making the following order in the above-referenced matter:\n\n1. The matter be and is hereby settled/compromised on the terms set out in the attached agreement dated [date], which terms are incorporated in this order.\n2. The [defendant] shall pay [the sum of UGX [amount] by [date] / do the act described], whereupon [the corresponding obligation] shall be treated as satisfied.\n3. In default of compliance by [date], the [party] is at liberty to apply to this Honourable Court for execution of this consent order, or for any other order as may be just.\n4. The costs of the proceedings are [borne by each party / paid by the defendant/plaintiff on the [scale] basis].\n5. The proceedings be and are hereby marked “Settled by consent” and struck out/withdrawn, save for enforcement of this order.\n\nDated at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nAdvocate for the plaintiff/applicant\n____________________________\nAdvocate for the defendant/respondent",
       "fields": [
         "station",
         "day",
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

@@ -35,7 +35,7 @@
     {
       "id": "section-2",
       "heading": "Notice of change of advocates",
-      "text": "TAKE NOTICE that the undersigned, [name], Advocate of the High Court of Uganda, hereby notifies you that he/she has been instructed to act for the [party] in the above-referenced matter in place of [former advocate name], who ceased to act on [date].\n\nTAKE FURTHER NOTICE that:\n\n1. All service and communications in this matter are to be effected on/to the undersigned at the address below.\n2. The [party] confirms the change and the undersigned holds the original file.\n3. Costs of any work until date of change are a matter between the [party] and the former advocate.\n\nDATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nINCOMING ADVOCATE\n[Address for service]",
+      "text": "TAKE NOTICE that the undersigned, [name], Advocate of the High Court of Uganda, hereby notifies you that he/she has been instructed to act for the [party] in the above-referenced matter in place of [former advocate name], who ceased to act on [date].\n\nTAKE FURTHER NOTICE that:\n\n1. All service and communications in this matter are to be effected on/to the undersigned at the address below.\n2. The [party] confirms the change and the undersigned holds the original file.\n3. Costs of any work until date of change are a matter between the [party] and the former advocate.\n\nDATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nINCOMING ADVOCATE\n[Address for service]",
       "fields": [
         "station",
         "day",
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

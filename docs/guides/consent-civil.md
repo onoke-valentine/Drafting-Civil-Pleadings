@@ -55,7 +55,7 @@ BY CONSENT of the parties, and without any admission of liability by any party, 
 4. The costs of the proceedings are [borne by each party / paid by the defendant/plaintiff on the [scale] basis].
 5. The proceedings be and are hereby marked “Settled by consent” and struck out/withdrawn, save for enforcement of this order.
 
-Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+Dated at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 Advocate for the plaintiff/applicant
@@ -70,7 +70,7 @@ Advocate for the defendant/respondent
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

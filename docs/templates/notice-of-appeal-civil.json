@@ -55,7 +55,7 @@
     {
       "id": "section-4",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

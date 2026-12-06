@@ -74,7 +74,7 @@ This notice shall be served on every party directly affected by the appeal withi
 ### 4. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

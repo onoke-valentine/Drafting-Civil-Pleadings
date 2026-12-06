@@ -45,7 +45,7 @@
     {
       "id": "section-3",
       "heading": "Certificate of completeness",
-      "text": "CERTIFICATE OF COMPLETENESS\nI certify that this bundle contains the documents filed and served in the above matter up to [date] (or: up to and including the close of pleadings/the date of the pre-trial conference), and that no document included is illegible, incomplete or a duplicate.\n\nSigned: ____________________________\nDATE: {{day}} {{month}} 20{{year}}",
+      "text": "CERTIFICATE OF COMPLETENESS\nI certify that this bundle contains the documents filed and served in the above matter up to [date] (or: up to and including the close of pleadings/the date of the pre-trial conference), and that no document included is illegible, incomplete or a duplicate.\n\nSigned: ____________________________\nDATE: {{day}} {{month}} {{year}}",
       "fields": [
         "day",
         "month",
@@ -56,7 +56,7 @@
     {
       "id": "section-4",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

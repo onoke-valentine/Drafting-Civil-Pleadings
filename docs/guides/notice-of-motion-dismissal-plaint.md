@@ -59,7 +59,7 @@ NOTICE OF MOTION
 ### 2. The motion and orders sought
 
 ```text
-Under section 98 of the Civil Procedure Act, Cap. 282, Order 6 rules 28, 29 and 30, Order 2 rules 4 and 6, and Order 7 rule 11(a), (c) and (d) of the Civil Procedure Rules, TAKE NOTICE that on the … day of … 20{{year}}, counsel for the Applicant shall move the Honourable Court for orders that:
+Under section 98 of the Civil Procedure Act, Cap. 282, Order 6 rules 28, 29 and 30, Order 2 rules 4 and 6, and Order 7 rule 11(a), (c) and (d) of the Civil Procedure Rules, TAKE NOTICE that on the … day of … {{year}}, counsel for the Applicant shall move the Honourable Court for orders that:
 
 1. The plaint in Civil Suit {{suit number}} of {{suit year}}, BBBB PLC and 11 others vs AAAA and another, be rejected;
 
@@ -93,13 +93,13 @@ f. did not pay appropriate court filing fees.
 
 2. The respondents have no locus standi to bring the claim.
 
-Dated at {{station}} this 17th day of September 20{{year}}.
+Dated at {{station}} this 17th day of September {{year}}.
 
 ____________________________
 {{signature}}
 COUNSEL FOR THE APPLICANT
 
-GIVEN under my hand and seal of the Court this … day of … 20{{year}}.
+GIVEN under my hand and seal of the Court this … day of … {{year}}.
 
 ____________________________
 ASSISTANT REGISTRAR
@@ -124,7 +124,7 @@ I, {{deponent}}, of AAAA, Plot [ADDRESS], P.O. Box [NUMBER], {{station}}, do tak
 
 2. That I am an Advocate of the High Court and all courts subordinate thereto.
 
-3. That on the 23rd February 20{{suit year}}, the Respondents filed Civil Suit {{suit number}} of {{suit year}}: BBBB PLC and 11 others vs AAAA and another (the Suit). A copy of the plaint is attached and marked “A”.
+3. That on the 23rd February {{suit year}}, the Respondents filed Civil Suit {{suit number}} of {{suit year}}: BBBB PLC and 11 others vs AAAA and another (the Suit). A copy of the plaint is attached and marked “A”.
 
 4. That I have read and understood the plaint attached, the annexures, and other material connected to the Suit, and I have the advice of the [LAW-FIRM], and depose to matters hereto accordingly.
 ```
@@ -264,7 +264,7 @@ Statement of affairs (as at 31 December 20XX) - capital, reserves, assets, liabi
 ### 9. Execution and filing
 
 ```text
-Sworn at {{station}} this {{day}} day of September 20{{suit year}}.
+Sworn at {{station}} this {{day}} day of September {{suit year}}.
 
 ________________________
 {{deponent}} (deponent)

@@ -75,7 +75,7 @@ I certify that this record reproduces the proceedings in the above matter as the
 EXCLUSIONS (if any): [list]
 
 Signed: ____________________________
-DATE: {{day}} {{month}} 20{{year}}
+DATE: {{day}} {{month}} {{year}}
 ```
 
 → **Fill / review:** The certificate identifies omissions and reasons; an incomplete or misleading record may be struck out or the appeal may be deemed withdrawn; verify against the court file below before lodging.
@@ -85,7 +85,7 @@ DATE: {{day}} {{month}} 20{{year}}
 ### 4. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}
