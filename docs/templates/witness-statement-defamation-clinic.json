@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.1",
+  "id": "witness-statement-defamation-clinic",
+  "title": "Witness statement (defamation - clinic operator; recorded utterances and translation)",
+  "jurisdiction": "Uganda",
+  "purpose": "1st Plaintiff’s statement in a defamation suit against a neighbour: certification and 17-year clinic operation; the “witch” utterances in Luganda with an English translation; video recordings retained by the aide; reputational damage as a nurse; loss of clients since the utterances were made in public; signed as evidence in chief. Witness-signed; not court-issued.",
+  "fields": [
+    "station",
+    "suit number",
+    "year",
+    "plaintiff-1",
+    "plaintiff-2",
+    "defendant",
+    "witness",
+    "age",
+    "occupation",
+    "residence",
+    "filing details",
+    "profession",
+    "business type",
+    "place",
+    "years",
+    "witness-2",
+    "day",
+    "month",
+    "person-1",
+    "person-2"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption, witness particulars and capacity",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE CHIEF MAGISTRATE’S COURT OF {{station}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n1. {{plaintiff-1}}\n2. {{plaintiff-2}}........ PLAINTIFFS\nVERSUS\n{{defendant}}........ DEFENDANT\n\nWITNESS STATEMENT OF {{witness}}\n\nNAME: {{witness}}\nAGE: {{age}}\nOCCUPATION: {{occupation}}\nRESIDENCE: {{residence}}\n\nI, {{witness}}, c/o {{filing details}}, do state as follows:\n\n1. That I am a female adult Ugandan of sound mind, resident in {{residence}}, {{occupation}} by profession and the 1st Plaintiff, and I make this witness statement in that capacity. See items 2 and 3 of the trial bundle.",
+      "fields": [
+        "station",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff-1",
+        "plaintiff-2",
+        "defendant",
+        "witness",
+        "witness",
+        "age",
+        "occupation",
+        "residence",
+        "witness",
+        "filing details",
+        "residence",
+        "occupation"
+      ],
+      "instruction": "The witness statement opens with exactly who the witness is, age, occupation and residence; capacity must be the capacity in which the evidence is given; the trial-bundle item reference must match the bundle lodged; do not use a company’s registered name as a witness name."
+    },
+    {
+      "id": "section-2",
+      "heading": "The clinic and the prior incident",
+      "text": "2. That I am a certified {{profession}} who operates a {{business type}} at {{place}}, and I have operated the {{business type}} for the past {{years}} years.\n\n3. I was present when, in 20XX, {{witness-2}}, who later became an aide doing casual work for the {{business type}}, was given a small sum of money by {{witness-2}} for assisting with fetching water; however, {{defendant}} started abusing {{witness-2}} for giving the child the money.",
+      "fields": [
+        "profession",
+        "business type",
+        "place",
+        "business type",
+        "years",
+        "witness-2",
+        "business type",
+        "witness-2",
+        "defendant",
+        "witness-2"
+      ],
+      "instruction": "Establish competence, role and continuity; name the earlier incident precisely but without gratuitous insult; the prior incident explains later hostility only if the court so finds; keep the amount and the child unharmed by any identifying detail."
+    },
+    {
+      "id": "section-3",
+      "heading": "The alleged utterances, original and translation",
+      "text": "4. That on {{day}} {{month}} 20XX, at about 11 a.m. and again at 8 p.m. at {{place}}, {{defendant}} started abusing me in front of my customers and other people, calling me a witch, accusing me of operating as a {{profession}} without the {{profession}} qualifications for my job, of using other people’s academic documents, of having sexual intercourse with {{person-1}} and {{person-2}}, and of wanting to sacrifice her daughter.\n\n5. That as the defendant was abusing me, {{witness-2}} recorded all the events that happened on his phone. (The video recordings will be adduced during the trial.)\n\n6. That {{defendant}} made the utterances in Luganda as follows: “[Luganda utterance as recorded].” The English translation is as follows: “You are a witch; you do not possess the academic qualifications for being a {{profession}}; you even use other people’s academic qualifications; you always have sexual intercourse with {{person-1}} and {{person-2}}; and you wanted to sacrifice my child.”",
+      "fields": [
+        "day",
+        "month",
+        "place",
+        "defendant",
+        "profession",
+        "profession",
+        "person-1",
+        "person-2",
+        "witness-2",
+        "defendant",
+        "profession",
+        "person-1",
+        "person-2"
+      ],
+      "instruction": "The original-language sentence must be preserved verbatim or as read from the recording; the English translation follows immediately; if the wording is disputed, adduce the recording and an agreed translation, or sworn translation by a competent translator; do not paraphrase away the words complained of; do not add epithets that were not said."
+    },
+    {
+      "id": "section-4",
+      "heading": "Impact on reputation and business",
+      "text": "7. That {{defendant}}’s utterances that I am not a qualified {{profession}} and that I used someone else’s academic documents have grossly affected my reputation as a {{profession}}.\n\n8. That {{defendant}}’s utterances that I am not a qualified {{profession}} have negatively affected my business, causing a reduction in the number of clients since the utterances were made in the presence of members of the public.\n\n9. That {{defendant}}’s utterances that I always have sexual intercourse with {{person-1}} and {{person-2}} have grossly affected my reputation.",
+      "fields": [
+        "defendant",
+        "profession",
+        "profession",
+        "defendant",
+        "profession",
+        "defendant",
+        "person-1",
+        "person-2"
+      ],
+      "instruction": "Plead reputational harm and business loss separately and specifically; identify who heard or saw the utterances and where; if damages are sought, the factual basis for the lost clientele belongs here, not only in submissions; avoid inflating with self-serving adjectives."
+    },
+    {
+      "id": "section-5",
+      "heading": "Signature and evidence-in-chief direction",
+      "text": "10. That whatever I have stated herein is true to the best of my knowledge.\n\nDATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________\nWITNESS\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "A witness statement is signed, not sworn; it stands as evidence in chief only if so directed or prescribed; the bundle must contain the signed original; do not swear an affidavit in the same paragraphs unless a rule or order requires it."
+    }
+  ],
+  "safety": "Witness-statement template only. A witness statement is signed, not sworn; it stands as evidence in chief only if directed in the trial directions; preserve the original-language utterance and an agreed or sworn translation; do not swear an affidavit disguised as a witness statement.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
