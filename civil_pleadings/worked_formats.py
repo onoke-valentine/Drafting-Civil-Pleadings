@@ -93,8 +93,12 @@ from . import worked_agreement_civil
 from . import worked_consent_civil
 from . import worked_licence_civil
 from . import worked_unclassified_filing
+from . import worked_notice_of_motion_maintenance_variation
+from . import worked_affidavit_election_petition_reply
+from . import worked_notice_of_motion_dismissal_plaint
+from . import worked_ruling_arbitration_appointment
 
-WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'unclassified-filing']
+WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'notice-of-motion-maintenance-variation', 'affidavit-election-petition-reply', 'notice-of-motion-dismissal-plaint', 'ruling-arbitration-appointment', 'unclassified-filing']
 
 WORKED_FORMAT_SECTIONS = {
     'plaint-civil': worked_plaint_civil.SECTIONS,
@@ -184,6 +188,10 @@ WORKED_FORMAT_SECTIONS = {
     'agreement-civil': worked_agreement_civil.SECTIONS,
     'consent-civil': worked_consent_civil.SECTIONS,
     'licence-civil': worked_licence_civil.SECTIONS,
+    'notice-of-motion-maintenance-variation': worked_notice_of_motion_maintenance_variation.SECTIONS,
+    'affidavit-election-petition-reply': worked_affidavit_election_petition_reply.SECTIONS,
+    'notice-of-motion-dismissal-plaint': worked_notice_of_motion_dismissal_plaint.SECTIONS,
+    'ruling-arbitration-appointment': worked_ruling_arbitration_appointment.SECTIONS,
     'unclassified-filing': worked_unclassified_filing.SECTIONS,
 }
 
@@ -275,6 +283,10 @@ WORKED_FORMAT_SAFETY = {
     'agreement-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'consent-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
     'licence-civil': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
+    'notice-of-motion-maintenance-variation': 'Application template only. Not legal advice and not a filed document; verify the current Children Act provisions, the original maintenance order, the arrears computation and the best interests of the child before filing.',
+    'affidavit-election-petition-reply': 'Affidavit template only. Not legal advice and not a filed document; verify the election-petition timelines, the ECCMIS service mechanics and every date recited before filing.',
+    'notice-of-motion-dismissal-plaint': 'Application template only. Not legal advice and not a filed document; verify the section 98 and Order 7 rule 11 bases, the filing-fee computation, the annexures index and the limitation position before filing.',
+    'ruling-arbitration-appointment': 'Court-issued instrument template only. May only be signed, dated and delivered by the judge; not to be issued by any party or advocate; verify the Arbitration and Conciliation Act, the designation of the appointing authority and the 20-day window before relying on it.',
     'unclassified-filing': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
 }
 
@@ -713,6 +725,26 @@ WORKED_FORMAT_TEMPLATES = {
         'title': 'Licence relied on in the proceedings (worked format)',
         'description': 'Licence/permit filed as evidence of the parties’ rights and obligations (issuing authority, term, scope, conditions, compliance), in its identified procedural role. Party-drawn; not court-issued.',
         'fields': ['court', 'station', 'suit number', 'year', 'applicant', 'respondent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'notice-of-motion-maintenance-variation': {
+        'title': 'Notice of motion (variation of a child maintenance order)',
+        'description': 'Application to vary a child maintenance order for changed circumstances, with the full motion, supporting affidavit, the consent order sought to be varied, the school admission letter and the summary of evidence; family-sensitive exemplar. Advocate/party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'deponent', 'day', 'month', 'signature', 'capacity', 'filing details'],
+    },
+    'affidavit-election-petition-reply': {
+        'title': 'Affidavit in reply to a notice of motion in an election petition',
+        'description': 'Respondent’s affidavit in reply to an application to strike out election-petition affidavits, recording the true procedural stage, the characterisation of the filings, and the ECCMIS e-service position. Advocate/party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'applicant', 'respondent', 'deponent', 'filing details'],
+    },
+    'notice-of-motion-dismissal-plaint': {
+        'title': 'Notice of motion (rejection and dismissal of the plaint)',
+        'description': 'Public-authority application to reject and dismiss a plaint under section 98 of the Civil Procedure Act and Order 7 rule 11, with the supporting affidavit, the valuation of the claim, the filing-fee computation and the statutory chronology of a financial-institution takeover; the full motion and affidavit are reproduced. Advocate/party-drawn; the seal is applied by the Registrar only.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'deponent', 'day', 'signature', 'filing details'],
+    },
+    'ruling-arbitration-appointment': {
+        'title': 'Ruling (application to appoint an arbitrator)',
+        'description': 'Ruling dismissing an application to appoint an arbitrator where a designated appointing authority exists, granting a 20-day window for agreed appointment and referring failure to the appointing authority; delivered under the electronic filing rules. Court-issued; signed and delivered by the judge only.',
+        'fields': ['court', 'station', 'application number', 'year', 'applicants', 'day', 'month'],
     },
     'unclassified-filing': {
         'title': 'Untyped / OCR-garbled filing (catch-all worked format)',

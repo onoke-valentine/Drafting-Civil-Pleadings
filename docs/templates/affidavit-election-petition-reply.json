@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.1",
+  "id": "affidavit-election-petition-reply",
+  "title": "Affidavit in reply to a notice of motion in an election petition",
+  "jurisdiction": "Uganda",
+  "purpose": "Respondent’s affidavit in reply to an application to strike out election-petition affidavits, recording the true procedural stage, the characterisation of the filings, and the ECCMIS e-service position. Advocate/party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "applicant",
+    "respondent",
+    "deponent",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} HOLDEN AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM ELECTION PETITION NO. XXX OF 20XX)\n\n1. {{applicant}}\n2. THE ELECTORAL COMMISSION … APPLICANTS\nVERSUS\n{{respondent}}\nRESPONDENT’S AFFIDAVIT IN REPLY TO THE NOTICE OF MOTION",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the application number and the parties exactly as they appear on the court record; identify the election petition the application arises from; leave the number unresolved if none has been allocated; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent and capacity",
+      "text": "I, {{deponent}} of C/o [LAW-FIRM], do hereby solemnly affirm and state as follows:\n\n1. THAT I am a male adult Ugandan of sound mind, the Respondent herein, well knowledgeable about the facts of this case and swear this affidavit in that capacity.\n\n2. THAT the deponent read with his lawyers of M/s [LAW-FIRM] the Notice of Motion together with the affidavit in support of the Notice of Motion sworn by DDDD dated the 16th September 20XX, as hereunder.",
+      "fields": [
+        "deponent"
+      ],
+      "instruction": "Identify the deponent, his capacity and his personal knowledge; identify the notice of motion and the affidavit in support by swearer and date; attach the challenged affidavits as annexures; verify every date recited against the record."
+    },
+    {
+      "id": "section-3",
+      "heading": "The respondent’s advice and grounds of opposition",
+      "text": "3. THAT the deponent has been advised by his lawyers of M/s [LAW-FIRM], which advice he verily believes to be true, that this application is frivolous, vexatious and an abuse of court process, and the court shall be moved at a preliminary stage to strike it out with costs for being unmeritorious, incompetent and also being brought in bad faith in that:\n\na. The application does not disclose the grounds for the grant of the orders sought.\n\nb. The application before this Honourable Court is an abuse of court process and brought in bad faith and intended to annoy the Respondent and the efficient and effective administration of justice.",
+      "fields": [],
+      "instruction": "Set out the specific grounds of opposition advised by counsel, separating personal knowledge from counsel’s advice and belief; the two grounds map to the prayer for striking out; do not argue the merits of the petition here; verify the grounds are supported by the affidavit annexures."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer that the application be dismissed",
+      "text": "4. THAT it is right and just that this Honourable Court dismisses this application for being brought in bad faith.\n\n5. THAT the above notwithstanding, in the alternative and without prejudice to the foregoing, the Respondent notes the contents of paragraphs 1-4 of the affidavit in support.",
+      "fields": [],
+      "instruction": "State the principal prayer plainly (dismissal); use without-prejudice language only for genuinely alternative contentions; do not concede any ground of the application; cross-refer to the paragraphs of the affidavit in support being noted in reply."
+    },
+    {
+      "id": "section-5",
+      "heading": "Reply on the merits of the challenged filing",
+      "text": "6. THAT in reply to paragraphs [12] to [16] of the affidavit in support of the Notice of Motion on the advice of the deponent’s lawyers of M/s [LAW-FIRM], which advice he verily believes to be true, the Respondent states as follows:\n\ni. That on the 14th day of September 2026, the matter came for mention and not hearing.\n\nii. That the contents therein are true to the extent that the Respondent filed further affidavits in support of the petition on the 24th and 29th days of August 2026 and 3rd September 2026.\n\niii. The said affidavits are not affidavits in reply as alleged by the Applicants as their heading is clear and they are named as affidavits in support of the petition.\n\niv. That filing the affidavits on the ECCMIS system under affidavits in reply does not make them affidavits in reply.\n\nv. The said affidavits were filed before the scheduling conference is conducted and no prejudice would be occasioned to the respondents.\n\nvi. The respondents can still file their reply to the 28 contested affidavits as the matter has not yet been scheduled.\n\nvii. The respondents being parties to the case on ECCMIS, transmission of the court process with a hyperlink to the electronic document constitutes service of the filed document.\n\nviii. That the deponent’s right to produce witnesses cannot be taken away simply because the names were not included in the list of witnesses in the summary of evidence.",
+      "fields": [],
+      "instruction": "Confine the reply to new matter raised by the affidavit in support; state the true procedural stage (mention, not hearing); contest the characterisation of the documents filed (affidavits in support, not in reply); contend that filing on ECCMIS with a hyperlink constitutes service on parties to the case on the system; contend that the right to produce witnesses is not lost for failure to list names in the summary of evidence; keep each numbered reply consistent with the affidavit in support; verify every date and every characterisation before filing."
+    },
+    {
+      "id": "section-6",
+      "heading": "Conclusion and verification",
+      "text": "7. THAT it is in the interest of justice that this Honourable Court dismisses this application.\n\n8. THAT this is the respondent’s opposition of the orders sought by the applicants in the application.\n\n9. THAT whatever is stated herein is true and correct to the best of the respondent’s knowledge and belief save for information whose source is herein disclosed which he also believes to be true.",
+      "fields": [],
+      "instruction": "Close with the interest-of-justice formulation; verify; state the source of any information not of personal knowledge; a false statement in an affidavit risks the penalties of perjury - verify every statement."
+    },
+    {
+      "id": "section-7",
+      "heading": "Jurat and execution",
+      "text": "SWORN at {{station}} by the said;\n\n________________________\n{{deponent}}\nDEPONENT\n\nthis … day of … 20{{year}}\n\nBefore me,\n\n________________________\nCOMMISSIONER FOR OATHS\n\nDrawn and filed by\n{{filing details}}",
+      "fields": [
+        "station",
+        "deponent",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The jurat must be completed before an authorised commissioner for oaths; insert the actual date and place of swearing; never pre-sign the jurat; serve the affidavit with proof of service on the applicants."
+    }
+  ],
+  "safety": "Affidavit template only. Not legal advice and not a filed document; verify the election-petition timelines, the ECCMIS service mechanics and every date recited before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
