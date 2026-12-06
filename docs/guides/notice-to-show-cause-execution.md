@@ -4,7 +4,7 @@
 
 - This is a court-issued instrument; only the authorised officer of the court signs and seals it; draft it for the court and lodge it, never sign it yourself.
 - Head the notice in the court seized of the execution application, arising from the civil suit and the application; identify the decree-holder’s counsel.
-- The notice requires attendance before the Court on the return day to show cause against execution by (a) eviction from the encroached portion of the land at [PLACE], [DISTRICT] District, described in the extracted decree as Block [NUMBER] Plot [NUMBER], excluding the judgment debtor’s kibanja bounded by the dimensions recognised in the judgment and decree as recognised in the judgment and decree; and (b) committal to civil prison for failure to pay the UGX [AMOUNT]/= decreed as mesne profits and costs.
+- The notice requires attendance before the Court on the return day to show cause against execution by (a) eviction from the encroached portion of the land at [PLACE], [DISTRICT] District, described in the extracted decree as Block [NUMBER] Plot [NUMBER], excluding the judgment debtor’s kibanja measuring the dimensions recognised in the judgment and decree; and (b) committal to civil prison for failure to pay the UGX [AMOUNT]/= decreed as mesne profits and costs.
 - The extract decree controls both limbs; quote the land description and the figure exactly as the decree states them - never estimate.
 - The return day and hour are those fixed by the court; do not draft a date not endorsed.
 - Where the mesne-profits figure is not legible from the source, keep the [AMOUNT] placeholder until the extracted decree is to hand.
@@ -46,7 +46,7 @@ TAKE NOTICE that the Decree-Holder in the above suit has applied to this court f
 
 You are hereby given NOTICE to appear before this Honourable Court on the {{day}} day of {{month}}, {{year}}, at 9:00 o’clock in the forenoon/afternoon, or as soon thereafter as you may be heard to show cause why execution should not issue against you by way of:
 
-1. Eviction from the encroached portion of the land at [PLACE], [DISTRICT] District, described in the extracted decree as Block [NUMBER] Plot [NUMBER], excluding the Respondent’s kibanja bounded by the dimensions recognised in the judgment and decree, as recognised in the judgment and decree; and
+1. Eviction from the encroached portion of the land at [PLACE], [DISTRICT] District, described in the extracted decree as Block [NUMBER] Plot [NUMBER], excluding the judgment debtor’s kibanja measuring the dimensions recognised in the judgment and decree; and
 
 2. Committal to civil prison for failure to pay UGX [AMOUNT]/= ([AMOUNT IN WORDS]), being mesne profits and costs of the suit.
 
