@@ -34,12 +34,12 @@ THE REPUBLIC OF UGANDA
 IN {{court}} AT {{station}}
 CIVIL SUIT NO. {{suit number}} OF {{year}}
 
-AAAA........ PLAINTIFF
+{{plaintiff}}........ PLAINTIFF
 VERSUS
-1. BBBB
-2. CCCC
-3. DDDD
-4. EEEE
+1. {{defendant-1}}
+2. {{defendant-2}}
+3. {{defendant-3}}
+4. {{defendant-4}}
 DEFENDANTS
 
 4TH DEFENDANT’S WRITTEN STATEMENT OF DEFENCE
@@ -49,7 +49,7 @@ DEFENDANTS
 
 → **Fill / review:** Set out the caption exactly; identify which defendant is filing; the general traverse must remain the opening paragraph; do not qualify it by an admission elsewhere; adjust numbering to the actual pleading order.
 
-→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`.
+→ **Placeholders:** `{{court}}`, `{{station}}`, `{{suit number}}`, `{{year}}`, `{{plaintiff}}`, `{{defendant-1}}`, `{{defendant-2}}`, `{{defendant-3}}`, `{{defendant-4}}`.
 
 ### 2. Preliminary point (cause of action / pari delicto)
 
