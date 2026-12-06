@@ -158,6 +158,7 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 
 - [Written submissions in support of an application to strike out and expunge unserved affidavits in an election petition](guides/election-petition-expunge-affidavits-submissions.md)
 - [Answer (election petition - LC I Chairperson)](guides/answer-election-petition-lc1.md) | Declared winner’s Answer: Return Form votes 173/81/76; denial of unqualified voters and illegal practice; qualification challenge denied; dismissal and costs.
+- [Notice of motion (enlargement of time to serve an election petition - registry omission)](guides/notice-of-motion-extension-time-serve-election-petition.md) | ECCMIS upload; Notice of Presentation never signed or sealed; 7-day timeline; special circumstance; Art. 126(2)(e); s.33 Judicature Act.
 
 ## Worked formats (2026)
 
@@ -195,6 +196,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written submissions (opposing discovery and inspection of election materials)](guides/submissions-discovery-election.md) | Order 10 rule 12 threshold; fishing-expedition analysis; costs.
 - [Written submissions (strike out election petition - collusion and non-adversarial proceedings)](guides/submissions-collusive-petition.md) | s.98 CPA; Hunter [1982] AC 539; collusion by inference; dismissal and costs.
 - [Written submissions (joint bank account mandate - s.98 CPA)](guides/submissions-joint-account-mandate.md) | Employee savings group; joint account linked to the 2nd Respondent’s phone; UGX 9,530,000/= withdrawn; bank refunded and demands a court order to vary the mandate; inherent jurisdiction.
+- [Written submissions (leave to appear and defend - unattached agreement)](guides/written-submissions-leave-to-appear-defend.md) | Order 36 rules 1, 4 and 8; Order 52 rules 2 and 3; bona fide triable issue; ss.101 and 103 Evidence Act; unconditional leave.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 
 ### Responding and preparing for hearing
@@ -203,8 +205,10 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Reply to written statement of defence](guides/reply-to-written-statement-of-defence.md) | Reply to the defence.
 - [Reply to counterclaim](guides/reply-to-counterclaim.md) | Reply to the counterclaim.
 - [Written statement of defence (money-lending claim secured by land agreements)](guides/written-statement-of-defence-money-lending.md) | Illegality: forged agreement; no money-lender’s licence; 10% monthly interest unconscionable.
+- [Written statement of defence (fourth defendant - criminal case and complicity)](guides/written-statement-defence-fourth-defendant.md) | Paragraph-by-paragraph denial; pari delicto; cleared on the criminal file; only the 1st to 3rd Defendants charged; strict proof.
 - [Counterclaim](guides/counterclaim.md) | Counterclaim by a defendant.
 - [Joint scheduling memorandum](guides/joint-scheduling-memorandum.md) | Joint scheduling memorandum.
+- [Joint scheduling memorandum (friendly loan - competing agreements and audio)](guides/joint-scheduling-memorandum-friendly-loan.md) | UGX 3,500,000/= vs UGX 360,000/= account; agreements dated 9 July and 16 September 20XX; audio transcription; three issues; signed lists.
 - [Conferencing notes](guides/conferencing-notes.md) | Counsel’s conferencing notes.
 - [Mediation case summary](guides/mediation-summary.md) | Mediation case summary.
 - [Trial bundle (worked format)](guides/trial-bundle.md) | Indexed and paginated trial bundle.
@@ -217,6 +221,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Witness statement (worked format)](guides/witness-statement-civil.md) | Witness statement of the facts in the witness’s own knowledge.
 - [Witness statement (shop break-in - landlord and two defendants)](guides/witness-statement-negligence-retail.md) | Inventory, two-guard obligation, police statements, special damages of shs 235,130,000/=.
 - [Witness statement (police investigating officer - guarded-shop theft)](guides/witness-statement-investigating-officer.md) | File allocation, recorded admissions on the one-guard deployment, police means of tracing; annexures A to I.
+- [Witness statement (defamation - clinic operator; recorded utterances and translation)](guides/witness-statement-defamation-clinic.md) | Luganda utterances with English translation; video recording retained; reputational injury and loss of clients pleaded separately.
 
 ### Applications and supporting affidavits
 
@@ -240,6 +245,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Application to add parties](guides/application-to-add-parties.md) | Adding, joining or substituting parties.
 - [Affidavit in reply](guides/affidavit-in-reply.md) | Affidavit confined to answering new matter in reply.
 - [Affidavit in reply (sound-level compliance - licensed premises after court injunction)](guides/affidavit-in-reply-sound-level.md) | Sound-level equipment; both regulators found the premises compliant; rival-operators allegation; photograph of the equipment annexed as A.
+- [Affidavit in reply (application for leave to appear and defend - ordinary plaint)](guides/affidavit-in-reply-leave-to-defend.md) | Ordinary plaint, not summary suit; no leave required; WSD already filed; foreclosure calls ignored; outstanding balance UGX 46,846,327/=; annexures A and B.
 - [Affidavit in reply (opposing enlargement of time to appeal)](guides/affidavit-in-reply-appeal-enlargement.md) | Opposing enlargement: delay, a withdrawn application and finality.
 - [Affidavit in reply to a notice of motion in an election petition](guides/affidavit-election-petition-reply.md) | Procedural stage, characterisation of filings and ECCMIS e-service.
 - [Affidavit in rejoinder (review jurisdiction - public interest land matter)](guides/affidavit-in-rejoinder-review.md) | Administrator’s rejoinder; audit report; executed contract terms; annexures A-K.
@@ -279,6 +285,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Default judgment](guides/default-judgment-civil.md) | Court-issued default judgment.
 - [Interlocutory judgment](guides/interlocutory-judgment.md) | Court-issued interlocutory judgment.
 - [Order (worked format)](guides/order-civil.md) | Court-issued/drawn order of court.
+- [Consent order (suit cargo - security of US$ 40,000 in court)](guides/consent-order-suit-cargo-security.md) | Release only after prior written confirmation; cargo for onward transit; release is not satisfaction; costs abide outcome; adoption by court.
 - [Ruling (application to appoint an arbitrator)](guides/ruling-arbitration-appointment.md) | Party autonomy; 20-day window; referral to the designated appointing authority.
 - [Ruling (affidavit in reply filed out of time)](guides/ruling-affidavit-in-reply-timelines.md) | Order 12 rule 3 regime; estoppel cannot displace statutory timelines; article 126(2)(e) not a magical wand.
 

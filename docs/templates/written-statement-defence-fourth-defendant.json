@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.1",
+  "id": "written-statement-defence-fourth-defendant",
+  "title": "Written statement of defence (fourth defendant - denial of solicitation, hiding and complicity)",
+  "jurisdiction": "Uganda",
+  "purpose": "4th Defendant’s defence: general traverse; “pari delicto potior est conditio defendentis” preliminary point (equal fault defeats one party’s suit against another); admitted paragraphs 1 and 2 (service address); denial of paragraph 3; only paragraphs asserting allegations are answered; acquittal on the criminal file and only 1st-3rd Defendants charged; admitted service on himself (not hiding); strict proof for the rest; cause of action and locus standi; plaint struck out or suit dismissed with costs. Party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "filing details",
+    "criminal number",
+    "revision number",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption and general traverse",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nAAAA........ PLAINTIFF\nVERSUS\n1. BBBB\n2. CCCC\n3. DDDD\n4. EEEE\nDEFENDANTS\n\n4TH DEFENDANT’S WRITTEN STATEMENT OF DEFENCE\n\n1. Save as hereinafter expressly admitted, the 4th Defendant denies each and every allegation in the plaint as if the same were set forth verbatim and traversed seriatim.",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year"
+      ],
+      "instruction": "Set out the caption exactly; identify which defendant is filing; the general traverse must remain the opening paragraph; do not qualify it by an admission elsewhere; adjust numbering to the actual pleading order."
+    },
+    {
+      "id": "section-2",
+      "heading": "Preliminary point (cause of action / pari delicto)",
+      "text": "2. The 4th Defendant contends that the suit as against him is incompetent, raises no triable cause of action against him, is an abuse of the court process, the Plaintiff lacks locus standi and preliminary points of law shall be raised with a prayer to have the plaint struck out and/or dismissed with costs on grounds of “pari delicto potior est conditio defendentis”, meaning that, in case of equal or mutual fault, the position of the defending party is the better one; and that if two or more people share equal blame for an illegal act, fraud or breach of contract, court will not help one sue the other, since court cannot sanction that which is an illegality.\n\n3. Paragraphs 1 and 2 of the plaint are admitted and the 4th Defendant states that his address of service for purposes of this suit shall be M/s {{filing details}}.",
+      "fields": [
+        "filing details"
+      ],
+      "instruction": "The preliminary point is pleaded as a point of law and reserved; do not let it be lost in narrative; expressly invoke the maxim with translation; admit only what cannot be disputed; the service address must be the counsel’s address on the record."
+    },
+    {
+      "id": "section-3",
+      "heading": "Denial and strict proof (replies to paragraphs)",
+      "text": "4. Paragraph 3 is denied in toto and the 4th Defendant contends that the Plaintiff is not entitled to the reliefs sought at all as against him or at all, as he has never met, transacted with, or solicited any money from the Plaintiff herein.\n\n5. Paragraphs 4(a) (b), (c), (d) and (e) are noted and the 4th Defendant has no specific averment or contention as the same do not allude or assert any allegation against him.\n\n6. In reply to paragraphs 4(f) and (g) the 4th Defendant avers and contends that he has never scammed or solicited any money from the Plaintiff herein, and nor has he ever evaded being arrested in relation to criminal case no. {{criminal number}}.\n\n7. In further reply to paragraphs 4(f) and (g), the 4th Defendant avers and contends that he has never been an accomplice of the 1st, 2nd and 3rd Defendants and that justifies why it is only them that were criminally charged and prosecuted vide criminal case no. {{criminal number}} and criminal revision no. {{revision number}}.\n\n8. In reply to paragraph 4(h), the 4th Defendant admits to being arrested and, upon conclusion of investigations, he was cleared, and it is only the 1st, 2nd and 3rd Defendants that were rather charged and prosecuted.\n\n9. In reply to paragraphs 4(i), (j), (k), (l) and (m), the 4th Defendant avers and contends that the allegations therein are falsehoods and not within his knowledge, and the Plaintiff shall be put to strict proof thereof.\n\n10. In reply to paragraph 4(n), the 4th Defendant avers and contends that he has never been in hiding, and {{filing details}} effected service upon himself, and that he would not have acknowledged receipt of service had he been in hiding.\n\n11. In general reply to paragraph 4(p), the 4th Defendant avers and contends that he has never contacted nor solicited any money from the Plaintiff herein, and that the Plaintiff has never met the 4th Defendant physically, nor ever sent him any money electronically; wherefore there has never been money had and exchanged between the Plaintiff and the 4th Defendant herein, and the Plaintiff shall be put to strict proof thereof.",
+      "fields": [
+        "criminal number",
+        "criminal number",
+        "revision number",
+        "filing details"
+      ],
+      "instruction": "Answer paragraph-by-paragraph in the order of the plaint; where nothing is asserted against the 4th Defendant, say “noted”; where the matter is within criminal proceedings, tie it to the actual case number and disposition; put the plaintiff to strict proof; no issue is conceded by silence."
+    },
+    {
+      "id": "section-4",
+      "heading": "Loss, causation and the prayer",
+      "text": "12. In reply to paragraph 5, the 4th Defendant avers and contends that he has never caused the Plaintiff to suffer any inconveniences, mental anguish, high blood pressure and business breakdown, as the Plaintiff has never transacted on anything with the 4th Defendant herein, and that the Plaintiff shall be put to strict proof thereof.\n\n13. In further reply to the above paragraphs, the 4th Defendant avers and contends that the Plaintiff herein is not entitled to the reliefs sought as against him, as he lacks a cause of action against the 4th Defendant herein.\n\n14. The 4th Defendant subscribes to the jurisdiction of this Honourable Court and avers that the Plaintiff is not entitled to any of the reliefs sought as against him or at all for lack of locus standi or a cause of action against him.\n\nWHEREFORE the 4th Defendant prays to this Honourable Court that the plaint be struck out with costs and/or the suit be dismissed with costs.\n\nDATED at {{station}} this {{day}} day of {{month}}, 20XX.\n\n________________________\nCOUNSEL FOR THE 4TH DEFENDANT\n\nLODGED in this Honourable Court this {{day}} day of {{month}}, 20XX.",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "day",
+        "month"
+      ],
+      "instruction": "Tie paragraph 5 to the no-transaction facts; join to the locus / cause-of-action prayer; subscribe to jurisdiction; pray precisely; the lodged-in line is completed by the registry; counsel signs the defence, the defendant does not."
+    }
+  ],
+  "safety": "Pleading template only. Not legal advice and not a filed document; verify the plaint’s paragraph numbering, the criminal case references and the maxim’s translation; the lodged-in line is completed by the registry.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
