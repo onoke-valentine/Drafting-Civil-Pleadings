@@ -33,7 +33,7 @@
     {
       "id": "section-2",
       "heading": "Instrument and directions",
-      "text": "1. INTERLOCUTORY JUDGMENT\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nWHEREAS the defendant, {{defendant}}, has admitted [the claim/the debt/the liability] / has failed to plead to [the specific paragraph], and the plaintiff has applied for judgment upon the admission/default on the interlocutory issue,\n\n2. THIS COURT DOES HEREBY ORDER AND JUDGE that judgment be entered for the plaintiff against the defendant for [the admitted sum / on the issue of [issue] / for the assessment of damages before [this Honourable Court/a registrar]], with costs.\n\n3. The assessment/trial (if any) shall proceed [on [date] / on dates to be fixed by the registrar], and the parties shall attend as directed.\n\n4. This judgment is an interlocutory judgment; the final decree shall issue in accordance with the outcome of the assessment/further proceedings.\n\n5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "text": "1. INTERLOCUTORY JUDGMENT\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nWHEREAS the defendant, {{defendant}}, has admitted [the claim/the debt/the liability] / has failed to plead to [the specific paragraph], and the plaintiff has applied for judgment upon the admission/default on the interlocutory issue,\n\n2. THIS COURT DOES HEREBY ORDER AND JUDGE that judgment be entered for the plaintiff against the defendant for [the admitted sum / on the issue of [issue] / for the assessment of damages before [this Honourable Court/a registrar]], with costs.\n\n3. The assessment/trial (if any) shall proceed [on [date] / on dates to be fixed by the registrar], and the parties shall attend as directed.\n\n4. This judgment is an interlocutory judgment; the final decree shall issue in accordance with the outcome of the assessment/further proceedings.\n\n5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
       "fields": [
         "suit number",
         "year",
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Given under hand and seal",
-      "text": "GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
+      "text": "GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE",
       "fields": [
         "day",
         "month",

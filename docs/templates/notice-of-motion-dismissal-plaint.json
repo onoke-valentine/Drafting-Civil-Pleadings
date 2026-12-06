@@ -34,7 +34,7 @@
     {
       "id": "section-2",
       "heading": "The motion and orders sought",
-      "text": "Under section 98 of the Civil Procedure Act, Cap. 282, Order 6 rules 28, 29 and 30, Order 2 rules 4 and 6, and Order 7 rule 11(a), (c) and (d) of the Civil Procedure Rules, TAKE NOTICE that on the … day of … 20{{year}}, counsel for the Applicant shall move the Honourable Court for orders that:\n\n1. The plaint in Civil Suit {{suit number}} of {{suit year}}, BBBB PLC and 11 others vs AAAA and another, be rejected;\n\n2. Civil Suit {{suit number}} of {{suit year}}, BBBB PLC and 11 others vs AAAA and another, be dismissed; and\n\n3. Costs of the application and the suit be provided for.",
+      "text": "Under section 98 of the Civil Procedure Act, Cap. 282, Order 6 rules 28, 29 and 30, Order 2 rules 4 and 6, and Order 7 rule 11(a), (c) and (d) of the Civil Procedure Rules, TAKE NOTICE that on the … day of … {{year}}, counsel for the Applicant shall move the Honourable Court for orders that:\n\n1. The plaint in Civil Suit {{suit number}} of {{suit year}}, BBBB PLC and 11 others vs AAAA and another, be rejected;\n\n2. Civil Suit {{suit number}} of {{suit year}}, BBBB PLC and 11 others vs AAAA and another, be dismissed; and\n\n3. Costs of the application and the suit be provided for.",
       "fields": [
         "year",
         "suit number",
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Grounds briefly stated",
-      "text": "TAKE FURTHER NOTICE that this motion is supported by the affidavit of the deponent, the Applicant’s legal department, which sets out the grounds in detail but which briefly are that:\n\n1. The plaint:\n\na. does not disclose a reasonable cause of action;\n\nb. is defective for misjoinder of causes of action;\n\nc. discloses illegal claims;\n\nd. was filed outside the statutory time for such claims;\n\ne. is an abuse of court process; and\n\nf. did not pay appropriate court filing fees.\n\n2. The respondents have no locus standi to bring the claim.\n\nDated at {{station}} this 17th day of September 20{{year}}.\n\n____________________________\n{{signature}}\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of the Court this … day of … 20{{year}}.\n\n____________________________\nASSISTANT REGISTRAR\n\nCIVIL DIVISION\n\nDrawn & filed by: [LAW-FIRM], Plot [ADDRESS], P.O. Box [NUMBER], {{station}}. {{signature}}",
+      "text": "TAKE FURTHER NOTICE that this motion is supported by the affidavit of the deponent, the Applicant’s legal department, which sets out the grounds in detail but which briefly are that:\n\n1. The plaint:\n\na. does not disclose a reasonable cause of action;\n\nb. is defective for misjoinder of causes of action;\n\nc. discloses illegal claims;\n\nd. was filed outside the statutory time for such claims;\n\ne. is an abuse of court process; and\n\nf. did not pay appropriate court filing fees.\n\n2. The respondents have no locus standi to bring the claim.\n\nDated at {{station}} this 17th day of September {{year}}.\n\n____________________________\n{{signature}}\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and seal of the Court this … day of … {{year}}.\n\n____________________________\nASSISTANT REGISTRAR\n\nCIVIL DIVISION\n\nDrawn & filed by: [LAW-FIRM], Plot [ADDRESS], P.O. Box [NUMBER], {{station}}. {{signature}}",
       "fields": [
         "station",
         "year",
@@ -61,7 +61,7 @@
     {
       "id": "section-4",
       "heading": "Affidavit in support - deponent, capacity and advice",
-      "text": "AFFIDAVIT IN SUPPORT OF NOTICE OF MOTION\n\nI, {{deponent}}, of AAAA, Plot [ADDRESS], P.O. Box [NUMBER], {{station}}, do take oath and state as follows:\n\n1. That I am an adult female of sound mind, employed as the legal department by the Applicant, and depose to matters hereto in that capacity.\n\n2. That I am an Advocate of the High Court and all courts subordinate thereto.\n\n3. That on the 23rd February 20{{suit year}}, the Respondents filed Civil Suit {{suit number}} of {{suit year}}: BBBB PLC and 11 others vs AAAA and another (the Suit). A copy of the plaint is attached and marked “A”.\n\n4. That I have read and understood the plaint attached, the annexures, and other material connected to the Suit, and I have the advice of the [LAW-FIRM], and depose to matters hereto accordingly.",
+      "text": "AFFIDAVIT IN SUPPORT OF NOTICE OF MOTION\n\nI, {{deponent}}, of AAAA, Plot [ADDRESS], P.O. Box [NUMBER], {{station}}, do take oath and state as follows:\n\n1. That I am an adult female of sound mind, employed as the legal department by the Applicant, and depose to matters hereto in that capacity.\n\n2. That I am an Advocate of the High Court and all courts subordinate thereto.\n\n3. That on the 23rd February {{suit year}}, the Respondents filed Civil Suit {{suit number}} of {{suit year}}: BBBB PLC and 11 others vs AAAA and another (the Suit). A copy of the plaint is attached and marked “A”.\n\n4. That I have read and understood the plaint attached, the annexures, and other material connected to the Suit, and I have the advice of the [LAW-FIRM], and depose to matters hereto accordingly.",
       "fields": [
         "deponent",
         "station",
@@ -102,7 +102,7 @@
     {
       "id": "section-9",
       "heading": "Execution and filing",
-      "text": "Sworn at {{station}} this {{day}} day of September 20{{suit year}}.\n\n________________________\n{{deponent}} (deponent)\n\nBefore me,\n\n________________________\nA COMMISSIONER FOR OATHS\n\nDrawn & filed by [LAW-FIRM], Plot [ADDRESS], {{station}}. {{signature}}\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "text": "Sworn at {{station}} this {{day}} day of September {{suit year}}.\n\n________________________\n{{deponent}} (deponent)\n\nBefore me,\n\n________________________\nA COMMISSIONER FOR OATHS\n\nDrawn & filed by [LAW-FIRM], Plot [ADDRESS], {{station}}. {{signature}}\n\nDRAWN & FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

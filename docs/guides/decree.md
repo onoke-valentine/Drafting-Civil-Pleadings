@@ -56,7 +56,7 @@ WHEREAS in the above matter, this Honourable Court delivered its judgment on [da
 2. [Any further orders.]
 3. The costs of this suit are to be taxed/agreed; the decretal amount carries interest until payment.
 
-3. THIS DECREE is drafted pursuant to the judgment and signed by this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+3. THIS DECREE is drafted pursuant to the judgment and signed by this Honourable Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE
@@ -69,7 +69,7 @@ REGISTRAR / MAGISTRATE / JUDGE
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

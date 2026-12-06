@@ -94,13 +94,13 @@ This application is supported by the affidavits in support, which shall be read 
 ### 5. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}
 {{capacity}}
 
-GIVEN under my hand and seal of this Honourable Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN under my hand and seal of this Honourable Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 MAGISTRATE

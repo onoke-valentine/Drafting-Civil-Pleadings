@@ -103,7 +103,7 @@ LIST OF AUTHORITIES
 1. [Verified authority 1]
 2. [Verified authority 2]
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

@@ -65,7 +65,7 @@ TAKE FURTHER NOTICE that failure to attend may result in the matter proceeding i
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

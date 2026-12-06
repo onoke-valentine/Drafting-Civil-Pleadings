@@ -160,7 +160,7 @@ g) clause 2 contains warranties by the vendor that it has good title, all necess
 
 h) there is no term in the executed contract making payment of the first instalment conditional upon determination of Court of Appeal Civil Appeal No. {{appeal number}} of 20XX, settlement of the Applicants’ claim, production of the missing registrable instrument or completion of the investigations and reconciliations identified by the relevant public authority.
 
-i) clause 2(a) requires the vendor to grant vacant possession after the first instalment, while clause 3(d) requires the Purchaser to permit the vendor to continue maintaining and harvesting tea on the property until the price is paid in full, or for a further agreed period. These provisions do not provide the Government with immediate exclusive possession notwithstanding the FFFFFFFF payment of [REDACTED],000,000,000 at the first stage.
+i) clause 2(a) requires the vendor to grant vacant possession after the first instalment, while clause 3(d) requires the Purchaser to permit the vendor to continue maintaining and harvesting tea on the property until the price is paid in full, or for a further agreed period. These provisions do not provide the Government with immediate exclusive possession notwithstanding the [REDACTED] payment of [REDACTED],000,000,000 at the first stage.
 
 35. That the Attorney General’s letter of 19th August 20XX states that the Estate of the Late {{deceased}} has only a "historical claim" which was "defeated" once the land came under the Registration of Titles Act.
 
@@ -216,7 +216,7 @@ c) directs the competent officers to proceed with execution of the Land Sale and
 ```text
 AFFIRMED at {{station}} by the said)
 {{deponent}})
-this {{day}} day of {{month}}, 20{{year}})
+this {{day}} day of {{month}}, {{year}})
 
 ________________________
 DEPONENT

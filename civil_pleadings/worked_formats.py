@@ -93,6 +93,17 @@ from . import worked_agreement_civil
 from . import worked_consent_civil
 from . import worked_licence_civil
 from . import worked_unclassified_filing
+from . import worked_witness_statement_investigating_officer
+from . import worked_submissions_in_rejoinder_will
+from . import worked_submissions_election_petition_results
+from . import worked_affidavit_in_reply_discovery_candidate
+from . import worked_affidavit_in_reply_discovery_commission
+from . import worked_submissions_discovery_election
+from . import worked_supplementary_affidavit_occupation_certificate
+from . import worked_affidavit_in_reply_customary_land
+from . import worked_submissions_collusive_petition
+from . import worked_written_statement_of_defence_money_lending
+from . import worked_commencement_bundle_cattle_trespass
 from . import worked_notice_of_motion_maintenance_variation
 from . import worked_affidavit_election_petition_reply
 from . import worked_notice_of_motion_dismissal_plaint
@@ -104,7 +115,7 @@ from . import worked_ruling_affidavit_in_reply_timelines
 from . import worked_submissions_judicial_review_immunity
 from . import worked_court_directions_submissions
 
-WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'notice-of-motion-maintenance-variation', 'affidavit-election-petition-reply', 'notice-of-motion-dismissal-plaint', 'ruling-arbitration-appointment', 'affidavit-in-rejoinder-review', 'notice-of-motion-set-aside-ex-parte', 'witness-statement-negligence-retail', 'ruling-affidavit-in-reply-timelines', 'submissions-judicial-review-immunity', 'court-directions-submissions', 'unclassified-filing']
+WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'notice-of-motion-maintenance-variation', 'affidavit-election-petition-reply', 'notice-of-motion-dismissal-plaint', 'ruling-arbitration-appointment', 'affidavit-in-rejoinder-review', 'notice-of-motion-set-aside-ex-parte', 'witness-statement-negligence-retail', 'ruling-affidavit-in-reply-timelines', 'submissions-judicial-review-immunity', 'court-directions-submissions', 'unclassified-filing', 'witness-statement-investigating-officer', 'submissions-in-rejoinder-will', 'submissions-election-petition-results', 'affidavit-in-reply-discovery-candidate', 'affidavit-in-reply-discovery-commission', 'submissions-discovery-election', 'supplementary-affidavit-occupation-certificate', 'affidavit-in-reply-customary-land', 'submissions-collusive-petition', 'written-statement-of-defence-money-lending', 'commencement-bundle-cattle-trespass']
 
 WORKED_FORMAT_SECTIONS = {
     'plaint-civil': worked_plaint_civil.SECTIONS,
@@ -205,6 +216,17 @@ WORKED_FORMAT_SECTIONS = {
     'submissions-judicial-review-immunity': worked_submissions_judicial_review_immunity.SECTIONS,
     'court-directions-submissions': worked_court_directions_submissions.SECTIONS,
     'unclassified-filing': worked_unclassified_filing.SECTIONS,
+    'witness-statement-investigating-officer': worked_witness_statement_investigating_officer.SECTIONS,
+    'submissions-in-rejoinder-will': worked_submissions_in_rejoinder_will.SECTIONS,
+    'submissions-election-petition-results': worked_submissions_election_petition_results.SECTIONS,
+    'affidavit-in-reply-discovery-candidate': worked_affidavit_in_reply_discovery_candidate.SECTIONS,
+    'affidavit-in-reply-discovery-commission': worked_affidavit_in_reply_discovery_commission.SECTIONS,
+    'submissions-discovery-election': worked_submissions_discovery_election.SECTIONS,
+    'supplementary-affidavit-occupation-certificate': worked_supplementary_affidavit_occupation_certificate.SECTIONS,
+    'affidavit-in-reply-customary-land': worked_affidavit_in_reply_customary_land.SECTIONS,
+    'submissions-collusive-petition': worked_submissions_collusive_petition.SECTIONS,
+    'written-statement-of-defence-money-lending': worked_written_statement_of_defence_money_lending.SECTIONS,
+    'commencement-bundle-cattle-trespass': worked_commencement_bundle_cattle_trespass.SECTIONS,
 }
 
 WORKED_FORMAT_SAFETY = {
@@ -306,6 +328,17 @@ WORKED_FORMAT_SAFETY = {
     'submissions-judicial-review-immunity': 'Written submissions template only. Not legal advice; verify every citation and its standing and currency; the submissions must rest on the record, not on extraneous matters.',
     'court-directions-submissions': 'Court-issued instrument template only. May only be signed, dated and sealed by the Registrar; verify the written-submissions timetable, the e-filing practice and the current practice directions before relying on it.',
     'unclassified-filing': 'Notice template only. Not legal advice; verify the power invoked, the service requirements and the current rules before issuing or serving.',
+    'witness-statement-investigating-officer': 'Witness statement template only. Not legal advice and not a filed document; verify the investigation reference, the police statements, the guarding contract and the deployment evidence before filing.',
+    'submissions-in-rejoinder-will': 'Written submissions template only. Not legal advice; verify every citation and its standing and currency, the will and its annexures, and the forensic report’s actual coverage before filing.',
+    'submissions-election-petition-results': 'Written submissions template only. Not legal advice; verify every citation and its standing and currency; verify the DR forms, the tally figures and the 15 contested stations against the record before filing.',
+    'affidavit-in-reply-discovery-candidate': 'Affidavit template only. Not legal advice and not a filed document; verify the application, the letters relied on, the certified DR forms and the seal position before filing.',
+    'affidavit-in-reply-discovery-commission': 'Affidavit template only. Not legal advice and not a filed document; verify the authority to swear for the Commission, the seven categories sought and the tamper-proof envelope position before filing.',
+    'submissions-discovery-election': 'Written submissions template only. Not legal advice; verify Order 10 rule 12 CPR, the two discovery authorities cited and the petition’s pleaded case before filing.',
+    'supplementary-affidavit-occupation-certificate': 'Affidavit template only. Not legal advice and not a filed document; verify the occupation certificate’s issue date, section 44(4) Physical Planning Act basis and the suit’s procedural posture before filing.',
+    'affidavit-in-reply-customary-land': 'Affidavit template only. Not legal advice and not a filed document; verify the bona fide occupancy window, the sale particulars, the authority to swear for co-respondents and the translation certificate before filing.',
+    'submissions-collusive-petition': 'Written submissions template only. Not legal advice; verify the respondents’ pleadings, the collusion authorities cited and the election-petition rules before filing.',
+    'written-statement-of-defence-money-lending': 'Defence template only. Not legal advice and not a filed document; verify the loan and land agreements, the money-lenders licence position at the material date, the interest cap and the interest rate before filing.',
+    'commencement-bundle-cattle-trespass': 'Commencement set only. The plaint, summary of evidence and lists are party-drawn; the summons to file a defence is a court-issued instrument and never to be signed or issued by a party; verify the special damages assessment and the cause of action before filing.',
 }
 
 WORKED_FORMAT_TEMPLATES = {
@@ -793,6 +826,61 @@ WORKED_FORMAT_TEMPLATES = {
         'title': 'Court directions (written submissions timetable)',
         'description': 'Directions fixing the filing timetable for written submissions, rejoinder and judgment on notice in a judicial-review application; signed and sealed by the Registrar only. Court-issued; not to be issued by any party.',
         'fields': ['court', 'station', 'application number', 'year', 'applicants', 'respondents', 'day', 'month'],
+    },
+    'witness-statement-investigating-officer': {
+        'title': 'Witness statement (police investigating officer - guarded-shop theft)',
+        'description': 'Statement of the investigating officer tendered by the plaintiff in a suit for goods stolen from a guarded shop: the allocation of the file, the interview plan, the recorded admissions on the one-guard deployment against the two-guard contract, and the police means by which the culprits were traced; exhibits the police statements, the contract and the deployment papers. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant-1', 'defendant-2', 'witness', 'day', 'month', 'filing details'],
+    },
+    'submissions-in-rejoinder-will': {
+        'title': 'Written submissions in rejoinder (validity of a will - stamp and forensic report)',
+        'description': 'Applicants’ rejoinder answering the respondents’ case that an LC I stamp on a will was disowned by the chairperson and found not genuine by a police forensic examination: the letter does not speak to the will, the report does not identify the will as its subject, and the application replicates pending and re-instated suits (multiplicity of suits; abuse of process). Advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicants', 'respondents', 'day', 'month', 'filing details'],
+    },
+    'submissions-election-petition-results': {
+        'title': 'Written submissions (election petition - transmission, tallying and declaration)',
+        'description': 'Petitioner’s closing submissions in a parliamentary election petition: competency of the answers (Order 9 rule 1 sealing; Order 19 rule 3 hearsay), the evidence at the 15 contested polling stations pleaded pattern by pattern, the qualitative and quantitative substantial-effect tests, s.80(1)/(3) PEA, the quantified tally demonstration (15,050 to 10,418; 4,155 fictitious votes), the alternative expunction prayer (119 uncontested stations), and the remedies sought. Advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'petition number', 'year', 'constituency', 'petitioner', 'respondents', 'day', 'month', 'filing details'],
+    },
+    'affidavit-in-reply-discovery-candidate': {
+        'title': 'Affidavit in reply (application for discovery of election materials - respondent candidate)',
+        'description': 'Opposition to discovery and inspection of election materials in an election petition: both the originals and the certified copies are already in the applicant’s hands; no polling station, form or figure is identified; certified copies of public documents are presumed genuine (Evidence Act Cap 8); opening the sealed ballot boxes would be a recount by the back door; the application is overtaken and an abuse of process. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicant', 'respondent', 'deponent', 'day', 'month', 'filing details'],
+    },
+    'affidavit-in-reply-discovery-commission': {
+        'title': 'Affidavit in reply (application for discovery of election materials - Electoral Commission)',
+        'description': 'Opposition by an authorised officer of the Electoral Commission: the application is moot (declaration forms already in the applicant’s possession), abusive (Presidential DR forms impugn no Parliament seat), immaterial, unparticularised and speculative; inspection requires a clear foundation of necessity, relevance and materiality to specific issues before the court. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicant', 'respondent', 'deponent', 'day', 'month', 'filing details'],
+    },
+    'submissions-discovery-election': {
+        'title': 'Written submissions (opposing discovery and inspection of election materials)',
+        'description': 'Opposition submissions under s.98 CPA, Order 10 rules 12 and 24 CPR, rule 17 PE(IP)EP Rules and s.37 Judicature Act: the four practical requirements (sufficient identification; possession or power; relation to a pleaded matter; necessity for fair disposal), the fishing-expedition analysis, the distinguishable partial-discovery authority, and the prayer for dismissal with costs. Advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicant', 'respondent', 'day', 'month', 'filing details'],
+    },
+    'supplementary-affidavit-occupation-certificate': {
+        'title': 'Supplementary affidavit (occupation certificate - suit said to be premature and moot)',
+        'description': 'Applicant’s supplementary affidavit recording that the occupation certificate she sought has been issued under section 44(4) of the Physical Planning Act, 2013: the statutory process was exhausted on its own terms, and the pending suit to compel what has already been done is academic and ought to be struck out with costs. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicant', 'respondents', 'deponent', 'day', 'month', 'filing details'],
+    },
+    'affidavit-in-reply-customary-land': {
+        'title': 'Affidavit in reply (customary land - bona fide occupants and customary heirship)',
+        'description': 'First respondent’s affidavit in reply in a land application: occupation since 1979/1981/1995 (over 12 years before the 1995 Constitution); the ssamba-man cemetery volunteer, not an employee; the coerced 50-decimal offer and thumbprinted document (structure abandoned at wallplate level); the single pre-dispute sale of 57 decimals (9 February 20XX); status quo and balance of convenience pending the head suit. Party-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicants', 'respondents', 'deponent', 'day', 'month', 'filing details'],
+    },
+    'submissions-collusive-petition': {
+        'title': 'Written submissions (strike out election petition - collusion and non-adversarial proceedings)',
+        'description': 'The declared winner’s application to strike out the election petition as an abuse of process: the 2nd Respondent admitted the nullifying matters, reproduced the 67-station impugned list verbatim and prayed for dismissal; the two respondents were never in genuine contest; collusion proved by inference from the pleadings; s.98 CPA, s.37 Judicature Act, Hunter v Chief Constable of the West Midlands Police [1982] AC 539. Advocate-drawn; not court-issued.',
+        'fields': ['court', 'station', 'application number', 'year', 'suit number', 'suit year', 'applicant', 'respondents', 'day', 'month', 'filing details'],
+    },
+    'written-statement-of-defence-money-lending': {
+        'title': 'Written statement of defence (money-lending claim secured by land agreements)',
+        'description': 'Defence to a money-lending suit: the genuine loan of UGX 6,000,000/= (25 June 2021) with translation; the land agreements (A1/A2, B1/B2, C1/C2); the forged UGX 16,000,000/= agreement; no money-lender’s licence at the material date; the 10% monthly (120% p.a.) interest rate harsh, excessive and unconscionable; the suit dismissed with costs. Party-drawn; not court-issued.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month', 'filing details'],
+    },
+    'commencement-bundle-cattle-trespass': {
+        'title': 'Commencement set (plaint, summary of evidence, lists and summons)',
+        'description': 'Crop-destruction claim commencement set: the plaint (recovery of UGX 11,250,000/=, declarations, general and exemplary damages, mesne profits, costs; the s.98 cause of action pleaded by incident), the summary of evidence, the lists of witnesses, documents and authorities, and the summons to file a defence (15 days, Order 9 rule 1; signed and sealed by the court only). Party-drawn; the summons is court-issued only.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff', 'defendant', 'day', 'month'],
     },
     'unclassified-filing': {
         'title': 'Untyped / OCR-garbled filing (catch-all worked format)',

@@ -56,7 +56,7 @@ WHEREAS the defendant, {{defendant}}, has admitted [the claim/the debt/the liabi
 
 4. This judgment is an interlocutory judgment; the final decree shall issue in accordance with the outcome of the assessment/further proceedings.
 
-5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE
@@ -69,7 +69,7 @@ REGISTRAR / MAGISTRATE / JUDGE
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

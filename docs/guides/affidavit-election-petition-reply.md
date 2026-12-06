@@ -124,7 +124,7 @@ ________________________
 {{deponent}}
 DEPONENT
 
-this … day of … 20{{year}}
+this … day of … {{year}}
 
 Before me,
 

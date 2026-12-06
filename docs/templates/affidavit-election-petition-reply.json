@@ -69,7 +69,7 @@
     {
       "id": "section-7",
       "heading": "Jurat and execution",
-      "text": "SWORN at {{station}} by the said;\n\n________________________\n{{deponent}}\nDEPONENT\n\nthis … day of … 20{{year}}\n\nBefore me,\n\n________________________\nCOMMISSIONER FOR OATHS\n\nDrawn and filed by\n{{filing details}}",
+      "text": "SWORN at {{station}} by the said;\n\n________________________\n{{deponent}}\nDEPONENT\n\nthis … day of … {{year}}\n\nBefore me,\n\n________________________\nCOMMISSIONER FOR OATHS\n\nDrawn and filed by\n{{filing details}}",
       "fields": [
         "station",
         "deponent",

@@ -72,7 +72,7 @@ CERTIFICATE OF COMPLETENESS
 I certify that this bundle contains the documents filed and served in the above matter up to [date] (or: up to and including the close of pleadings/the date of the pre-trial conference), and that no document included is illegible, incomplete or a duplicate.
 
 Signed: ____________________________
-DATE: {{day}} {{month}} 20{{year}}
+DATE: {{day}} {{month}} {{year}}
 ```
 
 → **Fill / review:** The filing party signs this certificate; an incomplete or bloated bundle prejudices both parties; the court may strike out the bundle or refuse to read it.
@@ -82,7 +82,7 @@ DATE: {{day}} {{month}} 20{{year}}
 ### 4. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

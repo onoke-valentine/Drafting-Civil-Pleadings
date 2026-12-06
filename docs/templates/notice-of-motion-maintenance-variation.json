@@ -36,7 +36,7 @@
     {
       "id": "section-2",
       "heading": "The application",
-      "text": "TAKE NOTICE that this Honourable Court shall be moved on the … day of … 20{{year}} at … o’clock in the forenoon, or soon thereafter as counsel for the applicant can be heard, on an application for orders that:\n\n1. An order do issue varying the monthly maintenance fee of UGX 800,000/= obtained in the originating application to UGX 3,000,000/= per month.\n\n2. The costs of this application be provided for.",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the … day of … {{year}} at … o’clock in the forenoon, or soon thereafter as counsel for the applicant can be heard, on an application for orders that:\n\n1. An order do issue varying the monthly maintenance fee of UGX 800,000/= obtained in the originating application to UGX 3,000,000/= per month.\n\n2. The costs of this application be provided for.",
       "fields": [
         "year"
       ],
@@ -67,7 +67,7 @@
     {
       "id": "section-5",
       "heading": "Supporting affidavit - arrears, variation and verification",
-      "text": "21. THAT the respondent has accrued arrears of UGX 13,820,000/= (Thirteen million eight hundred twenty thousand shillings) as school fees which he has not paid.\n\n22. THAT the applicant has been getting loan facilities from various entities to pay the school fees of the child which has now accumulated.\n\n23. THAT the variation of this order will facilitate the payment of school fees, housing, clothing and feeding of the child.\n\n24. THAT I am advised by my lawyers whose advice I believe to be true that the variation of this order can be granted from time to time by this honourable court based on the changing demands of the child.\n\n25. THAT I have been trying all possible ways of having an amicable settlement with the respondent but he has been unresponsive.\n\n26. THAT this application has been brought without undue delay.\n\n27. THAT it is in the interest of justice that this amended application be allowed.\n\n28. THAT whatever I have stated herein is true to the best of my knowledge save for the information whose source I have disclosed herein and that I believe to be verily true.\n\n29. THAT the changes in schools have made the child keep slow in class as the child is meant to adapt to a new environment every now and then.\n\n30. THAT the respondent of recent only paid UGX 8,100,000/= (Eight million one hundred thousand) out of the accrued balance.\n\nSWORN at {{station}} this … day of … 20{{year}}.\n\nBy the said;\n\n________________________\n{{deponent}}\n\nBEFORE ME\n\n________________________\nCOMMISSIONER FOR OATHS",
+      "text": "21. THAT the respondent has accrued arrears of UGX 13,820,000/= (Thirteen million eight hundred twenty thousand shillings) as school fees which he has not paid.\n\n22. THAT the applicant has been getting loan facilities from various entities to pay the school fees of the child which has now accumulated.\n\n23. THAT the variation of this order will facilitate the payment of school fees, housing, clothing and feeding of the child.\n\n24. THAT I am advised by my lawyers whose advice I believe to be true that the variation of this order can be granted from time to time by this honourable court based on the changing demands of the child.\n\n25. THAT I have been trying all possible ways of having an amicable settlement with the respondent but he has been unresponsive.\n\n26. THAT this application has been brought without undue delay.\n\n27. THAT it is in the interest of justice that this amended application be allowed.\n\n28. THAT whatever I have stated herein is true to the best of my knowledge save for the information whose source I have disclosed herein and that I believe to be verily true.\n\n29. THAT the changes in schools have made the child keep slow in class as the child is meant to adapt to a new environment every now and then.\n\n30. THAT the respondent of recent only paid UGX 8,100,000/= (Eight million one hundred thousand) out of the accrued balance.\n\nSWORN at {{station}} this … day of … {{year}}.\n\nBy the said;\n\n________________________\n{{deponent}}\n\nBEFORE ME\n\n________________________\nCOMMISSIONER FOR OATHS",
       "fields": [
         "station",
         "year",
@@ -92,7 +92,7 @@
     {
       "id": "section-8",
       "heading": "Summary of evidence",
-      "text": "SUMMARY OF EVIDENCE\n\nThe applicant shall adduce evidence to prove that she is entitled to the remedies sought herein.\n\n1. LIST OF WITNESSES\n\na. The applicant\nb. Others with leave of court\n\n2. DOCUMENTS\n\na. All annexures as attached to the application\nb. Others with leave of court\n\n3. AUTHORITIES\n\na. The Children Act, Cap. 62\nb. The Civil Procedure Act, Cap. 282\nc. The Civil Procedure Rules (as numbered in force)\nd. The Evidence Act, Cap. 8\ne. The case law.\n\nDATED at {{station}} this … day of … 20{{year}}.\n\n________________________\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "SUMMARY OF EVIDENCE\n\nThe applicant shall adduce evidence to prove that she is entitled to the remedies sought herein.\n\n1. LIST OF WITNESSES\n\na. The applicant\nb. Others with leave of court\n\n2. DOCUMENTS\n\na. All annexures as attached to the application\nb. Others with leave of court\n\n3. AUTHORITIES\n\na. The Children Act, Cap. 62\nb. The Civil Procedure Act, Cap. 282\nc. The Civil Procedure Rules (as numbered in force)\nd. The Evidence Act, Cap. 8\ne. The case law.\n\nDATED at {{station}} this … day of … {{year}}.\n\n________________________\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "year",
@@ -104,7 +104,7 @@
     {
       "id": "section-9",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nGIVEN under my hand and the seal of the Court this … day of … 20{{year}}.\n\n____________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nGIVEN under my hand and the seal of the Court this … day of … {{year}}.\n\n____________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

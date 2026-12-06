@@ -35,7 +35,7 @@
     {
       "id": "section-2",
       "heading": "Letter to the court",
-      "text": "The party writes to this Honourable Court in the above-referenced matter to place the following on record:\n\n(a) [the fact to be placed on record, e.g. service effected on [date] / compliance with the order dated [date] / the parties’ agreed hearing dates / the update requested by this Honourable Court];\n\n(b) [the request made of the court, if any, e.g. confirmation of the filing fee / a date for the delivery of the ruling / leave to lodge further documents].\n\nThe party respectfully asks that this letter be placed on the court record and read as part of the proceedings herein.\n\nDated at {{station}} this {{day}} day of {{month}}, 20{{year}}.",
+      "text": "The party writes to this Honourable Court in the above-referenced matter to place the following on record:\n\n(a) [the fact to be placed on record, e.g. service effected on [date] / compliance with the order dated [date] / the parties’ agreed hearing dates / the update requested by this Honourable Court];\n\n(b) [the request made of the court, if any, e.g. confirmation of the filing fee / a date for the delivery of the ruling / leave to lodge further documents].\n\nThe party respectfully asks that this letter be placed on the court record and read as part of the proceedings herein.\n\nDated at {{station}} this {{day}} day of {{month}}, {{year}}.",
       "fields": [
         "station",
         "day",
@@ -47,7 +47,7 @@
     {
       "id": "section-3",
       "heading": "Execution and filing",
-      "text": "DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "text": "DATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n____________________________\n{{signature}}\n{{capacity}}\n\nDRAWN AND FILED BY:\n{{filing details}}",
       "fields": [
         "station",
         "day",

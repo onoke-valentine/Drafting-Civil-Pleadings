@@ -58,7 +58,7 @@ WHEREAS the plaintiff, {{plaintiff}}, instituted the above suit against the defe
 
 4. This judgment is entered upon proof of service and the default appearing of record; the decretal amount carries interest from the date of judgment until payment.
 
-5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+5. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE
@@ -71,7 +71,7 @@ REGISTRAR / MAGISTRATE / JUDGE
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

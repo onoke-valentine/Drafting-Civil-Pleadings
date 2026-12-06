@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.1",
+  "id": "submissions-discovery-election",
+  "title": "Written submissions (opposing discovery and inspection of election materials)",
+  "jurisdiction": "Uganda",
+  "purpose": "Opposition submissions under s.98 CPA, Order 10 rules 12 and 24 CPR, rule 17 PE(IP)EP Rules and s.37 Judicature Act: the four practical requirements (sufficient identification; possession or power; relation to a pleaded matter; necessity for fair disposal), the fishing-expedition analysis, the distinguishable partial-discovery authority, and the prayer for dismissal with costs. Advocate-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "suit year",
+    "applicant",
+    "respondent",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM ELECTION PETITION NO. {{suit number}} OF {{suit year}})\n\n{{applicant}} … APPLICANT\nVERSUS\n1. THE ELECTORAL COMMISSION :: 1ST RESPONDENT\n2. {{respondent}} :: 2ND RESPONDENT\n\nSUBMISSIONS FOR THE 1ST RESPONDENT IN OPPOSITION TO THE APPLICATION FOR DISCOVERY AND INSPECTION",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "suit year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Insert the court, the station, the application number and the parties exactly as they appear on the court record; the submissions close the opposition for the 1st respondent; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction and the enabling provisions",
+      "text": "These submissions are filed for the 1st Respondent in opposition to the Applicant’s application for discovery and inspection of election materials said to be in the 1st Respondent’s possession.\n\nThe application is brought under Section 98 of the Civil Procedure Act, Cap 282, Order 10 rules 12 and 24 of the Civil Procedure Rules, Rule 17 of the Parliamentary Elections (Interim Provisions) (Election Petitions) Rules, and Section 37 of the Judicature Act.\n\nThe Applicant seeks wholesale production and inspection of the Official Report Book, original Declaration of Results Forms in several repositories, Accountability of Ballot Paper Forms, Presidential Election Declaration of Results Forms for the district, and scanner reports.\n\nThe controlling question is not merely whether those materials are held by the 1st Respondent. Under Order 10 rule 12, the Court may order discovery only of documents relating to a matter in question in the suit, and may refuse discovery where it is unnecessary for the fair disposal of the matter or for saving costs.\n\nThe application should be dismissed because it does not identify the polling stations or forms allegedly affected, does not particularise the alleged differences, and does not connect each requested class of documents to a pleaded issue in the petition. It is therefore an impermissible attempt to search for a case rather than obtain evidence relevant to an existing case.",
+      "fields": [],
+      "instruction": "Identify the enabling provisions precisely; frame the controlling question as the rule’s own limitation; state the three-limbed deficiency (no stations, no particulars, no nexus to a pleaded issue) up front."
+    },
+    {
+      "id": "section-3",
+      "heading": "Issues for determination",
+      "text": "ISSUES\n\n1. Whether the Applicant has satisfied the legal threshold for discovery and inspection.\n\n2. Whether the documents sought are relevant and necessary for the fair disposal of Election Petition No. {{suit number}} of {{suit year}}.\n\n3. Whether the application is a fishing expedition.",
+      "fields": [
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "State the issues exactly as they were framed; no more and no fewer; the whole submission must answer only these three."
+    },
+    {
+      "id": "section-4",
+      "heading": "The legal threshold under Order 10 rule 12",
+      "text": "Order 10 rule 12 of the Civil Procedure Rules empowers a party to order another party to make discovery on oath of documents which are or have been in that party’s possession or power and which relate to a matter in question in the suit. The rule expressly preserves the Court’s discretion to refuse discovery where it is not necessary for disposing fairly of the suit or for saving costs.\n\nIn the authority quoted in our submissions (High Court, 9 August 2022), the court held that discovery is a fishing expedition where the request is driven by the hope that something will emerge to found or support a claim, or where it travels beyond the pleaded allegations; discovery is proper where the documents are identified with reasonable particularity and are consistent with the requesting party’s pleaded case.\n\nIn the authority quoted in our submissions (High Court, 16 September 20XX), the court dismissed an application for discovery of election materials, including Declaration of Results Forms, official report books and accountability records, because the request was vague, lacked particularity and amounted to a fishing expedition; the court affirmed the discretionary nature of discovery under Order 10 rule 12.\n\nThese authorities establish four practical requirements:\n\na) The documents must be sufficiently identified;\n\nb) They must be in the possession or power of the party against whom discovery is sought;\n\nc) They must relate to a pleaded matter in question;\n\nd) The order must be necessary for fair disposal or saving costs, rather than a speculative search for evidence.",
+      "fields": [],
+      "instruction": "Set out the rule and both authorities faithfully; reduce them to the four practical requirements; cite the authorities exactly as the record shows them; never overstate a holding."
+    },
+    {
+      "id": "section-5",
+      "heading": "Issue 1: the applicant does not meet the threshold",
+      "text": "Issue 1: Whether the Applicant has satisfied the legal threshold for discovery and inspection.\n\nThe Applicant’s affidavit does not identify a single polling station, Declaration of Results Form, numerical entry or alteration said to be discrepant. Paragraph 7 merely asserts that certified copies attached to the petition are substantially different from copies given to the Applicant or her agents.\n\nThat general assertion is insufficient to demonstrate that every requested document relates to a matter in question, more so when her agents received signed Declaration of Results Forms at all polling stations. She is therefore able and was required to identify the forms and entries on which the alleged discrepancy is founded.\n\nThe two letters annexed to the supporting affidavit do not cure that omission. The letter dated 9th March 20XX requests certified copies of broad categories including DR Forms, tally sheets, return forms, packing lists and deployment information. The second letter requests still broader categories. Neither letter identifies the polling stations or discrepancies now said to justify compulsory discovery.\n\nThe application accordingly fails the requirements of reasonable particularity and demonstrated relevance. The Court should resolve this issue in favour of the 1st Respondent.",
+      "fields": [],
+      "instruction": "Attack the assertion at the paragraph where it is made; hold the applicant to her own agents’ signed DR forms; show the letters are broad-brush and non-particular; conclude with the two requirements that fail."
+    },
+    {
+      "id": "section-6",
+      "heading": "Issue 2: the categories are not relevant or necessary",
+      "text": "Issue 2: Whether every category of documents sought is relevant and necessary?\n\nThe burden lies on the Applicant to connect each category sought to a pleaded issue in the petition and to show why its inspection is necessary for the fair disposal of that issue.\n\nThe request for Presidential Election Declaration of Results Forms is facially disconnected from a petition concerning the election of a District Woman Representative to Parliament for the district. The supporting affidavit provides no explanation of the relevance of presidential results to the parliamentary contest.\n\nThe requests for scanner reports, the Official Report Book, accountability forms and original DR Forms from several repositories are similarly unparticularised. The Applicant does not identify the relevant entry, polling station, date, numerical discrepancy or pleaded allegation to which any of those materials is directed.\n\nThe authority cited for the grant of discovery is distinguishable: there, discovery was granted for specified bank statements, emails and an executed guarantee which were tied to pleaded allegations and shown to be relevant. Here, the Applicant seeks entire classes of election materials without identifying the particular records or pleaded controversy they would prove or disprove.\n\nThe breadth of the request is not justified by necessity; as pleaded, the terms sought would enlarge the enquiry beyond the pleaded controversy, impose a disproportionate exercise of retrieval and inspection, and risk delay in proceedings governed by strict election-petition timelines.\n\nThe Court should therefore find that the Applicant has not shown that the requested categories are relevant and necessary for the fair disposal of the petition.",
+      "fields": [],
+      "instruction": "Walk category by category; distinguish the authority relied on for grant; weigh proportionality and election-petition timelines; the burden never shifts from the applicant."
+    },
+    {
+      "id": "section-7",
+      "heading": "Issue 3: the application is a fishing expedition",
+      "text": "Issue 3: Whether the application is a fishing expedition?\n\nThe application bears the defining features identified in the authorities. The Applicant does not seek identified records to prove a pleaded allegation; she seeks wide access to repositories in the hope that inspection will disclose a discrepancy capable of supporting her defence.\n\nThe Applicant’s admitted possession of polling-station DR Forms is material. If those forms differ from certified forms annexed to the petition, the Applicant can particularise the polling stations, entries and nature of each alleged difference. Her failure to do so supports the inference that the present request is exploratory.\n\nThe Court’s discovery jurisdiction should facilitate adjudication of defined issues; it should not be used to generate new allegations or conduct a general audit of the election. On the evidence before Court, the application is speculative and should be dismissed.",
+      "fields": [],
+      "instruction": "Define the fishing-expedition vice from the authorities; use the admission of possession as the decisive point; the jurisdiction facilitates, it does not generate, issues."
+    },
+    {
+      "id": "section-8",
+      "heading": "Prayer and signature block",
+      "text": "The Applicant has not identified the alleged discrepancies with reasonable particularity, established the relevance and necessity of each class of documents, or shown that the extensive inspection sought is required for the fair disposal of the petition.\n\nThe 1st Respondent accordingly prays that this Honourable Court:\n\na. dismiss the application for discovery and inspection; and\n\nb. award the costs of the application to the 1st Respondent.\n\nDATED at {{station}} this {{day}} day of {{month}}, {{year}}.\n\nCOUNSEL FOR THE 1ST RESPONDENT\n(ELECTORAL COMMISSION)\n\nDrawn & Filed by:\n{{filing details}}\n\nAUTHORITIES\n1. Civil Procedure Act, section 98.\n2. Civil Procedure Rules, Order 10 rules 12 and 24.\n3. Judicature Act, section 37.\n4. Parliamentary Elections (Interim Provisions) (Election Petitions) Rules, rule 17.",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Recap the three failures in one paragraph; prayer confined to dismissal and costs; list the authorities at the end; signature block identifies counsel for the 1st respondent; keep the tone measured - the court is deciding on the record."
+    }
+  ],
+  "safety": "Written submissions template only. Not legal advice; verify Order 10 rule 12 CPR, the two discovery authorities cited and the petition’s pleaded case before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

@@ -76,13 +76,13 @@ It is intended to serve this notice on (1) the Registrar of the Court of Appeal 
 ### 4. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}
 {{capacity}}
 
-LODGED IN THE COURT THIS {{day}} DAY OF {{month}}, 20{{year}}
+LODGED IN THE COURT THIS {{day}} DAY OF {{month}}, {{year}}
 
 ____________________________
 REGISTRAR / OFFICER OF THE COURT

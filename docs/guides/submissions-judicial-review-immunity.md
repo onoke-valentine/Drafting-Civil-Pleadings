@@ -124,7 +124,7 @@ Submissions on Issue No. 3: Whether the Respondent acted with illegality, irrati
 ```text
 The Authorities cited have been highlighted and filed on the ECCMIS registry together with these submissions.
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

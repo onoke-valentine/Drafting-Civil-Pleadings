@@ -56,7 +56,7 @@ WHEREAS the above application/matter came on for hearing before [this court] on 
 3. Costs: [costs of the application are costs in the cause / provided for as ordered]
 4. [Any consequential directions: service, filing, next date]
 
-3. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+3. GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE
@@ -69,7 +69,7 @@ REGISTRAR / MAGISTRATE / JUDGE
 ### 3. Given under hand and seal
 
 ```text
-GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.
+GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 REGISTRAR / MAGISTRATE / JUDGE

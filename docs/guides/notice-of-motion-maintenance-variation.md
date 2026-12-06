@@ -50,7 +50,7 @@ NOTICE OF MOTION
 ### 2. The application
 
 ```text
-TAKE NOTICE that this Honourable Court shall be moved on the … day of … 20{{year}} at … o’clock in the forenoon, or soon thereafter as counsel for the applicant can be heard, on an application for orders that:
+TAKE NOTICE that this Honourable Court shall be moved on the … day of … {{year}} at … o’clock in the forenoon, or soon thereafter as counsel for the applicant can be heard, on an application for orders that:
 
 1. An order do issue varying the monthly maintenance fee of UGX 800,000/= obtained in the originating application to UGX 3,000,000/= per month.
 
@@ -143,7 +143,7 @@ I, {{deponent}} of C/o [LAW-FIRM], do hereby solemnly swear and state as follows
 
 30. THAT the respondent of recent only paid UGX 8,100,000/= (Eight million one hundred thousand) out of the accrued balance.
 
-SWORN at {{station}} this … day of … 20{{year}}.
+SWORN at {{station}} this … day of … {{year}}.
 
 By the said;
 
@@ -230,7 +230,7 @@ c. The Civil Procedure Rules (as numbered in force)
 d. The Evidence Act, Cap. 8
 e. The case law.
 
-DATED at {{station}} this … day of … 20{{year}}.
+DATED at {{station}} this … day of … {{year}}.
 
 ________________________
 {{capacity}}
@@ -246,13 +246,13 @@ DRAWN AND FILED BY:
 ### 9. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}
 {{capacity}}
 
-GIVEN under my hand and the seal of the Court this … day of … 20{{year}}.
+GIVEN under my hand and the seal of the Court this … day of … {{year}}.
 
 ____________________________
 DEPUTY REGISTRAR

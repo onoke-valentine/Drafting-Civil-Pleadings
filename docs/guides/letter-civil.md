@@ -55,7 +55,7 @@ The party writes to this Honourable Court in the above-referenced matter to plac
 
 The party respectfully asks that this letter be placed on the court record and read as part of the proceedings herein.
 
-Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+Dated at {{station}} this {{day}} day of {{month}}, {{year}}.
 ```
 
 → **Fill / review:** State the single purpose of the letter; identify the matter by docket number; request the specific action sought; keep the letter to one page where possible; the letter is advocacy on paper only where the court has invited it.
@@ -65,7 +65,7 @@ Dated at {{station}} this {{day}} day of {{month}}, 20{{year}}.
 ### 3. Execution and filing
 
 ```text
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

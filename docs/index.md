@@ -165,6 +165,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 ### Starting suits and petitions
 
 - [Plaint (worked format)](guides/plaint-civil.md) | Additional worked format for the ordinary plaint.
+- [Commencement set (plaint, summary of evidence, lists and summons)](guides/commencement-bundle-cattle-trespass.md) | Crop damaged by stray cattle; UGX 11,250,000/=; annexures A to D; summons issued by the court only.
 - [Plaint (money lender’s claim)](guides/plaint-money-lending.md) | Money-lender’s suit against a defaulting borrower.
 - [Specially endorsed plaint](guides/specially-endorsed-plaint.md) | Specially endorsed plaint for liquidated demands.
 - [Plaint under summary procedure](guides/plaint-under-summary-procedure.md) | Plaint under summary procedure.
@@ -187,6 +188,10 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written submissions (vehicle-security loan appeal)](guides/submissions-vehicle-loan-appeal.md) | Lender’s appeal: valuation, special damages and double compensation.
 - [Written submissions (arbitration-clause jurisdiction objection)](guides/submissions-arbitration-jurisdiction.md) | Mandatory arbitration clause as a jurisdictional bar.
 - [Written submissions (public audit authority - judicial review; immunity)](guides/submissions-judicial-review-immunity.md) | Article 163 immunity; reports for Parliament; not amenable to judicial review; illegality/irrationality/procedural impropriety rebutted.
+- [Written submissions in rejoinder (validity of a will - stamp and forensic report)](guides/submissions-in-rejoinder-will.md) | LC I stamp not on the will; forensic report does not identify the will; multiplicity of suits.
+- [Written submissions (election petition - transmission, tallying and declaration)](guides/submissions-election-petition-results.md) | Competency of answers; 15 contested stations; quantitative and qualitative substantial-effect tests; remedies.
+- [Written submissions (opposing discovery and inspection of election materials)](guides/submissions-discovery-election.md) | Order 10 rule 12 threshold; fishing-expedition analysis; costs.
+- [Written submissions (strike out election petition - collusion and non-adversarial proceedings)](guides/submissions-collusive-petition.md) | s.98 CPA; Hunter [1982] AC 539; collusion by inference; dismissal and costs.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 
 ### Responding and preparing for hearing
@@ -194,6 +199,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written statement of defence (worked format)](guides/written-statement-of-defence-additional.md) | Additional worked format for the defence.
 - [Reply to written statement of defence](guides/reply-to-written-statement-of-defence.md) | Reply to the defence.
 - [Reply to counterclaim](guides/reply-to-counterclaim.md) | Reply to the counterclaim.
+- [Written statement of defence (money-lending claim secured by land agreements)](guides/written-statement-of-defence-money-lending.md) | Illegality: forged agreement; no money-lender’s licence; 10% monthly interest unconscionable.
 - [Counterclaim](guides/counterclaim.md) | Counterclaim by a defendant.
 - [Joint scheduling memorandum](guides/joint-scheduling-memorandum.md) | Joint scheduling memorandum.
 - [Conferencing notes](guides/conferencing-notes.md) | Counsel’s conferencing notes.
@@ -207,6 +213,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 
 - [Witness statement (worked format)](guides/witness-statement-civil.md) | Witness statement of the facts in the witness’s own knowledge.
 - [Witness statement (shop break-in - landlord and two defendants)](guides/witness-statement-negligence-retail.md) | Inventory, two-guard obligation, police statements, special damages of shs 235,130,000/=.
+- [Witness statement (police investigating officer - guarded-shop theft)](guides/witness-statement-investigating-officer.md) | File allocation, recorded admissions on the one-guard deployment, police means of tracing; annexures A to I.
 
 ### Applications and supporting affidavits
 
@@ -233,6 +240,10 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
 - [Supplementary affidavit](guides/supplementary-affidavit.md) | Supplementary affidavit.
+- [Supplementary affidavit (occupation certificate - suit said to be premature and moot)](guides/supplementary-affidavit-occupation-certificate.md) | s.44(4) Physical Planning Act certificate; academic suit to be struck out.
+- [Affidavit in reply (application for discovery of election materials - respondent candidate)](guides/affidavit-in-reply-discovery-candidate.md) | Both documents already in her hands; Cap 8 presumption; sealed ballot boxes; dismissal with costs.
+- [Affidavit in reply (application for discovery of election materials - Electoral Commission)](guides/affidavit-in-reply-discovery-commission.md) | Moot; abusive; immaterial; unparticularised; speculative.
+- [Affidavit in reply (customary land - bona fide occupants and customary heirship)](guides/affidavit-in-reply-customary-land.md) | 12-year pre-1995 possession; ssamba-man volunteer; coerced thumbprint; sale of 57 decimals.
 - [Additional affidavit](guides/additional-affidavit.md) | Additional affidavit adducing further evidence.
 
 ### Execution

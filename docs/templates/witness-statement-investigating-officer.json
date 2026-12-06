@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.1",
+  "id": "witness-statement-investigating-officer",
+  "title": "Witness statement (police investigating officer - guarded-shop theft)",
+  "jurisdiction": "Uganda",
+  "purpose": "Statement of the investigating officer tendered by the plaintiff in a suit for goods stolen from a guarded shop: the allocation of the file, the interview plan, the recorded admissions on the one-guard deployment against the two-guard contract, and the police means by which the culprits were traced; exhibits the police statements, the contract and the deployment papers. Party-drawn; not court-issued.",
+  "fields": [
+    "court",
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant-1",
+    "defendant-2",
+    "witness",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} … PLAINTIFF\nVERSUS\n1. {{defendant-1}}\n2. {{defendant-2}} … DEFENDANTS\n\nPLAINTIFF’S WITNESS STATEMENT",
+      "fields": [
+        "court",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant-1",
+        "defendant-2"
+      ],
+      "instruction": "Insert the court, the station, the suit number and the parties exactly as they appear on the pleadings; the officer testifies for the plaintiff; never backdate or guess a file number."
+    },
+    {
+      "id": "section-2",
+      "heading": "The witness and the file",
+      "text": "I, {{witness}}, a Police Officer No. [NUMBER] attached to the Central Police Station at the suit station, do solemnly swear that the evidence deponed herein is the truth and nothing else but the truth.\n\n1. I am 40 (forty) years old.\n\n2. I am a Police Officer attached to the Central Police Station at the suit station.\n\n3. I know the parties in this case, whom I came to know through the criminal investigation of the theft of the plaintiff’s shop, arising from the report made in June 20XX.\n\n4. I remember in June 20XX the file reference [NUMBER] was allocated to me as the investigating officer.\n\n5. When I took over the file, my role included recording police statements from witnesses and suspects.\n\n6. I recorded statements from: [REDACTED], who was the guard of the 2nd defendant on duty on the fateful night; [REDACTED], the director of the 2nd defendant; [REDACTED], the manager of the 2nd defendant; [REDACTED], the deploying officer of the 2nd defendant; [REDACTED], the supervisor of the 2nd defendant; [REDACTED], who was also a guard of the 2nd defendant; [REDACTED], the director of the 1st defendant; the complainant; and the suspects.",
+      "fields": [
+        "witness"
+      ],
+      "instruction": "Identify the officer by rank and number only as withheld; tie the officer to the file allocation reference; enumerate the persons from whom statements were recorded; never invent a station or a number."
+    },
+    {
+      "id": "section-3",
+      "heading": "The guarding contract and the shortfall in deployment",
+      "text": "7. I know specifically that one [REDACTED], the director of the 1st defendant, admitted and clearly stated that the 1st defendant contracted the services of the 2nd defendant to guard tenants’ shops in the building where the plaintiff also owns his shop (a copy of the police statement is hereto attached as annexure “A”).\n\n8. I also know that all the employees of the 2nd defendant whom I recorded police statements from admitted that, on the fateful night, only one guard was deployed to the building instead of two guards, as had been agreed between the defendants in their contract (photocopies of the contract and the police statements of the deploying officer, the supervisor, the guards and the manager are hereto attached respectively as annexures “B”, “C”, “D”, “E”, “F”, “G”, “H” and “I”).\n\n9. I know further as an investigating officer that the 2nd defendant never participated in any way in the search for the culprits at any time.\n\n10. The culprits were traced using police means, with the sole help and facilitation of the police.",
+      "fields": [],
+      "instruction": "Lead with the recorded admissions rather than inference; anchor each statement to the annexure marking it carries; state the deployment shortfall exactly as the contract provides and as the recorded statements admit; never speculate beyond the file."
+    },
+    {
+      "id": "section-4",
+      "heading": "Signature block",
+      "text": "11. That’s all I can state.\n\nDated at {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________\n{{witness}}\nWITNESS\n\nDRAWN & FILED BY:\n{{filing details}}",
+      "fields": [
+        "station",
+        "day",
+        "month",
+        "year",
+        "witness",
+        "filing details"
+      ],
+      "instruction": "Close with the jurat only before an authorised officer; the witness signs personally; the filing block identifies the advocate for the plaintiff; never sign on the witness’s behalf."
+    }
+  ],
+  "safety": "Witness statement template only. Not legal advice and not a filed document; verify the investigation reference, the police statements, the guarding contract and the deployment evidence before filing.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

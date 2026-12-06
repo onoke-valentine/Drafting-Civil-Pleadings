@@ -94,7 +94,7 @@ I, {{deponent}}, of {{filing details}}, do solemnly swear and state on oath as f
 ### 5. Jurat and execution
 
 ```text
-SWORN at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+SWORN at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ____________________________
 {{signature}}

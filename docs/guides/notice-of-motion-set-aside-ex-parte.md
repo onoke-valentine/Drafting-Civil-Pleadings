@@ -51,7 +51,7 @@ NOTICE OF MOTION
 ### 2. Orders sought
 
 ```text
-TAKE NOTICE, that this Honourable Court shall be moved on the {{day}} day of {{month}}, 20{{year}}, at the time fixed by the court, or soon thereafter as the parties or their advocates may be heard, for orders that:
+TAKE NOTICE, that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}}, at the time fixed by the court, or soon thereafter as the parties or their advocates may be heard, for orders that:
 
 a) The order allowing the plaintiffs to proceed with the suit ex parte be set aside.
 
@@ -159,7 +159,7 @@ I, {{deponent}}, an adult of sound mind and a director of the Applicant, do here
 ```text
 That I pray that the orders in the Notice of Motion be granted.
 
-DATED at {{station}} this {{day}} day of {{month}}, 20{{year}}.
+DATED at {{station}} this {{day}} day of {{month}}, {{year}}.
 
 ________________________
 {{deponent}}
