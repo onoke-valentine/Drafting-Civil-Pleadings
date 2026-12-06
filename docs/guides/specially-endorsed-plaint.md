@@ -1,13 +1,5 @@
 # Specially endorsed plaint
 
-## ECCMIS corpus profile
-
-Approximately 24 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (36), CIVIL PROCEDURE ACT (17), CAP 282 (12), ORDER 36 (11), CAP 284 (10). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - A specially endorsed plaint is for a debt or liquidated demand; it must be endorsed with a concise statement of claim and supported by a verifying affidavit (serve both together).
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 24 civil filings of this type were 
 - Check that the summary procedure route (and not the ordinary route) is appropriate; if in doubt, plead the ordinary route instead.
 - Endorse the plaint as required by the summary procedure rules before lodging; the endorsement must match the claim exactly.
 - File the verifying affidavit with the plaint; serve both within the time fixed; diarize the 14/15-day window for the defendant’s leave-to-defend application.
-- Civil corpus format: specially endorsed plaint for a debt or liquidated demand, endorsed with a concise statement of claim and the summary-procedure basis; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
+- Specially endorsed plaint for a debt or liquidated demand, endorsed with a concise statement of claim and the summary-procedure basis; an additional worked format alongside the summary plaint guide. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

@@ -3,7 +3,7 @@
   "id": "record-of-appeal",
   "title": "Record of appeal",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.",
+  "purpose": "Record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.",
   "fields": [
     "court",
     "station",

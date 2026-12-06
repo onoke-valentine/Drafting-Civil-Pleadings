@@ -3,7 +3,7 @@
   "id": "summons-for-directions",
   "title": "Summons for directions",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: court-issued summons for directions fixing the pleadings, scheduling and hearing of the matter; compliance is mandatory and may only be signed and sealed by the court.",
+  "purpose": "Court-issued summons for directions fixing the pleadings, scheduling and hearing of the matter; compliance is mandatory and may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

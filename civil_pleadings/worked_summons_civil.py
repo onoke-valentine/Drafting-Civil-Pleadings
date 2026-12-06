@@ -1,0 +1,17 @@
+"""Worked format: Summons (worked format).
+
+Anonymised AAAA/BBBB exemplar; no private party, advocate, firm or judge names or facts are reproduced.
+court issued archetype.
+"""
+
+SECTIONS = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} .................................. PLAINTIFF\nVERSUS\n{{defendant}} .................................. DEFENDANTS\n\nSUMMONS', 'Insert the court, the station, the docket number and the parties and their roles exactly as they appear on the court record; leave the application number unresolved if none has been allocated; the heading in block capitals names the instrument; never backdate or guess a file number.'),
+ ('Instrument and directions', '1. WHEREAS the suit/matter referenced herein is pending before this Honourable Court,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] at {{station}} to answer to the claim of {{plaintiff}} in this matter, and to take such steps as this Honourable Court may direct on that date.\n\n3. TAKE NOTICE that in default of your appearance, the matter may proceed in your absence and such orders may be made as this Honourable Court considers just.\n\n4. Service of this summons shall be effected in the prescribed manner with proof of service filed before the date fixed.', 'This is a court-issued/court-entered instrument; it may only be signed, sealed and issued by the authorised officer of this court; the drawing party must verify the underlying judgment, decree, order or application on which it rests, and the registry practice for lodging it.'),
+ ('Given under hand and seal', 'GIVEN UNDER my hand and the seal of this Court this {{day}} day of {{month}}, 20{{year}}.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE', 'The instrument may only be signed, sealed and issued by the authorised officer of this Court; the advocate or party draws it and lodges it for approval; never sign, seal, or pre-date it; service is effected with proof of service by the sheriff, bailiff or otherwise as directed.'),
+ ('Drawn and filed by', 'DRAWN AND FILED BY:\n{{filing details}}', 'Identify the advocate or party lodging the instrument and attach the underlying judgment, decree or application on which it rests.')]
+
+EXAMPLE = [
+ ('Caption', 'THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT KAMPALA AT KAMPALA\nCIVIL SUIT NO. XXX OF 20XX OF 20XX\n\nAAAA .................................. PLAINTIFF\nVERSUS\nBBBB .................................. DEFENDANTS\n\nSUMMONS'),
+ ('Instrument and directions', '1. WHEREAS the suit/matter referenced herein is pending before this Honourable Court,\n\n2. YOU ARE HEREBY SUMMONED to appear before this Honourable Court on [date] at [time] at KAMPALA to answer to the claim of AAAA in this matter, and to take such steps as this Honourable Court may direct on that date.\n\n3. TAKE NOTICE that in default of your appearance, the matter may proceed in your absence and such orders may be made as this Honourable Court considers just.\n\n4. Service of this summons shall be effected in the prescribed manner with proof of service filed before the date fixed.'),
+ ('Given under hand and seal', 'GIVEN UNDER my hand and the seal of this Court this [day] day of [month], 2020XX.\n\n____________________________\nREGISTRAR / MAGISTRATE / JUDGE'),
+ ('Drawn and filed by', 'DRAWN AND FILED BY:\n[FIRM] Advocates, [address withheld]')]

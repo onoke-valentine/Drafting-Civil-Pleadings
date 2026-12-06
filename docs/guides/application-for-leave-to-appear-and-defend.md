@@ -1,13 +1,5 @@
 # Application for leave to appear and defend
 
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (3), CIVIL PROCEDURE RULES (3), CAP 282 (2), CAP 284 (2), SECTION 98 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify the triable issues with particularity; a general assertion of a defence is not enough - attach the dispositive documents.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - The affidavit must disclose (a) the defence on the merits, (b) the deponent’s sources, and (c) the terms offered; attach evidence.
 - If leave is granted unconditionally, diarize the WSD date; if conditional, comply immediately.
 - If leave is refused, the plaintiff may enter default/summary judgment; consider the appeal position forthwith.
-- Civil corpus format: application by a defendant served under summary procedure for leave to appear and defend, showing a triable issue or a proper ground of defence with affidavit evidence; costs prayer included. Advocate-drawn; not court-issued.
+- Application by a defendant served under summary procedure for leave to appear and defend, showing a triable issue or a proper ground of defence with affidavit evidence; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

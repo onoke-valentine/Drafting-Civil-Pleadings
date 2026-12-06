@@ -1,13 +1,5 @@
 # Application for revision
 
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 48 (1), CAP 122 (1), SECTION 37O (1), JUDICATURE ACT (1), CAP 16 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Revision is discretionary and confined to patent illegality/material irregularity/jurisdiction - never argue the merits or re-weigh evidence; state the legal infirmity on the face of the record.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - Frame each ground as: illegality/irregularity → materiality → injustice; attach the relevant page/paragraph of the record.
 - Seek only what revision can give: quashing and remittal, or correction of the specific illegality - not damages or a different outcome on the merits.
 - Prompt application; state and explain any delay.
-- Civil corpus format: application for revision of an order or exercise of jurisdiction, under the revisionary provisions of the Civil Procedure Act and the Judicature Act, showing patent illegality or a material irregularity apparent on the record; costs prayer included. Advocate-drawn; not court-issued.
+- Application for revision of an order or exercise of jurisdiction, under the revisionary provisions of the Civil Procedure Act and the Judicature Act, showing patent illegality or a material irregularity apparent on the record; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

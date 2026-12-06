@@ -3,7 +3,7 @@
   "id": "reply-to-counterclaim",
   "title": "Reply to counterclaim",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: reply to counterclaim, answering the counterclaim in confession, denial or avoidance, and stating the relief claimed on the reply; may amount to a full defence of the counterclaim. Advocate-drawn; not court-issued.",
+  "purpose": "Reply to counterclaim, answering the counterclaim in confession, denial or avoidance, and stating the relief claimed on the reply; may amount to a full defence of the counterclaim. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

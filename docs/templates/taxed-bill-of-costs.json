@@ -3,7 +3,7 @@
   "id": "taxed-bill-of-costs",
   "title": "Taxed bill of costs",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: taxed bill of costs recording the taxing officer’s allowance on each item and the final certified amount, furnished with the allocatur for enforcement; reference to the certificate of taxation. Advocate-drawn; taxed by the court.",
+  "purpose": "Taxed bill of costs recording the taxing officer’s allowance on each item and the final certified amount, furnished with the allocatur for enforcement; reference to the certificate of taxation. Advocate-drawn; taxed by the court.",
   "fields": [
     "court",
     "station",

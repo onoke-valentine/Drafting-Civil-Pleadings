@@ -1,13 +1,5 @@
 # Record of appeal
 
-## ECCMIS corpus profile
-
-Approximately 17 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (53), CIVIL PROCEDURE RULES (53), CAP 138 (49), LAND ACT (35), SECTION 19 (24). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Obtain the trial court file or certified copies; do not compile from memory.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 17 civil filings of this type were 
 - Identify and list exclusions (irrelevant, privileged, duplicate) with reasons in the certificate.
 - Lodge within the appellate rules’ time; serve on all parties; file proof of service with the record.
 - The memorandum of appeal is lodged together with, or within the time fixed after, the record; check the rules.
-- Civil corpus format: record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.
+- Record of appeal (pleadings, exhibits, evidence and proceedings below) prepared under the directions of the appellate court, indexed and paginated and certified by the proper officer; filed within the time directed by the court. Officer/advocate-drawn; certification by the court officer.
 
 ## Working checklist
 

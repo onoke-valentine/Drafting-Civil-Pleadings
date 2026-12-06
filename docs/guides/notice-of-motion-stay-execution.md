@@ -1,13 +1,5 @@
 # Notice of motion for stay of execution
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP 126 (5), CAP246 (5), CAP 246 (5), CIVIL PROCEDURE RULES (4), CIVIL PROCEDURE ACT (4). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - A stay is not automatic; show: (i) the appeal is filed and arguable, (ii) irreparable loss if execution proceeds, (iii) promptness, (iv) security offered.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - Diarize the return/hearing date; interim stay pending hearing only on the statutory/rule basis stated.
 - An undertaking as to damages (or to pay the decretal sum if the appeal fails) materially improves the prospects; state it expressly.
 - If the appeal is successful/dismissed, the stay lapses automatically; do not assume otherwise.
-- Civil corpus format: notice of motion for stay of execution of a decree pending appeal or other event, showing substantial loss, a triable appeal and security where appropriate; costs prayer included. Advocate-drawn; not court-issued.
+- Notice of motion for stay of execution of a decree pending appeal or other event, showing substantial loss, a triable appeal and security where appropriate; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

@@ -1,13 +1,5 @@
 # Notice that the matter is fixed for mention
 
-## ECCMIS corpus profile
-
-Approximately 4 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (5), CAP 282 (2), ORDER 52 (2), ORDER 36 RULE 3 (1), ORDER 36 RULE 391A (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - State the mention date/time/place exactly as fixed; confirm with the registry/ECCMIS.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 - Serve on all parties; attendance is required even for mention.
 - Absence may lead to the matter being struck out or orders made in absence; diarize the date.
 - If the purpose has been achieved before the date, inform the registry in writing; do not simply fail to attend.
-- Civil corpus format: notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.
+- Notice informing parties that the matter is fixed for mention for directions or compliance, with the date stated; service per the rules and the timelines directed. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 

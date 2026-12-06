@@ -197,17 +197,17 @@ GROUPS = [
     ('Vehicle and asset custody applications', ['vehicle-seizure-release-motion']),
     ('Mental capacity applications', ['mental-health-adjudication-motion']),
     ('Registry disclosure applications', ['nira-disclosure-motion']),
-    ('ECCMIS civil corpus · Starting suits and petitions', ['eccmis-plaint', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil']),
-    ('ECCMIS civil corpus · Written submissions', ['written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service']),
-    ('ECCMIS civil corpus · Responding and preparing for hearing', ['written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional']),
-    ('ECCMIS civil corpus · Witness statements', ['witness-statement-civil']),
-    ('ECCMIS civil corpus · Applications and supporting affidavits', ['notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit']),
-    ('ECCMIS civil corpus · Execution', ['application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause']),
-    ('ECCMIS civil corpus · Taxation and costs', ['bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities']),
-    ('ECCMIS civil corpus · Judgments and orders', ['decree', 'application-for-default-judgment', 'eccmis-default-judgment', 'interlocutory-judgment', 'order-civil']),
-    ('ECCMIS civil corpus · Appeals', ['notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
-    ('ECCMIS civil corpus · Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'eccmis-hearing-notice', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil']),
-    ('ECCMIS civil corpus · Untyped / OCR-garbled filings', ['unclassified-filing'])
+    ('Starting suits and petitions', ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil']),
+    ('Written submissions', ['written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service']),
+    ('Responding and preparing for hearing', ['written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional']),
+    ('Witness statements', ['witness-statement-civil']),
+    ('Applications and supporting affidavits', ['notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit']),
+    ('Execution', ['application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause']),
+    ('Taxation and costs', ['bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities']),
+    ('Judgments and orders', ['decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil']),
+    ('Appeals', ['notice-of-appeal-civil', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal']),
+    ('Notices, withdrawals and related documents', ['notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil']),
+    ('Untyped / OCR-garbled filings', ['unclassified-filing'])
 ]
 assert {s for _, group in GROUPS for s in group} == set(records)
 
@@ -229,21 +229,8 @@ def home():
             item = records[slug]
             cards.append(f'''<a class="card" href="guides/{slug}.html" data-search="{escape((item['title'] + ' ' + item['purpose']).lower(), quote=True)}"><div class="card-top"><span class="card-icon" aria-hidden="true">▤</span><span>{count:02}</span></div><h4>{escape(item['title'])}</h4><p>{escape(item['purpose'])}</p><span class="card-bottom">VIEW GUIDE &nbsp; ↗</span></a>''')
         categories.append(f'<section class="guide-group"><div class="category"><h3>{escape(heading)}</h3></div><div class="grid">{"".join(cards)}</div></section>')
-    filing_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))
-    filing_cards = []
-    filing_re = re.compile(r'^#\s*(ECCMIS-P02-\d+)\s*[—–-]\s*(.*?)(?:\s*\(civil corpus register\))?\s*$', re.M)
-    for mf in filing_files:
-        count += 1
-        raw = mf.read_text(encoding='utf-8')
-        m = filing_re.match(raw)
-        fid = m.group(1) if m else mf.stem.upper()
-        ftype = (m.group(2) if m else 'FILING').strip()
-        title_type = ftype.title() if ftype.isupper() else ftype
-        search = f'{fid.lower()} {ftype.lower()} part 02 civil corpus anonymised filing published individually full text eccmis'
-        filing_cards.append(f'<a class="card" href="guides/{mf.stem}.html" data-search="{escape(search, quote=True)}"><div class="card-top"><span class="card-icon" aria-hidden="true">▤</span><span>{count:02}</span></div><h4>{escape(fid)} · {escape(title_type)}</h4><p>Part-02 civil corpus: anonymised filing, published individually with its full text.</p><span class="card-bottom">VIEW FILING &nbsp; ↗</span></a>')
-    categories.append(f'<section class="guide-group"><div class="category"><h3>ECCMIS part-02 civil corpus · Individual filings ({len(filing_cards)})</h3></div><div class="grid">{"".join(filing_cards)}</div></section>')
-    total_pages = len(records) + len(filing_files)
-    return f'''<div class="shell"><section class="hero"><div class="hero-copy"><span class="eyebrow">A practical resource for civil proceedings</span><h1>Clearer drafting starts<br>with a good guide.</h1><p>Explore illustrated civil pleading formats, understand what belongs in each paragraph, and build a more confident first draft.</p></div><div class="hero-art">{art}</div></section><section id="guides"><div class="section-head"><div><span class="eyebrow">The drafting library</span><h2>Find a document guide</h2><p>{total_pages} documents, from the first notice to post-judgment filings.</p></div><label><span class="skip">Search guides</span><input class="search" id="search" type="search" placeholder="Search documents..." aria-label="Search document guides"></label></div><p id="empty" class="empty" role="status">No guides match your search. Try another term.</p>{''.join(categories)}</section><aside class="notice corpus-banner"><strong>The Part-02 civil corpus: 2,041 filings, each published individually, in this one searchable library.</strong> Full anonymised plain text per filing; an AI-redrafting pass is under way (50 of 2,041 done). <a href="index.html#guides">All 2,289 documents are in the grid ↓</a></aside><aside class="notice"><strong>A note before you begin.</strong> These illustrations are educational drafting aids, not legal advice or court-approved forms. Verify current Ugandan law, procedure, deadlines and court requirements with a qualified lawyer.</aside></div><script>const input=document.querySelector('#search');input.addEventListener('input',()=>{{const q=input.value.trim().toLowerCase();let count=0;document.querySelectorAll('.guide-group').forEach(group=>{{let n=0;group.querySelectorAll('.card').forEach(card=>{{const show=card.dataset.search.includes(q);card.hidden=!show;if(show){{n++;count++}}}});group.hidden=!n}});document.querySelector('#empty').style.display=count?'none':'block'}});</script>'''
+    total_pages = len(records)
+    return f'''<div class="shell"><section class="hero"><div class="hero-copy"><span class="eyebrow">A practical resource for civil proceedings</span><h1>Clearer drafting starts<br>with a good guide.</h1><p>Explore illustrated civil pleading formats, understand what belongs in each paragraph, and build a more confident first draft.</p></div><div class="hero-art">{art}</div></section><section id="guides"><div class="section-head"><div><span class="eyebrow">The drafting library</span><h2>Find a document guide</h2><p>{total_pages} documents, from the first notice to post-judgment filings.</p></div><label><span class="skip">Search guides</span><input class="search" id="search" type="search" placeholder="Search documents..." aria-label="Search document guides"></label></div><p id="empty" class="empty" role="status">No guides match your search. Try another term.</p>{''.join(categories)}</section><aside class="notice"><strong>A note before you begin.</strong> These illustrations are educational drafting aids, not legal advice or court-approved forms. Verify current Ugandan law, procedure, deadlines and court requirements with a qualified lawyer.</aside></div><script>const input=document.querySelector('#search');input.addEventListener('input',()=>{{const q=input.value.trim().toLowerCase();let count=0;document.querySelectorAll('.guide-group').forEach(group=>{{let n=0;group.querySelectorAll('.card').forEach(card=>{{const show=card.dataset.search.includes(q);card.hidden=!show;if(show){{n++;count++}}}});group.hidden=!n}});document.querySelector('#empty').style.display=count?'none':'block'}});</script>'''
 
 
 def section_html(text, heading):
@@ -678,7 +665,6 @@ def guide(slug, item):
         item = {**item, 'title': title}
     return f'''<div class="shell guide-layout"><aside class="sidebar"><div class="sidebar-inner"><p class="label">In this guide</p><a href="#overview">Overview</a><a class="active" href="#draft">Document illustration</a><a href="#worked-example">Worked example</a><a href="#directions">Drafting directions</a><a href="#checklist">Working checklist</a><a href="#review">Final review</a><hr><p class="label">Resources</p><a href="../index.html#guides">← All document guides</a><a href="../pdf/{slug}.pdf" download>Download PDF template ↓</a><a href="../templates/{slug}.json">RAG JSON template ↗</a></div></aside><article class="guide-main"><div class="breadcrumb"><a href="../index.html">Home</a> &nbsp; / &nbsp; <a href="../index.html#guides">Document guides</a> &nbsp; / &nbsp; {escape(item['title'])}</div><header class="guide-hero" id="overview"><span class="eyebrow">Document drafting guide</span><h1>{escape(item['title'])}</h1><p>{escape(item['purpose'])}</p><div class="guide-actions"><a class="btn primary" href="#draft">View illustrated draft ↓</a><a class="btn" href="../pdf/{slug}.pdf" download>Download PDF template ↓</a></div></header>{before_draft}<section id="draft"><div class="preview-intro"><div><span class="eyebrow">A closer look</span><h2 class="guide-section-title">Document illustration</h2><p>Follow the numbered markers to see what belongs in each part.</p></div><span class="preview-badge">Illustrative draft only</span></div><div class="workspace"><div class="paper" aria-label="Illustrative document draft"><div class="paper-label">Illustrative document · not for filing</div>{''.join(paper)}</div><aside class="notes" aria-label="Drafting annotations"><h3>Drafting notes</h3><p>Match each number to the document. Bracketed text identifies information to fill in.</p>{''.join(notes)}</aside></div></section><section id="worked-example"><div class="preview-intro"><div><span class="eyebrow">See it in context</span><h2 class="guide-section-title">Worked example</h2><p>See how a complete draft may read, alongside the annotated structure above.</p></div><span class="preview-badge">Worked example</span></div><div class="workspace example-workspace"><div class="paper" aria-label="Worked document"><div class="paper-label">Worked example</div>{''.join(example)}</div></div></section>{paired}<div class="guide-bottom"><section class="info-card" id="directions"><h2>Drafting directions</h2>{section_html(text, 'Drafting directions')}</section><section class="info-card" id="checklist"><h2>Working checklist</h2>{section_html(text, 'Working checklist')}</section><section class="info-card full" id="review"><h2>Before filing or service</h2>{section_html(text, 'Review before filing or service')}<p><strong>Important:</strong> This illustration is not an approved form or legal advice. Check current Ugandan law, court practice and all facts with a qualified lawyer. Court-issued documents and sworn statements require proper execution.</p></section></div></article></div>'''
 
-filings_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))  # filings share the guides directory
 (target / 'index.html').write_text(layout('Home', home()), encoding='utf-8')
 
 (target / 'guides').mkdir()
@@ -690,23 +676,3 @@ for slug, item in records.items():
         display_title = 'Plaint:' + display_title[len('Summary plaint:'):]
     (target / 'guides' / (slug + '.html')).write_text(layout(display_title, guide(slug, item), '../'), encoding='utf-8')
 
-# ---- ECCMIS part-02 civil corpus: filings, same directory and library as the guides ----
-filings_files = sorted((source / 'guides').glob('eccmis-p02-*.md'))
-
-def filings_shell(prefix_body):
-    return ('<div class="shell guide-layout"><aside class="sidebar"><p class="label">Part-02 civil corpus</p>'
-            '<p class="source-private">Individual filing · anonymised</p>'
-            '<a href="../index.html#guides">← The library grid</a></aside>'
-            f'<article class="guide-main">{prefix_body}</article></div>')
-
-filing_count = 0
-for mdf in filings_files:
-    raw = mdf.read_text(encoding='utf-8')
-    body = markdown.markdown(raw, extensions=['tables', 'fenced_code']).replace('.md">', '.html">')
-    title_m = re.match(r'^#\s*(ECCMIS-P02-\d+)\s*[—–-]\s*(.*?)(?:\s*\(civil corpus register\))?\s*$', raw, re.M)
-    fid = title_m.group(1) if title_m else mdf.stem.upper()
-    ftype = (title_m.group(2) if title_m else 'Filing').strip()
-    page_title = f'{fid} · {ftype.title() if ftype.isupper() else ftype}'
-    (target / 'guides' / (mdf.stem + '.html')).write_text(layout(page_title, filings_shell(body), '../'), encoding='utf-8')
-    filing_count += 1
-print('filing pages built:', filing_count)

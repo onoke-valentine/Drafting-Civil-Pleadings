@@ -1,12 +1,4 @@
-# Summons to file defence (civil corpus format)
-
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3) for this document; it appears rarely, is court-issued with no title text, or is folded into the tallies of related families. Treat the skeleton below as a standard-form guide and verify the current rules before filing.
+# Summons to file defence (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ No dedicated filing-type tally exists in the 2026-12-04 checkpoint (part 02 of 3
 - If the defendant files a WSD within time, the summons is satisfied; no default judgment may enter while it is subsisting.
 - If default occurs, the plaintiff applies formally for default judgment; the court does not enter it automatically.
 - File the affidavit of service promptly after service; without it no step may be taken.
-- Civil corpus format: court-issued summons to file a defence, requiring the defendant to enter appearance and file the defence within the prescribed period; may only be signed and sealed by the court; not to be issued by any party.
+- Court-issued summons to file a defence, requiring the defendant to enter appearance and file the defence within the prescribed period; may only be signed and sealed by the court; not to be issued by any party.
 
 ## Working checklist
 

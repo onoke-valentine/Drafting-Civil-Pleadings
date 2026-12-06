@@ -3,7 +3,7 @@
   "id": "conferencing-notes",
   "title": "Conferencing notes",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.",
+  "purpose": "Counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

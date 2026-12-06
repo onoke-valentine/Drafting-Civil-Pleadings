@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "summary-of-evidence-additional",
-  "title": "Summary of evidence (civil corpus format)",
+  "title": "Summary of evidence (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.",
+  "purpose": "Concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

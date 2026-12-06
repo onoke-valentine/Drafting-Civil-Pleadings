@@ -1,13 +1,5 @@
 # Warrant of attachment
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - The warrant attaches property of the judgment-debtor only; verify title/registration/ownership from the search before presenting.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 - Third parties claiming the property may object; attachment does not defeat prior interests.
 - The return shows attachment effected; diarize it.
 - Satisfaction of the decree discharges the attachment; file the satisfaction and release.
-- Civil corpus format: warrant of attachment of property (movable or immovable) directed to the appropriate officer to seize, attach and keep under attachment pending further orders; may only be issued, signed and sealed by the court.
+- Warrant of attachment of property (movable or immovable) directed to the appropriate officer to seize, attach and keep under attachment pending further orders; may only be issued, signed and sealed by the court.
 
 ## Working checklist
 

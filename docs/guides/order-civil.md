@@ -1,12 +1,4 @@
-# Order (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 3 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 98 (2), SECTION 33 (2), JUDICATURE ACT (2), SECTION 5 (2) (2), CAP 106 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Order (worked format)
 
 ## Drafting directions
 
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 - Costs clause; if silent, the parties may dispute it later.
 - Only the authorised officer signs and seals; the drawing party lodges for approval with notice to the other side if directed.
 - Obtain a sealed copy; enforcement requires the sealed order; file proof of service.
-- Civil corpus format: formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.
+- Formal order of the court drawn from a ruling or judgment in an application, setting out the application, the orders made and the directions as to costs; may only be signed and sealed by the court.
 
 ## Working checklist
 

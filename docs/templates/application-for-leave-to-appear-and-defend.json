@@ -3,7 +3,7 @@
   "id": "application-for-leave-to-appear-and-defend",
   "title": "Application for leave to appear and defend",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application by a defendant served under summary procedure for leave to appear and defend, showing a triable issue or a proper ground of defence with affidavit evidence; costs prayer included. Advocate-drawn; not court-issued.",
+  "purpose": "Application by a defendant served under summary procedure for leave to appear and defend, showing a triable issue or a proper ground of defence with affidavit evidence; costs prayer included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

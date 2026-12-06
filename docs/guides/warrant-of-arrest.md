@@ -1,13 +1,5 @@
 # Warrant of arrest
 
-## ECCMIS corpus profile
-
-Approximately 3 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were identified. The most-cited legal bases across those filings are: ARTICLE 128 (2) (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Arrest warrants in civil execution are last-resort instruments; verify impracticability of attachment of goods/earnings first.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 - Execute through the sheriff/bailiff with police assistance if necessary; respect humane treatment and the judgment-debtor’s rights.
 - At the inquiry, the judgment-debtor discloses means; orders follow (pay/security/committal where lawful).
 - The return is mandatory; diarize it; update the matter after execution.
-- Civil corpus format: warrant of arrest of a person disobeying a court order or decree (civil contempt) or otherwise liable to civil arrest; may only be issued, signed and sealed by the court.
+- Warrant of arrest of a person disobeying a court order or decree (civil contempt) or otherwise liable to civil arrest; may only be issued, signed and sealed by the court.
 
 ## Working checklist
 

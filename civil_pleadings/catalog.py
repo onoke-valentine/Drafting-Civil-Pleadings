@@ -1802,5 +1802,5 @@ TEMPLATES['election-petition-expunge-affidavits-submissions'] = {
     'description': 'Successful-party’s written submissions in support of a notice of motion seeking to strike out and expunge affidavits (and attachments) placed on the election petition record after the answers were filed, without leave of court and without service: Local Governments Act, Cap. 138, sections 150(4), 154(2) and 189; Parliamentary Elections (Election Petitions) Rules, S.I. 141-2, rules 4(8) and 17; Order 6 rule 2 CPR; Article 28 of the Constitution; Electoral Commission & Another v Bakireke [2009] UGCA 12; Mutembuli Yusuf (EP 13/2016, CA 43/2016); Isabirye Iddi (EP 9/2016); pronouncing ECCMIS upload as no substitute for service, with a deemed-closed prayer on the pleadings. Applicant-drawn submissions; not court-issued.',
     'fields': list(dict.fromkeys(f for _, text, _ in ELECTION_PETITION_EXPUNGE_AFFIDAVITS_SUBMISSIONS_SECTIONS for f in _re.findall(r'\{\{([^{}]+)\}\}', text)))}
 
-from .eccmis_corpus import ECCMIS_TEMPLATES
-TEMPLATES.update(ECCMIS_TEMPLATES)
+from .worked_formats import WORKED_FORMAT_TEMPLATES
+TEMPLATES.update(WORKED_FORMAT_TEMPLATES)

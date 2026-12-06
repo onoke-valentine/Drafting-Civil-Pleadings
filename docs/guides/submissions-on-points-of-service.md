@@ -1,13 +1,5 @@
 # Submissions on points of service
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 66 (2) (10), JUDICATURE ACT (8), ARTICLE 42 (3), SECTION 36 (2), SECTION 27 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify the exact process, the date, the mode and the person served; attach the affidavit of service/return.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - Answer any objection to service squarely (wrong person, wrong address, wrong mode, lack of proof).
 - If regularization is sought, ground it in a specific rule/inherent jurisdiction and state the reason.
 - Pray for costs of the point.
-- Civil corpus format: written submissions on points of service, addressing the mode, proof and sufficiency of service and the consequences of non-service, with the applicable rules and authorities; costs prayer included. Party-drawn; not court-issued.
+- Written submissions on points of service, addressing the mode, proof and sufficiency of service and the consequences of non-service, with the applicable rules and authorities; costs prayer included. Party-drawn; not court-issued.
 
 ## Working checklist
 

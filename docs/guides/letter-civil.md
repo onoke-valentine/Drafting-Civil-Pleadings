@@ -1,12 +1,4 @@
-# Letter to the court on the conduct of the matter (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 4 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Letter to the court on the conduct of the matter (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 - If the letter requests an order, move by application instead; a letter cannot found an order.
 - Send by the mode directed (ECCMIS / filing / email to the registry) and retain the proof of sending/filing.
 - Copy to the opposite party, or state why not (e.g. directions of the court).
-- Civil corpus format: one-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.
+- One-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.
 
 ## Working checklist
 

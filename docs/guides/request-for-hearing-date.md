@@ -1,13 +1,5 @@
 # Request for hearing date
 
-## ECCMIS corpus profile
-
-Approximately 4 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were identified. The most-cited legal bases across those filings are: ARTICLE 28 (1) (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Only request once pleadings are closed and interlocutory steps are complete; attach proof.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 4 civil filings of this type were i
 - If mediation/ADR was directed, attach the certificate/outcome.
 - Serve the request on all parties; file with proof.
 - A request is not a fixation; obtain the letter/date before relying on a date.
-- Civil corpus format: written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.
+- Written request to the court for a hearing date, indicating readiness, the time required and the parties’ availability, filed in good faith. Party/advocate-drawn; not court-issued.
 
 ## Working checklist
 

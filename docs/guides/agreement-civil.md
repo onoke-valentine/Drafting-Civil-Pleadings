@@ -1,12 +1,4 @@
-# Agreement in settlement filed in the proceedings (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Agreement in settlement filed in the proceedings (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - State the enforcement mechanism: adoption as a consent order (if intended) or withdrawal of proceedings; do not leave the parties to argue about what they meant later.
 - Verify the authority of the signatories (resolution for a company; letter of authority otherwise) and attach it.
 - If the agreement is privileged, confirm the basis and label it accordingly; if it is to be adopted, file it for the record.
-- Civil corpus format: settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.
+- Settlement agreement filed in the proceedings, with operative payment/performance terms, releases, costs and an enforcement mechanism (adoption as a consent order or agreed disposal). Party-drawn; adopted by the court if consent is sought.
 
 ## Working checklist
 

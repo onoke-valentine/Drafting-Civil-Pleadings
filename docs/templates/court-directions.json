@@ -3,7 +3,7 @@
   "id": "court-directions",
   "title": "Court directions",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.",
+  "purpose": "Directions sought or issued on the conduct of the matter (timelines, compliance, hearing, disclosure), recorded by the registrar/court; adherence mandatory. Registry-entered direction, recorded by the court.",
   "fields": [
     "court",
     "station",

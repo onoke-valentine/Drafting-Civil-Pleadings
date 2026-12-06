@@ -1,12 +1,4 @@
-# Written statement of defence (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 109 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 109 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE ACT (57), CIVIL PROCEDURE RULES (53), CAP 282 (28), CAP 8 (21), LAND ACT (16). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Written statement of defence (worked format)
 
 ## Drafting directions
 
@@ -18,7 +10,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 109 civil filings of this type were
 - Avoid scandal, embarrassment or irrelevant matter; a WSD is a pleading, not a narrative; do not argue the case here - argue it at the hearing.
 - File within the time fixed by the court or the rules; if time has lapsed, apply to enlarge time before or together with filing.
 - Verify the current rules, practice directions and any page limits before lodging; file the verifying affidavit where required.
-- Civil corpus format: written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.
+- Written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

@@ -3,7 +3,7 @@
   "id": "application-for-default-judgment",
   "title": "Application for default judgment",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application for default judgment upon failure to file a defence or appearance, adducing proof of service and praying for the judgment appropriate to the nature of the claim; costs prayer included. Advocate-drawn; not court-issued.",
+  "purpose": "Application for default judgment upon failure to file a defence or appearance, adducing proof of service and praying for the judgment appropriate to the nature of the claim; costs prayer included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

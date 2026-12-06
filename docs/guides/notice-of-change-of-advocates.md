@@ -1,13 +1,5 @@
 # Notice of change of advocates
 
-## ECCMIS corpus profile
-
-Approximately 3 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Obtain written client authority (signed letter/warrant) before filing; change without authority is ineffective and may breach professional obligations.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 - Serve: the former advocate, the client, the opposite party and the court file.
 - Outstanding fees/lien issues between client and former advocate do not delay the change; they are a separate matter.
 - Update ECCMIS/the record; confirm the record reflects the change before any further steps.
-- Civil corpus format: notice of change of advocates, stating the incoming advocate’s name and address for service and revoking the former advocate, as required by the rules on change and retirement of advocates. Advocate-drawn; not court-issued.
+- Notice of change of advocates, stating the incoming advocate’s name and address for service and revoking the former advocate, as required by the rules on change and retirement of advocates. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

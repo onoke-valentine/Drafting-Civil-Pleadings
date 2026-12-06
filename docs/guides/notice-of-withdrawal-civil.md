@@ -1,12 +1,4 @@
-# Notice of withdrawal (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 12 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 12 civil filings of this type were identified. The most-cited legal bases across those filings are: ORDER 25 RULE 1 (6), CIVIL PROCEDURE RULES (6), SECTION 190 (1), CAP 230 (1), SECTION 98 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Notice of withdrawal (worked format)
 
 ## Drafting directions
 
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 12 civil filings of this type were 
 - State the costs position expressly; withdrawal without costs terms invites dispute.
 - Serve on all parties; file proof; obtain the order/certificate where leave was required.
 - Withdrawal of a pleading does not necessarily end the suit; confirm the effect on the matter.
-- Civil corpus format: notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.
+- Notice of withdrawal of a suit, application, appeal or pleading, under the withdrawal provisions of the Civil Procedure Rules, praying for withdrawal subject to any order as to costs. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

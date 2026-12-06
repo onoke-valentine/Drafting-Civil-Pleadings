@@ -1,12 +1,4 @@
-# Written submissions (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 253 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 253 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (352), CIVIL PROCEDURE ACT (312), CAP 138 (173), LOCAL GOVERNMENTS ACT (166), JUDICATURE ACT (156). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Written submissions (worked format)
 
 ## Drafting directions
 
@@ -17,7 +9,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 253 civil filings of this type were
 - Do not introduce new evidence or new issues; the submissions argue the record as it exists.
 - Respect page limits/word counts in the rules or the court’s directions; number paragraphs; provide copies for the court and the opposite party.
 - Pray for costs of the application/appeal and of these submissions, or state the basis on which costs should (not) follow the event.
-- Civil corpus format: party-drawn written submissions addressed to the court on the issues fixed for argument, marshalled chronologically and by ground, with a costs prayer; furtherance of the right to be heard under Article 28 of the Constitution. Party-drawn; not court-issued.
+- Party-drawn written submissions addressed to the court on the issues fixed for argument, marshalled chronologically and by ground, with a costs prayer; furtherance of the right to be heard under Article 28 of the Constitution. Party-drawn; not court-issued.
 
 ## Working checklist
 

@@ -3,7 +3,7 @@
   "id": "application-for-inspection",
   "title": "Application for inspection",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: application for inspection of property or documents, identifying the property or documents, the ground of inspection and the time and manner proposed; costs prayer included. Advocate-drawn; not court-issued.",
+  "purpose": "Application for inspection of property or documents, identifying the property or documents, the ground of inspection and the time and manner proposed; costs prayer included. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

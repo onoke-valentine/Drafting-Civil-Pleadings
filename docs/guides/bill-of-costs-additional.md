@@ -1,12 +1,4 @@
-# Bill of costs (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 72 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 72 civil filings of this type were identified. The most-cited legal bases across those filings are: ORDER 25 (1), ORDER 36 (1), ORDER 36 RULE 3 (1), CIVIL PROCEDURE RULES (1), CAP 295 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Bill of costs (worked format)
 
 ## Drafting directions
 
@@ -17,7 +9,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 72 civil filings of this type were 
 - Cross-check arithmetic, the running total and the grand total; the taxing officer will not correct your addition.
 - Serve the bill on the party to pay with notice of taxation; file proof of service.
 - Any contested item must be capable of proof at the taxation hearing; if you cannot prove it, withdraw it.
-- Civil corpus format: bill of costs itemising instructions fees, appearance fees and disbursements for taxation by the taxing officer; an additional worked format to the bill of costs guide. Advocate-drawn (taxed by the court).
+- Bill of costs itemising instructions fees, appearance fees and disbursements for taxation by the taxing officer; an additional worked format to the bill of costs guide. Advocate-drawn (taxed by the court).
 
 ## Working checklist
 

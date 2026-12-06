@@ -1,13 +1,5 @@
 # Application for inspection
 
-## ECCMIS corpus profile
-
-Approximately 1 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 98 (1), SECTION 22L (1), CIVIL PROCEDURE ACT (1), ORDER 52 RULE 1 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify precisely what is to be inspected (property/documents/premises), where, when and by whom; vague applications fail.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 1 civil filings of this type were i
 - Propose concrete conditions (confidentiality, time limits, presence) proportionate to the hardship.
 - Serve both parties; inspection rights are rarely granted ex parte.
 - File the inspection report/photos (if taken) with proof; use only for the proceedings.
-- Civil corpus format: application for inspection of property or documents, identifying the property or documents, the ground of inspection and the time and manner proposed; costs prayer included. Advocate-drawn; not court-issued.
+- Application for inspection of property or documents, identifying the property or documents, the ground of inspection and the time and manner proposed; costs prayer included. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

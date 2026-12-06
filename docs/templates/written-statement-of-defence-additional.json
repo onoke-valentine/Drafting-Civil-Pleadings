@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "written-statement-of-defence-additional",
-  "title": "Written statement of defence (civil corpus format)",
+  "title": "Written statement of defence (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.",
+  "purpose": "Written statement of defence, answering each allegation and plea in confession, denial or avoidance, raising the defences available, and stating the relief sought; an additional worked format. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

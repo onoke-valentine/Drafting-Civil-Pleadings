@@ -1,13 +1,5 @@
 # Taxed bill of costs
 
-## ECCMIS corpus profile
-
-Approximately 8 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 8 civil filings of this type were identified. The most-cited legal bases across those filings are: SECTION 4(A) (2), CAP 344 (2), CAP 267 (2), SECTION 18 (1), ORDER 5 RULE 1 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - The taxed bill and allocatur, not the original bill, prove the sum due; attach both.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 8 civil filings of this type were i
 - Enforce the taxed costs as a judgment debt/decree in the usual manner (Order 22 CPR); the certificate is the executional document.
 - Objections to taxation must be taken within the time prescribed (reference to the judge); diary it.
 - VAT and disbursements follow the allowance; do not claim more than the allocatur.
-- Civil corpus format: taxed bill of costs recording the taxing officer’s allowance on each item and the final certified amount, furnished with the allocatur for enforcement; reference to the certificate of taxation. Advocate-drawn; taxed by the court.
+- Taxed bill of costs recording the taxing officer’s allowance on each item and the final certified amount, furnished with the allocatur for enforcement; reference to the certificate of taxation. Advocate-drawn; taxed by the court.
 
 ## Working checklist
 

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "decree",
-  "title": "Decree (civil corpus format)",
+  "title": "Decree (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: formal decree drawn from the judgment, setting out the parties, the subject matter, the orders and the directions as to costs; may only be signed and sealed by the court.",
+  "purpose": "Formal decree drawn from the judgment, setting out the parties, the subject matter, the orders and the directions as to costs; may only be signed and sealed by the court.",
   "fields": [
     "court",
     "station",

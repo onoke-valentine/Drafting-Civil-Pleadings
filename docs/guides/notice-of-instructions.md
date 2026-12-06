@@ -1,13 +1,5 @@
 # Notice of instructions
 
-## ECCMIS corpus profile
-
-Approximately 16 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 16 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Confirm the retainer in writing before giving notice; instructions from the client must be unambiguous.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 16 civil filings of this type were 
 - Serve the previous advocate, the client, the opposite party and the court (for the record).
 - The outgoing advocate needs to know the change; copy them.
 - File a copy on the court file; the matter will not be adjourned for want of service on the new advocate.
-- Civil corpus format: advocate’s notice to the former advocate and/or the court of instructions to act or to cease to act, and to the client, preserving the rights of the parties as to service and correspondence. Advocate-drawn; not court-issued.
+- Advocate’s notice to the former advocate and/or the court of instructions to act or to cease to act, and to the client, preserving the rights of the parties as to service and correspondence. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

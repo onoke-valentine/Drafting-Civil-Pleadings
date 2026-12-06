@@ -3,7 +3,7 @@
   "id": "notice-of-motion-ex-parte",
   "title": "Notice of motion (ex parte)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: ex parte notice of motion founded on urgency or statutory ex parte jurisdiction, with a duty of full and frank disclosure and a short return date; never to be obtained by suppression of material facts. Advocate-drawn; not court-issued.",
+  "purpose": "Ex parte notice of motion founded on urgency or statutory ex parte jurisdiction, with a duty of full and frank disclosure and a short return date; never to be obtained by suppression of material facts. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

@@ -1,13 +1,5 @@
 # Conferencing notes
 
-## ECCMIS corpus profile
-
-Approximately 13 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were identified. The most-cited legal bases across those filings are: LAND ACT (21), CIVIL PROCEDURE RULES (18), CIVIL PROCEDURE ACT (17), ORDER 7 RULE 11 (11), CAP 113 (10). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Record the attendance, the authority of those present, and the purpose of the conference.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were 
 - Note settlement discussions distinctly and mark them privileged if they formed part of a genuine negotiation.
 - Circulate the notes to all present; corrections in writing within [x] days; the notes bind only with all consent.
 - If the notes are to be filed (e.g. for case management), confirm with all parties and with the court’s directions.
-- Civil corpus format: counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.
+- Counsel’s conferencing notes for the case-management conference, summarising the agreements reached, the outstanding issues and the directions proposed to the court; endorsement by the court may be invited. Party-drawn; not court-issued.
 
 ## Working checklist
 

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "bill-of-costs-additional",
-  "title": "Bill of costs (civil corpus format)",
+  "title": "Bill of costs (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: bill of costs itemising instructions fees, appearance fees and disbursements for taxation by the taxing officer; an additional worked format to the bill of costs guide. Advocate-drawn (taxed by the court).",
+  "purpose": "Bill of costs itemising instructions fees, appearance fees and disbursements for taxation by the taxing officer; an additional worked format to the bill of costs guide. Advocate-drawn (taxed by the court).",
   "fields": [
     "court",
     "station",

@@ -1,13 +1,5 @@
 # Supplementary affidavit
 
-## ECCMIS corpus profile
-
-Approximately 5 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 5 civil filings of this type were identified. The most-cited legal bases across those filings are: ORDER 6 (5), ORDER 3 (3), ORDER 5 (2), SECTION 44 (1), CAP281 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Explain why the matter could not be included in the earlier affidavit; supplementary affidavits without a reason will be refused or objected to.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 5 civil filings of this type were i
 - File promptly once the matter becomes known; delay undermines the application.
 - Serve with the earlier affidavit and proof; the opposite party may respond within the time fixed.
 - Swear before an authorised commissioner; diarize the response window.
-- Civil corpus format: supplementary affidavit confined to supplementing or adding to matters already clearly pleaded or in evidence, requiring (where so directed) leave of court; introducing no fresh case. Advocate-drawn; not court-issued.
+- Supplementary affidavit confined to supplementing or adding to matters already clearly pleaded or in evidence, requiring (where so directed) leave of court; introducing no fresh case. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

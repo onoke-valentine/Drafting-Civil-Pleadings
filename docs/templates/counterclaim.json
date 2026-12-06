@@ -3,7 +3,7 @@
   "id": "counterclaim",
   "title": "Counterclaim",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: counterclaim by a defendant, pleading the defendant’s own claim arising out of or connected with the transactions in the plaint, with particulars and the relief claimed; joins with the defence in one pleading. Advocate-drawn; not court-issued.",
+  "purpose": "Counterclaim by a defendant, pleading the defendant’s own claim arising out of or connected with the transactions in the plaint, with particulars and the relief claimed; joins with the defence in one pleading. Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

@@ -1,13 +1,5 @@
 # Mediation case summary
 
-## ECCMIS corpus profile
-
-Approximately 12 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 12 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Confirm whether the matter was referred to mediation by the court or agreed by the parties, and quote the referral/agreement.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 12 civil filings of this type were 
 - If settled, file the consent together with this summary for adoption as a consent order/judgment.
 - If not settled, annex the mediator’s certificate and diarize the next litigation step.
 - Do not attach without authority any party’s confidential mediation document.
-- Civil corpus format: concise mediation statement summarising the facts, the issues, each party’s position, the relief sought and the costs, for the assistance of the mediator at the mediation session. Party-drawn; not court-issued.
+- Concise mediation statement summarising the facts, the issues, each party’s position, the relief sought and the costs, for the assistance of the mediator at the mediation session. Party-drawn; not court-issued.
 
 ## Working checklist
 

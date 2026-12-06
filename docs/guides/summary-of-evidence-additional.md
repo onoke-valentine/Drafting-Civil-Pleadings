@@ -1,12 +1,4 @@
-# Summary of evidence (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (21), CIVIL PROCEDURE ACT (18), ARTICLE 126 (2) (E) (4), JUDICATURE ACT (3), SECTION 33 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Summary of evidence (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - Flag documents likely to be disputed; this informs trial management and any commissioner requests.
 - Both parties file; compare in a joint session where directed.
 - Update the summary if the pleadings or evidence change; it is filed for case management and binding for trial order purposes.
-- Civil corpus format: concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.
+- Concise summary of the evidence a party intends to adduce, together with the lists of witnesses, documents and authorities, as required by the case-management directions; an additional worked format. Party-drawn; not court-issued.
 
 ## Working checklist
 

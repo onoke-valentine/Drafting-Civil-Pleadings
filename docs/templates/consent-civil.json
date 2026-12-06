@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "consent-civil",
-  "title": "Consent for adoption as consent order (civil corpus format)",
+  "title": "Consent for adoption as consent order (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.",
+  "purpose": "Signed consent of all parties providing for adoption of the settlement as a consent order in imperative terms, with default consequence, enforcement route and an express costs term. Party-drawn; adopted by the court.",
   "fields": [
     "court",
     "station",

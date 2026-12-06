@@ -1,13 +1,5 @@
 # Summons in summary suit
 
-## ECCMIS corpus profile
-
-Approximately 3 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (3), CIVIL PROCEDURE ACT (2), CAP 112 (1), CAP 71 (1), CAP 282 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Summary suit summons may issue only in a properly endorsed liquidated-demand plaint with a verifying affidavit; verify before presenting.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 3 civil filings of this type were i
 - If the defendant applies for leave, the court fixes terms; if none, judgment enters at the hearing.
 - The return date is not a trial date; the court determines leave, or enters judgment if no leave.
 - File the affidavit of service before the return date.
-- Civil corpus format: court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.
+- Court-issued summons in summary suit, requiring the defendant to give security, show cause or attend, per the summary procedure rules; may only be signed and sealed by the court.
 
 ## Working checklist
 

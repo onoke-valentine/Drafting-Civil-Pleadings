@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "id": "letter-civil",
-  "title": "Letter to the court on the conduct of the matter (civil corpus format)",
+  "title": "Letter to the court on the conduct of the matter (worked format)",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: one-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.",
+  "purpose": "One-purpose letter to the court or registry placing a fact or compliance update on the record, or requesting an administrative act; not a vehicle for orders (move by application instead). Advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

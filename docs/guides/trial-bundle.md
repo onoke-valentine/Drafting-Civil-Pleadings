@@ -1,12 +1,4 @@
-# Trial bundle (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 36 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 36 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (6), CAP 230 (5), CIVIL PROCEDURE ACT (4), CAP240 (4), ARTICLE 26 (4). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Trial bundle (worked format)
 
 ## Drafting directions
 
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 36 civil filings of this type were 
 - Segregate: pleadings first, then applications/affidavits, then documents, then witness statements, then authorities.
 - Annexures retain their letters; the bundle index references affidavit paragraphs/annexure letters.
 - Bind securely with tab dividers; one copy per party and for the court; certify completeness in the certificate.
-- Civil corpus format: indexed and paginated trial bundle of pleadings, evidence and authorities for the hearing, prepared in accordance with the directions of the court; an additional worked format alongside the trial bundle document list guide. Party-drawn; not court-issued.
+- Indexed and paginated trial bundle of pleadings, evidence and authorities for the hearing, prepared in accordance with the directions of the court; an additional worked format alongside the trial bundle document list guide. Party-drawn; not court-issued.
 
 ## Working checklist
 

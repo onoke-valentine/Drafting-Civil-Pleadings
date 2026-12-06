@@ -1,13 +1,5 @@
 # Interlocutory judgment
 
-## ECCMIS corpus profile
-
-This document type appears rarely or never under its own title in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were identified. No provision-level tally could be extracted from the OCR text for this type; the filing is typically short or issued in standard form. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Interlocutory judgment requires the admission/default to be explicit or properly proved; verify the record.
@@ -15,7 +7,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 0 civil filings of this type were i
 - Costs follow the event; state the costs position expressly.
 - The decree is final/in form only after assessment; do not enforce prematurely.
 - Diarize the assessment date; the parties shall attend with evidence.
-- Civil corpus format: interlocutory judgment upon formal proof or admission, determining a step or issue and directing the assessment of damages or further proceedings; may only be entered and signed by the court.
+- Interlocutory judgment upon formal proof or admission, determining a step or issue and directing the assessment of damages or further proceedings; may only be entered and signed by the court.
 
 ## Working checklist
 

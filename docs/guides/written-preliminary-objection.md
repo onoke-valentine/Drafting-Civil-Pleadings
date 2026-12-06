@@ -1,13 +1,5 @@
 # Written preliminary objection
 
-## ECCMIS corpus profile
-
-Approximately 10 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 10 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (33), CIVIL PROCEDURE ACT (14), CAP 138 (7), SECTION 15O (7), SECTION 7 (7). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Draft the objection as a self-contained written notice: identify each point, the supporting authority, and the disposal sought.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 10 civil filings of this type were 
 - State that the objection is taken in limine and is dispositive; state the disposal sought.
 - File and serve promptly; delay may amount to waiver (except jurisdiction/limitation).
 - Be ready to argue on the date fixed; if the objection fails, proceed on the merits without adjournment.
-- Civil corpus format: written preliminary objection raising a point of law fit for determination before the hearing, identifying the point, the authority and the disposal sought; no fact-finding is invited. Party-drawn; not court-issued.
+- Written preliminary objection raising a point of law fit for determination before the hearing, identifying the point, the authority and the disposal sought; no fact-finding is invited. Party-drawn; not court-issued.
 
 ## Working checklist
 

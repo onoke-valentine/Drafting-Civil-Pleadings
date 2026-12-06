@@ -1,13 +1,5 @@
 # Amended plaint
 
-## ECCMIS corpus profile
-
-Approximately 13 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were identified. The most-cited legal bases across those filings are: CIVIL PROCEDURE RULES (13), CIVIL PROCEDURE ACT (11), CAP 282 (4), ORDER 36 (4), CAP 8 (3). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify every amendment precisely (delete/substitute/add), showing the before and after text; bulk substitution without identification is impermissible.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 13 civil filings of this type were 
 - Amendments after expiry of limitation are only allowed if they arise out of the same or substantially the same facts; check the limitation position before seeking leave.
 - Re-verify every particular and computation against the amendments; update annexures and re-label if necessary.
 - Serve the amended plaint on all parties; on amendment of right, service renders the amendment operative from the date of the original plaint for limitation purposes.
-- Civil corpus format: amended plaint superseding the pleading originally filed, with the proposed amendments identified and leave (where required) alleged; grounding the procedural basis for amendment by the court or by leave. Advocate-drawn; not court-issued.
+- Amended plaint superseding the pleading originally filed, with the proposed amendments identified and leave (where required) alleged; grounding the procedural basis for amendment by the court or by leave. Advocate-drawn; not court-issued.
 
 ## Working checklist
 

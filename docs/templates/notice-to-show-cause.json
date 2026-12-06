@@ -3,7 +3,7 @@
   "id": "notice-to-show-cause",
   "title": "Notice to show cause",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: notice to show cause directed at conduct said to amount to contempt of court or disobedience of a decree/order, identifying the act complained of and the requirement to show cause on the date specified. Party/advocate-drawn; not court-issued.",
+  "purpose": "Notice to show cause directed at conduct said to amount to contempt of court or disobedience of a decree/order, identifying the act complained of and the requirement to show cause on the date specified. Party/advocate-drawn; not court-issued.",
   "fields": [
     "court",
     "station",

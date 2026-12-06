@@ -1,12 +1,4 @@
-# Witness statement (civil corpus format)
-
-## ECCMIS corpus profile
-
-Approximately 86 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 86 civil filings of this type were identified. The most-cited legal bases across those filings are: LOCAL GOVERNMENTS ACT (3), LAND ACT (2), SECTION 19 (2), SECTION 123(9) (2), CAP 138 (2). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
+# Witness statement (worked format)
 
 ## Drafting directions
 
@@ -17,7 +9,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 86 civil filings of this type were 
 - Confirm the witness can attend for cross-examination; note any unavailability and the reason.
 - If the witness is an expert, attach qualifications, instructions, opinion and the basis of it, separately.
 - Serve the witness statements on the opposite party as directed; file the original with the trial bundle.
-- Civil corpus format: witness statement of the facts within the witness’s own knowledge, in numbered paragraphs, signed and dated as directed by the court, standing as evidence in chief at the hearing; service in accordance with the timelines directed by the court. Witness-signed; not court-issued.
+- Witness statement of the facts within the witness’s own knowledge, in numbered paragraphs, signed and dated as directed by the court, standing as evidence in chief at the hearing; service in accordance with the timelines directed by the court. Witness-signed; not court-issued.
 
 ## Working checklist
 

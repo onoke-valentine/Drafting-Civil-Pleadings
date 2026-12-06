@@ -3,7 +3,7 @@
   "id": "warrant-of-arrest",
   "title": "Warrant of arrest",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: warrant of arrest of a person disobeying a court order or decree (civil contempt) or otherwise liable to civil arrest; may only be issued, signed and sealed by the court.",
+  "purpose": "Warrant of arrest of a person disobeying a court order or decree (civil contempt) or otherwise liable to civil arrest; may only be issued, signed and sealed by the court.",
   "fields": [
     "court",
     "station",

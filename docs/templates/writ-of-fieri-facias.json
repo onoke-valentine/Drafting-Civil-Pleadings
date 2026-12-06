@@ -3,7 +3,7 @@
   "id": "writ-of-fieri-facias",
   "title": "Writ of fieri facias",
   "jurisdiction": "Uganda",
-  "purpose": "Civil corpus format: writ of fieri facias for levy of the judgment debtor’s movable property to satisfy a money decree, directing the appropriate officer to seize and sell; may only be issued, signed and sealed by the court; not to be served by a party.",
+  "purpose": "Writ of fieri facias for levy of the judgment debtor’s movable property to satisfy a money decree, directing the appropriate officer to seize and sell; may only be issued, signed and sealed by the court; not to be served by a party.",
   "fields": [
     "court",
     "station",

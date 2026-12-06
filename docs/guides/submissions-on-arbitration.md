@@ -1,13 +1,5 @@
 # Submissions on arbitration
 
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP 5 (5), SECTION 71 (4), SECTION 67 (3), SECTION 69 (3), SECTION 70 (3). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Identify the arbitration agreement, the seat, the governing law and the rules (institutional/ad hoc); modify the template to those facts.
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - Challenges on jurisdiction must be taken in limine or they are waived.
 - Pray specifically for the relief; costs per the rules/against the unsuccessful party.
 - File within the time fixed by the tribunal/court; respect any page limits; provide copies to all parties.
-- Civil corpus format: written submissions in arbitral or arbitration-related proceedings, confined to the reference, the agreed issues and the authorities on the seat, the procedure and the tribunal’s jurisdiction; modify per the arbitration agreement. Party-drawn; not court-issued.
+- Written submissions in arbitral or arbitration-related proceedings, confined to the reference, the agreed issues and the authorities on the seat, the procedure and the tribunal’s jurisdiction; modify per the arbitration agreement. Party-drawn; not court-issued.
 
 ## Working checklist
 

@@ -1,13 +1,5 @@
 # Notice of motion (ex parte)
 
-## ECCMIS corpus profile
-
-Approximately 2 civil filings of this type appear in the 2026-12-04 ECCMIS pleadings OCR checkpoint (part 02 of 3). The corpus checkpoints consolidate OCR text of filed civil pleadings from the ECCMIS; formatting and layout vary widely, but the documents consistently frame the caption, the parties, the orders/claims/directions and the signature block in the manner illustrated below. Verify against the actual court file, the current Civil Procedure Rules and current practice directions before filing.
-
-## Corpus practice notes
-
-In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were identified. The most-cited legal bases across those filings are: CAP24 (1). These are unrefined keyword counts and include background provisions; treat them as leads, not as authority. Verify every provision against the current statute book, rules and practice directions before filing, and confirm citations are still good law.
-
 ## Drafting directions
 
 - Ex parte relief is exceptional; lead with the specific imminent step and attach proof (sale notice, auction listing, transfer documentation, deadline letter).
@@ -16,7 +8,7 @@ In the 2026-12-04 checkpoint (part 02 of 3), 2 civil filings of this type were i
 - Set the inter partes return date in the order; do not allow the ex parte order to run indefinitely.
 - Serve forthwith upon filing/grant; diarize the return date; be ready to argue on the return date with the record.
 - If the order is granted, comply strictly with its terms; enforcement requires the court’s aid.
-- Civil corpus format: ex parte notice of motion founded on urgency or statutory ex parte jurisdiction, with a duty of full and frank disclosure and a short return date; never to be obtained by suppression of material facts. Advocate-drawn; not court-issued.
+- Ex parte notice of motion founded on urgency or statutory ex parte jurisdiction, with a duty of full and frank disclosure and a short return date; never to be obtained by suppression of material facts. Advocate-drawn; not court-issued.
 
 ## Working checklist
 
