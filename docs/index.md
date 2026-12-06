@@ -157,6 +157,7 @@ See the [repository README](https://github.com/onoke-valentine/Drafting-Civil-Pl
 ## Election petitions
 
 - [Written submissions in support of an application to strike out and expunge unserved affidavits in an election petition](guides/election-petition-expunge-affidavits-submissions.md)
+- [Answer (election petition - LC I Chairperson)](guides/answer-election-petition-lc1.md) | Declared winner’s Answer: Return Form votes 173/81/76; denial of unqualified voters and illegal practice; qualification challenge denied; dismissal and costs.
 
 ## Worked formats (2026)
 
@@ -166,6 +167,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 
 - [Plaint (worked format)](guides/plaint-civil.md) | Additional worked format for the ordinary plaint.
 - [Commencement set (plaint, summary of evidence, lists and summons)](guides/commencement-bundle-cattle-trespass.md) | Crop damaged by stray cattle; UGX 11,250,000/=; annexures A to D; summons issued by the court only.
+- [Plaint (loan facility - unlawful sale of the collateral vehicle)](guides/plaint-loan-collateral-sale.md) | 44% p.a.; sale of the collateral without notice or auction; valuations vs sale price; declaration, indemnity, UGX 7,619,132.43/= difference; damages and costs.
 - [Plaint (money lender’s claim)](guides/plaint-money-lending.md) | Money-lender’s suit against a defaulting borrower.
 - [Specially endorsed plaint](guides/specially-endorsed-plaint.md) | Specially endorsed plaint for liquidated demands.
 - [Plaint under summary procedure](guides/plaint-under-summary-procedure.md) | Plaint under summary procedure.
@@ -192,6 +194,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written submissions (election petition - transmission, tallying and declaration)](guides/submissions-election-petition-results.md) | Competency of answers; 15 contested stations; quantitative and qualitative substantial-effect tests; remedies.
 - [Written submissions (opposing discovery and inspection of election materials)](guides/submissions-discovery-election.md) | Order 10 rule 12 threshold; fishing-expedition analysis; costs.
 - [Written submissions (strike out election petition - collusion and non-adversarial proceedings)](guides/submissions-collusive-petition.md) | s.98 CPA; Hunter [1982] AC 539; collusion by inference; dismissal and costs.
+- [Written submissions (joint bank account mandate - s.98 CPA)](guides/submissions-joint-account-mandate.md) | Employee savings group; joint account linked to the 2nd Respondent’s phone; UGX 9,530,000/= withdrawn; bank refunded and demands a court order to vary the mandate; inherent jurisdiction.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 
 ### Responding and preparing for hearing
@@ -223,20 +226,25 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Notice of motion (set aside ex parte hearing and extend time for WSD)](guides/notice-of-motion-set-aside-ex-parte.md) | Ex parte order set aside; enlargement of time for the defence.
 - [Notice of motion (ex parte)](guides/notice-of-motion-ex-parte.md) | Ex parte notice of motion.
 - [Notice of motion for stay of execution](guides/notice-of-motion-stay-execution.md) | Stay of execution pending appeal or other event.
+- [Notice of motion (recall warrant of arrest; stay and set aside execution)](guides/notice-of-motion-execution-stay.md) | Defective warrant omitting UGX 3,000,000/= part payment; decree UGX 9,565,750/= plus 8%; committal to civil prison; s.34(1) and s.98 CPA; Order 52 CPR.
 - [Chamber summons (worked format)](guides/chamber-summons-civil.md) | Generic chamber summons.
 - [Notice of motion for an interim injunction](guides/interim-injunction.md) | Interim injunction pending the hearing.
+- [Notice of motion (interim injunction - franchise dispute; eviction)](guides/notice-of-motion-injunction-franchise.md) | s.98 CPA; s.33 Judicature Act; Order 52 rules 1 and 3; s.41 Landlord and Tenant Act 2022; 5 September 20XX termination notice quashed; sub-tenant letter annexed.
 - [Application for revision](guides/application-for-revision.md) | Revision for patent illegality or material irregularity.
 - [Application for inspection](guides/application-for-inspection.md) | Inspection of property or documents.
 - [Application for substituted service](guides/application-for-substituted-service.md) | Substituted service where ordinary service fails.
 - [Application for leave to appear and defend](guides/application-for-leave-to-appear-and-defend.md) | Leave to appear and defend a summary suit.
+- [Notice of motion (leave to appear and defend - money-lending; identity documents as security)](guides/application-for-leave-to-defend-money-lending.md) | Interest-free UGX 15,000,000/= loan; UGX 15,000,000/= cumulative part payments (cash and mobile money); arbitrary interest; Order 36 rules 3 and 4; Order 52 CPR.
 - [Notice of motion (leave to appear and defend; wrong joinder)](guides/application-for-leave-to-defend-wrong-joinder.md) | Unconditional leave; wrong joinder; separate affidavits.
 - [Application for leave to appeal](guides/application-for-leave-to-appeal.md) | Leave to appeal where leave is required.
 - [Application to add parties](guides/application-to-add-parties.md) | Adding, joining or substituting parties.
 - [Affidavit in reply](guides/affidavit-in-reply.md) | Affidavit confined to answering new matter in reply.
+- [Affidavit in reply (sound-level compliance - licensed premises after court injunction)](guides/affidavit-in-reply-sound-level.md) | Sound-level equipment; both regulators found the premises compliant; rival-operators allegation; photograph of the equipment annexed as A.
 - [Affidavit in reply (opposing enlargement of time to appeal)](guides/affidavit-in-reply-appeal-enlargement.md) | Opposing enlargement: delay, a withdrawn application and finality.
 - [Affidavit in reply to a notice of motion in an election petition](guides/affidavit-election-petition-reply.md) | Procedural stage, characterisation of filings and ECCMIS e-service.
 - [Affidavit in rejoinder (review jurisdiction - public interest land matter)](guides/affidavit-in-rejoinder-review.md) | Administrator’s rejoinder; audit report; executed contract terms; annexures A-K.
 - [Affidavit in rejoinder](guides/affidavit-in-rejoinder.md) | Affidavit confined to answering new matter in rejoinder.
+- [Affidavit in rejoinder (estate administration - Administrator General; pedigree)](guides/affidavit-in-rejoinder-administrator-general.md) | 1961 household pedigree; certified titles; LC I Village Report; Art. 41(1) Constitution; Cap 95 Information Act; funeral-rites distribution sheet; certificate of translation.
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
 - [Supplementary affidavit](guides/supplementary-affidavit.md) | Supplementary affidavit.
@@ -254,6 +262,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Warrant of arrest](guides/warrant-of-arrest.md) | Court-issued warrant of arrest.
 - [Application for renewal of warrant of arrest](guides/application-for-renewal-of-warrant-of-arrest.md) | Renewal of an expired or unexecuted warrant.
 - [Notice to show cause](guides/notice-to-show-cause.md) | Notice to show cause in execution/contempt.
+- [Notice to show cause why execution should not issue (mesne profits; committal)](guides/notice-to-show-cause-execution.md) | Eviction from the encroached portion (Block 517 Plot; kibanja of 198 x 735 feet excluded) and committal to civil prison for the decretal mesne profits and costs; court-issued only.
 
 ### Taxation and costs
 
