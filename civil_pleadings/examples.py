@@ -396,6 +396,31 @@ def example_values(slug):
         if slug != 'land-witness-statement':
             values.update({'witness': 'ZZZZ', 'witness capacity': 'a witness for the plaintiff', 'translator': 'NNNN'})
         return values
+    if slug in {'joint-scheduling-memorandum-friendly-loan', 'affidavit-in-reply-leave-to-defend', 'witness-statement-defamation-clinic', 'written-submissions-leave-to-appear-defend', 'notice-of-motion-extension-time-serve-election-petition', 'consent-order-suit-cargo-security', 'written-statement-defence-fourth-defendant'}:
+        fields = get_template(slug)['fields']
+        values = {field: '[detail from the filed record to be verified]' for field in fields}
+        batch_seven = {
+            'station': 'MENGO', 'court': 'THE HIGH COURT OF UGANDA', 'suit number': 'XXX', 'application number': 'XXX', 'petition number': 'XXX', 'year': '20XX',
+            'plaintiff': 'AAAA', 'defendant-1': 'BBBB', 'defendant-2': 'CCCC', 'defendant-3': 'DDDD', 'defendant-4': 'EEEE',
+            'applicant': 'AAAA', 'respondent': 'BBBB', 'respondent-1': 'BBBB', 'respondent-2': 'ELECTORAL COMMISSION', 'respondent-3': 'DDDD', 'respondent-4': 'UGANDA REVENUE AUTHORITY', 'respondent-5': 'EEEE',
+            'deponent': 'AAAA', 'filing details': '[FIRM] Advocates, [address withheld]', 'day': '[day]', 'month': '[month]',
+            'plaintiff-1': 'AAAA', 'plaintiff-2': 'BBBB', 'defendant': 'CCCC', 'witness': 'FFFF', 'age': '51 years', 'occupation': 'nurse and clinic operator', 'residence': '[residence withheld]', 'profession': 'nurse', 'business type': 'clinic', 'place': 'MENGO', 'years': 'seventeen', 'witness-2': 'NNNN', 'person-1': 'DDDD', 'person-2': 'NNNN',
+            'case 1': '[authority filed and verified by counsel]', 'case 2': '[authority filed and verified by counsel]', 'case 3': '[authority filed and verified by counsel]', 'case 4': '[authority filed and verified by counsel]', 'case 5': '[authority filed and verified by counsel]', 'case 6': '[authority filed and verified by counsel]', 'case 7': '[authority filed and verified by counsel]', 'amount': '[AMOUNT]',
+            'office-1': '[OFFICE-1]', 'office-2': '[OFFICE-2]', 'notice name': 'Notice of Presentation', 'supreme-court authority': '[Supreme Court authority filed and verified]', 'number': 'XXX', 'office': '[OFFICE]',
+            'appearing officer': '[officer withheld]', 'counsel-1': 'HHHH', 'counsel-2': '[name withheld]', 'amount-words': 'United States Dollars Forty Thousand', 'criminal number': 'XXX', 'revision number': 'XXX',
+        }
+        values.update(batch_seven)
+        specific = {
+            'joint-scheduling-memorandum-friendly-loan': {'station': 'MENGO', 'plaintiff': 'AAAA', 'defendant-1': 'BBBB', 'defendant-2': 'CCCC', 'filing details': '[FIRM] Advocates, P.O. Box [NUMBER] KAMPALA'},
+            'affidavit-in-reply-leave-to-defend': {'court': 'THE HIGH COURT OF UGANDA', 'station': 'MBARARA', 'applicant': 'AAAA', 'respondent': 'BBBB AND CREDIT SOCIETY LIMITED', 'deponent': 'CCCC', 'filing details': '[FIRM] & CO. ADVOCATES, P.O. Box [NUMBER], KAMPALA'},
+            'witness-statement-defamation-clinic': {'station': 'MENGO', 'plaintiff-1': 'AAAA', 'plaintiff-2': 'BBBB', 'defendant': 'CCCC', 'witness': 'FFFF', 'filing details': '[FIRM] ADVOCATES, [address withheld]'},
+            'written-submissions-leave-to-appear-defend': {'station': 'MENGO', 'applicant': 'AAAA', 'respondent': 'BBBB', 'amount': '[AMOUNT]', 'filing details': '[FIRM] Advocates, [address withheld]'},
+            'notice-of-motion-extension-time-serve-election-petition': {'court': 'MAGISTRATE’S COURT', 'station': 'MENGO', 'office-1': '[OFFICE-1]', 'office-2': '[OFFICE-2]', 'applicant': 'AAAA', 'respondent-1': 'BBBB', 'respondent-2': 'ELECTORAL COMMISSION', 'deponent': 'AAAA', 'office': '[OFFICE]', 'filing details': '[FIRM] & CO. ADVOCATES, P.O. Box [NUMBER] Nakawa, Kampala'},
+            'consent-order-suit-cargo-security': {'station': 'MUKONO', 'application number': 'XXX', 'suit number': 'XXX', 'year': '20XX', 'applicant': 'AAAA', 'respondent-1': 'BBBB LIMITED', 'respondent-2': 'CCCC', 'respondent-3': 'DDDD LIMITED', 'respondent-4': 'UGANDA REVENUE AUTHORITY', 'respondent-5': 'EEEE', 'appearing officer': '[officer withheld]', 'counsel-1': 'HHHH', 'counsel-2': '[name withheld]', 'amount': '40,000', 'amount-words': 'United States Dollars Forty Thousand', 'place': 'Kenya', 'filing details': '[FIRM] Advocates, [address withheld]'},
+            'written-statement-defence-fourth-defendant': {'court': 'THE CHIEF MAGISTRATE’S COURT', 'station': 'MUKONO', 'plaintiff': 'AAAA', 'defendant-1': 'BBBB', 'defendant-2': 'CCCC', 'defendant-3': 'DDDD', 'defendant-4': 'EEEE', 'criminal number': 'XXX', 'revision number': 'XXX', 'filing details': '[FIRM] & CO. ADVOCATES, Road [NAME], Mukono'},
+        }
+        values.update(specific[slug])
+        return {field: values[field] for field in fields}
     from .worked_formats import WORKED_FORMAT_SLUGS
     if slug in WORKED_FORMAT_SLUGS:
         values = {field: '[insert ' + field + ']' for field in get_template(slug)['fields']}

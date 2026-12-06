@@ -39,7 +39,6 @@ MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}
 {{applicant}} ........ APPLICANT
 VERSUS
 {{respondent}} ........ RESPONDENT
-AND CREDIT SOCIETY LIMITED
 
 RESPONDENT’S AFFIDAVIT IN REPLY
 

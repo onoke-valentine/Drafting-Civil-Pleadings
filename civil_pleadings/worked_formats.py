@@ -1003,7 +1003,7 @@ WORKED_FORMAT_TEMPLATES = {
     'written-statement-defence-fourth-defendant': {
         'title': 'Written statement of defence (fourth defendant - denial of solicitation, hiding and complicity)',
         'description': '4th Defendant’s defence: general traverse; “pari delicto potior est conditio defendentis” preliminary point (equal fault defeats one party’s suit against another); admitted paragraphs 1 and 2 (service address); denial of paragraph 3; only paragraphs asserting allegations are answered; acquittal on the criminal file and only 1st-3rd Defendants charged; admitted service on himself (not hiding); strict proof for the rest; cause of action and locus standi; plaint struck out or suit dismissed with costs. Party-drawn; not court-issued.',
-        'fields': ['court', 'station', 'suit number', 'year', 'filing details', 'criminal number', 'revision number', 'day', 'month'],
+        'fields': ['court', 'station', 'suit number', 'year', 'plaintiff', 'defendant-1', 'defendant-2', 'defendant-3', 'defendant-4', 'filing details', 'criminal number', 'revision number', 'day', 'month'],
     },
     'affidavit-in-reply-sound-level': {
         'title': 'Affidavit in reply (sound-level compliance - licensed premises after court injunction)',

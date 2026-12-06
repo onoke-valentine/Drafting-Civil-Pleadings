@@ -9,6 +9,11 @@
     "station",
     "suit number",
     "year",
+    "plaintiff",
+    "defendant-1",
+    "defendant-2",
+    "defendant-3",
+    "defendant-4",
     "filing details",
     "criminal number",
     "revision number",
@@ -19,12 +24,17 @@
     {
       "id": "section-1",
       "heading": "Caption and general traverse",
-      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\nAAAA........ PLAINTIFF\nVERSUS\n1. BBBB\n2. CCCC\n3. DDDD\n4. EEEE\nDEFENDANTS\n\n4TH DEFENDANT’S WRITTEN STATEMENT OF DEFENCE\n\n1. Save as hereinafter expressly admitted, the 4th Defendant denies each and every allegation in the plaint as if the same were set forth verbatim and traversed seriatim.",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}}........ PLAINTIFF\nVERSUS\n1. {{defendant-1}}\n2. {{defendant-2}}\n3. {{defendant-3}}\n4. {{defendant-4}}\nDEFENDANTS\n\n4TH DEFENDANT’S WRITTEN STATEMENT OF DEFENCE\n\n1. Save as hereinafter expressly admitted, the 4th Defendant denies each and every allegation in the plaint as if the same were set forth verbatim and traversed seriatim.",
       "fields": [
         "court",
         "station",
         "suit number",
-        "year"
+        "year",
+        "plaintiff",
+        "defendant-1",
+        "defendant-2",
+        "defendant-3",
+        "defendant-4"
       ],
       "instruction": "Set out the caption exactly; identify which defendant is filing; the general traverse must remain the opening paragraph; do not qualify it by an admission elsewhere; adjust numbering to the actual pleading order."
     },
