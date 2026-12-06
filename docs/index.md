@@ -173,6 +173,9 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Plaint (money lender’s claim)](guides/plaint-money-lending.md) | Money-lender’s suit against a defaulting borrower.
 - [Specially endorsed plaint](guides/specially-endorsed-plaint.md) | Specially endorsed plaint for liquidated demands.
 - [Specially endorsed plaint (import contract - foreign currency claim)](guides/specially-endorsed-plaint-import-contract.md) | USD 22,154 (UGX 82,584,839/=); English translation annexed; performed design-and-supply; translation fees special damages.
+- [Plaint (agricultural supply contract - breach and money had and received)](guides/plaint-commodity-supply.md) | UGX 66,000,000/= advance; five tonnes kase by 30th July 20XX; time of the essence; Luganda agreement with certificate of translation.
+- [Plaint (challenge to the grant of letters of administration)](guides/plaint-letters-of-administration.md) | Declaration of illegality of grant; revocation; nullification of inventory (4.0 acres); Administrator General report; general damages; UGX 60,000,000/=.
+- [Plaint (parking access-control services - breach and interference with goods)](guides/plaint-parking-access-control.md) | Parking Management Agreement 7 December 20XX; conversion, detinue, trespass to goods; disputed UGX 30,417,128/=; temporary and permanent injunctions; Commercial Division.
 - [Plaint under summary procedure](guides/plaint-under-summary-procedure.md) | Plaint under summary procedure.
 - [Amended plaint](guides/amended-plaint.md) | Amended plaint after amendment or by order.
 - [Summons to file defence](guides/summons-to-file-defence.md) | Court-issued summons to file a defence.
@@ -202,6 +205,8 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Written submissions in opposition to leave to appear and defend](guides/written-submissions-opposition-leave-to-appear-defend.md) | Order 1 rule 12(2) written-authority objection; no alternative account pleaded; audit assertion a sham; Post Bank recorded as filed; judgment for the pleaded claim upon refusal of leave.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 - [Written submissions (strike out - appeal instituted out of time)](guides/written-submissions-strike-out-appeal-out-of-time.md) | Rule 79(1) 60 days; Rule 79(2) excludes court-preparation time only; Rules 78 and 80(a); Record lodged without extension of time; strike out and costs.
+- [Written submissions (application for security for costs)](guides/submissions-security-for-costs.md) | Order 26 rules 1-3 CPR; s.27 Judicature Act cap. 16; s.98 CPA; foreign respondents; no local assets; uncontroverted; frivolous suit limb; good defence limb.
+- [Written submissions (enlarge time to file defence to the counterclaim)](guides/submissions-enlarge-time-defence-counterclaim.md) | Order 8 rule 18(3); Order 49 rule 6; s.96 CPA; counsel’s inadvertence; Annexure A proposed defence; no default judgment.
 
 ### Responding and preparing for hearing
 
@@ -214,6 +219,8 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Joint scheduling memorandum](guides/joint-scheduling-memorandum.md) | Joint scheduling memorandum.
 - [Joint scheduling memorandum (friendly loan - competing agreements and audio)](guides/joint-scheduling-memorandum-friendly-loan.md) | UGX 3,500,000/= vs UGX 360,000/= account; agreements dated 9 July and 16 September 20XX; audio transcription; three issues; signed lists.
 - [Joint scheduling memorandum (estate property - minor plaintiffs and counterclaim)](guides/joint-scheduling-memorandum-estate-property.md) | Suit property in Nansana Municipality; broken 2015 renovate-and-vacate undertaking; 3rd plaintiff by next friend; UGX 15,000,000/= renovation counterclaim; agreed and disputed facts; both witness and authorities lists.
+- [Joint scheduling memorandum (mortgage restructure - disputed foreclosure and sale)](guides/joint-scheduling-memorandum-mortgage-restructure.md) | Entity mismatch; five undocumented restructures; UGX 905,000,000/= sale vs 2017 FSV UGX 1,321,000,000/=; 15 September 2025 eviction; disclosure of the true loan account statement.
+- [Written statement of defence (letters of administration suit)](guides/written-statement-of-defence-letters-of-administration.md) | General denial; preliminary objection plea; Administrator General investigations pleaded; 4.0 acres set aside for administration costs; eviction counter-prayer.
 - [Conferencing notes](guides/conferencing-notes.md) | Counsel’s conferencing notes.
 - [Mediation case summary](guides/mediation-summary.md) | Mediation case summary.
 - [Trial bundle (worked format)](guides/trial-bundle.md) | Indexed and paginated trial bundle.

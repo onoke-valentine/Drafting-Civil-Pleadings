@@ -137,9 +137,17 @@ from . import worked_written_submissions_strike_out_appeal_out_of_time
 from . import worked_specially_endorsed_plaint_import_contract
 from . import worked_affidavit_in_support_injunction_swearing_in
 from . import worked_chamber_summons_injunction_swearing_in
+from . import worked_joint_scheduling_memorandum_mortgage_restructure
+from . import worked_submissions_enlarge_time_defence_counterclaim
+from . import worked_plaint_commodity_supply
+from . import worked_plaint_letters_of_administration
+from . import worked_written_statement_of_defence_letters_of_administration
+from . import worked_submissions_security_for_costs
+from . import worked_plaint_parking_access_control
 
 WORKED_FORMAT_SLUGS = ['plaint-civil', 'specially-endorsed-plaint', 'plaint-under-summary-procedure', 'amended-plaint', 'summons-to-file-defence', 'summons-in-summary-suit', 'summons-for-directions', 'summons-civil', 'petition-civil', 'written-submissions', 'submissions-in-rejoinder', 'submissions-in-reply', 'submissions-in-support-of-application', 'submissions-on-preliminary-objections', 'written-preliminary-objection', 'submissions-on-arbitration', 'submissions-on-points-of-service', 'written-statement-of-defence-additional', 'reply-to-written-statement-of-defence', 'reply-to-counterclaim', 'counterclaim', 'joint-scheduling-memorandum', 'conferencing-notes', 'mediation-summary', 'trial-bundle', 'list-of-authorities', 'summary-of-evidence-additional', 'witness-statement-civil', 'notice-of-motion-civil', 'notice-of-motion-ex-parte', 'notice-of-motion-stay-execution', 'chamber-summons-civil', 'interim-injunction', 'application-for-revision', 'application-for-inspection', 'application-for-substituted-service', 'application-for-leave-to-appear-and-defend', 'application-for-leave-to-appeal', 'application-to-add-parties', 'affidavit-in-reply', 'affidavit-in-rejoinder', 'affidavit-in-support', 'affidavit-civil', 'supplementary-affidavit', 'additional-affidavit', 'application-for-execution', 'writ-of-fieri-facias', 'warrant-of-attachment', 'warrant-of-arrest', 'application-for-renewal-of-warrant-of-arrest', 'notice-to-show-cause', 'bill-of-costs-additional', 'application-for-taxation', 'certificate-of-taxation', 'taxed-bill-of-costs', 'bill-of-quantities', 'decree', 'application-for-default-judgment', 'default-judgment-civil', 'interlocutory-judgment', 'order-civil', 'notice-of-appeal-civil', 'notice-of-appeal-estate', 'notice-of-appeal-ruling', 'notice-of-appeal-public-authority', 'memorandum-of-appeal-part-judgment', 'memorandum-of-appeal', 'record-of-appeal', 'notice-of-withdrawal-of-appeal', 'notice-of-withdrawal-civil', 'hearing-notice-civil', 'fixed-for-mention', 'request-for-hearing-date', 'court-directions', 'notice-of-instructions', 'notice-of-change-of-advocates', 'notice-civil', 'letter-civil', 'agreement-civil', 'consent-civil', 'licence-civil', 'submissions-vehicle-loan-appeal', 'affidavit-in-reply-appeal-enlargement', 'trial-bundle-tenancy', 'plaint-money-lending', 'application-for-leave-to-defend-wrong-joinder', 'submissions-arbitration-jurisdiction', 'notice-of-motion-maintenance-variation', 'affidavit-election-petition-reply', 'notice-of-motion-dismissal-plaint', 'ruling-arbitration-appointment', 'affidavit-in-rejoinder-review', 'notice-of-motion-set-aside-ex-parte', 'witness-statement-negligence-retail', 'ruling-affidavit-in-reply-timelines', 'submissions-judicial-review-immunity', 'court-directions-submissions', 'unclassified-filing', 'witness-statement-investigating-officer', 'submissions-in-rejoinder-will', 'submissions-election-petition-results', 'affidavit-in-reply-discovery-candidate', 'affidavit-in-reply-discovery-commission', 'submissions-discovery-election', 'supplementary-affidavit-occupation-certificate', 'affidavit-in-reply-customary-land', 'submissions-collusive-petition', 'written-statement-of-defence-money-lending', 'commencement-bundle-cattle-trespass', 'answer-election-petition-lc1', 'notice-of-motion-execution-stay', 'affidavit-in-rejoinder-administrator-general', 'submissions-joint-account-mandate', 'notice-of-motion-injunction-franchise', 'plaint-loan-collateral-sale', 'application-for-leave-to-defend-money-lending', 'notice-to-show-cause-execution', 'affidavit-in-reply-sound-level', 'joint-scheduling-memorandum-friendly-loan', 'affidavit-in-reply-leave-to-defend', 'witness-statement-defamation-clinic', 'written-submissions-leave-to-appear-defend', 'notice-of-motion-extension-time-serve-election-petition', 'consent-order-suit-cargo-security', 'written-statement-defence-fourth-defendant',
- 'joint-scheduling-memorandum-estate-property', 'election-petition-local-government-results', 'written-submissions-opposition-leave-to-appear-defend', 'written-submissions-strike-out-appeal-out-of-time', 'specially-endorsed-plaint-import-contract', 'affidavit-in-support-injunction-swearing-in', 'chamber-summons-injunction-swearing-in']
+ 'joint-scheduling-memorandum-estate-property', 'election-petition-local-government-results', 'written-submissions-opposition-leave-to-appear-defend', 'written-submissions-strike-out-appeal-out-of-time', 'specially-endorsed-plaint-import-contract', 'affidavit-in-support-injunction-swearing-in', 'chamber-summons-injunction-swearing-in',
+ 'joint-scheduling-memorandum-mortgage-restructure', 'submissions-enlarge-time-defence-counterclaim', 'plaint-commodity-supply', 'plaint-letters-of-administration', 'written-statement-of-defence-letters-of-administration', 'submissions-security-for-costs', 'plaint-parking-access-control']
 
 WORKED_FORMAT_SECTIONS = {
     'plaint-civil': worked_plaint_civil.SECTIONS,
@@ -274,6 +282,13 @@ WORKED_FORMAT_SECTIONS = {
     'specially-endorsed-plaint-import-contract': worked_specially_endorsed_plaint_import_contract.SECTIONS,
     'affidavit-in-support-injunction-swearing-in': worked_affidavit_in_support_injunction_swearing_in.SECTIONS,
     'chamber-summons-injunction-swearing-in': worked_chamber_summons_injunction_swearing_in.SECTIONS,
+    'joint-scheduling-memorandum-mortgage-restructure': worked_joint_scheduling_memorandum_mortgage_restructure.SECTIONS,
+    'submissions-enlarge-time-defence-counterclaim': worked_submissions_enlarge_time_defence_counterclaim.SECTIONS,
+    'plaint-commodity-supply': worked_plaint_commodity_supply.SECTIONS,
+    'plaint-letters-of-administration': worked_plaint_letters_of_administration.SECTIONS,
+    'written-statement-of-defence-letters-of-administration': worked_written_statement_of_defence_letters_of_administration.SECTIONS,
+    'submissions-security-for-costs': worked_submissions_security_for_costs.SECTIONS,
+    'plaint-parking-access-control': worked_plaint_parking_access_control.SECTIONS,
 }
 
 WORKED_FORMAT_SAFETY = {
@@ -408,7 +423,13 @@ WORKED_FORMAT_SAFETY = {
     'written-submissions-strike-out-appeal-out-of-time': 'Submissions template only. Examine the certificate of exclusion line by line before relying on it (it may wholly cover the relevant period); verify the Judicature (Supreme Court) Rules numbering as amended and every recorded authority; the extension-of-time remedy is separate and is not sought by this application; not legal advice.',
     'specially-endorsed-plaint-import-contract': 'Pleading template only. Order 36 procedure requires a debt or liquidated demand and documentary proof; verify the total contract figure against Annexure A (the figure shown here is reconstructed), the English translation, the rate and date of the UGX equivalent, the special damages receipt and the governing law and forum clause; not legal advice.',
     'affidavit-in-support-injunction-swearing-in': 'Affidavit template only. Swear before an authorised commissioner for oaths; annex the actual clearance letter and schedule (A and B); disclose all sources of information; do not overstate the video evidence; interlocutory relief is discretionary; not legal advice.',
-    'chamber-summons-injunction-swearing-in': 'Application template only. The registry fixes the hearing date and time (the advocate never completes them); the order takes effect only when communicated to the CAO and the Clerk to Council; verify the rule cited in the application and the current practice before filing; not legal advice.',
+    'chamber-summons-injunction-swearing-in': 'Application template only. The registry fixes the hearing date and time (the advocate never completes them); the order takes effect only when communicated to the CAO and the Clerk to Council; verify the rule cited in the application and the current practice before filing; not legal advice.',    'joint-scheduling-memorandum-mortgage-restructure': 'Schedule/list template only. Not legal advice; verify the court’s directions on bundles, records and lists before lodging or serving.',
+    'submissions-enlarge-time-defence-counterclaim': 'Written submissions template only. Not legal advice; verify every citation and its standing and currency; the submissions must rest on the record, not on extraneous matters.',
+    'plaint-commodity-supply': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
+    'plaint-letters-of-administration': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
+    'written-statement-of-defence-letters-of-administration': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
+    'submissions-security-for-costs': 'Written submissions template only. Not legal advice; verify every citation and its standing and currency; the submissions must rest on the record, not on extraneous matters.',
+    'plaint-parking-access-control': 'Pleading template only. Not legal advice and not a filed document; verify the procedural route, jurisdiction, limitation and the current rules before filing.',
 }
 
 WORKED_FORMAT_TEMPLATES = {
@@ -1066,6 +1087,41 @@ WORKED_FORMAT_TEMPLATES = {
         'title': 'Chamber summons (temporary injunction - swearing-in blocked; under seal of court)',
         'description': 'Party-drafted chamber summons issued under the seal of court for a temporary (alternatively interim) injunction restraining the 1st and 2nd respondents, their agents, servants and workers from swearing in, installing, clearing or recognising the 1st respondent as the validly elected LC 1 Chairperson pending the election petition; order to be communicated forthwith to the CAO and the Clerk to Council; grounds plead prima facie case (470 / 27 / 549 vs 387 / 27 / 124), irreparable injury and the status quo; the registry completes the hearing date and time. Verify the rule cited in the application before filing.',
         'fields': ['station', 'application number', 'year', 'petition number', 'petitioner', 'respondent-1', 'day', 'month', 'time', 'office', 'village', 'parish', 'sub-county', 'district', 'reference', 'election date', 'filing details'],
+    },
+    'joint-scheduling-memorandum-mortgage-restructure': {
+        'title': 'Joint scheduling memorandum (mortgage restructure - disputed foreclosure and sale)',
+        'description': 'Plaintiffs’ scheduling memorandum in a mortgage-restructure and disputed-foreclosure suit: the September 2026 demolition-capture amendment; no agreed facts; disclosure of the true loan account statement sought; entity mismatch (borrower company vs registered proprietor; loan serviced under a different name); five undocumented restructures; UGX 905,000,000/= sale price pleaded as gross undervalue against the 2017 forced sale value of UGX 1,321,000,000/=; chronology from the 22 January 2025 notice to the July 2025 sale; cause of action in Jinja; lists, authorities and trial questionnaire. Authorities are recorded as filed and must be verified.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff-1', 'plaintiff-2', 'defendant-1', 'defendant-2', 'defendant-3', 'filing details', 'counsel', 'day', 'month'],
+    },
+    'submissions-enlarge-time-defence-counterclaim': {
+        'title': 'Written submissions (enlarge time to file defence to the counterclaim)',
+        'description': 'Applicant (defendant in the main suit, respondent in the counterclaim) seeks enlargement of time to file the defence to the counterclaim under Order 8 rule 18(3), Order 49 rule 6 CPR and section 96 CPA: default occasioned by counsel’s inadvertence; prompt reaction once aware; proposed defence annexed (Annexure A); arguable defence; no prejudice that costs cannot cure; refusal would shut the applicant out; no default judgment entered; sufficient cause. Authorities are recorded as filed and must be verified.',
+        'fields': ['station', 'suit number', 'year', 'applicant', 'respondent-1', 'respondent-2', 'day', 'month', 'filing details'],
+    },
+    'plaint-commodity-supply': {
+        'title': 'Plaint (agricultural supply contract - breach and money had and received)',
+        'description': 'Buyer trader sues for breach of a supply contract for five tonnes of kase (coffee without DDDD) deliverable by 30th July 20XX: UGX 66,000,000/= advance paid against the written agreement; time of the essence; non-supply; disappearance of the seller; money had and received, specific performance and restitution; the Luganda agreement is annexed with a certificate of translation; cause of action at the place of payment.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff', 'defendant', 'filing details', 'region', 'transaction day', 'unit price', 'translator', 'witness-1', 'witness-2', 'day', 'month'],
+    },
+    'plaint-letters-of-administration': {
+        'title': 'Plaint (challenge to the grant of letters of administration)',
+        'description': 'Children and beneficiaries sue the administrator appointed on the Administrators General recommendation: declaration that the process of granting the letters was illegal; revocation of the grant; nullification of the inventory presenting administration costs as 4.0 acres; general damages; costs. Annexures: the grant, the Administrator General’s report, site photographs, the Chairperson’s letter detailing the fraudulent distribution process, and the letter to the Registrar halting endorsement of the inventory. Pecuniary value approximately UGX 60,000,000/=.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff-1', 'plaintiff-2', 'plaintiff-3', 'defendant', 'deceased', 'filing details', 'grant day', 'report day', 'village', 'parish', 'town', 'district', 'visit day', 'police station', 'inventory day', 'day', 'month'],
+    },
+    'written-statement-of-defence-letters-of-administration': {
+        'title': 'Written statement of defence (letters of administration suit)',
+        'description': 'Administrator (sued for revocation and nullification of the grant) answers in general denial, a preliminary objection plea (suit in bad faith; plaint discloses no cause of action; pray dismissal), alternative specific answers (prior court order; due process followed; Administrator General investigations; 4.0 acres set aside for administration costs; Plaintiffs’ forceful use; defendant’s beneficial share withheld), denial of fraud, and a counter-prayer of costs and eviction from the portion reserved for administration costs.',
+        'fields': ['station', 'suit number', 'year', 'plaintiff-1', 'plaintiff-2', 'plaintiff-3', 'defendant', 'deceased', 'filing details', 'day', 'month'],
+    },
+    'submissions-security-for-costs': {
+        'title': 'Written submissions (application for security for costs)',
+        'description': 'Applicant (a defendant in the main suit) seeks security for costs from foreign respondents with no local assets or residence: s.98 CPA; s.27 Judicature Act, Cap. 16; Order 26 rules 1, 2 and 3 CPR; Order 26 rule 2(1) dismissal consequence; prima facie case; the two-part test (frivolous or vexatious suit; good defence; real risk of non-recovery); 1st respondent not registered in Uganda; 2 of 3 directors of the 2nd respondent non-Ugandan and non-resident; uncontroverted; Kyaggwe Block 149 Plot recorded; amount in Uganda Shillings equivalent pleaded. Authorities are recorded as filed and must be verified.',
+        'fields': ['station', 'application number', 'suit number', 'year', 'applicant', 'trade-name', 'respondent-1', 'respondent-2', 'service date', 'instructions date', 'plot', 'village', 'day', 'month', 'filing details'],
+    },
+    'plaint-parking-access-control': {
+        'title': 'Plaint (parking access-control services - breach and interference with goods)',
+        'description': 'Commercial Division plaint by the operator of automated car-park barriers and access-control systems against the host premises: Parking Management Agreement of 7 December 20XX; performance (barriers, ticket/card machines, sensors); repudiation and removal notice by the defendants’ advocates authorising removal on 18 September 20XX with police presence; conversion, detinue and trespass to goods (Contracts Act, 2010; common law); alternative set-off; declarations that the disputed UGX 30,417,128/= follows the dispute-resolution clause; temporary and permanent injunctions; Commercial Division.',
+        'fields': ['suit number', 'year', 'plaintiff', 'defendant', 'filing details', 'contract date', 'notice date', 'removal date', 'disputed sum', 'day', 'month'],
     },
     'unclassified-filing': {
         'title': 'Untyped / OCR-garbled filing (catch-all worked format)',
