@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.1",
+  "id": "court-directions-submissions",
+  "title": "Court directions (written submissions timetable)",
+  "jurisdiction": "Uganda",
+  "purpose": "Directions fixing the filing timetable for written submissions, rejoinder and judgment on notice in a judicial-review application; signed and sealed by the Registrar only. Court-issued; not to be issued by any party.",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "applicants",
+    "respondents",
+    "day",
+    "month"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN {{court}} HOLDEN AT {{station}}\nCIVIL DIVISION\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\nIN THE MATTER OF THE JUDICATURE (JUDICIAL REVIEW) (PRACTICE AND PROCEDURE) RULES\nIN THE MATTER OF AN APPLICATION {{applicants}}\nVERSUS\n{{respondents}}\n\nCOURT DIRECTIONS",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "applicants",
+        "respondents"
+      ],
+      "instruction": "Insert the court, the station, the application number and the parties exactly as they appear on the court record; the directions are court-issued - the court completes the signature and seal; never backdate or guess a file number; what is withheld must not be reconstructed."
+    },
+    {
+      "id": "section-2",
+      "heading": "The directions",
+      "text": "LLLL:\n\n1. The Applicants shall file their written submissions by 06th October, 20XX.\n\n2. The Respondents shall file their written submissions by 26th October, 20XX.\n\n3. The Applicants shall file their rejoinder by 2nd November, 20XX.\n\n4. Judgment shall be delivered on Notice.",
+      "fields": [],
+      "instruction": "Directions of court frame the filing timetable; order each step and fix calendar dates; judgment on notice dispenses with listing for delivery; verify the current practice directions on written submissions and e-filing before copying any date."
+    },
+    {
+      "id": "section-3",
+      "heading": "Signature and seal",
+      "text": "GIVEN Under my hand and seal of this Honourable Court this {{day}} day of {{month}}, 20{{year}}.\n\n________________________\nREGISTRAR",
+      "fields": [
+        "day",
+        "month",
+        "year"
+      ],
+      "instruction": "The seal and signature of the court are completed by the Registrar only; parties and advocates never sign, seal, or date this instrument; the directions bind the parties from the date given; apply for enlargement under the relevant rules if a fixed date cannot be met."
+    }
+  ],
+  "safety": "Court-issued instrument template only. May only be signed, dated and sealed by the Registrar; verify the written-submissions timetable, the e-filing practice and the current practice directions before relying on it.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

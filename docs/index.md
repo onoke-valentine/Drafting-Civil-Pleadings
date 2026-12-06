@@ -186,6 +186,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Submissions on arbitration](guides/submissions-on-arbitration.md) | Submissions in arbitration proceedings.
 - [Written submissions (vehicle-security loan appeal)](guides/submissions-vehicle-loan-appeal.md) | Lender’s appeal: valuation, special damages and double compensation.
 - [Written submissions (arbitration-clause jurisdiction objection)](guides/submissions-arbitration-jurisdiction.md) | Mandatory arbitration clause as a jurisdictional bar.
+- [Written submissions (public audit authority - judicial review; immunity)](guides/submissions-judicial-review-immunity.md) | Article 163 immunity; reports for Parliament; not amenable to judicial review; illegality/irrationality/procedural impropriety rebutted.
 - [Submissions on points of service](guides/submissions-on-points-of-service.md) | Submissions on points of service.
 
 ### Responding and preparing for hearing
@@ -205,12 +206,14 @@ Additional anonymised exemplars for common civil filing types, in the same style
 ### Witness statements
 
 - [Witness statement (worked format)](guides/witness-statement-civil.md) | Witness statement of the facts in the witness’s own knowledge.
+- [Witness statement (shop break-in - landlord and two defendants)](guides/witness-statement-negligence-retail.md) | Inventory, two-guard obligation, police statements, special damages of shs 235,130,000/=.
 
 ### Applications and supporting affidavits
 
 - [Notice of motion (worked format)](guides/notice-of-motion-civil.md) | Generic interlocutory notice of motion.
 - [Notice of motion (variation of a child maintenance order)](guides/notice-of-motion-maintenance-variation.md) | Varying a child maintenance order for changed circumstances; arrears; best interests.
 - [Notice of motion (rejection and dismissal of the plaint)](guides/notice-of-motion-dismissal-plaint.md) | Public authority; rejection under Order 7 rule 11 and dismissal under s.98 CPA; filing fees.
+- [Notice of motion (set aside ex parte hearing and extend time for WSD)](guides/notice-of-motion-set-aside-ex-parte.md) | Ex parte order set aside; enlargement of time for the defence.
 - [Notice of motion (ex parte)](guides/notice-of-motion-ex-parte.md) | Ex parte notice of motion.
 - [Notice of motion for stay of execution](guides/notice-of-motion-stay-execution.md) | Stay of execution pending appeal or other event.
 - [Chamber summons (worked format)](guides/chamber-summons-civil.md) | Generic chamber summons.
@@ -225,6 +228,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Affidavit in reply](guides/affidavit-in-reply.md) | Affidavit confined to answering new matter in reply.
 - [Affidavit in reply (opposing enlargement of time to appeal)](guides/affidavit-in-reply-appeal-enlargement.md) | Opposing enlargement: delay, a withdrawn application and finality.
 - [Affidavit in reply to a notice of motion in an election petition](guides/affidavit-election-petition-reply.md) | Procedural stage, characterisation of filings and ECCMIS e-service.
+- [Affidavit in rejoinder (review jurisdiction - public interest land matter)](guides/affidavit-in-rejoinder-review.md) | Administrator’s rejoinder; audit report; executed contract terms; annexures A-K.
 - [Affidavit in rejoinder](guides/affidavit-in-rejoinder.md) | Affidavit confined to answering new matter in rejoinder.
 - [Affidavit in support](guides/affidavit-in-support.md) | Generic affidavit in support of a motion/application.
 - [Affidavit (worked format)](guides/affidavit-civil.md) | Generic affidavit in a civil matter.
@@ -256,6 +260,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Interlocutory judgment](guides/interlocutory-judgment.md) | Court-issued interlocutory judgment.
 - [Order (worked format)](guides/order-civil.md) | Court-issued/drawn order of court.
 - [Ruling (application to appoint an arbitrator)](guides/ruling-arbitration-appointment.md) | Party autonomy; 20-day window; referral to the designated appointing authority.
+- [Ruling (affidavit in reply filed out of time)](guides/ruling-affidavit-in-reply-timelines.md) | Order 12 rule 3 regime; estoppel cannot displace statutory timelines; article 126(2)(e) not a magical wand.
 
 ### Appeals
 
@@ -275,6 +280,7 @@ Additional anonymised exemplars for common civil filing types, in the same style
 - [Notice that the matter is fixed for mention](guides/fixed-for-mention.md) | Notice fixed for mention.
 - [Request for hearing date](guides/request-for-hearing-date.md) | Written request for a hearing date.
 - [Court directions](guides/court-directions.md) | Directions for the conduct of the matter.
+- [Court directions (written submissions timetable)](guides/court-directions-submissions.md) | Timetable: applicants, respondents, rejoinder, judgment on notice.
 - [Notice of instructions](guides/notice-of-instructions.md) | Advocate’s notice of instructions to act/cease.
 - [Notice of change of advocates](guides/notice-of-change-of-advocates.md) | Notice of change of advocates.
 - [Notice of hearing and service (worked format)](guides/notice-civil.md) | Fixed hearing date/time/place and documents served.
