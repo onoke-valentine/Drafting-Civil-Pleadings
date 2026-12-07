@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-motion-extract-summary-suit-summons",
+  "title": "Notice of motion (set aside dismissal for non-service; reinstate; extract summons on a summary plaint)",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaintiff’s application in a summary suit dismissed for non-service: set aside the dismissal order, reinstate the suit, leave to effect court process out of time, leave to extract summons on a summary plaint for service on the respondent, and costs in the cause; supported by a companion affidavit and a summary of evidence. Advocate-drawn application; not court-issued. Carried from corpus folios P02-0123 and P02-0124 (duplicate copies).",
+  "fields": [
+    "court",
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "suit year",
+    "applicant",
+    "respondent-1",
+    "respondent-2",
+    "day",
+    "month",
+    "time",
+    "deponent",
+    "place",
+    "signatory",
+    "filing details",
+    "filing day",
+    "filing month",
+    "filing year",
+    "service day",
+    "service month",
+    "service year",
+    "hearing day",
+    "hearing month",
+    "hearing year"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE {{court}} AT {{station}}\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING OUT OF CIVIL SUIT NO. {{suit number}} OF {{suit year}})\n\n{{applicant}} ................................... APPLICANT\n=VERSUS=\n1. {{respondent-1}}\n2. {{respondent-2}} .................................. RESPONDENTS\n\nNOTICE OF MOTION\n\n(Under section 98 of the Civil Procedure Act, Cap. 282, section 33 of the Judicature Act, Cap. 16, Order 51 rule 6 and Order 52 rules 1, 2 and 3 of the Civil Procedure Rules, S.I. 71-1.)",
+      "fields": [
+        "court",
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "suit year",
+        "applicant",
+        "respondent-1",
+        "respondent-2"
+      ],
+      "instruction": "Tie the application to the dismissed suit by the arisal line; Order 52 carries the notice-of-motion machinery; Order 51 rule 6 carries the leave application to extend time; section 33 of the Judicature Act (inherent powers) and section 98 CPA (inherent powers) are cited as printed on the application  -  verify the correct provisions and Cap. numbers before filing; the file captions vary, so keep the numbering exactly as the record carries it."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}} at {{time}} o’clock in the forenoon/afternoon or soon thereafter as counsel for the Applicant can be heard on an application for orders that:\n\n1. The order dismissing Civil Suit No. {{suit number}} of {{suit year}} be set aside and the suit be reinstated.\n\n2. The Applicant be granted leave to effect court process of the Summary Plaint in Civil Suit No. {{suit number}} of {{suit year}} on the Respondents out of time.\n\n3. The Applicant be allowed to extract Summons on a Summary Suit from this Court to effect court process on the Respondents.\n\n4. The costs of this application be in the cause.",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "suit number",
+        "suit year",
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "The four orders work together: set aside plus reinstatement restores the suit; Order 51 rule 6 leave to effect process out of time puts the delay beyond the time fixed for service; extraction of summons on a summary suit is the enforcement step the applicant actually wants; costs in the cause let costs follow the event."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that this application is supported by the grounds set out in the affidavit of {{deponent}} herewith attached, which shall be read and relied upon at the hearing, but briefly are that:\n\n1. The Applicant made several attempts to serve the summons and the pleadings on the Respondents, but such attempts were foiled by the 1st Respondent’s refusal to accept service and the 2nd Respondent’s unavailability.\n\n2. Civil Suit No. {{suit number}} of {{suit year}} was dismissed for non-service of summons; however, the Applicant was prevented by sufficient cause from serving the summons on the Respondents.\n\n3. The Applicant is very much interested in expeditiously pursuing the case to its logical conclusion.\n\n4. It is in the interest of justice and equity that the order dismissing Civil Suit No. {{suit number}} of {{suit year}} be set aside and the Applicant be allowed to extract Summons on a Summary Suit and be granted leave to effect court process of the Summary Plaint from this Court on the Respondents.\n\n5. This application is brought in good faith and has not been brought after inordinate delay.",
+      "fields": [
+        "deponent",
+        "suit number",
+        "suit year",
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "The five grounds are pleaded in the applicant’s favour: personal efforts to serve (1), the sufficient-cause limb tied to non-service (2), continuing interest (3), justice and equity (4) and good faith without inordinate delay (5)  -  tie each ground to the affidavit; renumber rather than carry the misnumbering the filed record may carry."
+    },
+    {
+      "id": "section-4",
+      "heading": "Execution and filing",
+      "text": "DATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\n{{signatory}}\nCOUNSEL FOR THE APPLICANT\n\nGIVEN under my hand and the seal of this Honourable Court this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nMAGISTRATE\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "signatory",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Counsel signs; the registry dates, seals and endorses the hearing; do not complete the court’s seal, the magistrate’s hand or the registry’s lodging date; file with the affidavit and its annexures and serve on the respondents."
+    },
+    {
+      "id": "section-5",
+      "heading": "Companion affidavit in support",
+      "text": "AFFIDAVIT IN SUPPORT OF THE NOTICE OF MOTION\n\nI, {{deponent}} of C/o {{filing details}}, do solemnly swear and state as follows:\n\n1. That I am a practicing Advocate of the High Court of Uganda and all courts subordinate thereto, instructed by the Applicant to represent it in the instant suit.\n\n2. That I am duly instructed and authorized by the Applicant to swear this affidavit and in that capacity depose to the matters herein.\n\n3. That Civil Suit No. {{suit number}} of {{suit year}} was instituted in this Honourable Court on the {{filing day}} day of {{filing month}}, {{filing year}}, and the summons and pleadings were required to be served on the Respondents within the time fixed by law.\n\n4. That an affidavit of service detailing the attempts made to serve the Respondents was filed on the {{service day}} day of {{service month}}, {{service year}} and is on record, but the Court was not satisfied that the attempts constituted effective service on the {{hearing day}} day of {{hearing month}}, {{hearing year}}, and ordered that we serve the Respondents again. A copy of the affidavit of service is attached and marked “A”.\n\n5. That the matter was adjourned and subsequently dismissed on a date fixed for mention, when we attended Court we were informed that the matter had since been dismissed.\n\n6. That we now seek to serve the Respondents afresh on behalf of our client the Applicant to ensure proper service and to enable the Applicant to obtain default judgment should the Respondents fail to respond after proper service.\n\n7. That the Applicant should not be condemned unheard as the claim involves recovery of money which has since caused financial loss to the Applicant.\n\n8. That Civil Suit No. {{suit number}} of {{suit year}} has a likelihood of success as the Respondents do not have any valid defence, and the Applicant is very much interested in expeditiously pursuing the case to its logical conclusion.\n\n9. That the inadvertence of counsel should not be visited on the innocent Applicant who is very much interested in expeditiously pursuing his case to its logical conclusion.\n\n10. That right from the time of filing the main suit we have always done all the necessary steps to prosecute the Applicant’s suit.\n\n11. That it is in the interest of justice, both natural and substantive, that the dismissal order be set aside, the suit be reinstated, and the Applicant be allowed to extract Summons on a Summary Suit and be granted leave to effect court process of the Summary Plaint from this Court on the Respondents.\n\n12. That I swear this affidavit in support of this application for setting aside the dismissal order in Civil Suit No. {{suit number}} of {{suit year}}, and have the same reinstated for hearing.\n\n13. That whatever is stated herein is true and correct to the best of my knowledge and belief, save for the paragraphs whose source of information has been disclosed therein.",
+      "fields": [
+        "deponent",
+        "filing details",
+        "suit number",
+        "suit year",
+        "filing day",
+        "filing month",
+        "filing year",
+        "service day",
+        "service month",
+        "service year",
+        "hearing day",
+        "hearing month",
+        "hearing year",
+        "suit number",
+        "suit year",
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "The instructed advocate deposes to the litigation history (institution, affidavit of service, the non-service finding, the adjournments and the dismissal) from the firm’s file; annex the affidavit of service as Annexure “A”; the advocate does not depose to facts exclusively within the client’s knowledge."
+    },
+    {
+      "id": "section-6",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath or affirmation before an authorised commissioner for oaths; attach the affidavit of service (Annexure “A”); the service attempts are the backbone of the sufficient-cause limb."
+    },
+    {
+      "id": "section-7",
+      "heading": "Companion summary of evidence",
+      "text": "SUMMARY OF EVIDENCE\n\nThe Applicant shall adduce evidence at the hearing to prove that it was prevented from effecting service of the summons and the pleadings in Civil Suit No. {{suit number}} of {{suit year}} by sufficient cause, and that the Applicant is entitled to the orders sought in this application.\n\n1. List of witnesses\n1. {{deponent}}\n2. Others with leave of Court\n\n2. List of documents\n1. All annexures to the affidavit of {{deponent}}\n2. Others with leave of Court\n\n3. List of authorities\n1. The Civil Procedure Act, Cap. 282\n2. The Civil Procedure Rules, S.I. 71-1 as amended\n3. Case law\n4. Others with leave of Court",
+      "fields": [
+        "suit number",
+        "suit year",
+        "deponent",
+        "deponent"
+      ],
+      "instruction": "The summary of evidence is short by design; it commits the applicant to the annexures and the statutes cited; correct the Cap. number where the record prints it wrongly; “others with leave of court” keeps the list open without listing hope."
+    }
+  ],
+  "safety": "Notice of motion template only. Not legal advice and not a filed document; verify the procedural route (Order 52, sections 98 and 101 CPA as filed), the underlying summary suit, the service-out-of-time facts against the record, the fresh-summons direction and the current rules before filing; costs prayers must follow the event.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

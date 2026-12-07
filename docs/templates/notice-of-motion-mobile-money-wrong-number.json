@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-motion-mobile-money-wrong-number",
+  "title": "Notice of motion (stay of execution; wrong mobile-money transfer)",
+  "jurisdiction": "Uganda",
+  "purpose": "Mobile-money customer applies under sections 98 and 33 CPA and Order 22 rules 23(1) and 22(1)(3) CPR (as filed) for orders setting aside an auction sale and the attachment of movable property (mattress and fridge) pending lis pendens; the transfer was to a wrong number on the same day; the operator reversed but re-credited the same erroneous number; the customer-care avenue remained unutilised before enforcement; the decretal sum cannot be raised. Applicant-drawn; not court-issued.",
+  "fields": [
+    "application number",
+    "year",
+    "suit number",
+    "suit year",
+    "applicant",
+    "respondent-1",
+    "respondent-2",
+    "day",
+    "month",
+    "time",
+    "auction date",
+    "decretal amount",
+    "amount transferred",
+    "transfer date",
+    "number segment",
+    "mobile operator",
+    "outlet",
+    "police station",
+    "reversal date",
+    "filing details",
+    "intended number",
+    "place"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "MISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{suit year}})\n\nIN THE MATTER OF THE CIVIL PROCEDURE ACT, CAP. 282\nAND\nIN THE MATTER OF ORDER 22 RULES 23(1) AND 22(1)(3) OF THE CIVIL PROCEDURE RULES, S.I. 71-1 AND SECTION 98 OF THE CIVIL PROCEDURE ACT, CAP. 282\n\n{{applicant}} ................................... APPLICANT (DEBTOR/JUDGMENT DEBTOR)\nVERSUS\n{{respondent-1}} ................................... 1ST RESPONDENT (JUDGMENT CREDITOR)\n{{respondent-2}} ................................... 2ND RESPONDENT (MOBILE MONEY OPERATOR)\n\nNOTICE OF MOTION",
+      "fields": [
+        "application number",
+        "year",
+        "suit number",
+        "suit year",
+        "applicant",
+        "respondent-1",
+        "respondent-2"
+      ],
+      "instruction": "The caption recites the parent suit; the two enabling rules carry the set-aside jurisdiction pending lis pendens; the second respondent is the mobile-money operator, cited as custodian of the reversed funds."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}}, at {{time}} o’clock in the forenoon or soon thereafter as Counsel for the Applicant shall be heard for orders that:\n\n1. This Honourable Court sets aside the auction sale carried out at the Applicant’s residence on {{auction date}} and orders the 2nd Respondent to pay the balance of the sale proceeds to the Applicant.\n\n2. This Honourable Court stays and sets aside the attachment of the Applicant’s movable properties, to wit a mattress and a fridge, pending the determination of the application or until the final disposal of the suit.\n\n3. A declaration that the Applicant’s obligation to pay the decretal sum of UGX {{decretal amount}} was discharged and the matter was duly concluded by the available customer care avenues, and that the 2nd Respondent’s failure to compensate the Applicant renders the court enforcement premature.\n\n4. Costs of this application.",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "auction date",
+        "decretal amount"
+      ],
+      "instruction": "Three orders: set-aside of the sale; recall of the attachment pending lis pendens; discharge declaration grounded on pre-court customer-care channels; the prematurity of execution is the doctrinal core."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are set out in the Applicant’s affidavit in support, but briefly are:\n\na) That the Applicant made a mobile money transfer of UGX {{amount transferred}} on {{transfer date}} to the wrong phone number {{number segment}}.\n\nb) That on the same day, the Applicant reported the erroneous transaction to the {{mobile operator}} outlet at {{outlet}} and at {{police station}} Police Station.\n\nc) That the {{mobile operator}} customer care team reversed the transaction but inadvertently credited the money to the same erroneous number again on {{reversal date}}.\n\nd) That the Applicant repeatedly followed up with {{mobile operator}} customer care which assured the Applicant it would resolve the matter, but failed to do so.\n\ne) That the {{mobile operator}} subsequently declined to refund the Applicant and the latter was constrained to sue.\n\nf) That judgment was entered against {{mobile operator}}, but the court hastily ordered execution before the Applicant could comply, and the Applicant has no source of income to pay the decretal amount.\n\ng) That the Applicant is willing to comply with the court order provided reasonable time is given and the customer care resolution is first honoured.\n\nh) That the sale was done illegally since the Applicant was neither notified nor present at the time of the sale.\n\ni) That it is just and equitable that the attachment be stayed and the sale set aside.",
+      "fields": [
+        "amount transferred",
+        "transfer date",
+        "number segment",
+        "mobile operator",
+        "outlet",
+        "police station",
+        "mobile operator",
+        "reversal date",
+        "mobile operator",
+        "mobile operator",
+        "mobile operator"
+      ],
+      "instruction": "Grounds mirror the chain: wrong-number transfer → report to outlet and police → reversal credited back to the wrong number → repeated follow-ups ignored → suit → hasty execution → no notice → equity."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit in support",
+      "text": "AFFIDAVIT IN SUPPORT OF THE APPLICATION\n\nI, {{applicant}} of C/o {{filing details}}, do hereby make oath and state as follows:\n\n1. That I am the Applicant herein and I swear this affidavit in support of the application to stay execution and set aside the attachment and sale.\n\n2. That I made a mobile money transfer of UGX {{amount transferred}} on {{transfer date}} at {{time}} to the wrong number {{number segment}} instead of {{intended number}}. (A copy of the transaction message is hereto attached marked “A”.)\n\n3. That on {{transfer date}}, I reported the erroneous transaction to the {{mobile operator}} outlet at {{outlet}} and at {{police station}} Police Station. (A copy of the report acknowledgment is hereto attached marked “B”.)\n\n4. That {{mobile operator}} reversed the transaction but credited it to the same wrong number again on {{reversal date}}.\n\n5. That I followed up with {{mobile operator}} customer care which repeatedly assured me of resolution but did not resolve the matter.\n\n6. That {{mobile operator}} declined to refund me and the matter was referred to Court.\n\n7. That the court entered judgment in my favour in Civil Suit No. {{suit number}} of {{suit year}}, but upon the judgment being entered, execution was hastily levied against my movable properties, to wit, a mattress and a fridge, and my residence was accessed and the properties sold without my knowledge or presence. (A copy of the warrant of attachment and sale is hereto attached marked “C”.)\n\n8. That I have no source of income to pay the decretal sum and I am willing to comply with the court order within a reasonable time once the {{mobile operator}} resolution is honoured.\n\n9. That I have never been served with the warrant of attachment or sale and as such the sale was done illegally.\n\n10. That whatever is stated herein is true to the best of my knowledge.",
+      "fields": [
+        "applicant",
+        "filing details",
+        "amount transferred",
+        "transfer date",
+        "time",
+        "number segment",
+        "intended number",
+        "transfer date",
+        "mobile operator",
+        "outlet",
+        "police station",
+        "mobile operator",
+        "reversal date",
+        "mobile operator",
+        "mobile operator",
+        "suit number",
+        "suit year",
+        "mobile operator"
+      ],
+      "instruction": "Annexures A (transaction message), B (outlet/police report), C (warrant); the wrong-number number hints must be masked in any filing; the “no source of income” plea feeds the hardship limb of the stay application."
+    },
+    {
+      "id": "section-5",
+      "heading": "Prayer and jurat",
+      "text": "The Applicant prays that this Honourable Court be pleased to allow this application.\n\nSWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath; file with the affidavit, its annexures and the gist/execution record; verify the lis pendens status of the head suit."
+    }
+  ],
+  "safety": "Notice of motion template only. Not legal advice and not a filed document; verify the lis pendens status, the Order 22 rule numbers as filed, the warrant of attachment, the sale record and the customer-care trail; mask all telephone numbers and national identification numbers; costs prayers must follow the event.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

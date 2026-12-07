@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.1",
+  "id": "affidavit-in-rejoinder-ex-parte-land-estate",
+  "title": "Affidavit in rejoinder (ex parte judgment; estate land; beneficiaries rejoin)",
+  "jurisdiction": "Uganda",
+  "purpose": "A direct beneficiary of an estate, suing through a holder of a power of attorney, rejoins in an application to set aside an ex parte judgment: beneficiaries are direct beneficiaries of the estate; dealings in the estate properties are pending interrogation in the Land Division; preliminary objections; fraud; the Land Division plaint is annexed (Annexure “A” as filed); the deponent adopts and affirms the supporting affidavit. Applicant-drawn; not court-issued.",
+  "fields": [
+    "station",
+    "application number",
+    "year",
+    "suit number",
+    "suit year",
+    "applicant-1",
+    "applicant-2",
+    "applicant-3",
+    "applicant-4",
+    "attorney",
+    "respondent-1",
+    "respondent-2",
+    "residence",
+    "lawyer",
+    "deceased",
+    "land suit number",
+    "land suit year",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\n(CIVIL DIVISION)\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM CIVIL SUIT NO. {{suit number}} OF {{suit year}})\n\n1. {{applicant-1}}\n2. {{applicant-2}}\n3. {{applicant-3}}\n4. {{applicant-4}} ................................... APPLICANTS\n(Suing through their Holder of Powers of Attorney {{attorney}})\n=VERSUS=\n1. {{respondent-1}}\n2. {{respondent-2}} .................................. RESPONDENTS\n\nAFFIDAVIT IN REJOINDER",
+      "fields": [
+        "station",
+        "application number",
+        "year",
+        "suit number",
+        "suit year",
+        "applicant-1",
+        "applicant-2",
+        "applicant-3",
+        "applicant-4",
+        "attorney",
+        "respondent-1",
+        "respondent-2"
+      ],
+      "instruction": "Caption ties the application to the suit in which the ex parte judgment was obtained; the attorney-suing-for-beneficiaries structure tracks the applicants’ capacities; verify the application number and the representation authority before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent capacity",
+      "text": "1. That I am a female adult Ugandan of sound mind, the 1st Applicant herein, and resident of {{residence}}, conversant with the facts touching the matters before this Court, and I depose this affidavit in that capacity.\n\n2. That I have read the affidavits in reply for the Respondents and with the help of our lawyer I rejoin and state as hereunder.\n\n3. That our lawyer {{lawyer}} has informed me, which information I verily believe to be true, by virtue of his legal training and expertise, that he is going to raise preliminary points of law against the affidavits in reply.",
+      "fields": [
+        "residence",
+        "lawyer"
+      ],
+      "instruction": "Capacity and competence to swear; the foreign-resident deponent rejoins through counsel; information believed to be true on legal training and expertise is the standard disclosure clause."
+    },
+    {
+      "id": "section-3",
+      "heading": "Rejoinder to the 1st Respondent’s affidavit in reply",
+      "text": "4. That in rejoinder to the 1st Respondent’s affidavit in reply, I rejoin as hereunder:\n\n5. That paragraphs 1 and 2 of the affidavit in reply are noted.\n\n6. That in rejoinder to paragraph 3 of the affidavit in reply, its contents are noted, and our above lawyer {{lawyer}} has again informed me and I believe him that this application is properly before this Court.\n\n7. That in rejoinder to paragraph 4 of the affidavit in reply, the Applicants are direct beneficiaries of the Estate of the late {{deceased}}, and all the properties subject of the suit belong to the Estate.\n\n8. That in rejoinder to paragraphs 5, 6, 7, 8, 9, 10 and 14 of the 1st Respondent’s affidavit in reply, I state as hereunder:\n\na) That after we realized the fraud committed by the Respondents on the Estate properties, we filed Civil Suit No. {{land suit number}} of {{land suit year}} in the High Court Land Division, which is still pending.\n\nb) That all the issues to do with dealings in the suit property and other Estate properties are pending and are going to be interrogated by the High Court Land Division in Civil Suit No. {{land suit number}} of {{land suit year}} (see Annexure “A”  -  the plaint).\n\nc) That our above lawyer {{lawyer}} has further informed me and I still believe him that since the Land Division of the High Court is going to interrogate the genuineness or otherwise of the dealings by the Respondents in all the Estate properties, it is fair that this Court sets aside the judgment in Civil Suit No. {{suit number}} of {{suit year}} which was obtained ex parte.",
+      "fields": [
+        "lawyer",
+        "deceased",
+        "land suit number",
+        "land suit year",
+        "land suit number",
+        "land suit year",
+        "lawyer",
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "Confine the rejoinder to new matter and matters specifically answered; paragraph 3 (points of law) is noted but not deposed to as fact; the Land Division suit is the parallel track the rejoining deponent relies on; annex the plaint as Annexure “A”."
+    },
+    {
+      "id": "section-4",
+      "heading": "Prayer",
+      "text": "9. That in rejoinder to the remaining paragraphs of the affidavit in reply, I deny them in so far as they are inconsistent with the foregoing, and I put the Respondent to strict proof thereof.\n\n10. That I solemnly swear this affidavit in rejoinder in support of the application to set aside the ex parte judgment in Civil Suit No. {{suit number}} of {{suit year}} and the orders made therein.",
+      "fields": [
+        "suit number",
+        "suit year"
+      ],
+      "instruction": "Generic rejoin for the residue; the prayer ties the rejoinder to the set-aside application actually before the court."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only before an authorised commissioner for oaths; attach Annexure “A” (the plaint in the Land Division); the commissioner block is completed at the swearing, never in advance."
+    }
+  ],
+  "safety": "Affidavit template only. Not legal advice; verify the grant, the power of attorney, the Land Division plaint (Annexure “A”), the fraud particulars and the ex parte record before filing; disclose the source of every paragraph deposed to on information and belief; complete the jurat only before an authorised commissioner; authorities are recorded as filed - verify.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

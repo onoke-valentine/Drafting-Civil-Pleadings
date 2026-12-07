@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.1",
+  "id": "witness-statement-land-trespass-mediation",
+  "title": "Witness statement (plaintiff - rival claims; criminal conviction; land bought 1997)",
+  "jurisdiction": "Uganda",
+  "purpose": "Plaintiff deposes in a land dispute (chief magistrate’s court): suit land bought around February 1997 (approximately 11 decimals as filed); about 18 years’ uninterrupted possession until 2014; rival claim in 2014 (police referral); earlier suit by a third party withdrawn by consent (ownership acknowledged); government-office complaints; Physical Planner’s finding (no road reserve; no blockage); member of the rival group prosecuted and convicted of threatening violence (conviction recorded as filed); SD reference; subsequent trespass and destruction; untold mental anguish; statement to close. Source document headed as a mediation summary as filed - re-head only if the court so directs. Plaintiff-drawn; not court-issued.",
+  "fields": [
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant-1",
+    "defendant-2",
+    "defendant-3",
+    "defendant-4",
+    "defendant-5",
+    "defendant-6",
+    "defendant-7",
+    "defendant-8",
+    "age",
+    "locality",
+    "division",
+    "district",
+    "purchase month",
+    "purchase year",
+    "vendor",
+    "decimals",
+    "years",
+    "possession end year",
+    "rival year",
+    "police station",
+    "first suit year",
+    "third party",
+    "first court",
+    "first suit number",
+    "father",
+    "offices",
+    "authority",
+    "threat year",
+    "criminal case",
+    "criminal year",
+    "complaint year",
+    "resident commissioner office",
+    "resident commissioner",
+    "sd reference",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "IN THE CHIEF MAGISTRATES COURT OF {{station}} AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} ................................... PLAINTIFF\nVERSUS\n1. {{defendant-1}}\n2. {{defendant-2}}\n3. {{defendant-3}}\n4. {{defendant-4}}\n5. {{defendant-5}}\n6. {{defendant-6}}\n7. {{defendant-7}}\n8. {{defendant-8}} ................................... DEFENDANTS\n\nPLAINTIFF’S WITNESS STATEMENT",
+      "fields": [
+        "station",
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant-1",
+        "defendant-2",
+        "defendant-3",
+        "defendant-4",
+        "defendant-5",
+        "defendant-6",
+        "defendant-7",
+        "defendant-8"
+      ],
+      "instruction": "Verify the caption: station, suit number, party order; the source carries a “mediation summary” heading but the content is a witness statement  -  re-head as witness statement only if the court so directs, otherwise keep the court’s own heading."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent description",
+      "text": "I, {{plaintiff}}, the Plaintiff in this matter, do hereby solemnly state as follows;\n\n1. That I am a male adult Ugandan of sound mind, aged {{age}} years, a business man, a resident and the Chairperson of {{locality}}, {{division}} division, {{district}} District.",
+      "fields": [
+        "plaintiff",
+        "age",
+        "locality",
+        "division",
+        "district"
+      ],
+      "instruction": "Age, occupation, residence and community role are the witness’s bona fides; the chairperson role is a community standing, not a source of evidence  -  keep the capacity statement factual."
+    },
+    {
+      "id": "section-3",
+      "heading": "Acquisition and possession",
+      "text": "2. That I bought the suit land in or around {{purchase month}} {{purchase year}} from a one {{vendor}} measuring approximately {{decimals}} decimals and I took possession immediately.\n\n3. Since {{purchase year}}, I utilized and used the suit land in very many different economic ways without any third party or adverse claims for over {{years}} years up to {{possession end year}}.\n\n4. However, in {{rival year}}, a one {{defendant-1}} the 1st Defendant herein started claiming that the suit land belongs to her and she reported the matter to {{police station}} Police.\n\n5. The Police advised that the matter be referred to a civil Court.",
+      "fields": [
+        "purchase month",
+        "purchase year",
+        "vendor",
+        "decimals",
+        "purchase year",
+        "years",
+        "possession end year",
+        "rival year",
+        "defendant-1",
+        "police station"
+      ],
+      "instruction": "The 1997 purchase, immediate possession, economic use for about 18 years, the first rival claim in 2014 and the police referral mark the transition from quiet possession to dispute  -  dates and parcel size anchor everything."
+    },
+    {
+      "id": "section-4",
+      "heading": "Earlier suits and findings",
+      "text": "6. However, in {{first suit year}}, a one {{third party}} sued me in {{first court}} vide Civil Suit No. {{first suit number}} of {{first suit year}} on claims that the land belonged to his father ({{father}}), and some of the defendants herein, to wit {{defendant-1}}, {{defendant-8}} and {{defendant-2}} were witnesses.\n\n7. {{third party}} later withdrew the matter and a consent withdrawal/settlement was entered where it was agreed that I am the rightful owner of the suit land. Refer to the copy of the consent in the trial bundle.\n\n8. That surprisingly on several occasions, even after the Court settlement, the defendants have reported me to different government offices including but not limited to {{offices}}, claiming that the suit land is public land and that I blocked the way.\n\n9. The abovementioned government agencies advised the Defendants, upon visiting the locus, to apply to the {{authority}} Planner to ascertain whether the land is public land.\n\n10. The Defendants indeed complained to {{authority}} and the Physical Planner physically visited the suit land and informed them that the land is not a road reserve or public land and there is no blockage of the roadway.",
+      "fields": [
+        "first suit year",
+        "third party",
+        "first court",
+        "first suit number",
+        "first suit year",
+        "father",
+        "defendant-1",
+        "defendant-8",
+        "defendant-2",
+        "third party",
+        "offices",
+        "authority",
+        "authority"
+      ],
+      "instruction": "The earlier suit, its witnesses, the consent settlement acknowledging ownership, the repeated later reports and the physical planner’s no-blockage finding form the documentary backbone; refer to the trial bundle for the consent decree."
+    },
+    {
+      "id": "section-5",
+      "heading": "Threats and criminal conviction",
+      "text": "11. In {{threat year}}, a one {{defendant-3}} the 3rd Defendant herein started threatening death threats against me due to the same land issues and I reported him to Police where he was prosecuted in Court and convicted vide Criminal Case No. {{criminal case}} of {{criminal year}} of the offence of threatening violence. Refer to the copy of the judgment in the trial bundle.\n\n12. Surprisingly, in {{complaint year}}, the defendants again lodged a complaint against me in the office of the {{resident commissioner office}} of {{division}} Division on allegations that I blocked the access road and I responded with all the necessary documents.\n\n13. The {{resident commissioner}} caused a village meeting at the suit land and in trying to resolve the matter, he brought the Physical Planner to ascertain whether I blocked the access to the road but the findings were that there was no blockage.\n\n14. As the complaint was still being handled by the {{resident commissioner}}, a one {{defendant-3}} trespassed on the suit land, destroyed all my properties thereon, demolished my developments thereon and threatened death against me again. I reported the matter to Police vide SD Ref {{sd reference}} and the file was sanctioned.",
+      "fields": [
+        "threat year",
+        "defendant-3",
+        "criminal case",
+        "criminal year",
+        "complaint year",
+        "resident commissioner office",
+        "division",
+        "resident commissioner",
+        "resident commissioner",
+        "defendant-3",
+        "sd reference"
+      ],
+      "instruction": "The conviction (threatening violence) is referred to but not quoted at length; SD references and the sanctioned file anchor the criminal-report limb; do not plead criminal guilt as fact beyond the conviction."
+    },
+    {
+      "id": "section-6",
+      "heading": "Loss and statement close",
+      "text": "15. That as a result of all such unfounded allegations, threats and complaints against me, I have suffered untold mental anguish, frustration, inconveniences.\n\n16. That I state that the defendants have no genuine interest whatsoever in the suit land but continue to disturb my peace and quiet possession.\n\n17. That is all I can state.",
+      "fields": [],
+      "instruction": "Close with the loss statement and the flat denial of genuine interest; witness statements do not pray for judgment; the numbered paragraphs must reconcile with the record."
+    },
+    {
+      "id": "section-7",
+      "heading": "Signature and date",
+      "text": "Signed by the said {{plaintiff}}\nat {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nWITNESS\n\nDRAWN AND PREPARED BY:\n{{filing details}}",
+      "fields": [
+        "plaintiff",
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Signed by the witness; the trial bundle carries the judgment, the SD reference, the consent decree and the planner’s findings; re-verify the locality names and capacities."
+    }
+  ],
+  "safety": "Witness statement template only. Not legal advice and not a filed document; verify the purchase date and parcel size against the purchase records, the consent withdrawal, the Planner’s findings, the SD reference and the conviction judgment; criminal guilt is not re-litigated - refer to the conviction as filed without argument; re-head the document only as the court directs; anchor every fact to the trial bundle.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

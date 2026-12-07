@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.1",
+  "id": "election-petition-strike-out-submissions-no-jurisdiction",
+  "title": "Written submissions (election petition - strike out for no jurisdiction: notice never served within time)",
+  "jurisdiction": "Uganda",
+  "purpose": "Successful party’s written submissions (local government election petition) for an order that the court has no jurisdiction: the petition and notice were never served within the prescribed period; substituted service cannot revive an expired notice; no extension was sought within the statutory window (Cap. 138 Local Governments Act seven-day rule as filed; S.I. 141-2 numbering as filed; section 5(3) Local Governments (Election Regulations) as filed); dismissal follows by operation of law (Order 5 rule 1(3) CPR as filed); authorities recorded as filed (Rwabuganda [2014] UGCA 102; Bitamisi Namuddu [2018] UGSC 53) - verify standing, currency and proposition against the official reports before citing. Applicant-drawn submissions; not court-issued.",
+  "fields": [
+    "station",
+    "application number",
+    "year",
+    "petition number",
+    "petition year",
+    "applicant",
+    "respondent",
+    "petition file date",
+    "notice date",
+    "application date",
+    "ruling date",
+    "publication date",
+    "election petition authority",
+    "service deadline",
+    "days late",
+    "days late statutory",
+    "extension deadline",
+    "dismissal date",
+    "follow-on authority one",
+    "follow-on authority two",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\n(CIVIL DIVISION)\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n(ARISING FROM ELECTION PETITION NO. {{petition number}} OF {{petition year}})\n\n{{applicant}} ................................... APPLICANT\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICANT’S WRITTEN SUBMISSIONS",
+      "fields": [
+        "station",
+        "application number",
+        "year",
+        "petition number",
+        "petition year",
+        "applicant",
+        "respondent"
+      ],
+      "instruction": "Verify the court, division, application and petition numbers exactly as they appear on the record; the submissions must answer the actual application; the signature block must match advocates on the record."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction",
+      "text": "My Lord, the Applicant seeks orders striking out Election Petition No. {{petition number}} of {{petition year}} (“the Petition”) for want of jurisdiction, with costs. The application is brought under section 98 of the Civil Procedure Act, Cap. 282, sections 14 and 37 of the Judicature Act, Cap. 16, section 153 of the Local Governments Act, Cap. 138, and Order 5 rules 1 and 18 of the Civil Procedure Rules (“the CPR”).\n\nOur objection is that this Honourable Court does not have jurisdiction to entertain the Petition. The Petition was never served within the time fixed by law, and no extension of time was ever sought. It therefore stands dismissed, without notice, by operation of law. Consequently, there is no Petition before this Honourable Court upon which it can exercise jurisdiction, and any orders made in it thereafter are void ab initio.",
+      "fields": [
+        "petition number",
+        "petition year"
+      ],
+      "instruction": "State the prayer and the statutory basis up front; the whole argument stands on one proposition: no timely service, no extension, automatic dismissal, no jurisdiction; do not concede any step in that chain."
+    },
+    {
+      "id": "section-3",
+      "heading": "Brief facts",
+      "text": "BRIEF FACTS\n\nThe Petition was filed on the {{petition file date}}, and the Notice of Presentation of Petition was signed for service on the {{notice date}}. On the {{application date}}, the Respondent signed an application for leave to effect substituted service. That application sought no extension of time. No service was effected within seven days, and the Respondent never applied for an extension of time or for renewal of the Notice.\n\nOn the {{ruling date}}, this Court granted leave for substituted service only, holding that, in the absence of specific rules, the CPR apply to local government election petitions. The order made no provision for the renewal of the Notice of Presentation of Petition, or for the enlargement or extension of the time within which to serve it. On the {{publication date}}, the Respondent published in a newspaper the same Notice dated the {{notice date}}, which had by then expired.",
+      "fields": [
+        "petition file date",
+        "notice date",
+        "application date",
+        "ruling date",
+        "publication date",
+        "notice date"
+      ],
+      "instruction": "Chronology is the argument: filed; notice signed; substituted-service application without an extension prayer; leave granted only for substituted service; publication of an expired notice; do not paraphrase the dates or the ruling; attach the ruling as an exhibit."
+    },
+    {
+      "id": "section-4",
+      "heading": "Issue 1 - jurisdiction: the Petition was not served within time",
+      "text": "ISSUE FOR DETERMINATION\n\n1. Whether this Honourable Court has jurisdiction to entertain Election Petition No. {{petition number}} of {{petition year}}.\n\n2. What are the remedies available.\n\nRESOLUTION\n\n1. Whether this Honourable Court has jurisdiction to entertain Election Petition No. {{petition number}} of {{petition year}}.\n\n(i) The Petition was not served within the time prescribed by law.\n\nSection 153 of the Local Governments Act, Cap. 138 requires that notice of the presentation of a petition, together with a copy of the petition, be served on the respondent within seven days after the petition is filed. Rule 6(1) of the Parliamentary Elections (Interim Provisions) (Election Petitions) Rules, S.I. 141-2 prescribes the same period. Election petitions are special statutory proceedings, and strict compliance with the legislative framework governing them is required, as was also held in {{election petition authority}}.\n\nAs deponed in paragraphs 3, 4 and 10 of the affidavit in support, the Notice was issued on the {{notice date}}, so service was due by the {{service deadline}}. The Respondent, however, purported to effect substituted service only on the {{publication date}}, by newspaper publication, using the same expired Notice dated the {{notice date}}. That was {{days late}} days after the Notice was issued and {{days late statutory}} days after the statutory deadline for service.",
+      "fields": [
+        "petition number",
+        "petition year",
+        "petition number",
+        "petition year",
+        "election petition authority",
+        "notice date",
+        "service deadline",
+        "publication date",
+        "notice date",
+        "days late",
+        "days late statutory"
+      ],
+      "instruction": "Plead the seven-day limit twice (Local Governments Act and the election-petition rules) and hold the petitioner to it strictly; the days-late arithmetic must be verifiable from the record; the principal authority recorded as filed must be verified before relying on it."
+    },
+    {
+      "id": "section-5",
+      "heading": "Issue 1 - no extension; dismissal by operation of law",
+      "text": "(ii) No extension of time was sought, and the Petition stood dismissed by operation of law.\n\nNeither the Local Governments Act nor the Rules prescribes a mechanism for extending the seven-day period once it has lapsed. This Court has already held, in its Ruling of the {{ruling date}} (at paragraph 7), that where there are no specific rules for local government election petitions, the CPR apply. The relevant provision is Order 5 rule 1 CPR, which in substance provides:\n\nRule 1(2): service of summons shall be effected within the prescribed period from the date of issue, except that the time may be extended on application to the court, made within fifteen days after the expiration of that period, showing sufficient reasons for the extension.\n\nRule 1(3): where service has not been effected within the prescribed period and there is no application for extension of time, or the application has been dismissed, the suit shall be dismissed without notice.\n\nAny application to extend time had to be made by the {{extension deadline}} at the latest. None was ever made. The Petition therefore stood dismissed, automatically and without any further order, with effect from the {{dismissal date}}. Having himself invoked Order 5 of the CPR to obtain substituted service, the Respondent is bound by the whole of that Order, including rule 1(2) and (3).",
+      "fields": [
+        "ruling date",
+        "extension deadline",
+        "dismissal date"
+      ],
+      "instruction": "The Order 5 rule 1(2) 15-day window ran unused; the petitioner cannot approbate the CPR for the substituted-service route and reprobate its time limits; automatic dismissal is by operation of law, not by court order; verify the rule numbering and quotation against S.I. 71-1."
+    },
+    {
+      "id": "section-6",
+      "heading": "Issue 1 - substituted service did not extend time",
+      "text": "(iii) The order for substituted service did not extend time or revive the Petition.\n\nLeave for substituted service and an extension of time are distinct reliefs under distinct provisions. Order 5 rule 18 governs how process is served where personal service is impracticable, whereas Order 5 rule 1(2) governs when it may lawfully be served. The grant of one does not achieve the other.\n\nA court speaks through its orders, and the order of the {{ruling date}} must be read according to its terms. It authorised substituted service, but it said nothing about time, and it cannot be read as granting an extension that was never sought or considered. Moreover, Order 5 rule 18 presupposes a valid, subsisting notice capable of being served; it cannot revive process that has already expired. The publication of the {{publication date}}, after the window for seeking an extension had closed, was therefore service of an expired Notice and of no effect.\n\nThe position is settled. In Rwabuganda Godfrey v Bitamisi Namuddu, Court of Appeal Civil Appeal No. 87 of 2010, [2014] UGCA 102, the Court held that an order for substituted service granted after the summons had expired, where no extension had been sought, was made without jurisdiction and was a nullity from the outset, of no effect whatsoever. The Supreme Court affirmed that decision in Bitamisi Namuddu v Rwabuganda Godfrey, Civil Appeal No. 16 of 2014, [2018] UGSC 53, holding that Order 5 rule 1(2) and (3) leaves the court no discretion once the prescribed periods lapse unused, and that compliance with a substituted-service order made in those circumstances does not cure the nullity.\n\nThe same principle was likewise applied in {{follow-on authority one}}, where the court, relying on {{follow-on authority two}}, treated failure to serve within the prescribed period, without seeking an extension, as a fundamental defect. If this is the position in ordinary suits, it applies with even greater force to an election petition, where the time for service is fixed by statute.\n\nAs a matter of law, the Petition stood dismissed with effect from the {{dismissal date}}. There was therefore nothing pending before the Court on the {{ruling date}} upon which an order can lawfully be made. As was held in MacFoy v United Africa Co Ltd [1961] 3 All ER 1169, one cannot put something on nothing and expect it to stand.",
+      "fields": [
+        "ruling date",
+        "publication date",
+        "follow-on authority one",
+        "follow-on authority two",
+        "dismissal date",
+        "ruling date"
+      ],
+      "instruction": "The nemo dat nullity limb is the climax: distinct provisions; an order speaks for itself; expired process cannot be served; Rwabuganda and Bitamisi Namuddu settle it; election-petition statutory time is stricter still; MacFoy supplies the closing dictum; verify both appellate decisions against the official reports, not web captures."
+    },
+    {
+      "id": "section-7",
+      "heading": "Issue 2 - remedies",
+      "text": "2. What are the remedies available.\n\nWe accordingly submit that this Honourable Court has no jurisdiction to entertain the Petition. We pray that the Court declares that it has no jurisdiction to entertain Election Petition No. {{petition number}} of {{petition year}}, the Petition having stood dismissed by operation of law under Order 5 rule 1(3) of the Civil Procedure Rules, and that it awards the Applicant the costs of this application and of the Petition.\n\nMuch Obliged.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nCOUNSEL FOR THE APPLICANT\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "petition number",
+        "petition year",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The declarations are (a) no jurisdiction, (b) Petition dismissed by operation of law, (c) costs of both the application and the petition; do not add grounds never argued; the printed URLs to web captures of judgments are not authorities and must not be filed or relied on."
+    }
+  ],
+  "safety": "Written submissions template only. Not legal advice; every citation is recorded as filed and must be independently verified (Cap. 138 seven-day rule, S.I. 141-2 numbering, Order 5 rule 1(3) CPR, the Rwabuganda and Bitamisi Namuddu decisions) - do not cite them as settled law without verification; the submissions must rest on the record, not on extraneous matters.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

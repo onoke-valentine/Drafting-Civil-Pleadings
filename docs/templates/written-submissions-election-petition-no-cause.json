@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.1",
+  "id": "written-submissions-election-petition-no-cause",
+  "title": "Written submissions (election petition - no reasonable cause of action; strike-out)",
+  "jurisdiction": "Uganda",
+  "purpose": "Successful candidate and the Electoral Commission submit for strike-out: no reasonable cause of action disclosed - election-petition pleadings must be precise, specific and unambiguous (Mithilesh Kumar v R. Venkataraman; V.M. Singh v Feroze Varun Gandhi (Allahabad High Court) as recorded as filed, Indian persuasives only); no particulars; matters falling within the Electoral Commission’s jurisdiction; amendment without leave; the translation certificate invalid (Illiterates Protection Act); prayer - petition struck out with costs. Authorities recorded as filed - verify standing, currency and proposition before citing. Applicant-drawn; not court-issued.",
+  "fields": [
+    "station",
+    "application number",
+    "year",
+    "petition number",
+    "petition year",
+    "applicant-1",
+    "respondent",
+    "deponent",
+    "place",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "THE REPUBLIC OF UGANDA\nIN THE HIGH COURT OF UGANDA AT {{station}}\n\nMISCELLANEOUS APPLICATION NO. {{application number}} OF {{year}}\n\nARISING FROM ELECTION PETITION NO. {{petition number}} OF {{petition year}}\n\n1. {{applicant-1}}\n2. ELECTORAL COMMISSION ................................... APPLICANTS\nVERSUS\n{{respondent}} .................................. RESPONDENT\n\nAPPLICANTS’ WRITTEN SUBMISSIONS",
+      "fields": [
+        "station",
+        "application number",
+        "year",
+        "petition number",
+        "petition year",
+        "applicant-1",
+        "respondent"
+      ],
+      "instruction": "Verify the station, the application and petition numbers and the party order; the Electoral Commission is a co-applicant where joined; the submissions must answer the actual application before the court."
+    },
+    {
+      "id": "section-2",
+      "heading": "Introduction and reliefs sought",
+      "text": "This application is brought under Article 61(1)(f) of the 1995 Constitution of Uganda, section 15(1) of the Electoral Commission Act, Cap. 176, section 153 of the Local Governments Act, Cap. 138, section 98 of the Civil Procedure Act, Order 52 rules 1 and 3 of the Civil Procedure Rules, and all other enabling provisions of the law, seeking orders that Election Petition No. {{petition number}} of {{petition year}} be struck out for being barred by law and bad in law, and the costs of the application.\n\nThe application is supported by the affidavits of {{applicant-1}}, the 1st Applicant, and {{deponent}}, Counsel for the 2nd Applicant. The Applicants contend that the Petition is incompetent and liable to be struck out on the following grounds:\n\na) Election Petition No. {{petition number}} of {{petition year}} discloses no reasonable cause of action against the Respondents.\n\nb) Election Petition No. {{petition number}} of {{petition year}} is founded, in whole, upon matters arising before the election and/or during the nomination process which fall within the original jurisdiction of the Electoral Commission.\n\nc) The amended Petition filed by the Petitioner without prior leave of this Honourable Court is irregular, incompetent and improperly before Court.\n\nd) The certificate of translation attached to Election Petition No. {{petition number}} of {{petition year}} and affidavit in support thereof be struck out or declared invalid for failure to comply with the mandatory requirements of the Illiterates Protection Act.\n\nIt is our prayer that the above grounds form the issues for determination by this Honourable Court.",
+      "fields": [
+        "petition number",
+        "petition year",
+        "applicant-1",
+        "deponent",
+        "petition number",
+        "petition year",
+        "petition number",
+        "petition year",
+        "petition number",
+        "petition year"
+      ],
+      "instruction": "Each ground must be headlined exactly as the parties framed it; Article 61(1)(f) (electoral disputes), section 15(1) Electoral Commission Act (original jurisdiction over nomination/return matters) and the Illiterates Protection Act are all position-specific  -  verify current Cap. numbers."
+    },
+    {
+      "id": "section-3",
+      "heading": "Resolution - precision of pleadings",
+      "text": "RESOLUTION OF THE ISSUES\n\n(a) ELECTION PETITION NO. {{petition number}} OF {{petition year}} DISCLOSES NO REASONABLE CAUSE OF ACTION AGAINST THE RESPONDENTS.\n\nPleadings in election petitions are held to a higher standard of precision and specificity than ordinary civil pleadings.\n\nThe Supreme Court of India in Mithilesh Kumar v Sri R. Venkataraman & Ors, 1987 AIR 2371, held that it is not open to a petitioner in an Election Petition to plead in terms of synonyms; pleadings have to be precise, specific and unambiguous so as to put the respondent on notice. The Allahabad High Court in V.M. Singh v Feroze Varun Gandhi, AIR 2012 (NOC) 394 (ALL.), 2012 (1) ALJ 608, re-echoed the same principle: the rule of pleadings requiring facts constituting the cause of action to be specifically pleaded is as fundamental as it is elementary.\n\nThe rationale is that an election petition carries serious consequences not only for the parties but also for the integrity of the electoral process itself; the respondent must know with certainty the exact case he has to meet; he cannot be kept guessing whether the petitioner means what he says, nor can he be expected to speculate as to the specific factual allegations levelled against him.",
+      "fields": [
+        "petition number",
+        "petition year"
+      ],
+      "instruction": "The precision doctrine is the anchor: election petitions are not ordinary pleadings; the Indian authorities are recorded as filed  -  verify their availability and standing in Ugandan courts before citing them as persuasive."
+    },
+    {
+      "id": "section-4",
+      "heading": "Resolution - no particulars; no reasonable cause disclosed",
+      "text": "Under paragraph 5 of the Amended Petition, the Petitioner merely intimates to the Court that he is aggrieved by the nomination of the 2nd Respondent by the 1st Respondent on the grounds of non-compliance with the law arising from the 2nd Respondent’s failure to attach to his nomination paper a mandatory list of names of twenty registered voters from each of the twenty-five electoral areas.\n\nUnder paragraph 6 of the Petition, the Petitioner attempts to particularize the allegation by naming certain electoral areas, but fails to state exactly how many registered voters were provided by the 1st Respondent in each named electoral area. The Petition does not disclose whether the 2nd Respondent provided zero voters in a named area, or fifteen, or nineteen, or twenty in one area and none in another; it does not specify whether the alleged non-compliance was total (no list attached at all) or partial (some lists deficient).\n\nThe importance of specific pleadings in election matters cannot be overstated; the respondent must know what case he has to meet and cannot be kept guessing whether the petitioner means what he says. In the instant petition, the Respondents are left to speculate as to whether the petitioner is alleging that no list was attached at all, or that a list was attached but was deficient in certain electoral areas, or that a list was attached but contained names of persons who were not registered voters, or any other permutation.",
+      "fields": [],
+      "instruction": "Walk through the petition paragraph by paragraph and show the gap; do not argue merits, argue incompetence; the absence of exact figures and particulars is the fatal defect."
+    },
+    {
+      "id": "section-5",
+      "heading": "Resolution - matters within the Electoral Commission’s jurisdiction",
+      "text": "(b) ELECTION PETITION NO. {{petition number}} OF {{petition year}} IS FOUNDED, IN WHOLE, UPON MATTERS ARISING BEFORE THE ELECTION AND/OR DURING THE NOMINATION PROCESS WHICH FALL WITHIN THE ORIGINAL JURISDICTION OF THE ELECTORAL COMMISSION.\n\nThe matters complained of  -  the validity of the nomination process and the list of registered voters submitted in respect of each electoral area  -  are matters arising before the election and/or during the nomination process, which fall within the original jurisdiction of the Electoral Commission under the enabling legislation, and not within the jurisdiction of this Honourable Court as an election petition under section 153 of the Local Governments Act.\n\nAn election petition lies to challenge the result of an election for specified statutory grounds; it is not a general appeal against the nomination process. The nomination complaints identified by the Petitioner are nominal, pre-election objections that must be raised and resolved within the nomination process before the Electoral Commission, failing which the remedy lies elsewhere; they cannot, after the event, be resurrected as a petition to annul the election.",
+      "fields": [
+        "petition number",
+        "petition year"
+      ],
+      "instruction": "The jurisdiction limb: nomination objections are EC matters; an election petition is not a rolling challenge to every pre-election step; verify the statutory allocation of original jurisdiction between the EC and the courts."
+    },
+    {
+      "id": "section-6",
+      "heading": "Resolution - amendment without leave; invalid translation certificate",
+      "text": "(c) THE AMENDED PETITION FILED BY THE PETITIONER WITHOUT PRIOR LEAVE OF THIS HONOURABLE COURT IS IRREGULAR, INCOMPETENT AND IMPROPERLY BEFORE COURT.\n\nThe amended Petition was filed without prior leave of this Honourable Court, contrary to the requirement that pleadings in an election petition may not be materially amended except with leave. An amendment without leave is irregular, and an irregular amendment cannot found a competent petition.\n\n(d) THE CERTIFICATE OF TRANSLATION ATTACHED TO THE PETITION BE STRUCK OUT OR DECLARED INVALID.\n\nThe certificate of translation attached to Election Petition No. {{petition number}} of {{petition year}} and to the affidavit in support thereof does not comply with the mandatory requirements of the Illiterates Protection Act. A certificate of translation that does not meet the statutory requirements is invalid, and the affidavit to which it attaches cannot be admitted or used, and must be struck out or declared invalid.",
+      "fields": [
+        "petition number",
+        "petition year"
+      ],
+      "instruction": "Two independent limbs: (c) leave precedes material amendment; (d) the Illiterates Protection Act is mandatory, not directory  -  non-compliance invalidates the supporting affidavit; verify the exact mandatory requirements word-for-word."
+    },
+    {
+      "id": "section-7",
+      "heading": "Prayer and filing",
+      "text": "We pray that this Honourable Court strikes out Election Petition No. {{petition number}} of {{petition year}} as barred by law and bad in law with costs, and that it strikes out or declares invalid the certificate of translation and the affidavit in support, and awards the Applicants the costs of this application.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nCOUNSEL FOR THE APPLICANTS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "petition number",
+        "petition year",
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The prayers mirror the grounds one for one; verify that every cited authority (including the Indian decisions) represents current law in Uganda before filing."
+    }
+  ],
+  "safety": "Written submissions template only. Not legal advice; the cited authorities are recorded as filed (Mithilesh Kumar 1987 AIR 2371; V.M. Singh, AIR 2012 (NOC) 394 (ALL.) - Indian persuasive decisions only) and must be verified against the official reports for standing, currency and proposition before citing; verify the Electoral Commission original-jurisdiction analysis and the Illiterates Protection Act certificate issue against the record; the submissions must rest on the pleadings, not extraneous matters.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

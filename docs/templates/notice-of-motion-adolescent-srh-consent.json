@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.1",
+  "id": "notice-of-motion-adolescent-srh-consent",
+  "title": "Notice of motion (enforcement of fundamental rights - adolescent sexual and reproductive health services)",
+  "jurisdiction": "Uganda",
+  "purpose": "Two non-profit public-interest organisations apply under Article 50 of the Constitution (1995 as amended), sections 3(1) and 4(1)(a) of the Human Rights (Enforcement) Act, Cap. 12 (as filed), section 98 CPA and Rule 7(1) of the Judicature (Fundamental Rights and Freedoms) (Enforcement Procedure) Rules, 2019 for declarations that the mandatory requirement for parental consent to sexual and reproductive health services for emancipated and mature adolescents infringes the right to access health services (Articles 8A, 34(3), 45; Objective XIV(b)), the right to respect for human dignity (Articles 24 and 44(a)) and privacy (section 4(1)(g) Children Act, Cap. 62 as filed); and an order directing the Ministry of Health to formulate and disseminate guidelines; each party bears its own costs. Applicant-drawn; not court-issued.",
+  "fields": [
+    "cause number",
+    "year",
+    "applicant-1",
+    "applicant-2",
+    "day",
+    "month",
+    "time",
+    "deponent-1",
+    "deponent-2",
+    "filing details",
+    "place"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "MISCELLANEOUS CAUSE NO. {{cause number}} OF {{year}}\n\nIN THE MATTER OF AN APPLICATION FOR ENFORCEMENT OF FUNDAMENTAL HUMAN RIGHTS AND FREEDOMS UNDER ARTICLE 50 OF THE CONSTITUTION OF THE REPUBLIC OF UGANDA, 1995 AS AMENDED\nAND\nIN THE MATTER OF SECTIONS 3(1), 4(1)(a) OF THE HUMAN RIGHTS (ENFORCEMENT) ACT, CAP. 12\nAND\nIN THE MATTER OF THE CHILDREN ACT, CAP. 62\nAND\nIN THE MATTER OF SECTION 98 OF THE CIVIL PROCEDURE ACT, CAP. 282\nAND\nIN THE MATTER OF RULE 7(1) OF THE JUDICATURE (FUNDAMENTAL RIGHTS AND FREEDOMS) (ENFORCEMENT PROCEDURE) RULES, 2019\n\n{{applicant-1}}\n{{applicant-2}} ................................... APPLICANTS\nVERSUS\nATTORNEY GENERAL .................................. RESPONDENT\n\nNOTICE OF MOTION",
+      "fields": [
+        "cause number",
+        "year",
+        "applicant-1",
+        "applicant-2"
+      ],
+      "instruction": "Article 50 enforcement caption names the enabling provisions on the face; the Human Rights (Enforcement) Act Cap. 12 governs the route; Rule 7(1) of the Enforcement Procedure Rules carries the motion machinery  -  verify the current rules numbering and Cap. numbers."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE that this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}}, at {{time}} o’clock in the forenoon/afternoon or soon thereafter as counsel for the Applicants shall be heard on the Application for Declarations and Orders that:\n\na. A Declaration that the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services by emancipated and mature adolescents infringes on their right to access health services under Articles 8A, 34(3) and 45 and Objective XIV(b) of the National Objectives and Directive Principles of State Policy of the Constitution of the Republic of Uganda.\n\nb. A Declaration that the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services by emancipated and mature adolescents is a violation of their right to respect for human dignity under Articles 24 and 44(a) of the Constitution.\n\nc. A Declaration that the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services by emancipated and mature adolescents is a violation of their right to privacy under section 4(1)(g) of the Children Act, Cap. 62.\n\nd. A Declaration that emancipated and mature adolescents do not require parental, relative and guardian consent to access Sexual Reproductive Health services.\n\ne. An Order directing the Ministry of Health to formulate and disseminate guidelines on the access of Sexual Reproductive Health services by emancipated and mature adolescents across all health facilities in Uganda.\n\nf. Each party bears their own costs.",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time"
+      ],
+      "instruction": "Declarations a-d build the constitutional analysis step by step (health access; dignity; privacy; noli consent); the structural order (e) is the systemic relief aimed at the Ministry of Health; costs each own acknowledges public-interest litigation."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE THAT the grounds of this Application are set out in the Affidavits sworn by {{deponent-1}} and {{deponent-2}}, which shall be read and relied upon at the hearing, but briefly are as follows:\n\na) That mature older adolescents are aged between 15 and 19 years.\n\nb) That emancipated adolescents are adolescents below the age of 18 years who are either married, parents, heading households, pregnant, have born a child, or are self-sufficient and cater for their own livelihood.\n\nc) That emancipated adolescents are by reason of their circumstances no longer subject to parental or guardian control and are capable of consenting and making independent decisions regarding their health.\n\nd) That mature adolescents have capacity to understand and make competent decisions regarding their health.\n\ne) That the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services does not distinguish between emancipated and mature adolescents.\n\nf) That the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services by emancipated and mature adolescents requires them to disclose intimate and sensitive information concerning their sexual and reproductive health to their parents, relatives or guardians, which violates their right to privacy under section 4(1)(g) of the Children Act, Cap. 62.\n\ng) That the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services results in delay and denial of Sexual and Reproductive Health services to emancipated and mature adolescents, thereby violating their right to respect for human dignity under Articles 24 and 44(a) of the Constitution.\n\nh) That it is just and fair that this Court allows this Application and grants the reliefs sought herein.",
+      "fields": [
+        "deponent-1",
+        "deponent-2"
+      ],
+      "instruction": "The grounds define the classes (mature older adolescents 15-19; emancipated adolescents) and then attack the one-size-fits-all consent requirement across four headings (capacity; privacy; dignity; fairness); each ground must trace to the supporting affidavit."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit in support - 1st applicant",
+      "text": "1ST APPLICANT’S AFFIDAVIT IN SUPPORT OF THE APPLICATION\n\nI, {{deponent-1}} of C/o {{filing details}}, do hereby state as follows:\n\n1. THAT I am a female adult Ugandan of sound mind, an Advocate of the High Court of Uganda and all courts subordinate thereto, the Deputy Executive Director of the 1st Applicant herein, and I affirm this affidavit in that capacity.\n\n2. THAT I have worked in the health and human rights field for over 17 years and I am well grounded in the legal and advocacy matters relating to health and human rights as enshrined in the Constitution of the Republic of Uganda, 1995, as amended.\n\n3. THAT the 1st Applicant is a non-profit research and advocacy organization that pioneers the justiciability of the right to health in Uganda. (A copy of the Certificate of Incorporation is attached hereto and marked Annexure “A”.)\n\n4. THAT I make this affidavit in support of the application for declarations and orders that the mandatory requirement for parental, relative or guardian consent to access Sexual Reproductive Health services by emancipated and mature adolescents infringes their fundamental rights and freedoms under the Constitution and the Children Act, for the reasons set out in the notice of motion and in the supporting affidavit of the 2nd Applicant’s witness.",
+      "fields": [
+        "deponent-1",
+        "filing details"
+      ],
+      "instruction": "The 1st Applicant deposes to her own capacity (advocate; health and human rights career) and the organization’s non-profit, justiciability-of-health mandate; annex the Certificate of Incorporation; the factual evidentiary basis (field experience, cases, reports) belongs in the balance of the affidavit."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath or affirmation before an authorised commissioner; joint filing by both Applicants’ counsel; the commissioner block is completed at the swearing, never in advance."
+    }
+  ],
+  "safety": "Notice of motion template only. Not legal advice and not a filed document; verify the enabling provisions and Cap. and rule numbering as filed (Human Rights (Enforcement) Act, Cap. 12; Enforcement Procedure Rules 2019; Children Act, Cap. 62), the classifications (mature 15-19; emancipated), the two applicants’ standing and incorporation annexures, and the current rules before filing; the affidavits must evidence each ground; do not overstate relief - costs each own is a deliberate public-interest stance.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

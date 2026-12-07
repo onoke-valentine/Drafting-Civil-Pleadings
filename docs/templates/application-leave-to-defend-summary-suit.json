@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.1",
+  "id": "application-leave-to-defend-summary-suit",
+  "title": "Chamber summons (leave to appear and defend a summary suit)",
+  "jurisdiction": "Uganda",
+  "purpose": "Defendant applies under Order 51 rule 6(2) and Order 52 rules 1 and 2 CPR and sections 96 and 98 CPA (as filed) for leave to appear and defend a summary suit (UGX 57,109,987/= as filed): WhatsApp “service” 8 September 2026; the loan agreement materially varies the facility documentation; triable issues; good and arguable defence; unconditional or conditional leave; stay of execution pending hearing; justice before technicalities; self-drawn example. Defendant-drawn; not court-issued.",
+  "fields": [
+    "station",
+    "suit number",
+    "year",
+    "plaintiff",
+    "defendant",
+    "day",
+    "month",
+    "time",
+    "amount",
+    "service date",
+    "filing details",
+    "facilitated amount",
+    "demanded amount",
+    "place"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "IN THE HIGH COURT OF UGANDA AT {{station}}\nCIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} ................................... PLAINTIFF\nVERSUS\n{{defendant}} ................................... DEFENDANT\n\nCHAMBER SUMMONS\n\n(Under Order 51 rule 6(2) and Order 52 rules 1 and 2 of the Civil Procedure Rules, S.I. 71-1, and sections 96 and 98 of the Civil Procedure Act, Cap. 282.)",
+      "fields": [
+        "station",
+        "suit number",
+        "year",
+        "plaintiff",
+        "defendant"
+      ],
+      "instruction": "Order 51 rule 6(2) CPR permits the defendant to apply for leave to appear and defend; Order 52 rr.1-2 carry the chamber-summons machinery; sections 96/98 CPA carry the plenary and ancillary power  -  verify the rule numbers before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "TAKE NOTICE THAT this Honourable Court shall be moved on the {{day}} day of {{month}}, {{year}}, at {{time}} o’clock in the forenoon or soon thereafter as Counsel for the Defendant shall be heard for orders that:\n\n1. Leave be granted to the Defendant to appear and defend Civil Suit No. {{suit number}} of {{year}} out of time.\n\n2. The statutory ten (10) day period limited for the application be enlarged, and/or the delay be excused, in the interests of justice.\n\n3. The Defendant be granted unconditional leave to appear and defend the suit; or in the alternative conditional leave upon such terms as this Honourable Court may deem fit.\n\n4. Any execution levied or threatened in the suit be stayed pending the hearing and determination of this application or of the suit.\n\n5. Costs of this application be costs in the cause.",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "suit number",
+        "year"
+      ],
+      "instruction": "The five limbs: leave to appear and defend; enlargement of the 10-day limit; unconditional or conditional (alternative) leave; stay of execution; costs in the cause."
+    },
+    {
+      "id": "section-3",
+      "heading": "Grounds",
+      "text": "TAKE FURTHER NOTICE that the grounds of this application are:\n\na) That this is a summary suit in which the Plaintiff seeks judgment for UGX {{amount}} together with interest and costs, on the basis of the bank’s facilities documentation.\n\nb) That the Defendant was served with the summary summons by WhatsApp on {{service date}}, and within ten (10) days of the service the Defendant applied, but his application was not processed, necessitating this application out of time.\n\nc) That the loan agreement on which the Plaintiff sues materially varies the central bank facility documentation, by increasing the interest rate and altering the repayment terms without the Defendant’s knowledge or consent.\n\nd) That the suit raises triable issues that cannot be determined without a trial, including whether the Defendant agreed to the revised terms, whether the demand is liquidated, and whether the Plaintiff adhered to the procedure in preserving the securities.\n\ne) That the summary procedure has been wrongly invoked and the Defendant has a good defence on the merits; and the justice of the case demands trial of the issues.\n\nf) That justice must not be sacrificed at the altar of technicalities, and the enlargement sought is reasonable in the circumstances.",
+      "fields": [
+        "amount",
+        "service date"
+      ],
+      "instruction": "Grounds establish the wrong-invocation limb: summary procedure inappropriate; WhatsApp “service” doubtful; unilateral variation of the facility documentation; triable issues; time-extension warranted in the interests of justice."
+    },
+    {
+      "id": "section-4",
+      "heading": "Affidavit in support",
+      "text": "AFFIDAVIT IN SUPPORT OF THE APPLICATION\n\nI, {{defendant}} of C/o {{filing details}}, do hereby make oath and state as follows:\n\n1. That I am the Defendant herein and I swear this affidavit in support of the application for leave to appear and defend.\n\n2. That I was served with the summary summons by WhatsApp on {{service date}} by a number professing to be the Plaintiff’s advocate, and the summons was not accompanied by the verifying affidavit. (A copy of the WhatsApp message is hereto attached and marked “A”.)\n\n3. That the suit is grounded on the bank’s facilities documentation for a total of UGX {{facilitated amount}} obtained for purposes of financing business activities, including the purchase of agricultural inputs and produce for resale to banks under the warehouse receipt system.\n\n4. That the Plaintiff thereafter produced a loan agreement that materially varies the facility documentation by increasing the interest rate and altering the repayment terms without my knowledge or consent. (A copy of the loan agreement is hereto attached marked “B”, and a copy of the facility letter is attached marked “C”.)\n\n5. That the Plaintiff has purported to demand UGX {{demanded amount}} as at the date of filing, and has proceeded by levying execution on my properties after entering judgment in default of appearance.\n\n6. That I have a good defence to the suit on the merits, including that the Plaintiff did not adhere to the procedure for demand before calling the monies due, and the triable issues set out in the grounds cannot be determined on the papers.\n\n7. That I am ready and willing to furnish security to this Honourable Court as a condition of leave, if this Honourable Court so orders, including depositing with this Honourable Court such sum as this Honourable Court may deem fit.\n\n8. That the delay in applying within ten (10) days of service is explained by the WhatsApp service not being accompanied by the address for service and by my attempt to settle the matter with the Plaintiff, and the enlargement sought is reasonable.\n\n9. That I believe that I have a good and arguable defence and I shall succeed at the trial.",
+      "fields": [
+        "defendant",
+        "filing details",
+        "service date",
+        "facilitated amount",
+        "demanded amount"
+      ],
+      "instruction": "Anchor the application in the WhatsApp service (annexure “A”), the facility letter (“C”) vs the loan agreement (“B”) discrepancy; the security-offer plea feeds the conditional-leave limb; the “arguable defence” plea tracks the classic Baylis high-threshold test as filed."
+    },
+    {
+      "id": "section-5",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath; attach “A”, “B” and “C”; the stay of execution stays levied/threatened execution pending the application."
+    }
+  ],
+  "safety": "Chamber summons template only. Not legal advice and not a filed document; verify the service mode and date, the facility letter against the alleged loan agreement, the demand computation, the security offered and the current rules before filing; the good-and-arguable-defence threshold is assessed on the merits - do not overstate it.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

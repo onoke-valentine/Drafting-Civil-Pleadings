@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.1",
+  "id": "witness-statement-estate-land-fraud",
+  "title": "Witness statement (administrator of estate - fraudulent transfer of estate land)",
+  "jurisdiction": "Uganda",
+  "purpose": "Administrator of an estate deposes as plaintiff in a land suit: grant of letters of administration (Administration Cause as filed); search of the suit land showing transfer into the name of the 2nd defendant and a minor while the deceased was in intensive care; two sale agreements dated years apart with anomalies (balance paid three years before purchase; equitable vs legal interest; vendor not registered proprietor; forged signature per the witness’s known specimens); fraudulent registration to be proved at trial; statement to be admitted into the record. Plaintiff-drawn; not court-issued.",
+  "fields": [
+    "suit number",
+    "year",
+    "plaintiff",
+    "deceased",
+    "defendant-1",
+    "defendant-2",
+    "defendant-3",
+    "defendant-4",
+    "admin cause",
+    "admin year",
+    "description",
+    "hectares",
+    "death date",
+    "death month",
+    "death year",
+    "hospital-1",
+    "hospital-2",
+    "icu start",
+    "sale month",
+    "sale year",
+    "resale year",
+    "icu start year",
+    "transfer date",
+    "first agreement date",
+    "second agreement date",
+    "minor",
+    "first amount one",
+    "first amount two",
+    "balance date",
+    "station",
+    "day",
+    "month",
+    "filing details"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "CIVIL SUIT NO. {{suit number}} OF {{year}}\n\n{{plaintiff}} (Administrator of the Estate of the late {{deceased}}) ................................... PLAINTIFF\nVERSUS\n1. {{defendant-1}}\n2. {{defendant-2}}\n3. {{defendant-3}}\n4. {{defendant-4}} ................................... DEFENDANTS\n\nWITNESS STATEMENT OF {{plaintiff}}",
+      "fields": [
+        "suit number",
+        "year",
+        "plaintiff",
+        "deceased",
+        "defendant-1",
+        "defendant-2",
+        "defendant-3",
+        "defendant-4",
+        "plaintiff"
+      ],
+      "instruction": "Witness statement caption ties the statement to the suit; the administrator-plaintiff sues in that capacity; verify the grant reference and the party capacities before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Deponent capacity and the grant",
+      "text": "1. That I am an adult female Ugandan of sound mind, the plaintiff in this suit and I make this witness statement in this capacity.\n\n2. That I am the administrator of the estate of the late {{deceased}} vide Administration Cause No. {{admin cause}} of {{admin year}}.\n\n3. That the suit land that is {{description}} measuring approximately {{hectares}} hectares forms part of the estate of the late {{deceased}} who died on the {{death date}} of {{death month}}, {{death year}}.",
+      "fields": [
+        "deceased",
+        "admin cause",
+        "admin year",
+        "description",
+        "hectares",
+        "deceased",
+        "death date",
+        "death month",
+        "death year"
+      ],
+      "instruction": "The administrator’s competence flows from the grant; state the cause number and the date of death; the land description and acreage must match the title search."
+    },
+    {
+      "id": "section-3",
+      "heading": "The deceased’s last illness and possession history",
+      "text": "4. That before his death, the late {{deceased}} was bedridden and in Intensive Care Unit in various hospitals including {{hospital-1}} and {{hospital-2}} since {{icu start}} until his death in {{death month}} {{death year}}.\n\n5. That at no time had the late {{deceased}} intimated to the family that he had sold off the suit land to one {{defendant-1}} in {{sale month}} {{sale year}}, who later allegedly sold it to {{defendant-3}} in {{resale year}}, as the deceased was still using his property for farming until he weakened in {{icu start year}} and subsequently died.",
+      "fields": [
+        "deceased",
+        "hospital-1",
+        "hospital-2",
+        "icu start",
+        "death month",
+        "death year",
+        "deceased",
+        "defendant-1",
+        "sale month",
+        "sale year",
+        "defendant-3",
+        "resale year",
+        "icu start year"
+      ],
+      "instruction": "Set up the capacity element: bedridden; farming; no intimation of any sale; the first sale is contemporaneous with intensive care  -  the fraud narrative’s foundation."
+    },
+    {
+      "id": "section-4",
+      "heading": "The search and the discoveries",
+      "text": "6. That upon obtaining letters of administration for the late {{deceased}}, I started putting together properties of the deceased for purposes of distribution among the beneficiaries and filing an inventory in court. It is upon this exercise that I conducted a search on the suit property and realized that the suit property had been transferred into the names of the 2nd defendant and another who is a minor on the {{transfer date}}, a time when the late {{deceased}} was in Intensive Care Unit both in {{hospital-1}} and {{hospital-2}}.\n\n7. That through my lawyers, I requested for certified copies of the suit land file from the Ministry of Lands, Housing and Urban Development.\n\n8. That upon perusal of the documents, I noted glaring anomalies in the documents that included two sale agreements: one was allegedly executed between the late {{deceased}} and {{defendant-1}} dated the {{first agreement date}}, while the other was allegedly executed on the {{second agreement date}} between {{defendant-1}} and {{defendant-3}} witnessed by {{defendant-2}} as a trustee and currently the registered proprietor along with a minor named {{minor}}.",
+      "fields": [
+        "deceased",
+        "transfer date",
+        "deceased",
+        "hospital-1",
+        "hospital-2",
+        "deceased",
+        "defendant-1",
+        "first agreement date",
+        "second agreement date",
+        "defendant-1",
+        "defendant-3",
+        "defendant-2",
+        "minor"
+      ],
+      "instruction": "The discovery narrative: inventory exercise → search → transfer during ICU → certified file → two agreements; this is how the administrator came upon the fraud  -  all from the records."
+    },
+    {
+      "id": "section-5",
+      "heading": "Particulars of the anomalies",
+      "text": "These discrepancies include the following:\n\na) The sale agreement between {{defendant-1}} and the late {{deceased}} dated the {{first agreement date}} shows that the purchaser paid UGX {{first amount one}} at the execution of the agreement but paid the balance of UGX {{first amount two}} on the {{balance date}}, three years before the purchase of the suit property.\n\nb) The sale agreement dated the {{second agreement date}} between {{defendant-1}} and {{defendant-3}} shows that the vendor had an equitable interest in the suit property and not a legal interest, yet both the vendor and purchaser transacted on a legal interest.\n\nc) The sale agreement dated the {{second agreement date}} between {{defendant-1}} and {{defendant-3}} indicates that the purchaser bought the property from the vendor who was not the registered proprietor of the suit property.\n\nd) The signature of the late {{deceased}} on both the sale agreement dated the {{first agreement date}} and the transfer forms (not dated) is not the correct and true signature of the late {{deceased}} as known on all other documents.",
+      "fields": [
+        "defendant-1",
+        "deceased",
+        "first agreement date",
+        "first amount one",
+        "first amount two",
+        "balance date",
+        "second agreement date",
+        "defendant-1",
+        "defendant-3",
+        "second agreement date",
+        "defendant-1",
+        "defendant-3",
+        "deceased",
+        "first agreement date",
+        "deceased"
+      ],
+      "instruction": "The four anomalies form the particulars of fraud: backdated balance; equitable vs legal interest; non-proprietor vendor; forged signature  -  each must be read against the annexed agreements and the transfer forms."
+    },
+    {
+      "id": "section-6",
+      "heading": "Fraudulent registration and reliance",
+      "text": "9. That the alleged sale of the suit property was fraudulent as the perpetrators took advantage of the deceased’s severe ill-health at that time to tamper with his property and cause the registration of the 2nd defendant and the minor as proprietors of the suit land.\n\n10. That I verily believe that the registration was unlawful and unconscionable and I shall lead evidence to that effect at the hearing of this suit.\n\n11. That it is all that I wish to state and I pray that this Honourable Court admits this witness statement in the record of these proceedings.",
+      "fields": [],
+      "instruction": "Close with the fraud allegations tied to the anomalies (ill-health exploitation; registration procured); the statement does not pray for judgment  -  it is the witness’s evidence; list the annexures in the trial bundle."
+    },
+    {
+      "id": "section-7",
+      "heading": "Signature and date",
+      "text": "Signed by the said {{plaintiff}}\nat {{station}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nWITNESS\n\nDRAWN AND PREPARED BY:\n{{filing details}}",
+      "fields": [
+        "plaintiff",
+        "station",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Signed by the witness (not the advocate); attach the search report, the agreements, the transfer forms and the grant in the trial bundle; verify the chronology against annexures."
+    }
+  ],
+  "safety": "Witness statement template only. Not legal advice and not a filed document; verify the grant reference, the land description and acreage against the title search, the two agreements and the transfer forms (signature-comparison must rest on adduced evidence, not assertion), and the intensive-care chronology against the hospital records before filing; the statement is testimony - number paragraphs and anchor every fact to an annexure.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}

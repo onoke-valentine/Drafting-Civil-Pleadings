@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.1",
+  "id": "company-single-member-meeting",
+  "title": "Chamber summons (permission to hold a single member’s meeting after death of the majority shareholder)",
+  "jurisdiction": "Uganda",
+  "purpose": "Surviving 1% shareholder applies under the same Companies Act and CPR provisions for permission to hold a single member’s meeting for business continuity upon the death of the 99% majority shareholder; the surviving director failed to run the company (rent allegedly diverted to personal accounts); direction to URSB to register the resolution; search report and death notification record annexed. Applicant-drawn; not court-issued.",
+  "fields": [
+    "cause number",
+    "year",
+    "company name",
+    "day",
+    "month",
+    "time",
+    "deponent",
+    "place",
+    "filing details",
+    "deceased",
+    "majority shares",
+    "minority shares",
+    "death date",
+    "surviving director",
+    "company secretary"
+  ],
+  "sections": [
+    {
+      "id": "section-1",
+      "heading": "Caption",
+      "text": "COMPANY CAUSE NO. {{cause number}} OF {{year}}\n\nIN THE MATTER OF THE COMPANIES ACT, CAP. 106\nIN THE MATTER OF {{company name}}\nAND\nIN THE MATTER OF AN APPLICATION FOR PERMISSION TO HOLD A SINGLE MEMBER’S MEETING\n\nCHAMBER SUMMONS\n\n(Brought under section 98 of the Civil Procedure Act, Cap. 282, sections 138(1) and (2), 284 and 291 of the Companies Act, Cap. 106, and Order 38 rule 6(h) of the Civil Procedure Rules, S.I. 71-1.)",
+      "fields": [
+        "cause number",
+        "year",
+        "company name"
+      ],
+      "instruction": "Single-member caption echoes the single-director caption but for the meeting of members; section 138(1)-(2) Companies Act (meetings of one member as cited); verify the Cap. number before filing."
+    },
+    {
+      "id": "section-2",
+      "heading": "Orders sought",
+      "text": "LET ALL PARTIES ATTEND this Honourable Court on the {{day}} day of {{month}}, {{year}}, at {{time}} o’clock in the fore/afternoon or soon thereafter as Counsel for the Applicant can be heard for orders that:\n\n1. Court permits the Applicant to hold a single member’s meeting for the purpose of business continuity upon the death of the other shareholder and Director of the Applicant.\n\n2. The Uganda Registration Services Bureau be directed to register the resolution lawfully passed by the Applicant in the meeting as directed by this Honourable Court.\n\nThe grounds of this application are stated in the affidavit of {{deponent}}, a Director of the Applicant, which shall be relied on at the hearing of the application.\n\nDATED at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nCOUNSEL FOR THE APPLICANT\n\nLodged in the Registry of this Honourable Court this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPUTY REGISTRAR\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "day",
+        "month",
+        "year",
+        "time",
+        "deponent",
+        "place",
+        "day",
+        "month",
+        "year",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "The two orders work together: permission to sit as sole member plus a registration direction to URSB; the lodging block is completed by the registry only."
+    },
+    {
+      "id": "section-3",
+      "heading": "Affidavit in support",
+      "text": "AFFIDAVIT IN SUPPORT OF THE APPLICANT\n\nI, {{deponent}} of C/o {{filing details}}, a shareholder as well as a managing director of the Applicant, do hereby make oath and swear as hereunder:\n\n1. That I am a minority shareholder and one of the managing directors of the Applicant herein.\n\n2. That we are only two shareholders of the Applicant, namely {{deceased}} ({{majority shares}} shares) and {{deponent}} ({{minority shares}} shares). (A copy of the search report is hereto attached and marked “A”.)\n\n3. That the other shareholder, {{deceased}}, died on the {{death date}} because of a road traffic accident. (A copy of the death notification record is hereto attached and marked “B”.)\n\n4. That the Applicant had two Directors, namely {{deceased}} and {{surviving director}}, plus {{company secretary}} as the Company Secretary.\n\n5. That {{deceased}} was the managing director and in the active running of the Company affairs, a signatory to all company accounts, and in possession of all the Company login details, which were all not known to me.\n\n6. That the Applicant Company operates multiple businesses, owns properties and has statutory obligations, like paying taxes, filing returns, paying employees, and other obligations, all of which are pertinent to its continuity.\n\n7. That since the demise of {{deceased}}, the surviving Director on numerous attempts tried to personally take over Company businesses by directing tenants on the Company properties to pay rent to her personal accounts rather than the Company accounts, which culminated into huge losses to the Company until she was forcefully evicted from Company affairs.\n\n8. That ever since the demise of {{deceased}}, the surviving Director has failed to carry out the Company’s statutory duties and the general running of the Company affairs by attempting to treat the affairs of the Company as the late {{deceased}}’s estate, thus conflicting with the only surviving shareholder and employees and clients of the Company.\n\n9. That due to the foregoing issues of death of a managing director and failure of the existing Director to manage Company affairs, the Company has faced fatal operation setbacks that are threatening the Applicant’s continuity.\n\n10. That I have been advised by my lawyers, whose advice I verily believe to be true, that I cannot carry on the Company’s businesses and meet all its statutory obligations unless authorized by this Honourable Court to sit a single member’s meeting to pass the necessary resolutions for proper management of Company affairs.\n\n11. That it is just and equitable that this application is granted for effective management and continuity of the business operations of the Applicant.\n\n12. That whatever I have stated herein is true and correct to the best of my knowledge and belief save for the information in paragraph 7 whose source I have disclosed.",
+      "fields": [
+        "deponent",
+        "filing details",
+        "deceased",
+        "majority shares",
+        "deponent",
+        "minority shares",
+        "deceased",
+        "death date",
+        "deceased",
+        "surviving director",
+        "company secretary",
+        "deceased",
+        "deceased",
+        "deceased",
+        "deceased"
+      ],
+      "instruction": "The affidavit is richer than the single-director companion: 99/1 split; surviving director’s mismanagement (rent diverted to personal accounts); conflict with the only surviving shareholder; annex the search report (“A”) and death notification record (“B”); the advice-of-counsel clause carries paragraph 10."
+    },
+    {
+      "id": "section-4",
+      "heading": "Jurat",
+      "text": "SWORN at {{place}} this {{day}} day of {{month}}, {{year}}.\n\n________________________________\nDEPONENT\n\nBEFORE ME:\n________________________________\nCOMMISSIONER FOR OATHS\n\nDRAWN AND FILED BY:\n{{filing details}}",
+      "fields": [
+        "place",
+        "day",
+        "month",
+        "year",
+        "filing details"
+      ],
+      "instruction": "Complete only on an actual oath or affirmation; attach “A” and “B”."
+    }
+  ],
+  "safety": "Chamber summons template only. Not legal advice and not a filed document; verify the Companies Act, Cap. 106 section numbering as filed and Order 38 rule 6(h) CPR; attach the URSB search report and death notification record; the mismanagement account must be evidenced, not alleged generally; the registry lodges and fixes, the advocate never completes the registry block.",
+  "source": {
+    "title": "Civil pleading template"
+  }
+}
