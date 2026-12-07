@@ -470,6 +470,28 @@ def example_values(slug):
         values.update(batch_ten)
         values.update(specific[slug])
         return {field: values[field] for field in fields}
+    if slug in {'notice-of-motion-injunction-franchise', 'answer-election-petition-lc1'}:
+        fields = get_template(slug)['fields']
+        values = {field: '[detail from the filed record to be verified]' for field in fields}
+        batch_six_completion = {
+            'notice-of-motion-injunction-franchise': {'court': 'THE HIGH COURT OF UGANDA', 'station': 'KAMPALA', 'application number': 'XXX', 'year': '20XX', 'applicant': 'AAAA', 'respondent-1': 'BBBB LIMITED', 'respondent-2': 'CCCC', 'place': 'Block 38 Plot [NUMBER], [PLACE]', 'day': '[day]', 'month': '[month]', 'filing details': '[FIRM] & [ADVOCATES], Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA'},
+            'answer-election-petition-lc1': {'court': 'THE CHIEF MAGISTRATES COURT', 'station': 'BUGANDA ROAD AT KAMPALA', 'petition number': 'XXX', 'year': '20XX', 'village': 'XXXX', 'petitioner': 'AAAA', 'respondent': 'BBBB', 'candidate-1': 'CCCC', 'candidate-2': 'DDDD', 'polling place': 'XXXX VILLAGE TRADING CENTRE', 'sub county': 'YYYY', 'constituency': 'ZZZZ', 'district': 'KAMPALA', 'day': '[day]', 'month': '[month]', 'filing details': '[FIRM] & CO., Plot [ADDRESS], P.O. Box [NUMBER], KAMPALA'},
+        }
+        values.update(batch_six_completion[slug])
+        return {field: values[field] for field in fields}
+    if slug in {'affidavit-in-rejoinder-review', 'notice-of-motion-execution-stay', 'affidavit-in-rejoinder-administrator-general', 'submissions-joint-account-mandate', 'notice-to-show-cause-execution', 'affidavit-in-reply-sound-level'}:
+        fields = get_template(slug)['fields']
+        values = {field: '[detail from the filed record to be verified]' for field in fields}
+        batch_six_late = {
+            'affidavit-in-rejoinder-review': {'deceased': 'EEEE', 'ministry': 'MINISTRY OF LANDS', 'company': '[VENDOR COMPANY withheld]', 'reference': 'NNN/NN/NN', 'report reference': 'NNN/NN/NN', 'opinion reference': 'NNN/NN/NN', 'contract reference': '[CONTRACT withheld]', 'filing address': 'c/o the Applicants’ Advocates, Plot [ADDRESS], P.O. Box [NNN] KAMPALA'},
+            'notice-of-motion-execution-stay': {'execution application number': 'XXX', 'officer': 'THE OFFICER EFFECTING THE WARRANT'},
+            'affidavit-in-rejoinder-administrator-general': {'deceased': 'THE LATE FFFF', 'village': '[VILLAGE]', 'parish': '[PARISH]', 'sub county': '[SUB-COUNTY]', 'district': 'WAKISO', 'wife-1': 'GGGG', 'wife-2': 'HHHH', 'applicant-2': 'BBBB', 'child-1': 'IIII', 'child-2': 'JJJJ', 'child-3': 'KKKK', 'child-4': 'LLLL', 'child-5': 'MMMM', 'other-children': '[CHILDREN withheld]', 'residence': '[RESIDENCE withheld]', 'grandfather': 'QQQQ', 'grandmother': 'RRRR', 'uncle': 'SSSS', 'translator': 'TTTT'},
+            'submissions-joint-account-mandate': {'bank': 'BBBB BANK LIMITED', 'co-signatory': 'CCCC'},
+            'notice-to-show-cause-execution': {'counsel for the decree holder': '[FIRM] & CO. ADVOCATES, COUNSEL FOR THE DECREE-HOLDER'},
+            'affidavit-in-reply-sound-level': {'business': 'BBBB’S BAR'},
+        }
+        values.update(batch_six_late[slug])
+        return {field: values[field] for field in fields}
     if slug in {'joint-scheduling-memorandum-estate-property', 'election-petition-local-government-results', 'written-submissions-opposition-leave-to-appear-defend', 'written-submissions-strike-out-appeal-out-of-time', 'specially-endorsed-plaint-import-contract', 'affidavit-in-support-injunction-swearing-in', 'chamber-summons-injunction-swearing-in'}:
         fields = get_template(slug)['fields']
         values = {field: '[detail from the filed record to be verified]' for field in fields}
