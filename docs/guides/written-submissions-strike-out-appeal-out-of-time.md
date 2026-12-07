@@ -126,7 +126,7 @@ In those circumstances, Rule 79(2) cannot properly be invoked to transform the R
 
 In short, Rule 79(2) excludes time attributable to the Court; it does not exclude time attributable to the appellant.
 
-That is the proper construction of the Rule and is consistent with the rationale recognised by {{case-1}}.
+That is the proper construction of the Rule and is consistent with the rationale recognised by {{case-1}} (as recorded in the filing; verify the case and its holding before citing it).
 
 The protection afforded by Rule 79(2) is intended to ensure that a diligent litigant is not deprived of the right of appeal because the Court took time to prepare the proceedings. It was never intended to suspend the running of time after the proceedings had become available to the litigant.
 
@@ -166,9 +166,9 @@ Rule 80(a) further provides the consequence for a person who has lodged a Notice
 
 These provisions would have little practical effect if an appellant could simply file the Record after expiry of the prescribed period and thereby cure the default without first obtaining an extension of time.
 
-The Supreme Court’s decision in {{case-2}} remains directly instructive on this point. The Court upheld the striking out of a Notice of Appeal where the intended appellant had failed to institute the appeal within the prescribed sixty days.
+The Supreme Court’s decision in {{case-2}} (as recorded in the filing; verify the case and its holding before citing it) was said to remain directly instructive on this point. The Court upheld the striking out of a Notice of Appeal where the intended appellant had failed to institute the appeal within the prescribed sixty days.
 
-More recently, in {{case-3}}, the Supreme Court reaffirmed the operative effect of Rules 79 and 80(a), striking out a Notice of Appeal where essential appellate steps had not been taken within the prescribed time and the resulting failure amounted to abuse of the process of the Court.
+More recently, in {{case-3}} (as recorded in the filing; verify the case and its holding before citing it), the Supreme Court was said to have reaffirmed the operative effect of Rules 79 and 80(a), striking out a Notice of Appeal where essential appellate steps had not been taken within the prescribed time and the resulting failure amounted to abuse of the process of the Court.
 
 The principle is therefore not that every procedural default automatically results in striking out. It is that the prescribed appellate steps and timelines have legal consequences, and where the requirements have not been met, the Court is empowered to give effect to those consequences.
 

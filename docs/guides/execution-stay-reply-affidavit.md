@@ -12,6 +12,8 @@
 - Raise the preliminary objection expressly (frivolous and vexatious; lacks merit) and name it so it can be taken at the hearing.
 - Prayers: dismiss the application; award costs to the judgment creditor; allow execution to proceed; keep the source-of-information saving clause.
 - Verify the current Civil Procedure Rules numbering, the Succession of (Micro Finance) instruments applicable to the creditor, the Evidence Act treatment of information-based paragraphs and the citations before filing.
+- The summary of evidence lists statutes and a bare "Case law" line, exactly as recorded in the filing. Name each authority actually relied on with its citation, or delete the bare line; do not file a list that invites unverified authorities.
+- The Cap. numbers and the Regulations recited in the exemplar are as recorded and may have changed; verify the current editions before filing.
 
 ## Working checklist
 
@@ -166,7 +168,7 @@ LIST OF AUTHORITIES
 5. The Civil Procedure Rules.
 6. The Mortgage Act.
 7. The Micro Finance Deposit-Taking Institutions (Registered Societies) Regulations.
-8. Case law.
+8. Case law (name each authority relied on, with its citation; verify currency and relevance before filing).
 9. Any other authorities with leave of Court.
 
 DATED at {{place}} this {{day}} day of {{month}}, {{year}}.
@@ -178,7 +180,7 @@ DRAWN & FILED BY:
 {{filing details}}
 ```
 
-→ **Fill / review:** Keep the witness, document and authority lists accurate; verify the current editions, rule numbering and the instruments applicable to the creditor (e.g. deposit-taking institutions) before filing.
+→ **Fill / review:** Keep the witness, document and authority lists accurate; the list must name each authority relied on with its citation - a bare "Case law" line is not a list of authorities; verify the current editions, rule numbering and the instruments applicable to the creditor (e.g. deposit-taking institutions) before filing.
 
 → **Placeholders:** `{{court}}`, `{{application number}}`, `{{execution application}}`, `{{underlying suit}}`, `{{applicant}}`, `{{respondent}}`, `{{witness 1}}`, `{{document 1}}`, `{{document 3}}`, `{{place}}`, `{{day}}`, `{{month}}`, `{{year}}`, `{{filing details}}`.
 
@@ -225,3 +227,4 @@ Each annexure must be marked and referred to in the affidavit by letter.
 - Confirm the affidavit is sworn and filed and that annexures A (facility/guarantee), the decree and the account statement are attached and referred to by letter.
 - Confirm prayers mirror the relief the judgment creditor requires and include costs.
 - Verify the current citations, the microfinance/deposit-taking instruments and the Evidence Act rule on information paragraphs before filing.
+- Confirm the list of authorities names each authority relied on with its citation; a bare "Case law" line is not a list of authorities and must be replaced or deleted.
